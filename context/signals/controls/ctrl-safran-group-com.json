@@ -1,0 +1,350 @@
+{
+  "slug": "ctrl-safran-group-com",
+  "name": "Safran",
+  "domain": "safran-group.com",
+  "is_customer": false,
+  "paired_with": "geaerospace",
+  "industry": "Aviation and Aerospace Component Manufacturing",
+  "industry_crustdata": "Aviation and Aerospace Component Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 923300,
+  "conversion_date": "2026-02-01",
+  "window_start": "2025-02-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "4f27c102282b364b",
+      "slug": "ctrl-safran-group-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 65916 -> 72205 (+9.5%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 9.5
+      }
+    },
+    {
+      "id": "063f4eb9e8870cb6",
+      "slug": "ctrl-safran-group-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 14443 -> 15331 (+6.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Engineering",
+        "pct": 6.1
+      }
+    },
+    {
+      "id": "e535d9562d6052b1",
+      "slug": "ctrl-safran-group-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 5024 -> 5472 (+8.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 8.9
+      }
+    },
+    {
+      "id": "2b6e807e266a3e1d",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Damien Widmer: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/damienwidmer",
+      "tier": 2,
+      "days_before_conversion": 276,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "c5bbcf083e0f4722",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Nagesh Kottianmadathil: Associate Director - Engineering",
+      "quote": "Associate Director - Engineering",
+      "url": "https://www.linkedin.com/in/nagesh-kottianmadathil-7635a824",
+      "tier": 2,
+      "days_before_conversion": 215,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "2c3c644f5d288076",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Randall J.: Deputy CISO",
+      "quote": "Deputy CISO",
+      "url": "https://www.linkedin.com/in/randalljarrell",
+      "tier": 2,
+      "days_before_conversion": 215,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "38d5ffc0113fbccd",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Emmanuelle Fines Laurent: Safran Landing Systems  CIO",
+      "quote": "Safran Landing Systems  CIO",
+      "url": "https://www.linkedin.com/in/emmanuelle-fines-laurent-12813a7",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "70520b93f8edc1b1",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Vincent Moreau: Head of Architecture & Infrastructure Industry 4.0 (Free-lance)",
+      "quote": "Head of Architecture & Infrastructure Industry 4.0 (Free-lance)",
+      "url": "https://www.linkedin.com/in/vincent-moreau-3a8a7376",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "3b83ce3a1b7bd19a",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Ross Latham: Project Chief Engineer",
+      "quote": "Project Chief Engineer",
+      "url": "https://www.linkedin.com/in/ross-latham-29483545",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "1809863d11ae1c69",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Christophe H.: Group Chief Data Officer and Head of Safran Analytics",
+      "quote": "Group Chief Data Officer and Head of Safran Analytics",
+      "url": "https://www.linkedin.com/in/christophe-h-39758b9",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "8368b3c2fdc378ac",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Xavier Cassignol: Head of Procurement Transformation",
+      "quote": "Head of Procurement Transformation",
+      "url": "https://www.linkedin.com/in/xavier-cassignol-90a58450",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "a5c8fbe68f9b1cf6",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Patrick Assaf: Chief Information Officer \u2013 Safran USA",
+      "quote": "Chief Information Officer \u2013 Safran USA",
+      "url": "https://www.linkedin.com/in/patrickassaf",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "6bb3eaf815ac407d",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Elisha Morris: CIO Management Coordinator",
+      "quote": "CIO Management Coordinator",
+      "url": "https://www.linkedin.com/in/elisha-morris-1b13601b6",
+      "tier": 2,
+      "days_before_conversion": 276,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "bd1010d77c61bfc3",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Fabrice Laporte: Senior Director of Information Systems and Head of Support Functions Digital Solutions at Safran",
+      "quote": "Senior Director of Information Systems and Head of Support Functions Digital Solutions at Safran",
+      "url": "https://www.linkedin.com/in/fabricelaporte",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "0eb5c3386ed697bc",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "isabelle L\u00f6u: CIO Safran Transmission Systems",
+      "quote": "CIO Safran Transmission Systems",
+      "url": "https://www.linkedin.com/in/isabelle-luu-72a16473",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "7b840dfd828e314a",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Philippe Petit: Group IT Network Director",
+      "quote": "Group IT Network Director",
+      "url": "https://www.linkedin.com/in/philippe-petit-80a60064",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "613d7706eb7ef954",
+      "slug": "ctrl-safran-group-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jerome Vandenberghe: Chief Information Officer (CIO) | Safran Electrical & Power",
+      "quote": "Chief Information Officer (CIO) | Safran Electrical & Power",
+      "url": "https://www.linkedin.com/in/j\u00e9r\u00f4me-vandenberghe-97bb2088",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "2ecdbe0e1606b254",
+      "slug": "ctrl-safran-group-com",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-04-28",
+      "title": "Job post: D\u00e9veloppeur d\u2019applications/D\u00e9veloppeuse d\u2019applications",
+      "quote": "MS-SQL server (fonctions, vues, proc\u00e9dures stock\u00e9es, requ\u00eates, etc.)\u2022 Outils de Reporting; SSRS, PowerBI\u2022 Concepts de la programmation orient\u00e9e objet\u2022 Git/Gitlab\u2022 Exp\u00e9rience avec Jira et la m\u00e9thodologie agile\u2022 IIS (Internet Information Services)\u2022 Connaissance de PowerShell\u2022 Bilinguisme anglais et fran\u00e7ais, parl\u00e9 et \u00e9crit\u2022 Exp\u00e9rience avec les services AWS un atout\u2022 Exp\u00e9rience dans le domaine manufacturier un atout\u2022 Exp\u00e9rience en DevOps un atout",
+      "url": "https://www.linkedin.com/jobs/view/4218728928",
+      "tier": 1,
+      "days_before_conversion": 279,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "610c9d4010794ee7",
+      "slug": "ctrl-safran-group-com",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Prescilla Monstin (Responsable Communication, Safran Aircraft Engines Saint-Quentin-en-Yvelines)",
+      "quote": "- La hausse des cadences de livraison et des investissements d\u00e9j\u00e0 r\u00e9alis\u00e9s et \u00e0 venir pour la modernisation de l'atelier et de la supply chain.",
+      "url": "https://www.linkedin.com/posts/prescilla-monstin-09392833_bluesqy-ugcPost-7292242453439365123-DT5l",
+      "tier": 1,
+      "days_before_conversion": 139,
+      "meta": {
+        "reactions": 698
+      }
+    },
+    {
+      "id": "60dd86d54a319b28",
+      "slug": "ctrl-safran-group-com",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Fatma HFAIEDH, PMP\u00ae (Responsabe domaine ERP, Aftermarket,  MRO, qualit\u00e9)",
+      "quote": "\ud83d\udd39 Modernisation des processus",
+      "url": "https://www.linkedin.com/posts/fatma-hfaiedh_erp-m3ce-cloudmigration-activity-7325948111204368385-NSQr",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 544
+      }
+    },
+    {
+      "id": "8b49b5c74276f0fa",
+      "slug": "ctrl-safran-group-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Anne FARAH (VP CHRO Digital Transformation & Employee Experience 4.0)",
+      "quote": "\ud83c\udfb6 Check out the Making-of video to relive the best moments to the rhythm of our song, co-produced with generative AI!",
+      "url": "https://www.linkedin.com/posts/anne-m-farah-hrpro_employeeexperience-digitaltransformation-ugcPost-7348090063232131072-mBmE",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 532
+      }
+    }
+  ],
+  "credits": 8.3,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

@@ -1,0 +1,29 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "Account"
+      },
+      "Id": "001Hs00000Ford01",
+      "Name": "Ford Motor Company",
+      "Website": "https://www.ford.com",
+      "Type": "Prospect",
+      "Industry": "Automotive",
+      "OwnerId": "005Hs0000Jordan",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "jordan.lee@cognition.com"
+      },
+      "NumberOfEmployees": 186000,
+      "Domain__c": "ford.com",
+      "Tier__c": "1",
+      "Named_Account__c": true,
+      "Restrictions__c": null,
+      "Open_Support_Tickets__c": 0
+    }
+  ]
+}

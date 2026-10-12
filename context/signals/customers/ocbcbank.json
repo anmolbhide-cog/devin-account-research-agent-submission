@@ -1,0 +1,634 @@
+{
+  "slug": "ocbcbank",
+  "name": "OCBC Bank",
+  "domain": "ocbc.com",
+  "industry": "banking",
+  "industry_crustdata": "Banking",
+  "employee_range": "10001+",
+  "company_id": 1253780,
+  "conversion_date": "2026-04-29",
+  "window_start": "2025-04-29",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "b496d2694043c5ef",
+      "slug": "ocbcbank",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-04-27",
+      "title": "Headcount 17658 -> 18256 (+3.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 3.4
+      }
+    },
+    {
+      "id": "26febbf446938cca",
+      "slug": "ocbcbank",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 1009 -> 1069 (+5.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 179,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 5.9
+      }
+    },
+    {
+      "id": "f731497b29bb1f51",
+      "slug": "ocbcbank",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 830 -> 856 (+3.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 179,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.1
+      }
+    },
+    {
+      "id": "b8d733e5feea2052",
+      "slug": "ocbcbank",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Khairudin Pie: Head, Technology Information Security Office (MY)",
+      "quote": "Head, Technology Information Security Office (MY)",
+      "url": "https://www.linkedin.com/in/khairudin-pie-48533a5",
+      "tier": 2,
+      "days_before_conversion": 240,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "9fe8d16ffbccca9c",
+      "slug": "ocbcbank",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Chunzhu Gong: AVP Data Scientist, AI Lab",
+      "quote": "AVP Data Scientist, AI Lab",
+      "url": "https://www.linkedin.com/in/clairegongntu",
+      "tier": 2,
+      "days_before_conversion": 363,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1c6493aa10d1709d",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Mayda Lim: Managing Director, Head of ITSM for Group Operations & Technology",
+      "quote": "Managing Director, Head of ITSM for Group Operations & Technology",
+      "url": "https://www.linkedin.com/in/mayda-lim-b81a466",
+      "tier": 2,
+      "days_before_conversion": 271,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3f7c1009ddeff24b",
+      "slug": "ocbcbank",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Yanhui Chen: Executive Director, AI Engineering",
+      "quote": "Executive Director, AI Engineering",
+      "url": "https://www.linkedin.com/in/yanhui-chen-1110a717",
+      "tier": 2,
+      "days_before_conversion": 179,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "4f40df46132c14eb",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Sou Sun Heng: Managing Director, Head Group Technology Services",
+      "quote": "Managing Director, Head Group Technology Services",
+      "url": "https://www.linkedin.com/in/sou-sun-heng-409720102",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "a17ede848d3c89ee",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Venturi Chiranjeevi: Head - Group Engineering (Finance - HR - Risk)",
+      "quote": "Head - Group Engineering (Finance - HR - Risk)",
+      "url": "https://www.linkedin.com/in/venturi-chiranjeevi",
+      "tier": 2,
+      "days_before_conversion": 271,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "f1b3f7eb96b4018d",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Charlie Xiang: Managing Director, Head of Grp Eng - Core Engineering/Assisted Channels/Operations/Testing Services",
+      "quote": "Managing Director, Head of Grp Eng - Core Engineering/Assisted Channels/Operations/Testing Services",
+      "url": "https://www.linkedin.com/in/charlie-xiang",
+      "tier": 2,
+      "days_before_conversion": 332,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b33c340d322e0417",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Nicholus Tan Llanos: Assistant Vice President | IT Order Management & Trading Platform",
+      "quote": "Assistant Vice President | IT Order Management & Trading Platform",
+      "url": "https://www.linkedin.com/in/nicllanos",
+      "tier": 2,
+      "days_before_conversion": 302,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "6f0ba478e4945a8d",
+      "slug": "ocbcbank",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Wuyang Cao: Executive Director, BAU Lead and Release Manager",
+      "quote": "Executive Director, BAU Lead and Release Manager",
+      "url": "https://www.linkedin.com/in/wuyang-cao-5b01569",
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "f89224418384e54e",
+      "slug": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Myo Thet Oo: Head of IT",
+      "quote": "Head of IT",
+      "url": "https://www.linkedin.com/in/myo-thet-oo-65a83779",
+      "tier": 2,
+      "days_before_conversion": 240,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "2a11b1fdf8ce2e14",
+      "slug": "ocbcbank",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-05",
+      "title": "Job post: AVP, Emerging Business Data Risk Analyst",
+      "quote": "2 years of working experience with the use of programming/scripting languages (e.g., SAS, Python) to perform data analysis and manipulationExcellent analytical and quantitative skills, with strong attention to detailPossess strong interpersonal, communication and effective negotiation skills as the role requires interactions with the senior management and internal business partnersAdaptive and sensitive to cultural requirementsSelf-motivated and able to work both independently",
+      "url": "https://www.linkedin.com/jobs/view/4223433866",
+      "tier": 1,
+      "days_before_conversion": 359,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "b73e7a11ba8f44fa",
+      "slug": "ocbcbank",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-05",
+      "title": "Job post: Data Analytics - Support - Assistant Manager",
+      "quote": "building, statistical modeling, visualizationIdeally has prior experience of Campaign Management (Unica / SAS /Adobe) and Direct Marketing experiment design conceptsSome prior exposure to analytical software tools of leading analytical software tools (such as Python/SAS); leading database environments (Oracle / Teradata / Cloudera Hadoop / SQL); reporting tools (Power BI / Tableau) and/or Customer Relationship Management (CRM) platforms (Siebel / Pega",
+      "url": "https://www.linkedin.com/jobs/view/4223436324",
+      "tier": 1,
+      "days_before_conversion": 359,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "2aa2c7a89c3ab646",
+      "slug": "ocbcbank",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2025-05-05",
+      "title": "Job post: Infrastructure Solutioning Engineer (VP)",
+      "quote": "The ideal candidate will have 8 to 10 years of relevant experience in a banking environment, working on solutioning, or from a system integrator or distributor with pre-sales or solutioning experience.",
+      "url": "https://www.linkedin.com/jobs/view/4223914562",
+      "tier": 1,
+      "days_before_conversion": 359,
+      "meta": {
+        "keyword": "system integrator"
+      }
+    },
+    {
+      "id": "cd4eee82258c391f",
+      "slug": "ocbcbank",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-06",
+      "title": "Job post: GTS-Infrastructure Services, Site Reliability Engineer (Collaboration), Assistant VP",
+      "quote": "As a Site Reliability Engineer (SRE) specializing in Collaboration, you will play a critical role in enhancing our messaging systems, leveraging your expertise in Office 365, Exchange hybrid environments, and Active Directory.",
+      "url": "https://www.linkedin.com/jobs/view/4224516901",
+      "tier": 1,
+      "days_before_conversion": 358,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "b60167a31aab9f11",
+      "slug": "ocbcbank",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2025-05-07",
+      "title": "Job post: Infrastructure Solutioning Engineer (Hybrid IT Solutions)",
+      "quote": "The ideal candidate will have 8 to 10 years of relevant experience in a banking environment, working on solutioning, or from a system integrator or distributor with pre-sales or solutioning experience.",
+      "url": "https://www.linkedin.com/jobs/view/4225506929",
+      "tier": 1,
+      "days_before_conversion": 357,
+      "meta": {
+        "keyword": "system integrator"
+      }
+    },
+    {
+      "id": "309767a03273537e",
+      "slug": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-05-08",
+      "title": "Job post: Data Scientist, AI Lab",
+      "quote": "maintain machine learning/deep learning models to achieve the desire business outcomes \u2013 such as trading algorithm, targeting models or building Agentic systems to handle complex workflows.Coordinate with different functional teams to deploy models and smart applications into Production of complex and large pretrained and fine tune models.Use MLOps processes and tools to monitor and refine Production model performance and accuracy.",
+      "url": "https://www.linkedin.com/jobs/view/4226316000",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "c4d1a0534c75bb7d",
+      "slug": "ocbcbank",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-05-08",
+      "title": "Job post: Data Scientist, AI Lab",
+      "quote": "with solid understanding of software engineering design patterns and best practices.Experience with big data technologies such as Hadoop, Trino and VectorDB (elastic).Ideally experience in On-premise distributed Framework for serving and trainingExperienced in the use of CI/CD and DevOps tools such as Jira, Jenkins, GIT/Bitbucket.Ideally has track record of deploying Machine Learning solutions into Production at scale for AI and GenAI.",
+      "url": "https://www.linkedin.com/jobs/view/4226316000",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "fc0e361a36ceea02",
+      "slug": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-12",
+      "title": "company page post by Deepali Bhagat (Chief Executive Officer)",
+      "quote": "We sincerely thank the leadership team of Sishu Griha School for the opportunity to facilitate an enriching professional development session on GenAI.",
+      "url": "https://www.linkedin.com/posts/deepali-bhagat-42448051_we-sincerely-thank-the-leadership-team-of-activity-7416165520162377728-k55B",
+      "tier": 1,
+      "days_before_conversion": 76,
+      "meta": {
+        "reactions": 29
+      }
+    },
+    {
+      "id": "de345bee3df60393",
+      "slug": "ocbcbank",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-09-04",
+      "title": "company page post by OCBC ()",
+      "quote": "Frances Hui, Chief Operating Officer of OCBC Hong Kong, revealed the expansion plan including digital platform upgrade and core banking system modernisation, tapping into the immense opportunities in wealth management and other banking services in the region.",
+      "url": "https://www.linkedin.com/posts/ocbc-bank_ocbchk-mzbhhtntmmvaocjkwx-airside-activity-7272550696518918144-3xyd",
+      "tier": 1,
+      "days_before_conversion": 237,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "f07879cef28ebee0",
+      "slug": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-09",
+      "title": "employee post by Colin Wan (MD and Head of Strategy, Innovation and Business Management, Group Audit)",
+      "quote": "Committed to delivering value through innovation and with customer centricity at heart, we turned a GenAI audit prototype that once took 3 days to respond into a much faster solution, powered by the Group Data Office LLM cluster and resulting in a further 10+ other GenAI audit use cases.",
+      "url": "https://www.linkedin.com/posts/colin-wan-3961471_majulahsingapura-ocbc-innovation-activity-7359238963796025347-UhRO",
+      "tier": 1,
+      "days_before_conversion": 232,
+      "meta": {
+        "reactions": 287
+      }
+    },
+    {
+      "id": "c433b68843b35dd8",
+      "slug": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-16",
+      "title": "employee post by Kenneth Z. (Managing Director, Head of AI)",
+      "quote": "Following my last post on how the \u201cboring parts\u201d form the backbone of successful agentic AI use cases, I\u2019m pleased to share that OCBC AI Lab's latest research paper, \"Multi-Stage Field Extraction of Financial Documents with OCR and Compact Vision-Language Models\", has been accepted at the Workshop at ACM ICAIF '25.",
+      "url": "https://www.linkedin.com/posts/kennethzhusg_following-my-last-post-on-how-the-boring-activity-7389077010687565824-UC1O",
+      "tier": 1,
+      "days_before_conversion": 164,
+      "meta": {
+        "reactions": 237
+      }
+    },
+    {
+      "id": "6b1cc1c4edca6bc9",
+      "slug": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-15",
+      "title": "employee post by Kai Jun See (Manager)",
+      "quote": "We also worked on a project exploring Agentic AI models and their potential applications within OCBC - and my team and I were thrilled to place 2nd in our pitch!",
+      "url": "https://www.linkedin.com/posts/kai-jun-see_opportunitystartshere-ocbcgtpregionalweek2025-activity-7391785836515647488-KEPL",
+      "tier": 1,
+      "days_before_conversion": 165,
+      "meta": {
+        "reactions": 236
+      }
+    },
+    {
+      "id": "024c47aa61230aa8",
+      "slug": "ocbcbank",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-11-06",
+      "title": "OCBC engineers the bank of the future with AI and quantum",
+      "quote": "\u2715\n\n\u00d7\n\nX\n\n[Floating Button](https://www.theedgesingapore.com/askedge)\n\nHome Sff Singapore Fintech Festival 2025\n\nSingapore Fintech Festival 2025\n\n# OCBC engineers the bank of the future with AI and quantum\n\nNurdianah Md Nur\n\nNurdianah Md Nur Thu, Nov 06, 2025 \u2022 08:40 PM GMT+08 \u2022 \u2022 8 min read\n\nFont Re",
+      "url": "https://www.theedgesingapore.com/sff/singapore-fintech-festival-2025/ocbc-engineers-bank-future-ai-and-quantum",
+      "tier": 3,
+      "days_before_conversion": 174,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "f516075344ead4f6",
+      "slug": "ocbcbank",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-04-23",
+      "title": "DBS, OCBC, UOB shed nearly 3,000 jobs in 2025 amid restructuring, productivity push - The Business Times",
+      "quote": "[Search](https://www.businesstimes.com.sg/search)\n\n[The Business Times](https://www.businesstimes.com.sg/global?ref=logo \"The Business Times\")\n\nbusiness-time-50\n\n[Subscribe](https://www.businesstimes.com.sg/subscribe?eshop_ref=subscribe-header)\n\n# DBS, OCBC, UOB shed nearly 3,000 jobs in 2025 amid r",
+      "url": "https://www.businesstimes.com.sg/companies-markets/dbs-ocbc-uob-shed-nearly-3000-jobs-2025-amid-restructuring-productivity-push",
+      "tier": 3,
+      "days_before_conversion": 6,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "c2235df6bfb6561a",
+      "slug": "ocbcbank",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-26",
+      "title": "DBS, OCBC, UOB cut about 3,000 jobs in 2025 in productivity push - The Business Times",
+      "quote": "Search\n\n[The Business Times](https://www.businesstimes.com.sg/global?ref=logo \"The Business Times\")\n\nbusiness-time-50\n\n[Subscribe](https://subscribe.sph.com.sg/btpe-mthlyprepaid/?utm_campaign=btp99&utm_medium=sph-publication&utm_source=bt&utm_content=subscribebutton-header)\n\n# DBS, OCBC, UOB cut abo",
+      "url": "https://www.businesstimes.com.sg/videos/dbs-ocbc-uob-cut-about-3-000-jobs-in-2025-in-productivity-push/6393785237112",
+      "tier": 3,
+      "days_before_conversion": 3,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Rajesh Amin",
+      "title": "Head of Global Markets Technology Platforms",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2018-03-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/rajesh-amin"
+    },
+    {
+      "name": "Kent Moi",
+      "title": "Head of AI Platform",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/kentmoi"
+    },
+    {
+      "name": "Yanhui Chen",
+      "title": "Executive Director, AI Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/yanhui-chen-1110a717"
+    },
+    {
+      "name": "Venkat Ramachandran",
+      "title": "Executive Director- Enterprise Solutions Architect",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2022-11-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/venkat165"
+    },
+    {
+      "name": "Jieqiang Cai",
+      "title": "Assistant Vice President - Cyber Security Engineer",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-04-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/jieqiang-jason-cai-72597835"
+    },
+    {
+      "name": "Dominic Yew",
+      "title": "Chief Information Security Officer & Head of ISDRM",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-02-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/dominicyew"
+    },
+    {
+      "name": "Salil A.",
+      "title": "Vice President, Enterprise Architect - Group Technology Architecture",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2023-02-01",
+      "role": "technical_evaluator",
+      "fit": 0.87,
+      "url": "https://www.linkedin.com/in/salil-agrawal"
+    },
+    {
+      "name": "Wong Hooi Ming",
+      "title": "Business Systems Analytics - AVP",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-11-01",
+      "role": "adjacent",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/wong-hooi-ming-1a367353"
+    },
+    {
+      "name": "Mandeep Singh",
+      "title": "Assistant Vice President Technology",
+      "seniority": "Vice President",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-02-01",
+      "role": "economic_buyer",
+      "fit": 0.78,
+      "url": "https://www.linkedin.com/in/shaan9888"
+    },
+    {
+      "name": "TatNeng See",
+      "title": "Executive Director, Senior Architect - Cards, Lending & Digital Banking",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2020-11-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/tatneng-see-98025a37"
+    },
+    {
+      "name": "Lok Pin Ho",
+      "title": "Head, Enterprise Solutioning & Architecture",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2014-10-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/lok-pin-ho-4b88a210"
+    },
+    {
+      "name": "Peter Koh",
+      "title": "Head, Group Technology Architecture",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2019-01-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/peter-koh-2834072"
+    },
+    {
+      "name": "Senthilrajeevan Sabapathy",
+      "title": "Vice President - Group Technology Architecture",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2021-01-01",
+      "role": "technical_evaluator",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/senthilrajeevan-sabapathy"
+    },
+    {
+      "name": "PIAU SUK LIANG",
+      "title": "Assistant Vice President (Tech Lead)",
+      "seniority": "Vice President",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-04-01",
+      "role": "technical_evaluator",
+      "fit": 0.65,
+      "url": "https://www.linkedin.com/in/piausuk"
+    },
+    {
+      "name": "Remi D'Souza",
+      "title": "Head - Group Cloud Services",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-10-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/remidsouza"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [],
+    "pains_before": [],
+    "outcomes": [],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/cognition-expands-to-asia-with-singapore-regional-headquarters.html"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. The only conversion signal is an EDB release naming OCBC with hundreds of engineers on the platform. There is no case study, champion, use case or outcome. A plausible story: OCBC built in-house AI capability through agentic AI Lab roles [309767a03273537e], a Group Data Office LLM cluster [f07879cef28ebee0], Head of AI agentic work [c433b68843b35dd8] and a new ED AI Engineering [3f7c1009ddeff24b]. Meanwhile new group engineering leaders arrived [f1b3f7eb96b4018d][a17ede848d3c89ee][4f40df46132c14eb]. Core banking modernisation [de345bee3df60393], near-flat engineering headcount [f731497b29bb1f51] and a sector productivity push [f516075344ead4f6] fit an 'output without hiring' rationale. That causality is inferred, not confirmed.",
+    "top_signal_event_ids": [
+      "3f7c1009ddeff24b",
+      "c433b68843b35dd8",
+      "f07879cef28ebee0",
+      "309767a03273537e",
+      "f1b3f7eb96b4018d",
+      "de345bee3df60393",
+      "f731497b29bb1f51",
+      "f516075344ead4f6",
+      "4f40df46132c14eb"
+    ],
+    "buying_center_pattern": "Unconfirmed; there are no named champions or buyers in the source. Inferred champions: Executive Director, AI Engineering (hired ~6 months pre-conversion), Head of AI Platform and Head of Global Markets Technology Platforms. Likely technical evaluators: Executive Director - Enterprise Solutions Architect and VP Enterprise Architect - Group Technology Architecture. Likely economic sponsor: one of the Managing Director group engineering heads, most plausibly MD Head of Group Eng (Core Engineering/Testing) or MD Head Group Technology Services; the listed 'economic buyer' AVP Technology is too junior to sign at bank scale. Probable blockers/gatekeepers: CISO & Head of ISDRM and cyber security engineering. No evidence anyone actually blocked. Note: the CEO GenAI school post [fc0e361a36ceea02] appears misattributed and was ignored.",
+    "approach_order": [
+      "AI engineering / AI platform leader (champion)",
+      "Enterprise / solutions architect (technical evaluator)",
+      "CISO / information security risk (pre-empt blocker on on-prem, data residency)",
+      "Managing Director group engineering or technology services head (economic buyer)",
+      "Release / BAU and testing leads (expansion users)"
+    ],
+    "lookalike_hint": "An APAC tier-1 bank that already runs an internal LLM cluster and an AI Lab hiring for agentic systems. It shows recent senior AI-engineering and group-engineering leadership hires and a publicly announced core banking or digital platform modernisation. Engineering headcount is roughly flat (+3-6%) amid sector-wide productivity and job-cut headlines. It also has an on-prem-heavy toolchain (Bitbucket, Jenkins, Jira) that implies security and deployment constraints to address early."
+  },
+  "credits": 9.85,
+  "errors": []
+}

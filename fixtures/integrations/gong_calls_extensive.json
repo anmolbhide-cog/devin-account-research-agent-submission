@@ -1,0 +1,95 @@
+{
+  "requestId": "r3",
+  "records": {
+    "totalRecords": 1,
+    "currentPageSize": 1,
+    "currentPageNumber": 0
+  },
+  "calls": [
+    {
+      "metaData": {
+        "id": "7782342274025937895",
+        "url": "https://app.gong.io/call?id=7782342274025937895",
+        "title": "Ford x Cognition discovery",
+        "scheduled": "2026-10-02T16:00:00Z",
+        "started": "2026-10-02T16:01:40Z",
+        "duration": 2775,
+        "primaryUserId": "234599484848423",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "623457276584334"
+      },
+      "context": [
+        {
+          "system": "HubSpot",
+          "objects": [
+            {
+              "objectType": "Account",
+              "objectId": "2001",
+              "fields": [
+                {
+                  "name": "name",
+                  "value": "Ford Motor Company"
+                }
+              ],
+              "timing": "Now"
+            }
+          ]
+        }
+      ],
+      "parties": [
+        {
+          "id": "56825452554556",
+          "emailAddress": "jordan.lee@cognition.com",
+          "name": "Jordan Lee",
+          "title": "Enterprise AE",
+          "userId": "234599484848423",
+          "speakerId": "6432345678555530067",
+          "affiliation": "Internal",
+          "methods": [
+            "Invitee"
+          ]
+        },
+        {
+          "id": "56825452554557",
+          "emailAddress": "plimaye@ford.com",
+          "name": "Parshuram Limaye",
+          "title": "SVP Cloud Transformation",
+          "speakerId": "6432345678555530068",
+          "affiliation": "External",
+          "methods": [
+            "Invitee"
+          ]
+        },
+        {
+          "id": "56825452554558",
+          "emailAddress": "ksayee@ford.com",
+          "name": "Kishore Sayee",
+          "title": "Director Platform Engineering",
+          "speakerId": "6432345678555530069",
+          "affiliation": "External",
+          "methods": [
+            "Invitee"
+          ]
+        }
+      ],
+      "content": {
+        "brief": "Discovery call about a Java 8 to 17 upgrade across 120 services.",
+        "keyPoints": [
+          {
+            "text": "Kishore asked for a scoped estimate."
+          }
+        ],
+        "topics": [
+          {
+            "name": "Pricing",
+            "duration": 120
+          }
+        ]
+      }
+    }
+  ]
+}

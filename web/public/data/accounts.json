@@ -1,0 +1,550 @@
+[
+ {
+  "account": {
+   "domain": "galaxy.app",
+   "name": "Galaxy",
+   "crustdata_company_id": 631307,
+   "linkedin_url": "https://www.linkedin.com/company/galaxyhq",
+   "linkedin_id": "11275244",
+   "cik": "0001859392",
+   "ticker": "GLXY",
+   "is_public": true,
+   "github_org": "galaxy-io",
+   "hq": "New York, New York, United States",
+   "industries": [
+    "Financial Services"
+   ],
+   "employee_range": "501-1000",
+   "description": "Galaxy is a digital assets and AI infrastructure company, building and investing across the two forces reshaping the economy: finance moving onchain, and the compute that powers AI.Our digital assets platform offers institutional access to trading, advisory, asset management, staking, self-custody, and tokenization technology. Alongside this, we develop and operate data center infrastructure that powers AI and high-performance computing, working to meet the growing demand for scalable energy and compute in the U.S.Galaxy is headquartered in New York City, with offices across North America, Europe, the Middle East and Asia.Additional information about Galaxy's businesses and products is available on www.galaxy.com Disclaimer: hubs.li/Q022Cvpy0",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "Crustdata identify matched on domain galaxy.com with confidence 1.0. SEC ticker file: Galaxy Digital Inc. (GLXY, CIK 0001859392). GitHub org galaxy-io verified: org name 'Galaxy' matches company name.",
+   "aliases": [
+    "GLXY",
+    "Galaxy Digital Inc.",
+    "galaxy"
+   ]
+  },
+  "latest_run": {
+   "run_id": "7f0d56a4b666b75d",
+   "account_domain": "galaxy.app",
+   "mode": "full",
+   "rep_id": "anmol",
+   "started_at": "2026-10-10T22:19:03+00:00",
+   "finished_at": "2026-10-10T22:37:42+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 322.37,
+    "anthropic_usd": 4.83462,
+    "together_usd": 0.03408,
+    "other_usd": 0.0,
+    "calls": 283,
+    "cache_hits": 37
+   },
+   "counts": {
+    "facts": 30,
+    "contacts": 41,
+    "signals": 12,
+    "warm_paths": 352,
+    "relationships": 175,
+    "touches": 41,
+    "drafts": 29,
+    "interactions": 0
+   },
+   "errors": [],
+   "notes": [
+    "deep: 55.4 of 300 credits",
+    "photos: 338 of 403 people have a local face; 63.0 credits"
+   ],
+   "effective_run_id": "7f0d56a4b666b75d"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 1,
+   "label": "Now",
+   "status": "ready",
+   "kind": "contact",
+   "tab": "messages",
+   "do": "Review and send the email \"ai enablement backlog\" to Christopher (Vice President - AI Enablement Engineer)",
+   "why": "champion, every check passed, touch map clear",
+   "contact_id": "216890060",
+   "contact_name": "Christopher Rosa",
+   "draft_id": "76b0bd582c4f06a6",
+   "counts": {
+    "p1": 4,
+    "p2": 10,
+    "p3": 27,
+    "blocked": 0,
+    "ready": 5
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "bankofamerica.com",
+   "name": "Bank of America",
+   "crustdata_company_id": 680986,
+   "linkedin_url": "https://www.linkedin.com/company/bank-of-america",
+   "linkedin_id": "1123",
+   "cik": "0000070858",
+   "ticker": "BAC",
+   "is_public": true,
+   "github_org": "bankofamerica",
+   "hq": "Charlotte, North Carolina, United States",
+   "industries": [
+    "Banking",
+    "Credit Intermediation",
+    "Financial Services"
+   ],
+   "employee_range": "10001+",
+   "description": "Bank of America is one of the world's largest financial institutions, serving individuals, small- and middle-market businesses and large corporations with a full range of banking, investing, asset management and other financial and risk management products and services. The company serves approximately 56 million U.S. consumer and small business relationships. It is among the world's leading wealth management companies and is a global leader in corporate and investment banking and trading.This LinkedIn company page is moderated. For more information, please visit: https://bit.ly/32FDdQr.For account issues, please visit: https://bit.ly/2GeTIeP.",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "2 name matches; chose the one whose domain (bankofamerica.com) contains the query token. Crustdata identify matched on domain bankofamerica.com with confidence 1.0. SEC ticker file: BANK OF AMERICA CORP /DE/ (BAC, CIK 0000070858). GitHub org bankofamerica verified: homepage https://www.bankofamerica.com matches bankofamerica.com.",
+   "aliases": [
+    "BAC",
+    "BANK OF AMERICA CORP /DE/",
+    "bankofamerica"
+   ]
+  },
+  "latest_run": {
+   "run_id": "64070c9d15b238c4",
+   "account_domain": "bankofamerica.com",
+   "mode": "full",
+   "rep_id": "admin",
+   "started_at": "2026-10-10T20:45:03+00:00",
+   "finished_at": "2026-10-10T21:05:27+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 477.08,
+    "anthropic_usd": 6.292,
+    "together_usd": 0.0,
+    "other_usd": 0.0,
+    "calls": 283,
+    "cache_hits": 37
+   },
+   "counts": {
+    "facts": 31,
+    "contacts": 256,
+    "signals": 12,
+    "warm_paths": 156,
+    "relationships": 1751,
+    "touches": 256,
+    "drafts": 31,
+    "interactions": 0
+   },
+   "errors": [],
+   "notes": [],
+   "effective_run_id": "64070c9d15b238c4"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 1,
+   "label": "Now",
+   "status": "ready",
+   "kind": "contact",
+   "tab": "messages",
+   "do": "Review and send the email \"remediation backlog\" to Gazal (Vice President — Platform Engineering)",
+   "why": "champion, every check passed, touch map clear",
+   "contact_id": "8444899",
+   "contact_name": "Gazal Chawla",
+   "draft_id": "c80c6cc896913cdb",
+   "counts": {
+    "p1": 2,
+    "p2": 6,
+    "p3": 248,
+    "blocked": 0,
+    "ready": 5
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "wellsfargo.com",
+   "name": "Wells Fargo",
+   "crustdata_company_id": 681467,
+   "linkedin_url": "https://www.linkedin.com/company/wellsfargo",
+   "linkedin_id": "1235",
+   "cik": "0000072971",
+   "ticker": "WFC",
+   "is_public": true,
+   "github_org": "wellsfargo-com",
+   "hq": "San Francisco, California, United States",
+   "industries": [
+    "Financial Services"
+   ],
+   "employee_range": "10001+",
+   "description": "Wells Fargo & Company (NYSE: WFC) is a diversified, community-based financial services company with approximately $1.9 trillion in assets. Wells Fargo’s vision is to satisfy our customers’ financial needs and help them succeed financially. Founded in 1852 and headquartered in San Francisco, Wells Fargo provides banking, investment and mortgage products and services, as well as consumer and commercial finance, through more than 7,300 locations, 12,000 ATMs, the internet (wellsfargo.com) and mobile banking, and has offices in over 40 countries and territories to support customers who conduct business in the global economy. With approximately 250,000 team members, Wells Fargo serves one in three households in the United States. Wells Fargo & Company was ranked No. 41 on Fortune’s 2022 rankings of America’s largest corporations. News, insights and perspectives from Wells Fargo are also available at Wells Fargo Stories. Relevant military experience is considered for veterans and transitioning service men and women. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other legally protected characteristic.© 2016 Wells Fargo Bank, N.A. All rights reserved. Member FDIC.",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "Crustdata identify matched on domain wellsfargo.com with confidence 1.0. SEC ticker file: WELLS FARGO & COMPANY/MN (WFC, CIK 0000072971). GitHub org wellsfargo-com verified: homepage http://www.wellsfargo.com matches wellsfargo.com.",
+   "aliases": [
+    "WELLS FARGO & COMPANY/MN",
+    "WFC",
+    "wellsfargo"
+   ]
+  },
+  "latest_run": {
+   "run_id": "37c9d79868e168f7",
+   "account_domain": "wellsfargo.com",
+   "mode": "full",
+   "rep_id": "admin",
+   "started_at": "2026-10-10T20:44:01+00:00",
+   "finished_at": "2026-10-10T21:03:16+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 480.68,
+    "anthropic_usd": 6.45181,
+    "together_usd": 0.0,
+    "other_usd": 0.0,
+    "calls": 288,
+    "cache_hits": 40
+   },
+   "counts": {
+    "facts": 28,
+    "contacts": 237,
+    "signals": 12,
+    "warm_paths": 155,
+    "relationships": 2689,
+    "touches": 237,
+    "drafts": 32,
+    "interactions": 0
+   },
+   "errors": [],
+   "notes": [],
+   "effective_run_id": "37c9d79868e168f7"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 1,
+   "label": "Now",
+   "status": "ready",
+   "kind": "contact",
+   "tab": "messages",
+   "do": "Review and send the email \"the august session\" to Muthu (Senior Assistant Vice President - SRE)",
+   "why": "champion, every check passed, touch map clear",
+   "contact_id": "3731939",
+   "contact_name": "Muthu Ramalingam",
+   "draft_id": "af98b99ea7332da2",
+   "counts": {
+    "p1": 4,
+    "p2": 10,
+    "p3": 223,
+    "blocked": 0,
+    "ready": 5
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "walmart.com",
+   "name": "Walmart",
+   "crustdata_company_id": 681009,
+   "linkedin_url": "https://www.linkedin.com/company/walmart",
+   "linkedin_id": "2646",
+   "cik": "0000104169",
+   "ticker": "WMT",
+   "is_public": true,
+   "github_org": "walmart",
+   "hq": "Bentonville, Arkansas, United States",
+   "industries": [
+    "Retail"
+   ],
+   "employee_range": "10001+",
+   "description": "More than 60 years ago, Sam Walton opened the first Walmart in Rogers, Arkansas. Today, we’re a people-led, tech-powered omnichannel retailer dedicated to helping people save money and live better all around the world.Our 2.1 million associates are the engine behind what we do — serving customers and members in communities spanning 19 countries, in stores and clubs, online and through a supply chain built for speed and scale.We’re committed to creating clear pathways for associates to learn, grow and advance. Whether you’re starting your first job or bringing years of experience, you’ll find room to grow, learn new skills and build a career with purpose. We’re proud to invest in our people and foster a culture grounded in respect, integrity, service and striving for excellence.Recognized as a Fortune 100 Best Companies to Work For® (2025) and Great Place To Work®-CertifiedTM , we’re proud of what we’re building together.",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "2 name matches; chose the one whose domain (walmart.com) contains the query token. Crustdata identify matched on domain walmart.com with confidence 1.0. SEC ticker file: Walmart Inc. (WMT, CIK 0000104169). GitHub org walmart verified: org name 'Walmart' matches company name.",
+   "aliases": [
+    "WMT",
+    "Walmart Inc.",
+    "walmart"
+   ]
+  },
+  "latest_run": {
+   "run_id": "bcd1573a3c8c2963",
+   "account_domain": "walmart.com",
+   "mode": "full",
+   "rep_id": "admin",
+   "started_at": "2026-10-10T20:24:25+00:00",
+   "finished_at": "2026-10-10T20:41:03+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 416.86,
+    "anthropic_usd": 5.97332,
+    "together_usd": 0.0,
+    "other_usd": 0.0,
+    "calls": 277,
+    "cache_hits": 43
+   },
+   "counts": {
+    "facts": 43,
+    "contacts": 191,
+    "signals": 12,
+    "warm_paths": 160,
+    "relationships": 4667,
+    "touches": 191,
+    "drafts": 35,
+    "interactions": 0
+   },
+   "errors": [],
+   "notes": [],
+   "effective_run_id": "bcd1573a3c8c2963"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 1,
+   "label": "Now",
+   "status": "ready",
+   "kind": "contact",
+   "tab": "messages",
+   "do": "Review and send the email \"coding agents at walmart\" to Aniket (VP, Head of Engineering, In-Store Tech)",
+   "why": "champion, every check passed, touch map clear",
+   "contact_id": "845316",
+   "contact_name": "Aniket P Athawale",
+   "draft_id": "cf5954bcf698a605",
+   "counts": {
+    "p1": 5,
+    "p2": 7,
+    "p3": 179,
+    "blocked": 0,
+    "ready": 5
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "ford.com",
+   "name": "Ford Motor Company",
+   "crustdata_company_id": 681811,
+   "linkedin_url": "https://www.linkedin.com/company/ford-motor-company",
+   "linkedin_id": "1483",
+   "cik": "0000037996",
+   "ticker": "F",
+   "is_public": true,
+   "github_org": "Ford",
+   "hq": "Dearborn, Michigan, United States",
+   "industries": [
+    "Motor Vehicle Manufacturing",
+    "Transportation Equipment Manufacturing",
+    "Manufacturing"
+   ],
+   "employee_range": "10001+",
+   "description": "We don't just make history -- we make the future. Ford put the world on wheels over a century ago, and our teams are re-inventing icons and creating groundbreaking connected and electric vehicles for the next century. We believe in serving our customers, our communities, and the world. If you do, too, come move the world and make the future with us.Ford is a global company with shared ideals and a deep sense of family. From our earliest days as a pioneer of modern transportation, we have sought to make the world a better place – one that benefits lives, communities and the planet. We are here to provide the means for every person to move and pursue their dreams, serving as a bridge between personal freedom and the future of mobility. In that pursuit, our 186,000 employees around the world help to set the pace of innovation every day. Privacy Policy: https://www.ford.com/help/privacy/",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "Crustdata identify matched on domain ford.com with confidence 1.0. SEC ticker file: FORD MOTOR CO (F, CIK 0000037996). GitHub org Ford verified: homepage https://www.ford.com/ matches ford.com.",
+   "aliases": [
+    "F",
+    "FORD MOTOR CO",
+    "ford"
+   ]
+  },
+  "latest_run": {
+   "run_id": "9fffcaa1ff858694",
+   "account_domain": "ford.com",
+   "mode": "full",
+   "rep_id": "anmol",
+   "started_at": "2026-10-08T22:17:40+00:00",
+   "finished_at": "2026-10-08T22:32:01+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 0.0,
+    "anthropic_usd": 3.5483,
+    "together_usd": 0.024,
+    "other_usd": 0.0,
+    "calls": 144,
+    "cache_hits": 117
+   },
+   "counts": {
+    "facts": 23,
+    "contacts": 102,
+    "signals": 12,
+    "warm_paths": 22,
+    "relationships": 226,
+    "touches": 314,
+    "drafts": 31,
+    "interactions": 1
+   },
+   "errors": [],
+   "notes": [],
+   "effective_run_id": "9fffcaa1ff858694"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 1,
+   "label": "Now",
+   "status": "call",
+   "kind": "call",
+   "tab": "conversations",
+   "do": "Deliver the asked-for artifact within 24h: scoped estimate",
+   "why": "From the 2026-10-02 call: rule 'deliver artifact'; their deadline 2026-10-09",
+   "contact_id": "15155257",
+   "contact_name": "Kishore Sayee",
+   "draft_id": null,
+   "counts": {
+    "p1": 0,
+    "p2": 5,
+    "p3": 3491,
+    "blocked": 2,
+    "ready": 0
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "jpmorganchase.com",
+   "name": "JPMorganChase",
+   "crustdata_company_id": 680999,
+   "linkedin_url": "https://www.linkedin.com/company/jpmorganchase",
+   "linkedin_id": "1068",
+   "cik": "0000019617",
+   "ticker": "JPM",
+   "is_public": true,
+   "github_org": "jpmorganchase",
+   "hq": "New York, New York, United States",
+   "industries": [
+    "Financial Services"
+   ],
+   "employee_range": "10001+",
+   "description": "With a history tracing its roots to 1799 in New York City, JPMorganChase is one of the world's oldest, largest, and best-known financial institutions—carrying forth the innovative spirit of our heritage firms in global operations across 100 markets. We serve millions of customers and many of the world’s most prominent corporate, institutional, and government clients daily, managing assets and investments, offering business advice and strategies, and providing innovative banking solutions and services.Social Media Terms and Conditions: https://bit.ly/JPMCSocialTermsJPMorgan Chase & Co. is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran.",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "Crustdata identify matched on domain jpmorganchase.com with confidence 1.0. Crustdata says public (Public Company, markets ['NYSE']) but no SEC ticker match; non-US listing or name mismatch. GitHub org jpmorganchase verified: homepage https://www.jpmorganchase.com matches jpmorganchase.com.",
+   "aliases": [
+    "jpmorganchase"
+   ]
+  },
+  "latest_run": {
+   "run_id": "ea569dd6129172b3",
+   "account_domain": "jpmorganchase.com",
+   "mode": "full",
+   "rep_id": "admin",
+   "started_at": "2026-10-10T20:41:04+00:00",
+   "finished_at": "2026-10-10T20:45:02+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 470.49,
+    "anthropic_usd": 0.06979,
+    "together_usd": 0.0,
+    "other_usd": 0.0,
+    "calls": 81,
+    "cache_hits": 29
+   },
+   "counts": {
+    "facts": 33,
+    "contacts": 259,
+    "signals": 0,
+    "warm_paths": 162,
+    "relationships": 1892,
+    "touches": 259,
+    "drafts": 0,
+    "interactions": 0
+   },
+   "errors": [
+    "signals: ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)",
+    "draft: ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)",
+    "draft: ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)"
+   ],
+   "notes": [],
+   "effective_run_id": "ea569dd6129172b3"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 2,
+   "label": "This week",
+   "status": "intro",
+   "kind": "contact",
+   "tab": "warm-paths",
+   "do": "Use the warm path via Arya Srivastava (2026 Corporate & Investment Bank Markets Summer Analyst, J.P. Morgan) to reach Ture",
+   "why": "Ask Arya (2026 Corporate & Investment Bank Markets Summer Analyst at J.P. Morgan, a vendor whose people already engage with the anchors; connected July 2025) whether they know anyone at JPMorganChase, or for an intro to Ture Armas.",
+   "contact_id": "393233",
+   "contact_name": "Ture Armas",
+   "draft_id": null,
+   "counts": {
+    "p1": 0,
+    "p2": 12,
+    "p3": 247,
+    "blocked": 0,
+    "ready": 0
+   },
+   "computed_on": "2026-10-11"
+  }
+ },
+ {
+  "account": {
+   "domain": "capitalone.com",
+   "name": "Capital One",
+   "crustdata_company_id": 681508,
+   "linkedin_url": "https://www.linkedin.com/company/capital-one",
+   "linkedin_id": "1419",
+   "cik": "0000927628",
+   "ticker": "COF",
+   "is_public": true,
+   "github_org": "capitalone",
+   "hq": "Mc Lean, Virginia, United States",
+   "industries": [
+    "Financial Services"
+   ],
+   "employee_range": "10001+",
+   "description": "At Capital One, we're making things better for our customers and associates through innovation and collaboration. We were founded on the belief that everyone deserves financial freedom—and are dedicated to a world where all have equal opportunity to prosper. Banking is in our DNA, but we are so much more than a bank. We always think about what’s next—and how we can bring our customers the tools needed to improve their financial lives. Your ideas, experiences and skills will help make banking better. You’ll be part of a supportive culture while earning amazing benefits. That’s life at Capital One. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws.View our Social Media Community Guidelines https://www.capitalone.com/digital/social-media/",
+   "resolution_confidence": 0.95,
+   "resolution_rationale": "Crustdata identify matched on domain capitalone.com with confidence 1.0. SEC ticker file: CAPITAL ONE FINANCIAL CORP (COF, CIK 0000927628). GitHub org capitalone verified: homepage https://www.capitalone.com/tech/open-source/ matches capitalone.com.",
+   "aliases": [
+    "CAPITAL ONE FINANCIAL CORP",
+    "COF",
+    "capitalone"
+   ]
+  },
+  "latest_run": {
+   "run_id": "8ffec4f0ac7f1b04",
+   "account_domain": "capitalone.com",
+   "mode": "full",
+   "rep_id": "anmol",
+   "started_at": "2026-10-08T22:32:43+00:00",
+   "finished_at": "2026-10-08T22:44:21+00:00",
+   "stage": "done",
+   "cost": {
+    "crustdata_credits": 139.54,
+    "anthropic_usd": 2.16324,
+    "together_usd": 0.01698,
+    "other_usd": 0.0,
+    "calls": 200,
+    "cache_hits": 43
+   },
+   "counts": {
+    "facts": 23,
+    "contacts": 261,
+    "signals": 12,
+    "warm_paths": 15,
+    "relationships": 140,
+    "touches": 261,
+    "drafts": 18,
+    "interactions": 0
+   },
+   "errors": [],
+   "notes": [],
+   "effective_run_id": "8ffec4f0ac7f1b04"
+  },
+  "run_count": 1,
+  "plan": {
+   "priority": 2,
+   "label": "This week",
+   "status": "intro",
+   "kind": "contact",
+   "tab": "warm-paths",
+   "do": "Open with the shared vendor (Johns Hopkins) when you reach Rashmi",
+   "why": "Johns Hopkins (a vendor) people engaged with Rashmi Shetty's posts: Anasheh Ohanian (engineer). Ask the Johns Hopkins team covering Capital One to put us in the same room, or reference the shared thread when reaching out.",
+   "contact_id": "115742778",
+   "contact_name": "Rashmi Shetty",
+   "draft_id": null,
+   "counts": {
+    "p1": 0,
+    "p2": 16,
+    "p3": 6474,
+    "blocked": 0,
+    "ready": 0
+   },
+   "computed_on": "2026-10-11"
+  }
+ }
+]

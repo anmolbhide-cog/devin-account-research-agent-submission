@@ -1,0 +1,330 @@
+[
+ {
+  "id": 112,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:02+00:00",
+  "stage": "resolve",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 119,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:11+00:00",
+  "stage": "resolve",
+  "kind": "info",
+  "detail": "Wells Fargo (wellsfargo.com) crustdata_id=681467 conf=0.95"
+ },
+ {
+  "id": 120,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:11+00:00",
+  "stage": "resolve",
+  "kind": "done",
+  "detail": "{\"seconds\": 9.2, \"cost\": {\"crustdata_credits\": 4.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 2, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 121,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:11+00:00",
+  "stage": "company",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 122,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:11+00:00",
+  "stage": "org",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 123,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:11+00:00",
+  "stage": "sumble",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 124,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:12+00:00",
+  "stage": "sumble",
+  "kind": "info",
+  "detail": "{\"facts\": 0, \"sumble_credits\": 1.0, \"credits_remaining\": 28, \"gated\": {}}"
+ },
+ {
+  "id": 125,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:12+00:00",
+  "stage": "sumble",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.4, \"cost\": {\"crustdata_credits\": 3.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 1, \"cache_hits\": 1}, \"counts\": {\"facts\": 0}}"
+ },
+ {
+  "id": 126,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:44:57+00:00",
+  "stage": "company",
+  "kind": "done",
+  "detail": "{\"seconds\": 45.4, \"cost\": {\"crustdata_credits\": 11.4, \"anthropic_usd\": 0.06716, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 19, \"cache_hits\": 3}, \"counts\": {\"facts\": 28}}"
+ },
+ {
+  "id": 152,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:47:21+00:00",
+  "stage": "org",
+  "kind": "done",
+  "detail": "{\"seconds\": 189.2, \"cost\": {\"crustdata_credits\": 294.89, \"anthropic_usd\": 0.06924, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 63, \"cache_hits\": 4}, \"counts\": {\"contacts\": 237}}"
+ },
+ {
+  "id": 153,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:47:21+00:00",
+  "stage": "signals",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 156,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:51:39+00:00",
+  "stage": "signals",
+  "kind": "done",
+  "detail": "{\"seconds\": 258.7, \"cost\": {\"crustdata_credits\": 38.49, \"anthropic_usd\": 0.45722, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 62, \"cache_hits\": 8}, \"counts\": {\"signals\": 12}}"
+ },
+ {
+  "id": 157,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:51:39+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 158,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:51:39+00:00",
+  "stage": "warm_paths",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 159,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:51:39+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 1}, \"counts\": {\"touches\": 237}}"
+ },
+ {
+  "id": 160,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "warm_paths",
+  "kind": "done",
+  "detail": "{\"seconds\": 47.2, \"cost\": {\"crustdata_credits\": 143.3, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 14, \"cache_hits\": 28}, \"counts\": {\"warm_paths\": 155, \"relationships\": 2689}}"
+ },
+ {
+  "id": 161,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 162,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.0, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 163,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 164,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 165,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:52:27+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"touches\": 237}}"
+ },
+ {
+  "id": 176,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:55:12+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "SaVion Smith: 5 drafts cleared every check"
+ },
+ {
+  "id": 179,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:55:49+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Brian Maher: 6 drafts cleared every check"
+ },
+ {
+  "id": 180,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:56:08+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Muthu Ramalingam: 7 drafts cleared every check"
+ },
+ {
+  "id": 181,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:04+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Atul Agrawal: 6 drafts cleared every check"
+ },
+ {
+  "id": 184,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:46+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Kolade Ladapo: 6 drafts cleared every check"
+ },
+ {
+  "id": 185,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:46+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 319.9, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 2.96382, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 73, \"cache_hits\": 0}, \"counts\": {\"drafts\": 30}}"
+ },
+ {
+  "id": 186,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:46+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 187,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:46+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 188,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:46+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.0, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 189,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:47+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 190,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:57:47+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 198,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T20:59:49+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "SaVion Smith: 6 drafts cleared every check"
+ },
+ {
+  "id": 199,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:01:27+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Atul Agrawal: 6 drafts cleared every check"
+ },
+ {
+  "id": 202,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:01:40+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Brian Maher: 7 drafts cleared every check"
+ },
+ {
+  "id": 203,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:02:13+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Muthu Ramalingam: 7 drafts cleared every check"
+ },
+ {
+  "id": 204,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:03:15+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Kolade Ladapo: 6 drafts cleared every check"
+ },
+ {
+  "id": 205,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:03:15+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 328.9, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 2.96154, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 74, \"cache_hits\": 0}, \"counts\": {\"drafts\": 32}}"
+ },
+ {
+  "id": 206,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:03:16+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 207,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:03:16+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.5, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 208,
+  "run_id": "37c9d79868e168f7",
+  "at": "2026-10-10T21:03:16+00:00",
+  "stage": "run",
+  "kind": "done",
+  "detail": "{\"crustdata_credits\": 480.68, \"anthropic_usd\": 6.45181, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 288, \"cache_hits\": 40}"
+ }
+]

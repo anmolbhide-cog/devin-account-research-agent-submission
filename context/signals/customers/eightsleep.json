@@ -1,0 +1,314 @@
+{
+  "slug": "eightsleep",
+  "name": "Eight Sleep",
+  "domain": "eightsleep.com",
+  "industry": "consumer hardware",
+  "industry_crustdata": "Consumer Electronics",
+  "employee_range": "51-200",
+  "company_id": 631386,
+  "conversion_date": "2025-09-01",
+  "window_start": "2024-09-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "8f548e8bafe794e8",
+      "slug": "eightsleep",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Headcount 164 -> 212 (+29.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 29.3
+      }
+    },
+    {
+      "id": "ce1d38085b0879d8",
+      "slug": "eightsleep",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Information Technology headcount 1 -> 6 (+500.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 500.0
+      }
+    },
+    {
+      "id": "4a30cbc19c7772fb",
+      "slug": "eightsleep",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Engineering headcount 33 -> 36 (+9.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 9.1
+      }
+    },
+    {
+      "id": "3739849c041280b3",
+      "slug": "eightsleep",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-11-09",
+      "title": "Job post: Data Analyst, Growth",
+      "quote": "data infrastructure, including using data pipeline tools, data transformation tools such as DBT and data warehousing best practicesExpert knowledge of business intelligence tools such as Looker, Tableau, and Google Sheets/Excel A data-driven approach to performance marketing and experience utilizing large data sets to inform strategic decision making Highly effective written and verbal communication skills Ability to translate complex findings into",
+      "url": "https://www.linkedin.com/jobs/view/4072603479",
+      "tier": 1,
+      "days_before_conversion": 296,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "816e595e775e7f5a",
+      "slug": "eightsleep",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin's really in a class of its own for long-running, context-heavy tasks. Most agents, you have to hand-feed the relevant failure log. Devin really sits with it like a senior engineer. It'll chew on the problem, come back to you, and let you know when it's done.",
+      "url": "https://devin.ai/customers/eight-sleep",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c7234088e13101ad",
+      "slug": "eightsleep",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Data pipeline and dashboard building",
+      "quote": null,
+      "url": "https://devin.ai/customers/eight-sleep",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cdb6ca6bfab7ff52",
+      "slug": "eightsleep",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Profit forecasting model",
+      "quote": null,
+      "url": "https://devin.ai/customers/eight-sleep",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Massimo Andreasi Bassi",
+      "title": "Co-Founder and CTO",
+      "seniority": "CXO",
+      "sub_department": "Founder & Entrepreneurship Leadership",
+      "start_date": "2014-10-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/maghis"
+    },
+    {
+      "name": "Andrew Foong",
+      "title": "Vice President of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/andrewfoong"
+    },
+    {
+      "name": "Sam Kang",
+      "title": "Chief Product Officer",
+      "seniority": "CXO",
+      "sub_department": "Product Management",
+      "start_date": "2025-02-01",
+      "role": "adjacent",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/skang01"
+    },
+    {
+      "name": "David He",
+      "title": "VP R&D",
+      "seniority": "Vice President",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2021-09-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/daviddahe"
+    },
+    {
+      "name": "Anupama Karwa",
+      "title": "Head of Programs, R&D",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/anupama-karwa"
+    },
+    {
+      "name": "Brian Fahey",
+      "title": "VP, Medical Products",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/brian-fahey-7251a34"
+    },
+    {
+      "name": "Joe Tan",
+      "title": "VP design",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/joe-tan-682578a"
+    },
+    {
+      "name": "David Q. Sun",
+      "title": "VP AI/ML",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/sunqiwei"
+    },
+    {
+      "name": "Joe Aranda",
+      "title": "VP Operations",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2018-03-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/joe-aranda-7bab0028"
+    },
+    {
+      "name": "Matteo Franceschetti",
+      "title": "Co-Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": "Founder & Entrepreneurship Leadership",
+      "start_date": "2014-10-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/matteofranceschetti"
+    },
+    {
+      "name": "Matteo Franceschetti",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/matteo-franceschetti-a4ba2a235"
+    },
+    {
+      "name": "Nicolas C.",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": "Financial Planning & Analysis",
+      "start_date": "2023-04-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/nicolaschammas"
+    },
+    {
+      "name": "Alicia Arntson",
+      "title": "VP, Controller",
+      "seniority": "Vice President",
+      "sub_department": "Financial Controlling & Reporting",
+      "start_date": "2022-10-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/alicia-arntson-cpa-07826092"
+    },
+    {
+      "name": "Rafael Oliveira",
+      "title": "VP of International & Partnerships",
+      "seniority": "Vice President",
+      "sub_department": "Channel & Partner Sales",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/rafagoliveira"
+    },
+    {
+      "name": "Harry Xiao",
+      "title": "Director of Hardware Programs",
+      "seniority": "Director",
+      "sub_department": "Mechanical & Electrical Engineering",
+      "start_date": "2024-03-01",
+      "role": "champion",
+      "fit": 0.16,
+      "url": "https://www.linkedin.com/in/harry-xiao-98069220"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Support manager"
+    ],
+    "economic_buyer_titles": [
+      "Technical Chief of Staff"
+    ],
+    "use_cases": [
+      "Data pipeline and dashboard building",
+      "Profit forecasting model"
+    ],
+    "pains_before": [
+      "Small data team barely clearing 10-12 requests per week",
+      "Support manager needed data team to design a dashboard"
+    ],
+    "outcomes": [
+      "Support manager built end-to-end pipeline and dashboard in under an hour",
+      "Profit forecasting model within 10% on monthly backtest after about a week of iterating with Devin",
+      "Data requests no longer piling up"
+    ],
+    "why_quotes": [
+      "Devin's really in a class of its own for long-running, context-heavy tasks. Most agents, you have to hand-feed the relevant failure log. Devin really sits with it like a senior engineer. It'll chew on the problem, come back to you, and let you know when it's done."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/eight-sleep"
+  },
+  "narrative": {
+    "why_they_bought": "Pre-purchase evidence is thin. Per the case study, the driver was a data bottleneck: a small data team clearing only 10-12 requests a week, so business staff such as the Support manager had to queue for dashboards [c7234088e13101ad]. With Devin, non-engineers built pipelines and dashboards themselves and iterated on a profit forecasting model [cdb6ca6bfab7ff52]. The stated differentiator was handling long-running, context-heavy tasks without hand-fed failure logs [816e595e775e7f5a]. The only dated precursor is a Growth Data Analyst post naming a dbt and Looker stack, 296 days earlier [3739849c041280b3]. Headcount +29% [8f548e8bafe794e8], IT 1->6 [ce1d38085b0879d8] and Engineering +9% [4a30cbc19c7772fb] are measured at the conversion date, so causality is unproven.",
+    "top_signal_event_ids": [
+      "c7234088e13101ad",
+      "816e595e775e7f5a",
+      "cdb6ca6bfab7ff52",
+      "3739849c041280b3",
+      "8f548e8bafe794e8"
+    ],
+    "buying_center_pattern": "Champion: Support manager, a non-engineering business user blocked by the data-team queue. Signer: Technical Chief of Staff. Blocker: none recorded. The current buying-center list (Co-Founder and CTO, VP Engineering, VP AI/ML, etc.) is a present-day snapshot. Several of those roles have start dates after the 2025-09-01 conversion, so they did not drive this deal.",
+    "approach_order": [
+      "Technical Chief of Staff / ops-minded technical leader",
+      "Business-side power users starved for data (Support, Growth, Finance managers)",
+      "Data/analytics team lead",
+      "Co-Founder and CTO"
+    ],
+    "lookalike_hint": "A consumer hardware or DTC company that is growing quickly but has a small data team running a dbt, warehouse and Looker stack. Expect hiring for growth or data analysts, a visible backlog of dashboard requests from support, marketing and finance, and a technical Chief of Staff-type role that owns internal tooling and cross-team efficiency. Engineering headcount itself may stay flat."
+  },
+  "credits": 0.0,
+  "errors": []
+}

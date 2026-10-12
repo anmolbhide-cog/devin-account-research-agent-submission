@@ -1,0 +1,5 @@
+[
+  {"field": "company.is_public", "expected": true, "tolerance": 0},
+  {"field": "company.ticker", "expected": "F", "tolerance": 0},
+  {"field": "company.headcount.total", "expected": 171000, "tolerance": 0.15, "note": "Ford 10-K FY2025 reports ~171,000; Crustdata/LinkedIn runs higher; tolerance covers both"}
+]

@@ -1,0 +1,28 @@
+{
+  "deal_id": "SYN-INS-002",
+  "company": "Keelson Insurance (fictional)",
+  "industry_group": "insurance",
+  "closed_at": "2026-04-15",
+  "champion_title": "Head of Claims Platform Engineering",
+  "economic_buyer_title": "Divisional CTO, Personal Lines",
+  "blocker_titles": [
+    "Director, AI Governance",
+    "VP Information Security",
+    "Strategic Sourcing Manager"
+  ],
+  "first_meeting_role": "Head of Claims Platform Engineering",
+  "meeting_sequence": [
+    "Head of Claims Platform Engineering",
+    "Divisional CTO, Personal Lines",
+    "Director, AI Governance",
+    "VP Information Security",
+    "Strategic Sourcing Manager"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "efficiency_pressure",
+    "ai_native_mandate"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

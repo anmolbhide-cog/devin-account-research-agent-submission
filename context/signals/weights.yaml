@@ -1,0 +1,68 @@
+generated: '2026-10-08T19:11:49'
+note: null
+credits: 42.11
+weights:
+  new_leader_champion_role:
+    feature: new_leader_champion_role
+    lift: 1.462
+    support: 15
+    p_value: 0.2247
+    window_days: 180
+    median_lead_days: 123
+    ceiling_override: null
+  devex_platform_org:
+    feature: devex_platform_org
+    lift: 1.267
+    support: 16
+    p_value: 0.3518
+    window_days: 180
+    median_lead_days: 213
+    ceiling_override: null
+  applied_ai_team:
+    feature: applied_ai_team
+    lift: 1.211
+    support: 20
+    p_value: 0.3388
+    window_days: 180
+    median_lead_days: 73
+    ceiling_override: null
+  headcount_acceleration:
+    feature: headcount_acceleration
+    lift: 1.0
+    support: 12
+    p_value: 0.6482
+    window_days: 180
+    median_lead_days: null
+    ceiling_override: null
+  efficiency_pressure:
+    feature: hiring_freeze_or_cut
+    lift: 3.0
+    support: 1
+    p_value: 0.5
+    window_days: 180
+    median_lead_days: null
+    ceiling_override: null
+  funding_event:
+    feature: funding_event
+    lift: 0.282
+    support: 1
+    p_value: 1.0
+    window_days: 180
+    median_lead_days: null
+    ceiling_override: null
+  ai_native_mandate:
+    feature: ai_native_mandate
+    lift: 1.4
+    support: 17
+    p_value: 0.22
+    window_days: 180
+    median_lead_days: 102
+    ceiling_override: null
+  modernization_program:
+    feature: modernization_program
+    lift: 0.778
+    support: 7
+    p_value: 0.8077
+    window_days: 180
+    median_lead_days: 50
+    ceiling_override: 4

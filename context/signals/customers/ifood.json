@@ -1,0 +1,663 @@
+{
+  "slug": "ifood",
+  "name": "iFood",
+  "domain": "ifood.com.br",
+  "industry": "food delivery",
+  "industry_crustdata": "Software Development",
+  "employee_range": "5001-10000",
+  "company_id": 675736,
+  "conversion_date": "2026-09-22",
+  "window_start": "2025-09-22",
+  "devin_first_mention": "2026-03-02",
+  "events": [
+    {
+      "id": "4a0d0e3388f9093c",
+      "slug": "ifood",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-09-07",
+      "title": "Headcount 12510 -> 16463 (+31.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 15,
+      "meta": {
+        "pct": 31.6
+      }
+    },
+    {
+      "id": "980a71996c70443f",
+      "slug": "ifood",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Information Technology headcount 642 -> 705 (+9.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 9.8
+      }
+    },
+    {
+      "id": "300107767e9d99a5",
+      "slug": "ifood",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Engineering headcount 2002 -> 2828 (+41.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Engineering",
+        "pct": 41.3
+      }
+    },
+    {
+      "id": "96ba3c0e77301803",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Jo\u00e3o Paulo Martins: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/jpvmm",
+      "tier": 2,
+      "days_before_conversion": 325,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b2d69820fd95e544",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Osv\u00e2neo Ferreira: Director of Software Engineering",
+      "quote": "Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/osvaneo",
+      "tier": 2,
+      "days_before_conversion": 174,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "88e44e93320d264b",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Maria Fernanda Avelino: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/maria-fernanda-avelino-67616823",
+      "tier": 2,
+      "days_before_conversion": 113,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "d5b8a882ee623919",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Thiago Capeleiro: Tech Director",
+      "quote": "Tech Director",
+      "url": "https://www.linkedin.com/in/thiagocapeleiro",
+      "tier": 2,
+      "days_before_conversion": 174,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "51b3df371e3eb165",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-08-01",
+      "title": "Paulo Pires Kaercher: Head de Engenharia de Sofware",
+      "quote": "Head de Engenharia de Sofware",
+      "url": "https://www.linkedin.com/in/paulo-kaercher",
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "fb69d0c49a7fb02a",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Jaqueline Bento: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/jaqueline-bento",
+      "tier": 2,
+      "days_before_conversion": 113,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "d82b90c4fdd3228b",
+      "slug": "ifood",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Ricardo Oliveira: Head AI iFood Sal\u00e3o",
+      "quote": "Head AI iFood Sal\u00e3o",
+      "url": "https://www.linkedin.com/in/ricardoooliveiraa",
+      "tier": 2,
+      "days_before_conversion": 295,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "7c8c5dd968f155ef",
+      "slug": "ifood",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Vanessa Amaral Freitas: Head of Software Engineering",
+      "quote": "Head of Software Engineering",
+      "url": "https://www.linkedin.com/in/vamaralfreitas",
+      "tier": 2,
+      "days_before_conversion": 113,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "4b19771bcea4f505",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-09-24",
+      "title": "Job post: Analista de neg\u00f3cios Junior",
+      "quote": "S\u00f3lido conhecimento em ferramentas e linguagens de programa\u00e7\u00e3o como Python, SQL, Databricks, e plataformas como Google Workspace e ThoughtSpot.Experi\u00eancia em estat\u00edstica, modelos preditivos, machine learning e intelig\u00eancia artificial, com aplica\u00e7\u00e3o pr\u00e1tica em planejamento e otimiza\u00e7\u00e3o de processos.Habilidade de transformar dados complexos em narrativas claras, apoiando decis\u00f5es estrat\u00e9gicas com an\u00e1lises robustas e fundamentadas.Capacidade de criar solu\u00e7\u00f5es automatizadas (ETLs, scripts, modelos de",
+      "url": "https://www.linkedin.com/jobs/view/4305621752",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "43884c8f3e23b693",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-09-29",
+      "title": "Job post: Analista de Neg\u00f3cios Pleno - (Vaga afirmativa para mulheres negras)",
+      "quote": "S\u00f3lido conhecimento em ferramentas e linguagens de programa\u00e7\u00e3o como Python, SQL, Databricks, e plataformas como Google Workspace e ThoughtSpot.Experi\u00eancia em estat\u00edstica, modelos preditivos, machine learning e intelig\u00eancia artificial, com aplica\u00e7\u00e3o pr\u00e1tica em planejamento e otimiza\u00e7\u00e3o de processos.Habilidade de transformar dados complexos em narrativas claras, apoiando decis\u00f5es estrat\u00e9gicas com an\u00e1lises robustas e fundamentadas.Capacidade de criar solu\u00e7\u00f5es automatizadas (ETLs, scripts, modelos de",
+      "url": "https://www.linkedin.com/jobs/view/4308082925",
+      "tier": 1,
+      "days_before_conversion": 358,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "8793ab13e3f3c035",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-03",
+      "title": "Job post: Analista de Growth Pleno",
+      "quote": "An\u00e1lise de resultados e transforma\u00e7\u00e3o de dados em insights para entender os principais trade-offs para tomar decis\u00f5es com autonomia e criar o direcional estrat\u00e9gico do time de growth;Alta versatilidade para atuar com diferentes times do iFood e tipos de desafios;Cria\u00e7\u00e3o de relat\u00f3rios gerenciais e dashboards com Databricks e visualizador de dados;Acompanhamento de projetos estrat\u00e9gicos.",
+      "url": "https://www.linkedin.com/jobs/view/4310471704",
+      "tier": 1,
+      "days_before_conversion": 354,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "54934be10ea8c80d",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-16",
+      "title": "Job post: Analista de Neg\u00f3cios J\u00fanior - Performance e Regionais (Vaga Afirmativa para pessoas Negras)",
+      "quote": "Familiaridade em SQL.Conhecimento b\u00e1sico em ferramentas de visualiza\u00e7\u00e3o (Tableau, Thoughtspot, Power BI e Excel/Google Sheets) para cria\u00e7\u00e3o de dashboards e acompanhamento de KPIs.Familiaridade com tecnologias como Python e PySpark, especialmente para automa\u00e7\u00e3o de an\u00e1lises e rotinas operacionais.Capacidade de trabalhar de forma colaborativa e proatividade na busca por melhorias.",
+      "url": "https://www.linkedin.com/jobs/view/4315261822",
+      "tier": 1,
+      "days_before_conversion": 341,
+      "meta": {
+        "keyword": "PySpark"
+      }
+    },
+    {
+      "id": "b06073b9285b834b",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-20",
+      "title": "Job post: Analista de Log\u00edstica J\u00fanior - Performance e Regionais",
+      "quote": "Familiaridade em SQL.Conhecimento b\u00e1sico em ferramentas de visualiza\u00e7\u00e3o (Tableau, Thoughtspot, Power BI e Excel/Google Sheets) para cria\u00e7\u00e3o de dashboards e acompanhamento de KPIs.Familiaridade com tecnologias como Python e PySpark, especialmente para automa\u00e7\u00e3o de an\u00e1lises e rotinas operacionais.Capacidade de trabalhar de forma colaborativa e proatividade na busca por melhorias.",
+      "url": "https://www.linkedin.com/jobs/view/4317389482",
+      "tier": 1,
+      "days_before_conversion": 337,
+      "meta": {
+        "keyword": "PySpark"
+      }
+    },
+    {
+      "id": "141cf1a4caaabe14",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-21",
+      "title": "Job post: Analista de Log\u00edstica Pleno",
+      "quote": "Dom\u00ednio em SQL e experi\u00eancia em an\u00e1lise de grandes volumes de dados.Conhecimento em ferramentas de visualiza\u00e7\u00e3o como Tableau, Thoughtspot, Power BI e Excel/Google Sheets para constru\u00e7\u00e3o de dashboards e acompanhamento de KPIs.Familiaridade com tecnologias como Python e PySpark para automa\u00e7\u00e3o de an\u00e1lises e rotinas operacionais.Capacidade de comunica\u00e7\u00e3o eficaz e habilidade para dialogar com diferentes \u00e1reas e n\u00edveis da organiza\u00e7\u00e3o.",
+      "url": "https://www.linkedin.com/jobs/view/4317846551",
+      "tier": 1,
+      "days_before_conversion": 336,
+      "meta": {
+        "keyword": "PySpark"
+      }
+    },
+    {
+      "id": "ee48015dbee67c41",
+      "slug": "ifood",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-10-23",
+      "title": "Job post: System Analyst Manager",
+      "quote": "Conhecimento em GRC, ITGCs, SSDLC e frameworks como ISO e NIST.Experi\u00eancia em automa\u00e7\u00f5es, auditorias e compliance, incluindo SOX, PCI e ISO 27001.Entendimento avan\u00e7ado de cloud (AWS), Gitlab, gest\u00e3o de pipelines e Kubernetes.Habilidades em Python, LLM, automa\u00e7\u00f5es/agentes e desenvolvimento de bots para automa\u00e7\u00e3o de processos.Capacidade de influenciar e comunicar de forma clara, com vis\u00e3o sist\u00eamica e foco em resultados.",
+      "url": "https://www.linkedin.com/jobs/view/4318737491",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "a872238c8532dea7",
+      "slug": "ifood",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-10-28",
+      "title": "Job post: IT Risk & Security Specialist",
+      "quote": "dentro do ciclo de desenvolvimento seguro, atuando como ponte t\u00e9cnica entre riscos, SRE, DevSecOps e desenvolvimento.Integrar governan\u00e7a e automa\u00e7\u00e3o de controles aos pipelines de CI/CD, colaborando com times de engenharia, SRE e CyberSec para garantir mitiga\u00e7\u00e3o t\u00e9cnica de riscos.Criar automa\u00e7\u00f5es de monitoramento, detec\u00e7\u00e3o e evid\u00eancia de controles, al\u00e9m de apoiar auditorias t\u00e9cnicas e implanta\u00e7\u00f5es de boas pr\u00e1ticas de seguran\u00e7a no",
+      "url": "https://www.linkedin.com/jobs/view/4332491032",
+      "tier": 1,
+      "days_before_conversion": 329,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "22cc058ba96014a5",
+      "slug": "ifood",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-29",
+      "title": "Job post: Data Engineer Senior - Drivers",
+      "quote": "Conhecimento s\u00f3lido em AWS, Databricks, Python, Airflow e ferramentas de versionamento (Git).Capacidade anal\u00edtica para resolver problemas t\u00e9cnicos complexos.Boa comunica\u00e7\u00e3o interpessoal para intera\u00e7\u00e3o clara com times t\u00e9cnicos e de engenharia.Adaptabilidade e resili\u00eancia em ambientes de mudan\u00e7as e desafios.",
+      "url": "https://www.linkedin.com/jobs/view/4332961880",
+      "tier": 1,
+      "days_before_conversion": 328,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "343ca78cd2f0725f",
+      "slug": "ifood",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-12",
+      "title": "company page post by iFood ()",
+      "quote": "Nossa primeira turma do Programa de Est\u00e1gio genAI chegou, de MG a PE, de SP ao MS, talentos de todo o Brasil se juntando para alavancar suas carreiras com foco integral em intelig\u00eancia artificial em uma das maiores empresas tech do Brasil.",
+      "url": "https://www.linkedin.com/posts/ifood-_30-talentos-1-miss%C3%A3o-continuar-escalando-ugcPost-7427022542999281664-GdYl",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "reactions": 469
+      }
+    },
+    {
+      "id": "50ab20a4297668ff",
+      "slug": "ifood",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-18",
+      "title": "company page post by iFood ()",
+      "quote": "N\u00f3s estamos explorando todo o potencial dos AI Agents: solu\u00e7\u00f5es que v\u00e3o al\u00e9m dos chatbots tradicionais para planejar, executar e aprender na pr\u00e1tica.",
+      "url": "https://www.linkedin.com/posts/ifood-_n%C3%B3s-estamos-explorando-todo-o-potencial-dos-ugcPost-7377108321822031872-y2kn",
+      "tier": 1,
+      "days_before_conversion": 339,
+      "meta": {
+        "reactions": 385
+      }
+    },
+    {
+      "id": "ab1c8d4d20721cb5",
+      "slug": "ifood",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-16",
+      "title": "company page post by iFood ()",
+      "quote": "O genAI nasceu para acelerar o desenvolvimento de criadores(as) de IA no Brasil.",
+      "url": "https://www.linkedin.com/posts/ifood-_o-genai-nasceu-para-acelerar-o-desenvolvimento-activity-7396954590761533440-glv9",
+      "tier": 1,
+      "days_before_conversion": 280,
+      "meta": {
+        "reactions": 296
+      }
+    },
+    {
+      "id": "c56b0384bc8831d0",
+      "slug": "ifood",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-07",
+      "title": "employee post by Bruno Henriques (COO iFood)",
+      "quote": "Por onde passei, s\u00f3 se falava de AI Agents \u2014 e de como eles est\u00e3o redefinindo empresas, produtos e velocidade de execu\u00e7\u00e3o.",
+      "url": "https://www.linkedin.com/posts/bruno-henriques-379400b_voltei-da-china-essa-foi-minha-5%C2%AA-viagem-activity-7451281815970942976-9eaz",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "reactions": 555
+      }
+    },
+    {
+      "id": "f9592fb239c42a2c",
+      "slug": "ifood",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-06",
+      "title": "employee post by Sofia Remides (GenAI Intern)",
+      "quote": "O onboarding t\u00e1 sendo uma experi\u00eancia surreal e me sinto MUITO bem acompanhada para esse desafio na \u00e1rea de GenAI.",
+      "url": "https://www.linkedin.com/posts/sofiaremides_o-que-separa-esses-dois-caderninhos-%C3%A9-o-tempo-activity-7426766394299641856-mHu_",
+      "tier": 1,
+      "days_before_conversion": 200,
+      "meta": {
+        "reactions": 414
+      }
+    },
+    {
+      "id": "f6e70b563b369bfe",
+      "slug": "ifood",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-02",
+      "title": "Igor de Freitas Cruz (Engenheiro de dados) mentions Devin",
+      "quote": ".append(Devin Foundations Badge - Cognition!)",
+      "url": "https://www.linkedin.com/posts/igorfreitascruz_appenddevin-foundations-badge-cognition-activity-7429973030652743680-55ZH",
+      "tier": 1,
+      "days_before_conversion": 204,
+      "meta": {}
+    },
+    {
+      "id": "672e6383379e2d17",
+      "slug": "ifood",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-27",
+      "title": "Auto Approval: how iFood accelerated code review by 33% with automated risk assessment",
+      "quote": "Logo\n\nHome Culture and Careers Data & AI\n\nEngineering\n\nProduct & Design\n\nAbout iFood\n\nen-US\n\nLogo\n\n* Home\n* Culture and Careers\n* Data & AI\n* Engineering\n* Product & Design\n* About iFood\n\nen-US\n\nHome Article\n\nAuto Approval: how iFood accelerated code review by 33% with automated risk assessment\n\nBac",
+      "url": "https://tech.ifood.com.br/en/back-end/auto-approval-how-ifood-accelerated-code-review-by-33-with-automated-risk-assessment/",
+      "tier": 3,
+      "days_before_conversion": 148,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "ee12d079dcde3178",
+      "slug": "ifood",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Agente de engenharia de software Devin para grandes empresas com sistemas legados e extensas bases de c\u00f3digo",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2003087e13842aab",
+      "slug": "ifood",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Integra\u00e7\u00e3o do Devin aos processos internos e \u00e0s bases de c\u00f3digo existentes por forward deployed engineers",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "64ffc01e31dc4f07",
+      "slug": "ifood",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Ado\u00e7\u00e3o do Devin em bancos e, em etapa posterior, em varejo, ind\u00fastria e organiza\u00e7\u00f5es governamentais",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Tatiana Ottenio Da Costa",
+      "title": "Head of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tati-ottenio"
+    },
+    {
+      "name": "Jo\u00e3o Paulo Martins",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jpvmm"
+    },
+    {
+      "name": "Osv\u00e2neo Ferreira",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/osvaneo"
+    },
+    {
+      "name": "Luis Alves",
+      "title": "Head of Software Engineering @iFood Pago",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/luisalves2"
+    },
+    {
+      "name": "Aline B.",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/alineberenguel"
+    },
+    {
+      "name": "Maria Fernanda Avelino",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/maria-fernanda-avelino-67616823"
+    },
+    {
+      "name": "Tayguer Onofre",
+      "title": "Head of Software Engineering & Innovation",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tayguer"
+    },
+    {
+      "name": "Alex Zanetti de Lima",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/trustlix"
+    },
+    {
+      "name": "Guilherme A.",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/guiaandrade"
+    },
+    {
+      "name": "Jaqueline Bento",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jaqueline-bento"
+    },
+    {
+      "name": "Vanessa Amaral Freitas",
+      "title": "Head of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vamaralfreitas"
+    },
+    {
+      "name": "Luana Ozemela",
+      "title": "Chief Sustainability Officer (CSO)",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-07-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/luanamg"
+    },
+    {
+      "name": "Fl\u00e1vio Stecca",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2018-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/flaviostecca"
+    },
+    {
+      "name": "Leonardo Mariote",
+      "title": "Vice President of Technology",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.69,
+      "url": "https://www.linkedin.com/in/leonardo-mariote-08839b2"
+    },
+    {
+      "name": "Nathalia Oliveira",
+      "title": "Director of Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/nathalia-rodrigues-oliveira"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Agente de engenharia de software Devin para grandes empresas com sistemas legados e extensas bases de c\u00f3digo",
+      "Integra\u00e7\u00e3o do Devin aos processos internos e \u00e0s bases de c\u00f3digo existentes por forward deployed engineers",
+      "Ado\u00e7\u00e3o do Devin em bancos e, em etapa posterior, em varejo, ind\u00fastria e organiza\u00e7\u00f5es governamentais"
+    ],
+    "pains_before": [
+      "Atender clientes de grande porte \u00e0 dist\u00e2ncia passou a exigir cada vez mais presen\u00e7a f\u00edsica",
+      "Equipes de engenharia dos Estados Unidos eram deslocadas regularmente ao Brasil para atender Ita\u00fa e Santander",
+      "Implanta\u00e7\u00e3o de agentes de IA em grandes corpora\u00e7\u00f5es n\u00e3o ocorre como a contrata\u00e7\u00e3o convencional de software na nuvem"
+    ],
+    "outcomes": [
+      "Nubank tornou-se o primeiro cliente enterprise da hist\u00f3ria da Cognition",
+      "Cognition conquistou mais de dez grandes clientes no Brasil, entre eles Nubank, Ita\u00fa, B3, Santander, Natura, iFood e Mercado Livre",
+      "No Santander, a opera\u00e7\u00e3o brasileira concentra mais usu\u00e1rios do Devin do que a Europa, segundo o executivo",
+      "Receita anualizada em ritmo corrente passou de US$ 492 milh\u00f5es para quase US$ 900 milh\u00f5es"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin: iFood appears only as a name in a list of Cognition Brazil clients [ee12d079dcde3178]. That coverage gives generic use cases (legacy codebases, forward-deployed engineer integration) and no iFood-specific why-quote. The circumstantial signals fit the purchase. Leadership made agentic AI a public priority [50ab20a4297668ff][c56b0384bc8831d0] and launched a genAI talent push [ab1c8d4d20721cb5][343ca78cd2f0725f]. Internal investment in automated code review [672e6383379e2d17] predates the buy. A data engineer earned a Devin badge about 200 days before conversion, suggesting early hands-on evaluation [f6e70b563b369bfe]. Several engineering heads were hired [b2d69820fd95e544][88e44e93320d264b], and engineering headcount grew 41% [300107767e9d99a5], which plausibly drove throughput pressure.",
+    "top_signal_event_ids": [
+      "f6e70b563b369bfe",
+      "672e6383379e2d17",
+      "c56b0384bc8831d0",
+      "300107767e9d99a5",
+      "50ab20a4297668ff",
+      "ee12d079dcde3178"
+    ],
+    "buying_center_pattern": "Unknown from source. No champion, signer or blocker titles are named. The likely pattern is inference only: hands-on interest from a data engineer [f6e70b563b369bfe] and many newly hired Head/Director of Engineering champions [b2d69820fd95e544][7c8c5dd968f155ef], with COO-level AI-agent enthusiasm [c56b0384bc8831d0] as possible executive cover. Security/GRC roles with SOX/PCI scope [ee48015dbee67c41][a872238c8532dea7] are plausible gatekeepers but unconfirmed.",
+    "approach_order": [
+      "Hands-on engineers / data engineers (trial users)",
+      "Newly hired Head/Director of Software Engineering",
+      "IT Risk & Security / GRC (SSDLC, PCI review)",
+      "COO / executive AI-agent sponsor"
+    ],
+    "lookalike_hint": "A large Brazilian consumer-tech platform would likely show several signals before buying. These include public executive messaging on AI agents and a dedicated genAI hiring or intern program. They also include engineering blog posts on automating code review or CI risk, and a wave of new Head/Director of Engineering hires. Rapid engineering headcount growth on a GitLab/AWS/Databricks stack, plus individual engineers posting Devin certifications months ahead, would fit too. Treat these signals as correlational: iFood's own buying rationale is undocumented."
+  },
+  "credits": 9.01,
+  "errors": []
+}

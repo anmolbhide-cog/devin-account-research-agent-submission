@@ -1,0 +1,37 @@
+[
+ {
+  "run_id": "scr_20261010192251_6c911d",
+  "status": "done",
+  "params": {
+   "signals": [
+    "new_leader_champion_role",
+    "ai_native_mandate",
+    "devex_platform_org",
+    "applied_ai_team",
+    "efficiency_pressure"
+   ],
+   "window": "30d",
+   "universe": "fortune1000",
+   "match": "any",
+   "max_credits": 44.0,
+   "rep": "anmol",
+   "limit": null
+  },
+  "progress": {
+   "done": 4985,
+   "total": 4985
+  },
+  "counts": {
+   "companies": 997,
+   "matched": 211
+  },
+  "credits_used": 8.5,
+  "started_at": "2026-10-10T23:22:51+00:00",
+  "finished_at": "2026-10-10T23:36:38+00:00",
+  "top": [
+   "Oracle",
+   "Microsoft",
+   "Salesforce"
+  ]
+ }
+]

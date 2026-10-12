@@ -1,0 +1,66 @@
+Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing. You will only see email addresses for connections who have allowed their connections to see their email address. In the connections table, you can see the Company and Position columns which you can use for filtering purposes."
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Priya,Raghunathan,https://www.linkedin.com/in/priya-raghunathan-7a21b3,,Ford Motor Company,"Director, Cloud Platform Engineering",14 Mar 2025
+Marcus,Oyelaran,https://www.linkedin.com/in/marcus-oyelaran,marcus.oyelaran@example.com,Ford Motor Company,Senior Manager Developer Experience,02 Nov 2023
+Elena,Vasquez-Toro,https://www.linkedin.com/in/elenavasqueztoro,,Ford Motor Company,"Staff Software Engineer, SRE Observability",21 Jun 2026
+Daniel,Krishnamurthy,https://www.linkedin.com/in/dkrishnamurthy-ford,,Ford Motor Company,Product Marketing Manager,09 Sep 2021
+Hannah,Lindqvist,https://www.linkedin.com/in/hannah-lindqvist-a1,,Capital One,"VP, Platform Engineering",30 Jan 2026
+Tomas,Ferreira,https://www.linkedin.com/in/tomas-ferreira-eng,,Capital One,Principal Engineer Developer Tooling,17 Aug 2024
+Nadia,Bouchard,https://www.linkedin.com/in/nadiabouchard,,Capital One,Senior Recruiter Technology,05 May 2022
+Rafael,Monteiro,https://www.linkedin.com/in/rafael-monteiro-itau,,Itau Unibanco,Head of Engineering Platforms,12 Feb 2026
+Grace,Whitfield,https://www.linkedin.com/in/gracewhitfield,,Ramp,Engineering Manager Infrastructure,28 Jul 2025
+Jonah,Adeyemi,https://www.linkedin.com/in/jonah-adeyemi,,Bilt Rewards,Senior Software Engineer,03 Dec 2024
+Arjun,Mehrotra,https://www.linkedin.com/in/arjun-mehrotra-cts,,Cognizant,"Director, Automotive Digital Engineering",19 Oct 2024
+Sophie,Delacroix,https://www.linkedin.com/in/sophie-delacroix,,Cognizant,Client Partner Manufacturing,11 Apr 2023
+Ben,Okafor,https://www.linkedin.com/in/ben-okafor-gl,,GitLab,Senior Solutions Architect,22 Sep 2025
+Mei,Tanaka,https://www.linkedin.com/in/meitanaka-dev,,GitLab,Staff Backend Engineer,15 Jan 2024
+Lucas,Brennan,https://www.linkedin.com/in/lucasbrennan,,Stripe,Engineering Manager Payments Infrastructure,07 Mar 2023
+Aisha,Rahman,https://www.linkedin.com/in/aisha-rahman-ml,,Stripe,Machine Learning Engineer,26 Jun 2025
+Oliver,Schmidt,https://www.linkedin.com/in/oliver-schmidt-sap,,SAP,Principal Architect Cloud,13 Nov 2022
+Isabella,Rossi,https://www.linkedin.com/in/isabellarossi-pm,,Datadog,Senior Product Manager,04 Feb 2025
+Kwame,Asante,https://www.linkedin.com/in/kwame-asante,,Datadog,Account Executive Enterprise,18 Aug 2023
+Chloe,Nguyen,https://www.linkedin.com/in/chloe-nguyen-sf,,Snowflake,Solutions Engineer,29 Apr 2024
+Viktor,Petrov,https://www.linkedin.com/in/viktorpetrov-eng,,Snowflake,Senior Software Engineer,10 Oct 2025
+Amara,Diallo,https://www.linkedin.com/in/amara-diallo-aws,,Amazon Web Services,Principal Solutions Architect Automotive,06 Jun 2024
+Ethan,Caldwell,https://www.linkedin.com/in/ethan-caldwell-aws,,Amazon Web Services,Partner Development Manager,23 Mar 2026
+Yuki,Hoshino,https://www.linkedin.com/in/yuki-hoshino,,Google,Software Engineer,16 Jul 2022
+Samuel,Abernathy,https://www.linkedin.com/in/samuel-abernathy,,Google,"Engineering Director, Developer Infrastructure",01 Sep 2024
+Fatima,Al-Sayed,https://www.linkedin.com/in/fatima-alsayed,,Microsoft,Principal PM Manager Azure DevOps,20 Dec 2023
+Leo,Fitzgerald,https://www.linkedin.com/in/leofitzgerald,,Microsoft,Senior Software Engineer,08 May 2025
+Ingrid,Haugen,https://www.linkedin.com/in/ingrid-haugen,,Infosys,Vice President Automotive Vertical,27 Feb 2024
+Carlos,Mendoza,https://www.linkedin.com/in/carlos-mendoza-infy,,Infosys,Senior Project Manager,14 Nov 2025
+Zoe,Papadopoulos,https://www.linkedin.com/in/zoepapadopoulos,,General Motors,"Director, Software Defined Vehicle Platform",31 Jan 2025
+Henry,Okonkwo,https://www.linkedin.com/in/henry-okonkwo-gm,,General Motors,Senior Manager Cloud Engineering,19 Jun 2023
+Lena,Fischer,https://www.linkedin.com/in/lena-fischer-rivian,,Rivian,Staff Engineer Platform,25 Oct 2024
+Omar,Haddad,https://www.linkedin.com/in/omar-haddad,,Rivian,Engineering Manager Vehicle Software,12 Aug 2025
+Nora,Ellingsen,https://www.linkedin.com/in/nora-ellingsen,,Toyota Connected,Director of Engineering,03 Apr 2024
+Ravi,Subramanian,https://www.linkedin.com/in/ravi-subramanian-tc,,Toyota Connected,Senior Data Engineer,17 Dec 2025
+Clara,Jensen,https://www.linkedin.com/in/clarajensen,,Stellantis,"Head of Software Platforms, North America",09 Jul 2024
+Mateo,Alvarez,https://www.linkedin.com/in/mateo-alvarez-stla,,Stellantis,Software Engineer II,22 Feb 2023
+Hiro,Yamamoto,https://www.linkedin.com/in/hiroyamamoto,,HashiCorp,Senior Solutions Engineer,05 Nov 2024
+Anya,Volkov,https://www.linkedin.com/in/anya-volkov,,HashiCorp,Product Manager Terraform,18 Jan 2026
+Jamal,Carter,https://www.linkedin.com/in/jamal-carter-db,,Databricks,Solutions Architect,13 Sep 2023
+Emily,Hartwell,https://www.linkedin.com/in/emily-hartwell,,Databricks,Senior Software Engineer,28 Mar 2025
+Nikolai,Sorokin,https://www.linkedin.com/in/nikolai-sorokin,,Atlassian,Principal Engineer,02 Jun 2024
+Beatriz,Costa,https://www.linkedin.com/in/beatriz-costa-atl,,Atlassian,Enterprise Account Manager,21 Oct 2025
+Theo,Marchetti,https://www.linkedin.com/in/theo-marchetti,,Palantir,Forward Deployed Engineer,15 Apr 2023
+Keiko,Sato,https://www.linkedin.com/in/keiko-sato-eng,,Anthropic,Member of Technical Staff,07 Aug 2025
+Dmitri,Ivanov,https://www.linkedin.com/in/dmitri-ivanov-oai,,OpenAI,Solutions Engineer,30 Nov 2024
+Maya,Goldberg,https://www.linkedin.com/in/maya-goldberg-vc,,Sequoia Capital,Partner,11 Mar 2022
+Andre,Silva,https://www.linkedin.com/in/andre-silva-nubank,,Nubank,Engineering Manager Core Banking,24 May 2025
+Lily,Chen,https://www.linkedin.com/in/lily-chen-stanford,,Stanford University,PhD Candidate Computer Science,16 Sep 2023
+Noah,Bergström,https://www.linkedin.com/in/noah-bergstrom,,Spotify,Staff Engineer Developer Experience,08 Feb 2026
+Ava,Mitchell,https://www.linkedin.com/in/ava-mitchell-recruit,,Robert Half,Senior Technical Recruiter,26 Jan 2024
+Felix,Wagner,https://www.linkedin.com/in/felix-wagner-bmw,,BMW Group,"Head of Software Engineering, Connected Drive",04 Oct 2024
+Sara,Lindgren,https://www.linkedin.com/in/sara-lindgren-volvo,,Volvo Cars,Senior Software Architect,19 Mar 2025
+Ibrahim,Yilmaz,https://www.linkedin.com/in/ibrahim-yilmaz,,Siemens,Principal Key Expert Industrial Software,23 Jun 2022
+Rosa,Martinez,https://www.linkedin.com/in/rosa-martinez-endava,,Endava,Delivery Director Automotive,14 Aug 2024
+Patrick,O'Neill,https://www.linkedin.com/in/patrick-oneill-wpp,,WPP,Chief Technology Officer Platforms,01 Dec 2025
+Julia,Kowalski,https://www.linkedin.com/in/julia-kowalski,,Bosch,Software Development Manager,09 May 2023
+Kenji,Watanabe,https://www.linkedin.com/in/kenji-watanabe,,Honda,Senior Engineer Software Platforms,27 Jul 2024
+Amelia,Brooks,https://www.linkedin.com/in/amelia-brooks-ahead,,AHEAD,Practice Director Cloud and Platform,12 Jan 2025
+Victor,Nwosu,,,Ford Motor Company,Software Engineer,18 Apr 2026
+Priya,Raghunathan,https://www.linkedin.com/in/priya-raghunathan-7a21b3,,Ford Motor Company,"Director, Cloud Platform Engineering",14 Mar 2025
+Greta,Holm,https://www.linkedin.com/in/greta-holm,,Spotify,Product Designer,06 Jun 2023

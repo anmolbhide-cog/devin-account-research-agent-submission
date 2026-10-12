@@ -1,0 +1,797 @@
+{
+  "slug": "elevance",
+  "name": "Elevance Health",
+  "domain": "elevancehealth.com",
+  "industry": "health insurance",
+  "industry_crustdata": "Hospitals and Health Care",
+  "employee_range": "10001+",
+  "company_id": 681797,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "4c9c90c0cb01dc7e",
+      "slug": "elevance",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 42903 -> 43800 (+2.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 2.1
+      }
+    },
+    {
+      "id": "c11fde47daeb99e9",
+      "slug": "elevance",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2144 -> 2167 (+1.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 1.1
+      }
+    },
+    {
+      "id": "02a19cf36f7a3e1f",
+      "slug": "elevance",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 2760 -> 2849 (+3.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 3.2
+      }
+    },
+    {
+      "id": "1894f7b4cd6ae02d",
+      "slug": "elevance",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Lakshmi Eleswarpu: Chief Technology & Business Enablement Officer",
+      "quote": "Chief Technology & Business Enablement Officer",
+      "url": "https://www.linkedin.com/in/lakshmi-eleswarpu-a117325",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "0c909c49db187436",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Bijith Aravindakshan: Director of Technology",
+      "quote": "Director of Technology",
+      "url": "https://www.linkedin.com/in/bijitharavindakshan",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "575f58cb93dc76f4",
+      "slug": "elevance",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Kal Khambhammettu: Head of Cloud & Infrastructure Transformation & Sr.Tech Fellow",
+      "quote": "Head of Cloud & Infrastructure Transformation & Sr.Tech Fellow",
+      "url": "https://www.linkedin.com/in/kalkhambhammettu",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "16f7596f7446a1d4",
+      "slug": "elevance",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Jeffrey Wright: Global Chief Information Security Officer",
+      "quote": "Global Chief Information Security Officer",
+      "url": "https://www.linkedin.com/in/jeffreywrightcissp",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "5093d5ff7cd638b2",
+      "slug": "elevance",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Prasannal Nithyanandam: Head of Responsible AI / AI Enablement",
+      "quote": "Head of Responsible AI / AI Enablement",
+      "url": "https://www.linkedin.com/in/prasanna-nithyanandam",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "551bf6f6ca4a6afb",
+      "slug": "elevance",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Mary B. Luciano: Deputy Chief Security Officer",
+      "quote": "Deputy Chief Security Officer",
+      "url": "https://www.linkedin.com/in/mary-b-luciano-93b78417a",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "d704ba698c86b440",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Raghvendra Tripathi: Senior Director of Engineering",
+      "quote": "Senior Director of Engineering",
+      "url": "https://www.linkedin.com/in/raghavtripathi10",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "27d7191da977d2b4",
+      "slug": "elevance",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "url": "https://www.linkedin.com/in/caleb-chandrabose",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "6d42356c30428efa",
+      "slug": "elevance",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Garima Walia: Director, Product Management - AI and Digital Tranformation",
+      "quote": "Director, Product Management - AI and Digital Tranformation",
+      "url": "https://www.linkedin.com/in/garimawalia",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "3c8b7c98cc69c771",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Akshatha Rai: Senior Director Engineering",
+      "quote": "Senior Director Engineering",
+      "url": "https://www.linkedin.com/in/akshatha-rai-korgi",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "1ac079bb01ce817f",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Francesca Cantone: Director I Technology",
+      "quote": "Director I Technology",
+      "url": "https://www.linkedin.com/in/francesca-cantone-13780730",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "fbbb102303735c0c",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Lucia Renteria: IT Strategy & Planning Director",
+      "quote": "IT Strategy & Planning Director",
+      "url": "https://www.linkedin.com/in/luciafrenteria",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e5adeb21d3068a22",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Paul Tran: Sr. Director of IT Transformation Strategy",
+      "quote": "Sr. Director of IT Transformation Strategy",
+      "url": "https://www.linkedin.com/in/paultran16",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "643a5bd2ba859e7c",
+      "slug": "elevance",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Jerome Pickett: VP, Chief Security & Real Estate Officer",
+      "quote": "VP, Chief Security & Real Estate Officer",
+      "url": "https://www.linkedin.com/in/jerome-pickett",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Facilities & Building Management"
+      }
+    },
+    {
+      "id": "53a234bbca0faa65",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Gary McComb: IT Strategy & Innovation Director",
+      "quote": "IT Strategy & Innovation Director",
+      "url": "https://www.linkedin.com/in/chipmccomb",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "5863d7903fbd9c3e",
+      "slug": "elevance",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Peter Terrana: Chief AI Engineer",
+      "quote": "Chief AI Engineer",
+      "url": "https://www.linkedin.com/in/peter-terrana-bb24a511",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "babcb8989aea9507",
+      "slug": "elevance",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Sunil Kadiru: Staff Vice President, Head - Identity & Access Management",
+      "quote": "Staff Vice President, Head - Identity & Access Management",
+      "url": "https://www.linkedin.com/in/sunilkadiru",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "fcf61234f0c629c3",
+      "slug": "elevance",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-05",
+      "title": "Job post: Family Nurse Practitioner (PRN) \u2013 Paragon Infusion Centers",
+      "quote": "family members regarding therapy plan.Participates in the Quality Improvement program.Ensures that all medication orders are complete, appropriate, accurate and up to date prior to treatment.Participates in On-Call program, which may include after-hours, weekend and holiday calls and visitations.Provides clinical coverage for nurse practitioners on PTO/LOA and may also support new market launches.May Travel to worksite and other locations as necessary.",
+      "url": "https://www.linkedin.com/jobs/view/4244946393",
+      "tier": 1,
+      "days_before_conversion": 361,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "0c25e866a2ae6b5b",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Sumanth Meenan Kanneti (Senior Data Scientist)",
+      "quote": "#Internship #Summer2025 #Hiring #businessanalyst #datascience #ai #ml #genai #elevancehealth #internhire",
+      "url": "https://www.linkedin.com/posts/sumanth-meenan-_internship-summer2025-hiring-activity-7282603907044806656-tTfA",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 631
+      }
+    },
+    {
+      "id": "46101b89c097a268",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-13",
+      "title": "employee post by Evan Ferree (Staff Vice President, Head of Business Information Security Office)",
+      "quote": "This role will drive modernization, automation, and governance at scale across the organization.",
+      "url": "https://www.linkedin.com/posts/evan-ferree_hiring-cybersecurity-iam-activity-7440080232327528448-r3Sm",
+      "tier": 1,
+      "days_before_conversion": 49,
+      "meta": {
+        "reactions": 268
+      }
+    },
+    {
+      "id": "9bf34506a30b9d77",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Gopinath Gopalsamy (Head of Engineering and Architecture at Elevance Health)",
+      "quote": "With over 52,000 technologists already equipped with at least one AI assistant, I\u2019m particularly excited to share our teams work around rollout of Agentic IDE and AI-powered agents.",
+      "url": "https://www.linkedin.com/posts/gkdgopi_this-week-i-had-the-privilege-of-visiting-ugcPost-7318930808847613952-T95J",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 264
+      }
+    },
+    {
+      "id": "acff2cefe6b775fb",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Ujjwal Jha (AI and Emerging Technologies Leader)",
+      "quote": "Grateful to have been awarded with \"Transformative Changemaker : AI and Emerging Technologies\" at the 4th Edition of Bharat GenAI and Analytics Summit by The Brainalytics.",
+      "url": "https://www.linkedin.com/posts/jhaujjwal_generativeai-leadbynumbers-impactfultech-activity-7344579941600043008--mpc",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 164
+      }
+    },
+    {
+      "id": "f0eff812576f3990",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-31",
+      "title": "employee post by Jerome Pickett M.B.A., M.A. (VP, Chief Security & Real Estate Officer)",
+      "quote": "Outstanding opportunity for a dynamic leader to join a fast-moving team focused on transformation, modernization and resilience management!",
+      "url": "https://www.linkedin.com/posts/jerome-pickett_activity-7409000457865715712-pLe3",
+      "tier": 1,
+      "days_before_conversion": 152,
+      "meta": {
+        "reactions": 154
+      }
+    },
+    {
+      "id": "97fb0c303f727750",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Ashish Gupta (Managing Director - Tech (Carelon GCC))",
+      "quote": "- Implementing consumer-facing Agentic AI workflows",
+      "url": "https://www.linkedin.com/posts/ashish-gupta-7220276_job-details-activity-7364586298038259712-uEGd",
+      "tier": 1,
+      "days_before_conversion": 259,
+      "meta": {
+        "reactions": 153
+      }
+    },
+    {
+      "id": "3b22d7972a5b8e8c",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-05",
+      "title": "employee post by Vaidehi S. Tripathi, PMP (Executive Cloud Services Advisor)",
+      "quote": "We\u2019ve seen the previews, but I\u2019m heading into the Agentic sessions and demos with one specific question:\u00a0\"Are we there yet?\"",
+      "url": "https://www.linkedin.com/posts/thecloudguru_googlecloudnext-activity-7451623721565323264-DxMo",
+      "tier": 1,
+      "days_before_conversion": 27,
+      "meta": {
+        "reactions": 149
+      }
+    },
+    {
+      "id": "fea6b3d509f82fa7",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by John Combs (Chief Technology & Platform Officer)",
+      "quote": "GenAI at Scale: Organizations are moving beyond experimentation.",
+      "url": "https://www.linkedin.com/posts/jscombs_gartnersym-technologyleadership-digitaltransformation-activity-7257154086653906944-qNre",
+      "tier": 1,
+      "days_before_conversion": 258,
+      "meta": {
+        "reactions": 126
+      }
+    },
+    {
+      "id": "685db68d772710a7",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-12",
+      "title": "employee post by Justin Vincent (Staff VP Data Science & Applications)",
+      "quote": "It's been an enriching experience where I\u2019ve had the privilege to deliver innovative business solutions using information retrieval, generative AI, and computer vision.",
+      "url": "https://www.linkedin.com/posts/activity-7267557787574919168-sn7h",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 114
+      }
+    },
+    {
+      "id": "98fc3e416c03a8a4",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-30",
+      "title": "employee post by Justin Vincent (Staff VP Data Science & Applications)",
+      "quote": "Seeking data scientists to specialize in building deep learning & transformer models and/or generative AI solutions.",
+      "url": "https://www.linkedin.com/posts/activity-7376401861236523008-G-j-",
+      "tier": 1,
+      "days_before_conversion": 244,
+      "meta": {
+        "reactions": 102
+      }
+    },
+    {
+      "id": "1b83c70420f5bab7",
+      "slug": "elevance",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Sumanth Meenan Kanneti (Senior Data Scientist)",
+      "quote": "Got a better insights on topics like a) Agentic Frameworks in Search and Discovery, b) Optimizing RAG with Semantic Caching & LLM Memory, c) Agentic-AI for GPUs, d) GraphRAG, e) Multimodal AI Optimization, f) Memory-Augmented AI Agents, g) Teacher - Student Knowledge distillation h) Metadata in Agentic RAG i)Building AI Agents - MongoDB & many more.",
+      "url": "https://www.linkedin.com/posts/sumanth-meenan-_agents-llm-genai-activity-7318322988553023488-uMLj",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 97
+      }
+    },
+    {
+      "id": "429fa45436a9e66e",
+      "slug": "elevance",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-10-16",
+      "title": "A Conversation About AI Solutions in Healthcare | Elevance Health",
+      "quote": "* [Supporting Our Communities](https://www.elevancehealth.com/who-we-are/corporate-responsibility/supporting-our-communities)\n* [Environmental Sustainability](https://www.elevancehealth.com/who-we-are/corporate-responsibility/environmental-sustainability)\n* [Our Foundation](https://elevancehealth.fo",
+      "url": "https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/ai-solutions-in-healthcare",
+      "tier": 3,
+      "days_before_conversion": 228,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "b71a01e2546493a4",
+      "slug": "elevance",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-22",
+      "title": "Inside Elevance's $1B AI investment - Becker's Payer Issues | Payer News",
+      "quote": "[rolled](https://www.beckerspayer.com/virtual-care/elevance-expands-ai-powered-virtual-assistant-to-22-million-members/) out last year and is available through the Sydney Health app and affiliated plan websites. The assistant can answer plain-language questions about coverage, costs and providers. M",
+      "url": "https://www.beckerspayer.com/virtual-care/inside-elevances-1b-ai-investment",
+      "tier": 3,
+      "days_before_conversion": 40,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "bbb9c948d0ca9985",
+      "slug": "elevance",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-04-22",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000043/elv-20260331.htm",
+      "tier": 1,
+      "days_before_conversion": 40,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "eae61442d4a74052",
+      "slug": "elevance",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-02-06",
+      "title": "10-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/exhibit1012-20251231forfor.htm",
+      "tier": 1,
+      "days_before_conversion": 115,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "6b7d6e48ff09b1d6",
+      "slug": "elevance",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-02-06",
+      "title": "10-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/exhibit1013-20251231forfor.htm",
+      "tier": 1,
+      "days_before_conversion": 115,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "d784957aef2b5644",
+      "slug": "elevance",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-02-06",
+      "title": "10-K mentions \"mainframe\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 115,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "eb68a61d1d034a70",
+      "slug": "elevance",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2025-12-10",
+      "title": "8-K mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000142/final_aschulmanxpressrelea.htm",
+      "tier": 1,
+      "days_before_conversion": 173,
+      "meta": {
+        "form": "8-K"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Sekhar N.",
+      "title": "Staff Vice President Technology - Global Head of Cybersecurity Threat & Cyberdefense",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-01-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/sekharn"
+    },
+    {
+      "name": "Quentin Gurney",
+      "title": "Executive Advisor in the Office of the Chief Information Security Officer",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2018-09-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/quentingurney"
+    },
+    {
+      "name": "Caleb Chandrabose",
+      "title": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/caleb-chandrabose"
+    },
+    {
+      "name": "Markus Satterfield",
+      "title": "Chief Technology Officer - Enterprise Technology Services",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2019-08-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/markussatterfield"
+    },
+    {
+      "name": "Ravneet Grewal",
+      "title": "Senior Director \u2013 Enterprise AI & GenAI Architecture",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2022-06-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/ravneet"
+    },
+    {
+      "name": "Prasannal Nithyanandam",
+      "title": "Head of Responsible AI / AI Enablement",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/prasanna-nithyanandam"
+    },
+    {
+      "name": "Billy Oropallo",
+      "title": "Staff Vice President of AI Engineering and Data Science",
+      "seniority": "Vice President",
+      "sub_department": "Software Engineering",
+      "start_date": "2024-01-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/billyoropallo"
+    },
+    {
+      "name": "Shawn Dawson",
+      "title": "Staff Vice President for Cloud Engineering, Delivery & FinOps",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-07-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/shawnmdawson"
+    },
+    {
+      "name": "Raghvendra Tripathi",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/raghavtripathi10"
+    },
+    {
+      "name": "Akshatha Rai",
+      "title": "Senior Director Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/akshatha-rai-korgi"
+    },
+    {
+      "name": "Lyndal Lovelace",
+      "title": "Technical Portfolio Director | Enterprise Portfolio & Transformation Leader",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-01-01",
+      "role": "adjacent",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/lyndallovelace"
+    },
+    {
+      "name": "Ashok Chennuru",
+      "title": "Chief Data & Digital AI Transformation Officer, Elevance Health/Carelon",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-06-01",
+      "role": "adjacent",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/ashok-chennuru"
+    },
+    {
+      "name": "Jason P.",
+      "title": "Senior Director of Multi-Cloud Network Architecture & Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-02-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/jasonpichardo"
+    },
+    {
+      "name": "Abishek G.",
+      "title": "Director - Technology and Architecture (AI/Digital)",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2023-04-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/abishek-g-abb06a11"
+    },
+    {
+      "name": "Roland A.",
+      "title": "Director, Digital Experience & Product Engineering",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2022-12-01",
+      "role": "champion",
+      "fit": 0.69,
+      "url": "https://www.linkedin.com/in/roland-a-4911944"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is circumstantial; conversion date is an approximate logo-page proxy and no champion or case study is known. Strongest signal: the Head of Engineering and Architecture publicly described 52,000 technologists with AI assistants and an Agentic IDE/agent rollout [9bf34506a30b9d77]. A new Chief Technology & Business Enablement Officer [1894f7b4cd6ae02d], a Chief AI Engineer [5863d7903fbd9c3e] and a Head of Responsible AI/AI Enablement [5093d5ff7cd638b2] were hired alongside it. 10-K/10-Q filings cite modernization and mainframe [d784957aef2b5644][bbb9c948d0ca9985], and a reported $1B AI investment [b71a01e2546493a4] coincided with flat engineering headcount [c11fde47daeb99e9]. Together these suggest a need for more output without adding headcount. The on-call event [fcf61234f0c629c3] is a nurse job and is noise.",
+    "top_signal_event_ids": [
+      "9bf34506a30b9d77",
+      "1894f7b4cd6ae02d",
+      "5863d7903fbd9c3e",
+      "5093d5ff7cd638b2",
+      "d784957aef2b5644",
+      "c11fde47daeb99e9",
+      "b71a01e2546493a4"
+    ],
+    "buying_center_pattern": "This pattern is inferred, not confirmed. Likely champions were the Head of Engineering and Architecture (who led the agentic IDE rollout), the Staff VP of AI Engineering and Data Science, the Senior Director of Enterprise AI & GenAI Architecture, and the newly hired Senior Directors of Engineering and Container Platform Engineering. The likely signer was the CTO of Enterprise Technology Services, or the new Chief Technology & Business Enablement Officer. Probable gatekeepers were the new Global CISO and Deputy CSO, the Staff VP for Cyber Threat & Defense, and the Head of Responsible AI, who sits on both the enablement and governance side. The data contains no evidence of an actual block.",
+    "approach_order": [
+      "Head of Engineering and Architecture / Staff VP AI Engineering",
+      "Senior Director Enterprise AI & GenAI Architecture",
+      "Head of Responsible AI / AI Enablement",
+      "CISO office / security engineering",
+      "CTO / Chief Technology & Business Enablement Officer"
+    ],
+    "lookalike_hint": "Look for a large payer with these signals: tens of thousands of technologists already using AI coding assistants, and a public agentic-IDE or agent rollout. Also look for flat engineering headcount, filings that cite modernization or mainframe, and a newly hired CTO-level leader, Chief AI Engineer and Responsible AI lead. Expect fresh CISO/security hires that will gate the purchase."
+  },
+  "credits": 0.0,
+  "errors": []
+}

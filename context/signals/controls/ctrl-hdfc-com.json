@@ -1,0 +1,112 @@
+{
+  "slug": "ctrl-hdfc-com",
+  "name": "HDFC Limited",
+  "domain": "hdfc.com",
+  "is_customer": false,
+  "paired_with": "fefundinfo",
+  "industry": "Financial Services",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "1001-5000",
+  "company_id": 1912,
+  "conversion_date": "2026-01-01",
+  "window_start": "2025-01-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "1925592547f51729",
+      "slug": "ctrl-hdfc-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-29",
+      "title": "Headcount 10310 -> 11426 (+10.8%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 10.8
+      }
+    },
+    {
+      "id": "88c78b7fcc83caef",
+      "slug": "ctrl-hdfc-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 89 -> 91 (+2.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.2
+      }
+    },
+    {
+      "id": "8143d9657f0ded76",
+      "slug": "ctrl-hdfc-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 240 -> 256 (+6.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 6.7
+      }
+    },
+    {
+      "id": "0c4c3f56e56ebb5c",
+      "slug": "ctrl-hdfc-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Avinash Sahu: Assistant Vice President-Network Security",
+      "quote": "Assistant Vice President-Network Security",
+      "url": "https://www.linkedin.com/in/avinash-sahu-b20b9012a",
+      "tier": 2,
+      "days_before_conversion": 214,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "c67913a1e812c382",
+      "slug": "ctrl-hdfc-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-09-17",
+      "title": "Job post: Site Reliability Engineer",
+      "quote": "Site Reliability Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4299953800",
+      "tier": 1,
+      "days_before_conversion": 106,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "09d2dc4691df0de8",
+      "slug": "ctrl-hdfc-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-29",
+      "title": "employee post by Khushi Walia (Senior Corporate Agency Manager)",
+      "quote": "Just finished \"Generative AI for Business Leaders\" by Tomer Cohen!",
+      "url": "https://www.linkedin.com/posts/khushi-walia11_certificate-of-completion-activity-7289927911380295680-Mw8j",
+      "tier": 1,
+      "days_before_conversion": 125,
+      "meta": {
+        "reactions": 6
+      }
+    }
+  ],
+  "credits": 2.56,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

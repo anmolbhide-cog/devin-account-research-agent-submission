@@ -1,0 +1,1106 @@
+{
+ "domain": "ford.com",
+ "org_id": 142,
+ "slug": "ford-motor",
+ "name": "Ford Motor Company",
+ "sumble_url": "https://sumble.com/l/org/4hOuea15YN8",
+ "employee_count": 101511,
+ "industry": "Manufacturing",
+ "jobs_count": 36585,
+ "teams_count": 10244,
+ "people_count": 101511,
+ "tags": [],
+ "stack": [
+  {
+   "key": "scm",
+   "label": "Source control",
+   "note": "Devin opens PRs natively in GitHub, GitLab, Bitbucket and Azure DevOps; Perforce, SVN and TFS need a mirror.",
+   "items": [
+    {
+     "name": "GitHub",
+     "slug": "github",
+     "jobs": 714,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": true
+    },
+    {
+     "name": "GitLab",
+     "slug": "gitlab",
+     "jobs": 70,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/cWfAvKgXWuesx/jobs",
+     "devin_relevant": true,
+     "integrates": true
+    },
+    {
+     "name": "Azure DevOps",
+     "slug": null,
+     "jobs": 21,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": true
+    },
+    {
+     "name": "Perforce",
+     "slug": "perforce",
+     "jobs": 14,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/cWfAvKgXWu8r3/jobs",
+     "devin_relevant": true,
+     "integrates": false
+    },
+    {
+     "name": "GitHub Enterprise",
+     "slug": "github-enterprise",
+     "jobs": 7,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/PzIhUsgrYXgDE/jobs",
+     "devin_relevant": true,
+     "integrates": true
+    },
+    {
+     "name": "Bitbucket",
+     "slug": null,
+     "jobs": 2,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": true
+    }
+   ]
+  },
+  {
+   "key": "ci_cd",
+   "label": "CI/CD",
+   "note": "Devin runs the existing pipeline on every PR it opens; no new CI to adopt.",
+   "items": [
+    {
+     "name": "Jenkins",
+     "slug": "jenkins",
+     "jobs": 307,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "GitHub Actions",
+     "slug": null,
+     "jobs": 65,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "CloudBuild",
+     "slug": null,
+     "jobs": 11,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Concourse",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "ai_coding",
+   "label": "AI coding tools",
+   "note": "Already paying for AI coding: position Devin as the agent that finishes tickets end to end, alongside or instead of IDE assistants.",
+   "items": [
+    {
+     "name": "GitHub Copilot",
+     "slug": "github-copilot",
+     "jobs": 67,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/zda354uxxBhrY/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Cursor",
+     "slug": "cursor",
+     "jobs": 19,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/vOoEdykmtknbN/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Claude Code",
+     "slug": "claude-code",
+     "jobs": 13,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/nNVz7ozbH4O9b/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Windsurf",
+     "slug": "windsurf",
+     "jobs": 5,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/l5WSgz6Cf8lXu/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "legacy",
+   "label": "Legacy and mainframe",
+   "note": "Migration work (COBOL, mainframe, SAS, old frameworks) is Devin's strongest proof point: parallel sessions, human review per PR.",
+   "items": [
+    {
+     "name": "Informatica",
+     "slug": "informatica",
+     "jobs": 52,
+     "people": null,
+     "category": "iPaaS",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Mainframe",
+     "slug": "mainframe",
+     "jobs": 51,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/vOoEdykmtkI3K/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "IBM DB2",
+     "slug": null,
+     "jobs": 33,
+     "people": null,
+     "category": "Database Technologies",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "SAS",
+     "slug": null,
+     "jobs": 28,
+     "people": null,
+     "category": "Commercial Data Science",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Teradata",
+     "slug": null,
+     "jobs": 26,
+     "people": null,
+     "category": "OLAP",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "COBOL",
+     "slug": null,
+     "jobs": 23,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/ykdUHQ38ANf0x/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "VB.NET",
+     "slug": null,
+     "jobs": 20,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "languages",
+   "label": "Languages and frameworks",
+   "note": "The codebases Devin would work in.",
+   "items": [
+    {
+     "name": "Python",
+     "slug": "python",
+     "jobs": 1345,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Java",
+     "slug": "java",
+     "jobs": 695,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "MATLAB",
+     "slug": null,
+     "jobs": 369,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "React",
+     "slug": "react",
+     "jobs": 346,
+     "people": null,
+     "category": "Javascript Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Angular",
+     "slug": "angular",
+     "jobs": 230,
+     "people": null,
+     "category": "Javascript Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "C++",
+     "slug": null,
+     "jobs": 150,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Node.js",
+     "slug": null,
+     "jobs": 149,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "C",
+     "slug": null,
+     "jobs": 148,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft C#",
+     "slug": null,
+     "jobs": 130,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft PowerShell",
+     "slug": null,
+     "jobs": 77,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "cloud",
+   "label": "Cloud and infrastructure",
+   "note": "Infrastructure-as-code and cloud migrations are repo work Devin can take.",
+   "items": [
+    {
+     "name": "GCP",
+     "slug": "gcp",
+     "jobs": 1813,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Terraform",
+     "slug": "terraform",
+     "jobs": 669,
+     "people": null,
+     "category": "Infrastructure as Code Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Azure",
+     "slug": null,
+     "jobs": 107,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "AWS",
+     "slug": null,
+     "jobs": 79,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Ansible",
+     "slug": null,
+     "jobs": 50,
+     "people": null,
+     "category": "Infrastructure as Code Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Oracle Cloud",
+     "slug": null,
+     "jobs": 11,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Chef",
+     "slug": null,
+     "jobs": 8,
+     "people": null,
+     "category": "Infrastructure as Code Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "IBM Cloud",
+     "slug": null,
+     "jobs": 5,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Azure Automation",
+     "slug": null,
+     "jobs": 2,
+     "people": null,
+     "category": "Infrastructure as Code Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "quality",
+   "label": "Code quality and security",
+   "note": "Scanner findings and test gaps are a ready backlog for Devin (remediation PRs, test generation).",
+   "items": [
+    {
+     "name": "SonarQube",
+     "slug": "sonarqube",
+     "jobs": 146,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "JFrog",
+     "slug": null,
+     "jobs": 28,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Cycode",
+     "slug": null,
+     "jobs": 20,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "FOSSA",
+     "slug": null,
+     "jobs": 17,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Checkmarx",
+     "slug": null,
+     "jobs": 12,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "FindBugs",
+     "slug": null,
+     "jobs": 11,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Palo Alto Networks Prisma Cloud",
+     "slug": null,
+     "jobs": 6,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "42Crunch",
+     "slug": null,
+     "jobs": 5,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Burp Suite",
+     "slug": null,
+     "jobs": 5,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Artifactory",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "ai_platform",
+   "label": "AI and ML platforms",
+   "note": "An internal LLM platform means AI governance exists; bring the security and deployment story early.",
+   "items": [
+    {
+     "name": "GCP Vertex AI",
+     "slug": null,
+     "jobs": 179,
+     "people": null,
+     "category": "Commercial Data Science",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "HuggingFace",
+     "slug": null,
+     "jobs": 52,
+     "people": null,
+     "category": "Machine Learning Platforms and Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "LangChain",
+     "slug": "langchain",
+     "jobs": 45,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "PyTorch",
+     "slug": "pytorch",
+     "jobs": 36,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "TensorFlow",
+     "slug": "tensorflow",
+     "jobs": 29,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "scikit-learn",
+     "slug": "scikit-learn",
+     "jobs": 20,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Kubeflow",
+     "slug": null,
+     "jobs": 20,
+     "people": null,
+     "category": "MLOps",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Ray",
+     "slug": null,
+     "jobs": 9,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "XGBoost",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "AWS Bedrock",
+     "slug": null,
+     "jobs": 2,
+     "people": null,
+     "category": "Machine Learning Platforms and Tools",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "data",
+   "label": "Data platform",
+   "note": "Warehouse and ETL migrations (SQL translation) are parallelizable Devin work.",
+   "items": [
+    {
+     "name": "GCP BigQuery",
+     "slug": "gcp-bigquery",
+     "jobs": 719,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "GCP Dataflow",
+     "slug": "gcp-dataflow",
+     "jobs": 205,
+     "people": null,
+     "category": "Stream Processing",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Apache Beam",
+     "slug": null,
+     "jobs": 30,
+     "people": null,
+     "category": "Stream Processing",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Snowflake",
+     "slug": null,
+     "jobs": 13,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Databricks",
+     "slug": null,
+     "jobs": 11,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "ClickHouse",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Flink",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Stream Processing",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft Fabric",
+     "slug": null,
+     "jobs": 2,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Spark Streaming",
+     "slug": null,
+     "jobs": 2,
+     "people": null,
+     "category": "Stream Processing",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "AWS Redshift",
+     "slug": null,
+     "jobs": 1,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/4hOuea15YN8",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  }
+ ],
+ "other_functions": {
+  "Product & Design": [
+   "Jira",
+   "Figma",
+   "Adobe Creative Cloud",
+   "Microsoft Visio",
+   "Optimizely"
+  ],
+  "Information Technology": [
+   "Microsoft Excel",
+   "Microsoft PowerPoint",
+   "Microsoft Power Automate",
+   "Informatica",
+   "Microsoft Teams",
+   "Maximo"
+  ],
+  "Sales": [
+   "Salesforce",
+   "ZoomInfo",
+   "Salesloft"
+  ],
+  "Marketing": [
+   "Adobe Experience Manager",
+   "Salesforce Marketing Cloud",
+   "Adobe Analytics",
+   "Google Analytics",
+   "Google Ads",
+   "Directus"
+  ],
+  "Finance": [
+   "SAP",
+   "SAP Ariba",
+   "FIS",
+   "Anaplan",
+   "SAP SAC",
+   "HFM"
+  ],
+  "HR": [
+   "Visier",
+   "Oracle HCM",
+   "Workforce Software",
+   "Greenhouse",
+   "Degreed",
+   "SAP Litmos"
+  ],
+  "Support": [
+   "Salesforce Service Cloud",
+   "Medallia",
+   "Qualtrics",
+   "NICE CXone",
+   "Genesys"
+  ],
+  "Legal": [
+   "DocuSign",
+   "Relativity",
+   "EnCase",
+   "LexisNexis",
+   "Practical Law"
+  ]
+ },
+ "highlights": [
+  "Source control Devin plugs into: GitHub (714 job posts), GitLab (70 job posts), Azure DevOps (21 job posts).",
+  "Also on Perforce: plan a mirror for those repos.",
+  "AI coding tools already named in job posts: GitHub Copilot (67), Cursor (19), Claude Code (13). Displacement or expansion angle.",
+  "Existing Devin/Windsurf footprint: Windsurf (5 job posts).",
+  "Legacy estate to migrate: Informatica (52), Mainframe (51), IBM DB2 (33), SAS (28).",
+  "CI Devin's PRs would run through: Jenkins, GitHub Actions, CloudBuild.",
+  "4 recent job posts name Devin-relevant tools (CICS, COBOL, Claude Code, Cursor, GitHub Copilot)."
+ ],
+ "teams": [
+  {
+   "name": "Electric Vehicles, Digital and Design (EVDD) team",
+   "url": "https://sumble.com/l/team/vDEjWXH3SU",
+   "jobs": 120,
+   "path": [],
+   "technologies": [
+    "Python",
+    "CAN",
+    "Jira",
+    "LIN",
+    "MATLAB",
+    "Ethernet",
+    "Matlab/Simulink",
+    "CATIA"
+   ]
+  },
+  {
+   "name": "Enterprise Technology",
+   "url": "https://sumble.com/l/team/5cB7MxYalT",
+   "jobs": 69,
+   "path": [],
+   "technologies": [
+    "GCP",
+    "Python",
+    "Java",
+    "Azure",
+    "Jenkins",
+    "JavaScript",
+    "AWS",
+    "React"
+   ]
+  },
+  {
+   "name": "Product Development",
+   "url": "https://sumble.com/l/team/pofhdiiWRq",
+   "jobs": 61,
+   "path": [],
+   "technologies": [
+    "CATIA",
+    "Microsoft Office",
+    "CAD",
+    "MATLAB",
+    "Teamcenter",
+    "Microsoft Excel",
+    "Python",
+    "WERS"
+   ]
+  },
+  {
+   "name": "Global Data Insight & Analytics team",
+   "url": "https://sumble.com/l/team/lyWBTpnJwQ",
+   "jobs": 25,
+   "path": [],
+   "technologies": [
+    "GCP",
+    "Python",
+    "SQL",
+    "GCP BigQuery",
+    "Java",
+    "Hadoop",
+    "Spark",
+    "Terraform"
+   ]
+  },
+  {
+   "name": "Ford Customer Service Division",
+   "url": "https://sumble.com/l/team/saLrmIlt5c",
+   "jobs": 21,
+   "path": [],
+   "technologies": [
+    "GCP",
+    "SQL",
+    "Microsoft Excel",
+    "Java",
+    "AWS",
+    "Python",
+    "GCP BigQuery",
+    "Spring Boot"
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "title": "ai engineer",
+   "url": "https://sumble.com/l/job/igjThbx0BA17",
+   "posted": "2026-10-09",
+   "location": null,
+   "technologies": [
+    "Autogen",
+    "Claude Code",
+    "CrewAI",
+    "Deepagents",
+    "Docker",
+    "FastAPI",
+    "GCP Vertex AI",
+    "GitHub Copilot",
+    "Google ADK",
+    "Google Gemini",
+    "LangChain",
+    "LangGraph",
+    "LangSmith",
+    "Next.js",
+    "OpenTelemetry",
+    "Phoenix",
+    "Python",
+    "React",
+    "TypeScript",
+    "Cursor"
+   ],
+   "matched": [
+    "Claude Code",
+    "GitHub Copilot",
+    "Cursor"
+   ],
+   "teams": [],
+   "description": "As an AI Engineer, you will design and build next-generation AI applications that leverage agentic workflows, large language models, and enterprise knowledge systems. You will work across the full software lifecycle, from architecture and backend development to deployment, evaluation, monitoring, and optimization.\nThe ideal candidate is excited about the potential of AI while maintaining strong engineering judgment, carefully balancing reliability, security, performance, operational complexity, cost, and business value.\nCore Technical Areas\nAgent Architectures & Multi-Agent Systems\nAgent orchestration frameworks such as Google ADK, LangChain, LangGraph, DeepAgents, AutoGen, CrewAI, or similar\nPlanning and reasoning workflows\nTool integration and function calling\nState and memory management\nHuman-in-the-loop review processes\nError handling and recovery mechanisms\nLLMs & Generative AI\nTransformer fundamentals and attention mechanisms\nPrompt engineering and structured outputs\nContext management and token optimization\nFine-tuning and model customization\nWorking with both commercial and open-source models\nRAG & Knowledge Systems\nSemantic and hybrid search\nDocument ingestion and processing pipelines\nEmbeddings and retrieval strategies\nReranking techniques\nVector databases such as Pinecone, Qdrant, Weaviate, pgvector, or Vertex AI Vector Search\nKnowledge access controls and source citation capabilities\nBackend & Cloud Engineering\nPython, FastAPI, and asynchronous programming\nREST and streaming APIs\nEvent-driven and microservice architectures\nDocker and cloud deployment\nSecurity, monitoring, and observability\nAI-Augmented Development\nDevelopment acceleration using tools such as Cursor, GitHub Copilot, Claude Code, or similar\nFrontend development using React, Next.js, and TypeScript\nEvaluation & Reliability\nAgent evaluation and testing\nObservability and tracing\nPrompt security and guardrails\nLatency, quality, and cost monitoring\nTools such as LangSmith, Phoenix, OpenTelemetry, and cloud-native monitoring platforms\nDesign, build, and maintain agentic and multi-agent AI systems for complex business workflows\nDevelop scalable backend services and APIs that support AI-powered applications\nBuild and maintain RAG pipelines, retrieval systems, and enterprise knowledge platforms\nImplement evaluation frameworks to measure quality, reliability, safety, latency, and cost\nEstablish monitoring, tracing, security, and governance practices for production AI services\nCollaborate with product, engineering, and business stakeholders to deliver impactful AI solutions\nEvaluate emerging AI models, frameworks, and tools to improve product quality and development efficiency\nContribute to architecture decisions and engineering best practices\nRequired Qualifications\n4+ years of software engineering and/or AI engineering experience\nProven experience delivering production-grade software and AI applications\nHands-on experience building agentic applications involving multi-step workflows, tool usage, orchestration, memory, and fault handling\nStrong proficiency in Python and FastAPI\nExperience with asynchronous programming, API development, and containerized applications\nExperience with LLM-based applications, RAG architectures, vector databases, and model evaluation\nFamiliarity with agent frameworks such as Google ADK, LangChain, LangGraph, DeepAgents, AutoGen, CrewAI, or similar\nExperience deploying secure, scalable applications in cloud environments\nStrong problem-solving, communication, and collaboration skills\nPreferred Qualifications\nExperience with Google Cloud Platform, Vertex AI, Gemini, and Google's agent ecosystem\nExperience with observability platforms such as LangSmith, Phoenix, or OpenTelemetry\nExperience building full-stack AI applications using React, Next.js, and TypeScript\nKnowledge of CI/CD, infrastructure automation, and modern DevOps practices\nExperience working in enterprise-scale AI environments"
+  },
+  {
+   "title": "automation & data analyst",
+   "url": "https://sumble.com/l/job/MDIzmI3GNYQ3",
+   "posted": "2026-10-07",
+   "location": null,
+   "technologies": [
+    "Azure",
+    "Azure Functions",
+    "CSV",
+    "GitHub",
+    "GitHub Copilot",
+    "Google Colab",
+    "JSON",
+    "Jupyter",
+    "Logic Apps",
+    "Microsoft 365",
+    "Microsoft Copilot",
+    "Microsoft Excel",
+    "Microsoft Power Apps",
+    "Microsoft Power Automate",
+    "Microsoft Power BI",
+    "Microsoft Power Platform",
+    "Microsoft SharePoint Online",
+    "Microsoft VBA",
+    "OpenAI ChatGPT",
+    "Python"
+   ],
+   "matched": [
+    "GitHub Copilot"
+   ],
+   "teams": [
+    "Digital Transformation team"
+   ],
+   "description": "We are looking for an Automation & Data Analyst to join our Digital Transformation team. The ideal candidate should have a strong analytical mindset and a passion for using technology to automate repetitive tasks, improve operational efficiency, and support data-driven decision-making.\nThis role combines programming, data analytics, business process automation, and Microsoft technologies. The candidate does not need to be an expert software developer but should be comfortable learning and applying modern tools to solve business problems.\nThe successful candidate will leverage Python, Microsoft Power Platform, and modern automation technologies to streamline business processes, eliminate manual work, improve reporting, and support digital transformation initiatives across the organization. The role requires a balance of technical expertise, analytical thinking, and a continuous learning mindset.\nAnalyze business processes and identify automation opportunities.\nDevelop and maintain automation solutions using Python and Microsoft Power Platform.\nCreate dashboards, reports, and data visualizations to support business decision-making.\nAutomate repetitive tasks using Python, Power Automate, VBA, and scripting tools.\nBuild and optimize Power BI reports and dashboards.\nCollect, clean, transform, and validate data from multiple sources.\nCollaborate with business stakeholders to understand requirements and deliver automation solutions.\nDevelop and maintain Power Apps applications for internal business processes.\nMaintain documentation for automation solutions, workflows, and standard operating procedures.\nWork with APIs and integrate data between different business systems.\nUse GitHub for version control and collaboration.\nWork with both Windows and macOS environments as required.\nExplore and adopt AI technologies to improve productivity and automate business processes.\nBachelor's degree in Computer Science, Information Technology, Information Systems, Data Analytics, Engineering, or a related field.\nStrong analytical and problem-solving skills.\nGood communication and collaboration abilities.\nWillingness to learn new technologies and automation tools.\n3 to 5yrs of Experience on the below Technical Skills\nTechnical Skills\nProgramming & Automation\nStrong foundation in Python programming\nVBA (Visual Basic for Applications)\nHTML, CSS, and basic JavaScript concepts\nScripting and task automation\nREST API basics and JSON data handling\nMicrosoft Technologies\nMicrosoft Excel (advanced formulas, Pivot Tables, Power Query)\nMicrosoft Power BI\nMicrosoft Power Apps\nMicrosoft Power Automate\nSharePoint Online\nMicrosoft 365 applications\nData & Databases\nSQL fundamentals\nData cleaning, transformation, and validation\nData visualization and reporting\nExperience working with Excel, CSV, JSON, and other business data formats\nCloud & Development Tools\nMicrosoft Azure fundamentals\nCloud computing concepts\nGitHub (repositories, branching, commits, pull requests)\nVisual Studio Code\nGoogle Colab or Jupyter Notebook\nAI & Emerging Technologies\nBasic understanding of Artificial Intelligence and Machine Learning concepts\nExperience using AI tools (such as Microsoft Copilot, ChatGPT, or GitHub Copilot) to improve productivity\nPrompt engineering fundamentals\nUnderstanding of automation using AI services\nPreferred Skills\nExperience with Power Platform administration\nKnowledge of Power BI DAX and Power Query (M Language)\nFamiliarity with Azure Functions or Logic Apps\nExperience integrating APIs and third-party services\nUnderstanding of Robotic Process Automation (RPA)\nExperience building automation workflows for business processes\nBasic knowledge of CI/CD and DevOps concepts\nPersonal Attributes\nCurious and eager to learn emerging technologies\nStrong attention to detail\nSelf-motivated and proactive\nExcellent problem-solving skills\nAbility to prioritize multiple tasks\nTeam player with a continuous improvement mindset\nGood documentation and organizational skills"
+  },
+  {
+   "title": "Director, Cloud & AI Infrastructure Operations",
+   "url": "https://sumble.com/l/job/Zo1FDQiNhuga",
+   "posted": "2026-10-03",
+   "location": null,
+   "technologies": [
+    "AI Runtime",
+    "AI agents",
+    "API Security",
+    "Anthropic Claude",
+    "DAST",
+    "Feature Store",
+    "GCP",
+    "Google Gemini",
+    "IaC",
+    "Kubernetes",
+    "LLMs",
+    "MCP",
+    "OpenShift",
+    "RAG",
+    "SAST",
+    "SCA",
+    "Vertex AI Search",
+    "Cursor"
+   ],
+   "matched": [
+    "Cursor"
+   ],
+   "teams": [
+    "Cloud & AI Infrastructure Operations"
+   ],
+   "description": "We made history and now we work to transform the future – for our customers, our communities and our families. You'll see your work on the road every day, helping people move freely and pursue their dreams. At Ford, you can build more than vehicles. Come build what matters.\nThe Ford Motor Credit Company team helps put people behind the wheels of great Ford and Lincoln vehicles. By partnering with dealerships, we provide financing, personalized service and professional expertise to thousands of dealers and millions of customers in over one hundred countries around the world.\nIn this position...\nThe Director, Cloud & AI Infrastructure Operations will be a senior technical leader responsible for the reliability, security, and cost-efficiency of Ford Credit's cloud and container-based application landscape, with a growing focus on AI infrastructure and secure AI enablement. This individual will operate at the intersection of cloud engineering, platform operations, cybersecurity, and emerging AI technologies — partnering closely with application teams, enterprise architecture, cloud platform teams, security engineering, and external technology partners.\nFord Credit's technology estate is increasingly hybrid — spanning Google Cloud Platform, containerized platforms (Kubernetes/OpenShift), traditional Ford data centers, and a rapidly growing footprint of AI-driven capabilities (LLMs, RAG pipelines, agentic automation). This Director will own the operational health, security posture, and cost efficiency of that hybrid estate, while also building Ford Credit's capability to safely and effectively adopt AI infrastructure and AI-assisted engineering tools. The role is both a hands-on technical leadership position and a strategic partner to the VP, translating emerging cloud/AI capabilities into governed, production-ready, cost-conscious solutions.\nWhat You'll Do...\nCloud & Container Operations\nProvide operational leadership and support for applications running on Google Cloud Platform (GCP) and on container operating systems such as Kubernetes and/or OpenShift.\nMaintain and evolve deep working knowledge of GCP services, GCP networking constructs, and secure architecture patterns; guide teams in designing and implementing secure solutions within GCP.\nLead the design and implementation of High Availability (HA) and Disaster Recovery (DR) infrastructure for applications spanning Google Cloud and Ford data centers, ensuring resiliency across hybrid environments.\nAI Infrastructure & Innovation\nBuild and apply familiarity with AI infrastructure concepts — including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and Agentic AI solutions — to design and execute solutions that improve IT processes and drive automation.\nDevelop working knowledge of AI-powered IDEs (e.g., Cursor, Claude) and promote their effective, secure use within engineering teams to boost developer productivity.\nGain and apply working knowledge of Google AI services (e.g., Gemini Enterprise, AI Runtime, Vertex AI Search, Feature Store) to design and execute secure, production-grade AI solutions.\nPartner with security engineering to identify, evaluate, and implement security controls and solutions that protect AI architectures and AI agents from emerging threats.\nSecurity & Compliance\nMaintain working knowledge of application and infrastructure security scanning tooling — including SAST, SCA, IaC scanning, DAST, and API security testing — and ensure these are embedded into cloud and container delivery pipelines.\nEnsure all cloud, container, and AI solutions adhere to Ford Credit and enterprise security, risk, and compliance standards.\nCost & Value Management\nProactively identify and implement solutions to reduce infrastructure costs and AI token/consumption costs.\nDevelop and present metrics and dashboards to management demonstrating the operational, financial, and productivity benefits of implemented solutions.\nCollaboration & Leadership\nCollaborate extensively across internal Ford Credit teams (application, infrastructure, security, architecture) as well as external partners, vendors, and Ford enterprise technology teams.\nMentor and develop technical talent within the team; act as a technical escalation point for complex cloud, container, and AI infrastructure issues.\nRepresent Ford Credit's cloud and AI infrastructure strategy in cross-functional and leadership forums.\nYou'll have...\nRequired\nBachelor's degree in Computer Science, Information Technology, Engineering, or a related field (or equivalent experience).\nSignificant experience (typically 10+ years) in cloud infrastructure/platform engineering, with substantial hands-on experience on Google Cloud Platform.\nProven experience operating and supporting applications on container platforms such as Kubernetes and/or OpenShift.\nDemonstrated experience designing and implementing secure cloud architectures, including GCP networking, IAM, and security controls.\nExperience designing and implementing HA/DR solutions across hybrid environments (cloud and on-premises data centers).\nWorking knowledge of AI/ML infrastructure concepts (LLM, RAG, MCP, Agentic AI) and their practical application to IT operations and automation.\nFamiliarity with AI-powered development tools (e.g., Cursor, Claude Code) and modern developer workflows.\nWorking knowledge of Google AI/ML platform services (Gemini Enterprise, Vertex AI Search, Feature Store, AI Runtime, etc.).\nUnderstanding of security considerations unique to AI systems and AI agents (e.g., prompt injection, data leakage, model/agent access control).\nWorking knowledge of security scanning tools/practices across SAST, SCA, IaC, DAST, and API security.\nStrong track record of cross-functional collaboration with internal and external stakeholders.\nDemonstrated ability to build business cases and present cost/benefit metrics to senior leadership.\nStrong leadership, communication, and people-management skills; experience leading technical teams.\nEven better, you may have...\nGoogle Cloud certifications (e.g., Professional Cloud Architect, Professional Cloud Security Engineer).\nKubernetes/OpenShift certifications (e.g., CKA, CKAD, Red Hat OpenShift certifications).\nExperience in financial services or a highly regulated industry.\nExperience with FinOps/cost optimization practices for cloud and AI workloads.\nExposure to DevSecOps pipelines and integrating security scanning into CI/CD.\nYou may not check every box, or your experience may look a little different from what we've outlined, but if you think you can bring value to Ford Motor Company, we encourage you to apply!\nAs an established global company, we offer the benefit of choice. You can choose what your Ford future will look like: will your story span the globe, or keep you close to home? Will your career be a deep dive into what you love, or a series of new teams and new skills? Will you be a leader, a changemaker, a technical expert, a culture builder…or all of the above? No matter what you choose, we offer a work life that works for you, including:\n Immediate medical, dental, vision and prescription drug coverage\n Flexible family care days, paid parental leave, new parent ramp-up programs, subsidized back-up child care and more\n Family building benefits including adoption and surrogacy expense reimbursement, fertility treatments, and more\n Vehicle discount program for employees and family members and management leases\n Tuition assistance\n Established and active employee resource groups\n Paid time off for individual and team community service\n A generous schedule of paid holidays, including the week between Christmas and New Year’s Day\n Paid time off and the option to purchase additional vacation time.\n\"The compensation for this position depends on the location of hire. The first salary range listed applies to most U.S. locations, while the second, higher range applies exclusively to candidates hired in California.\"\nThis position is leadership level 5 and ranges from $141,700-$268,300.\nThis position is a leadership level 5 and ranges from $148,800-$281,700.\nFinal determination of salary grade will be based on candidate's skills and experience, and base salary will be set within the applicable range according to job scope, responsibility and competitive market value.\nFor more information on salary and benefits, click here: https://fordcareers.co/LL5\nVisa sponsorship is not available for this position.\nCandidates for positions with Ford Motor Company must be legally authorized to work in the United States. Verification of employment eligibility will be required at the time of hire.\nWe are an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, religion, color, age, sex, national origin, sexual orientation, gender identity, disability status or protected veteran status. In the United States, if you need a reasonable accommodation for the online application process due to a disability, please call 1-888-336-0660."
+  },
+  {
+   "title": "Software and AI Engineer",
+   "url": "https://sumble.com/l/job/xPjFWItctFDK",
+   "posted": "2026-10-03",
+   "location": null,
+   "technologies": [
+    "AWS Neptune",
+    "CICS",
+    "COBOL",
+    "Docker",
+    "GCP",
+    "GCP BigQuery",
+    "GCP Cloud Run",
+    "GCP Vertex AI",
+    "Google ADK",
+    "IBM DB2",
+    "Java",
+    "Kafka",
+    "Kotlin",
+    "Kubernetes",
+    "Neo4j",
+    "PostgreSQL",
+    "Pub/Sub",
+    "Python",
+    "REST OpenAPI",
+    "Splunk"
+   ],
+   "matched": [
+    "CICS",
+    "COBOL",
+    "IBM DB2"
+   ],
+   "teams": [
+    "Pinnacle Loan Originations platform"
+   ],
+   "description": "We made history and now we work to transform the future – for our customers, our communities and our families. You'll see your work on the road every day, helping people move freely and pursue their dreams. At Ford, you can build more than vehicles. Come build what matters.\nThe Ford Motor Credit Company team helps put people behind the wheels of great Ford and Lincoln vehicles. By partnering with dealerships, we provide financing, personalized service and professional expertise to thousands of dealers and millions of customers in over one hundred countries around the world.\nIn this position...\nFord Motor Credit Company's Pinnacle Loan Originations platform underwrites and funds a significant share of the vehicles Ford sells worldwide. It is a mission-critical, multi-tier system: a mainframe core (COBOL, DB2, CICS) that executes the money-path decisioning, a Java/Spring services tier that orchestrates business workflows, GCP Cloud Run microservices at the digital edge, and Splunk-driven observability across the estate.\nWe are building an AI enablement layer on top of this platform — a set of production capabilities that make Pinnacle faster to operate, easier to debug, and more discoverable to the engineers and analysts who depend on it. \nWhat You'll Do...\nRead the whole stack, then change it. Diagnose production issues across the mainframe (COBOL, DB2, CICS), the Java/Spring services tier, and Cloud Run microservices. Ship the fix on the money-path and the corresponding improvement to agent tooling and knowledge substrate in the same change set.\nDesign and operate the MCP tools layer. Build least-privilege, per-call-audited MCP servers over DB2, Splunk, and GCP. Provenance, PII handling.\nBuild production multi-agent workflows on Google ADK — SequentialAgent and LoopAgent compositions, creating and managing Agent workflows, including escalation-containment patterns — for Splunk → DB2 → GCP error triage, ADR authoring, and originations debugging.\nOwn the knowledge graph and retrieval work end-to-end. Model the loan originations ontology (VIN, dealer, offer, program eligibility, environment topology). Implement hybrid vector + graph retrieval. Every RAG-produced answer must be defensible under audit.\nShip deterministic backend services in Java/Kotlin + Spring Boot on GCP — the audit envelope, provenance store, and human-in-the-loop review surfaces where non-determinism is unacceptable.\nAuthor ADRs in ADR-driven-development, OKF business-logic documents, skill files, and Splunk saved-search catalogs. Pair with teammates on the hard debugging sessions. The write-up is part of \"done.\"\nTrack mean time from \"agent cannot handle this\" to \"agent handles this autonomously,\" and publish the trend monthly.\nCreate evaluations and an evaluation runner for all AI tools and agents built by you and the team.\nPublish, monthly, the change types you've made cheaper — mean time from \"agent doesn't know this\" to \"agent handles it autonomously.\"\nAutomate test-case generation, evaluation, and grading for both brownfield and greenfield applications, ensuring coverage, repeatability, and measurable quality improvements.\nYou'll have... \nBachelor's or Master’s degree in Computer Science, Information Systems, or a related field — or equivalent professional experience.\n7+ years building and operating production-grade backend systems as a hands-on engineer.\n5+ years in Python and Java (Kotlin, TypeScript a plus).\nAtleast 1 year of experience in shipping AI-enabled applications in production — agent frameworks, retrieval systems, or LLM-backed services.\nDemonstrated experience with agent orchestration frameworks — Google ADK, LangGraph, LangChain, or comparable.\nPractical experience implementing MCP (Model Context Protocol) tool integrations, agent communication patterns, and AI observability.\nWorking experience with vector search and hybrid retrieval, and with knowledge graphs or GraphRAG.\nStrong backend fundamentals: Spring Boot, relational databases (PostgreSQL, DB2, or similar) including query and schema design, REST/OpenAPI, TDD, modern CI/CD.\nProduction experience on Google Cloud Platform (Vertex AI, Cloud Run, BigQuery) or an equivalent cloud.\nComfort operating in complex, multi-tier, legacy-integrated environments where change control and auditability matter.\nEven Better you'll have...\nSemantic technologies, ontology engineering, or graph databases (Neo4j, Neptune, or similar).\nExperience integrating with mainframe systems (COBOL, DB2 for z/OS, CICS) or comparable long-lived transactional cores.\nSplunk SPL proficiency, including saved-search and dashboard authoring on large indexes.\nEvent-driven architectures (Pub/Sub, Kafka); containerization (Docker, Kubernetes).\nYou may not check every box, or your experience may look a little different from what we've outlined, but if you think you can bring value to Ford Motor Company, we encourage you to apply!\nAs an established global company, we offer the benefit of choice. You can choose what your Ford future will look like: will your story span the globe, or keep you close to home? Will your career be a deep dive into what you love, or a series of new teams and new skills? Will you be a leader, a changemaker, a technical expert, a culture builder…or all of the above? No matter what you choose, we offer a work life that works for you, including:\n Immediate medical, dental, vision and prescription drug coverage\n Flexible family care days, paid parental leave, new parent ramp-up programs, subsidized back-up child care and more\n Family building benefits including adoption and surrogacy expense reimbursement, fertility treatments, and more\n Vehicle discount program for employees and family members and management leases\n Tuition assistance\n Established and active employee resource groups\n Paid time off for individual and team community service\n A generous schedule of paid holidays, including the week between Christmas and New Year’s Day\n Paid time off and the option to purchase additional vacation time.\nThis position is a salary grade 5 and ranges from $68,300-$114,800., This position is a salary grade 6 and ranges from $85,400-$143,200., This position is a salary grade 7 and ranges from $99,600-$166,600., This position is a salary grade 8 and ranges from $115,000-$192,900.\nFor more information on salary and benefits, click here: https://fordcareers.co/GSR\nVisa sponsorship is not available for this position.\nCandidates for positions with Ford Motor Company must be legally authorized to work in the United States. Verification of employment eligibility will be required at the time of hire.\nWe are an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, religion, color, age, sex, national origin, sexual orientation, gender identity, disability status or protected veteran status. In the United States, if you need a reasonable accommodation for the online application process due to a disability, please call 1-888-336-0660."
+  }
+ ],
+ "people": [
+  {
+   "name": "Parshuram Limaye",
+   "title": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+   "linkedin_url": "https://www.linkedin.com/in/plimayenetworkinfrastructure",
+   "sumble_url": "https://sumble.com/l/person/G56GA8T5BtW5Ex6IB",
+   "contact_id": null
+  },
+  {
+   "name": "Uma Arjunan",
+   "title": "SVP & Global Head of Engineering - Foundational Platforms",
+   "linkedin_url": "https://www.linkedin.com/in/uarjunan",
+   "sumble_url": "https://sumble.com/l/person/7Hgy7LSZUAJ05JqZYb",
+   "contact_id": null
+  }
+ ],
+ "signals": [],
+ "brief": null,
+ "skipped": {
+  "org_signals": "no signals returned (Sumble signals need a paid plan with signal configs)",
+  "brief": "off by default (50 credits; ARA_SUMBLE_BRIEF=1); HTTP 403 on this key"
+ },
+ "credits_used": 155.0,
+ "credits_by_step": {
+  "resolve": 1.0,
+  "tech_stack": 82.0,
+  "tool_counts": 16.0,
+  "jobs": 20.0,
+  "job_titles": 4.0,
+  "teams": 15.0,
+  "people": 15.0,
+  "people_names": 2.0
+ },
+ "credits_remaining": 333,
+ "retrieved_at": "2026-10-10T19:45:27+00:00"
+}

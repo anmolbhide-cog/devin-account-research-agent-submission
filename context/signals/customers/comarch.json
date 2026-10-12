@@ -1,0 +1,839 @@
+{
+  "slug": "comarch",
+  "name": "Comarch",
+  "domain": "comarch.com",
+  "industry": "enterprise software",
+  "industry_crustdata": "Software Development",
+  "employee_range": "5001-10000",
+  "company_id": 822049,
+  "conversion_date": "2026-03-01",
+  "window_start": "2025-03-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "ebf46c38e9417331",
+      "slug": "comarch",
+      "cls": "hiring_freeze_or_cut",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 5346 -> 5022 (-6.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": -6.1
+      }
+    },
+    {
+      "id": "0dbfd49ad8dbfec6",
+      "slug": "comarch",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 896 -> 854 (-4.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -4.7
+      }
+    },
+    {
+      "id": "bce73c3f3bee3a1a",
+      "slug": "comarch",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2021 -> 1939 (-4.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Engineering",
+        "pct": -4.1
+      }
+    },
+    {
+      "id": "98247a25d1b22bd8",
+      "slug": "comarch",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Lukasz Bolikowski: Chief AI Officer",
+      "quote": "Chief AI Officer",
+      "url": "https://www.linkedin.com/in/bolikowski",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "633ea23c707071af",
+      "slug": "comarch",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Tomasz Stachlewski: CTO",
+      "quote": "CTO",
+      "url": "https://www.linkedin.com/in/tstachlewski",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "8487e6ed19800373",
+      "slug": "comarch",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "\u0141ukasz Sabiniok: Cloud&DevOps Architect | Head of Cloud&DevOps Department in Comarch Enterprise Solutions",
+      "quote": "Cloud&DevOps Architect | Head of Cloud&DevOps Department in Comarch Enterprise Solutions",
+      "url": "https://www.linkedin.com/in/luksab",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "06c7babd414ebfc3",
+      "slug": "comarch",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Maja Gawrysiuk: Chief Legal & Compliance Officer",
+      "quote": "Chief Legal & Compliance Officer",
+      "url": "https://www.linkedin.com/in/maja-gawrysiuk-98524243",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "1ff6bd6ae1931aad",
+      "slug": "comarch",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-03-05",
+      "title": "Job post: Tester automatyzuj\u0105cy (Java)",
+      "quote": "Selenium, Selenide, HP Mercury Quality Center, TestLink)systemu obs\u0142ugi zg\u0142osze\u0144 JIRA, Confluencerelacyjnych baz danych i j\u0119zyka SQLr\u00f3\u017cnych technik testowaniaJ\u0119zyk angielski na poziomie umo\u017cliwiaj\u0105cym tworzenie i czytanie dokumentacji technicznejUmiej\u0119tno\u015b\u0107 analitycznego my\u015blenia, wyci\u0105gania wniosk\u00f3w i pracy w zespoleMile widziane do\u015bwiadczenie w testowaniu oprogramowania dla sektora bankowego lub ubezpieczeniowego",
+      "url": "https://www.linkedin.com/jobs/view/4173778797",
+      "tier": 1,
+      "days_before_conversion": 361,
+      "meta": {
+        "keyword": "Selenium"
+      }
+    },
+    {
+      "id": "48ebf26d84aba6a6",
+      "slug": "comarch",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-03-21",
+      "title": "Job post: Programista baz danych (Business Intelligence)",
+      "quote": "Pracujemy z nowoczesnymi technologiami, takimi jak MS SQL Server, PostgreSQL, Kafka, Oracle, Snowflake oraz narz\u0119dziami w\u0142asnymi do raportowania.",
+      "url": "https://www.linkedin.com/jobs/view/4190271124",
+      "tier": 1,
+      "days_before_conversion": 345,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "751d4b39fd541178",
+      "slug": "comarch",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-04-09",
+      "title": "Job post: In\u017cynier kontroli jako\u015bci oprogramowania /Tester",
+      "quote": "TestLink, HP Mercury Quality Center, Selenium)",
+      "url": "https://www.linkedin.com/jobs/view/4204297897",
+      "tier": 1,
+      "days_before_conversion": 326,
+      "meta": {
+        "keyword": "Selenium"
+      }
+    },
+    {
+      "id": "98399267259037b3",
+      "slug": "comarch",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-04-17",
+      "title": "Job post: In\u017cynier kontroli jako\u015bci oprogramowania/ Test Lead z j\u0119zykiem niemieckim",
+      "quote": "i angielskiegoDo\u015bwiadczenie w testowaniu oprogramowaniaZnajomo\u015b\u0107 metodyki wytwarzania oraz testowania oprogramowaniaWiedza techniczna z zakresu:programowania (Python, Java lub inny j\u0119zyk obiektowy)relacyjnych baz danych i j\u0119zyka SQLGit lub innego systemu kontroli wersjiUmiej\u0119tno\u015b\u0107 pracy w \u015brodowisku Linux/Unix Znajomo\u015b\u0107 narz\u0119dzi wspomagaj\u0105cych testy oprogramowania (Jira, Postman, Jmeter, RestAssured, Selenium, AI/ML)Umiej\u0119tno\u015b\u0107 analitycznego my\u015blenia oraz pracy w zespoleSkrupulatno\u015b\u0107, dociekliwo\u015b\u0107, cierpliwo\u015b\u0107Dodatkowym atutem b\u0119dzie umiej\u0119tno\u015b\u0107 pracy z narz\u0119dziami CI/CD (np.",
+      "url": "https://www.linkedin.com/jobs/view/4212162886",
+      "tier": 1,
+      "days_before_conversion": 318,
+      "meta": {
+        "keyword": "Selenium"
+      }
+    },
+    {
+      "id": "08c35c643cb1f8a9",
+      "slug": "comarch",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-04-17",
+      "title": "Job post: In\u017cynier kontroli jako\u015bci oprogramowania/ Test Lead z j\u0119zykiem niemieckim",
+      "quote": "Jenkins, GitLab Cl) oraz docker/konteneryzacja",
+      "url": "https://www.linkedin.com/jobs/view/4212162886",
+      "tier": 1,
+      "days_before_conversion": 318,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "a8fcd054136ae5a5",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "company page post by Comarch ()",
+      "quote": "\ud83d\udde8\u00a0\u201eAt Comarch, we don\u2019t view artificial intelligence, particularly generative AI, as a trend.",
+      "url": "https://www.linkedin.com/posts/comarch_comarch-telecomreview-ai-activity-7344259803981983745-witA",
+      "tier": 1,
+      "days_before_conversion": 207,
+      "meta": {
+        "reactions": 124
+      }
+    },
+    {
+      "id": "24dc46d8dd806267",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-05",
+      "title": "company page post by Comarch ()",
+      "quote": "The next wave is so-called AI agentization - building environments of AI agents embedded in real business needs, created through cooperation between business analysts and engineers.",
+      "url": "https://www.linkedin.com/posts/comarch_davos-activity-7421846924858683392-Fr2K",
+      "tier": 1,
+      "days_before_conversion": 24,
+      "meta": {
+        "reactions": 102
+      }
+    },
+    {
+      "id": "0117498f639b9c18",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "company page post by Comarch ()",
+      "quote": "How can system modernization challenges be overcome to accelerate loan granting?",
+      "url": "https://www.linkedin.com/posts/comarch_comarch-comarchfinancialservices-innovation-ugcPost-7305908189273690113-R7gO",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 38
+      }
+    },
+    {
+      "id": "dae3c012020fa73e",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-04",
+      "title": "company page post by Comarch ()",
+      "quote": "\u2705 More than 1,800 people from R&D areas have completed GenAI training.",
+      "url": "https://www.linkedin.com/posts/comarch_comarch-artificialintelligence-generativeai-activity-7390002121661775872-_VqR",
+      "tier": 1,
+      "days_before_conversion": 117,
+      "meta": {
+        "reactions": 35
+      }
+    },
+    {
+      "id": "98d35f6baaf2be9e",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-07",
+      "title": "company page post by Comarch ()",
+      "quote": "\u2714\ufe0f Wie GenAI & Agentic AI Compliance- und Dispute-Prozesse automatisieren",
+      "url": "https://www.linkedin.com/posts/comarch_webinar-tipp-trends-im-bereich-e-invoicing-activity-7414613387927621632-WwT7",
+      "tier": 1,
+      "days_before_conversion": 22,
+      "meta": {
+        "reactions": 27
+      }
+    },
+    {
+      "id": "2f7fb4f9cb8a8e19",
+      "slug": "comarch",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "company page post by Comarch ()",
+      "quote": "Generative AI improving efficiency and customer experience, advancements in non-terrestrial networks, and a shift toward green energy\u20142024 has been a transformative year for the telecommunications industry.",
+      "url": "https://www.linkedin.com/posts/comarch_generative-ai-improving-efficiency-and-customer-activity-7283476678406721536-xOPV",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "reactions": 25
+      }
+    },
+    {
+      "id": "ff3eeee99c22e7f4",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "company page post by Comarch ()",
+      "quote": "We discussed the transformation in the field of artificial intelligence and the role of GenAI at Comarch, experienced AI Demos in action, and concluded the event with a special lecture by Prof.",
+      "url": "https://www.linkedin.com/posts/comarch_comarch-programmersday-genai-activity-7373995584350928896-NUs7",
+      "tier": 1,
+      "days_before_conversion": 165,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "e3eabed43c6bfca5",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Tomasz Stachlewski \u2601 (CTO)",
+      "quote": "\ud835\uddd8\ud835\ude05\ud835\uddf0\ud835\uddf6\ud835\ude01\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddf1\ud835\uddf2\ud835\ude03\ud835\uddf2\ud835\uddf9\ud835\uddfc\ud835\uddfd\ud835\uddfa\ud835\uddf2\ud835\uddfb\ud835\ude01: \ud835\udde2\ud835\uddfd\ud835\uddf2\ud835\uddfb\ud835\uddd4\ud835\udddc \ud835\uddf5\ud835\uddee\ud835\ude00 \ud835\uddf7\ud835\uddfc\ud835\uddf6\ud835\uddfb\ud835\uddf2\ud835\uddf1 \ud835\uddf3\ud835\uddfc\ud835\uddff\ud835\uddf0\ud835\uddf2\ud835\ude00 \ud835\ude04\ud835\uddf6\ud835\ude01\ud835\uddf5 \ud835\uddd4\ud835\uddea\ud835\udde6, bringing their cutting-edge AI models to most popular cloud platform in the world AWS and it's GenAI service - Amazon Bedrock.",
+      "url": "https://www.linkedin.com/posts/tstachlewski_%F0%9D%97%98%F0%9D%98%85%F0%9D%97%B0%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%B1%F0%9D%97%B2%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%BC%F0%9D%97%BD%F0%9D%97%BA%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81-activity-7358555560834650145-U5Fm",
+      "tier": 1,
+      "days_before_conversion": 199,
+      "meta": {
+        "reactions": 380
+      }
+    },
+    {
+      "id": "3f073006288d1368",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "#RAG #GenAI #AIstrategy #LLM #EnterpriseAI",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_5-tips-to-make-the-rag-actually-work-activity-7336007204371636225-st9o",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 217
+      }
+    },
+    {
+      "id": "f2cd52bfb9391c1e",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "#genAI #retail #ecommerce",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_genai-retail-ecommerce-activity-7320331471200673792-cY_7",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 204
+      }
+    },
+    {
+      "id": "8e10e2e4a5dfe888",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "One of the most interesting and rewarding GenAI projects we\u2019ve done at Miquido \ud83d\udc47",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_generativeai-edtech-cloudnative-activity-7343212325123895296-TkGR",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 199
+      }
+    },
+    {
+      "id": "e4f9430405cee93d",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "I strongly believe in the future of agentic AI.",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_why-is-everyone-suddenly-talking-about-mcp-activity-7312377625883074560-JrRL",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 168
+      }
+    },
+    {
+      "id": "29f73dee64277c1b",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "Yet only 13% of media companies are actively using generative AI today.",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_nokia-and-mit-dropped-a-refreshingly-honest-activity-7317900609108545536-cu0h",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 167
+      }
+    },
+    {
+      "id": "4c9eae9d9926e176",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "After helping deploy AI agents across 15+ organizations, here\u2019s what\u2019s become undeniable: the agent economy isn\u2019t a future trend \u2014 it\u2019s already reshaping how business gets done.",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_after-helping-deploy-ai-agents-across-15-activity-7310628955189829632-5TY-",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 162
+      }
+    },
+    {
+      "id": "027a70cfdb1b78a1",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-01",
+      "title": "employee post by Tomasz Stachlewski \u2601 (CTO)",
+      "quote": "This exam truly tests real-world GenAI architecture decisions, not memorization.",
+      "url": "https://www.linkedin.com/posts/tstachlewski_aws-generativeai-activity-7408853306468368384-mBlb",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 159
+      }
+    },
+    {
+      "id": "9435b9a39d102bf8",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Jerzy Biernacki (Chief AI Officer - Comarch Loyalty)",
+      "quote": "#AI #GenAI #PromptEngineering\u00a0 #CyberSecurity #AIThreats",
+      "url": "https://www.linkedin.com/posts/jerzy-biernacki_ai-genai-promptengineering-activity-7307700928596332544-0hM8",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "reactions": 156
+      }
+    },
+    {
+      "id": "a82f5b578c79719e",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-03",
+      "title": "employee post by Michal Medrala (Vice President, Member of the Executive Board at Comarch, IT&Infra Division Director)",
+      "quote": "-> Modernization: Building a loyalty system that is future-ready",
+      "url": "https://www.linkedin.com/posts/michalmedrala_comarch-exxonmobil-loyaltymanagement-activity-7418702576478572544-82Yp",
+      "tier": 1,
+      "days_before_conversion": 26,
+      "meta": {
+        "reactions": 146
+      }
+    },
+    {
+      "id": "5c3bbc4772c07085",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-08",
+      "title": "employee post by Lukasz Bolikowski (Chief AI Officer)",
+      "quote": "This year I had the pleasure to be in the Program Council of two tracks: Applied ML (with Eliza Bujnowska and Adrian Foltyn) as well as AI Agents (with Lukasz Czarnecki).",
+      "url": "https://www.linkedin.com/posts/bolikowski_datasciencesummit-ai-ml-activity-7399174086574223360-YvKO",
+      "tier": 1,
+      "days_before_conversion": 83,
+      "meta": {
+        "reactions": 130
+      }
+    },
+    {
+      "id": "dd36a92a59233d89",
+      "slug": "comarch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-08",
+      "title": "employee post by Michal Medrala (Vice President, Member of the Executive Board at Comarch, IT&Infra Division Director)",
+      "quote": "Comarch also shared its latest experiences in Gen AI, Agentic AI, and the strategic adoption of AI within the company, in both operational and product enhancement processes.",
+      "url": "https://www.linkedin.com/posts/michalmedrala_comarch-ai-generativeai-ugcPost-7404487955278712832-y2ir",
+      "tier": 1,
+      "days_before_conversion": 52,
+      "meta": {
+        "reactions": 130
+      }
+    },
+    {
+      "id": "dc8a69d7861a80c7",
+      "slug": "comarch",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin could understand a huge codebase context, the deciding factor for a 10-million-line system, and it was usable by business analysts, who validate the extracted business logic.",
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "dc8a69d7861a80c7",
+      "slug": "comarch",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin scored best on quality, velocity, and enablement, and gave the team the most confidence they could finish the refactoring within 18 months.",
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "dc8a69d7861a80c7",
+      "slug": "comarch",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"From the first days, we were impressed. It really does the job \u2014 and even when something occurs along the way, we deal with it with Devin itself. It can help with almost every problem, even fixing its own work.\"",
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "dc8a69d7861a80c7",
+      "slug": "comarch",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"We treat Devin as an autonomous teammate who plans complex tasks for us. To be honest, I forgot how it was before.\"",
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "81085941166abd22",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Modernizing ERP XL, a 10-million-line legacy Clarion ERP system, into a new cloud web interface with a rebuilt backend",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5f785e33a3948c4c",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Extracting business logic from undocumented Clarion code into user stories for analyst review",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d72c9b5d401ce8c7",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Translating validated business logic into C#",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "8162f2e5298a664c",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Frontend, QA, and UX development work using a context file from business analysis to Figma mockups",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "13906ea9252bf041",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Generating and maintaining automated tests",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6f6ba9e39378650e",
+      "slug": "comarch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Creating epic implementation plans and user stories in Jira",
+      "quote": null,
+      "url": "https://devin.ai/customers/comarch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Krzysztof Markuszewski",
+      "title": "Cloud Solutions Architect / DevOps Department Director",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-02-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/krzysztof-markuszewski-8067542"
+    },
+    {
+      "name": "\u0141ukasz Sabiniok",
+      "title": "Cloud&DevOps Architect | Head of Cloud&DevOps Department in Comarch Enterprise Solutions",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/luksab"
+    },
+    {
+      "name": "Mateusz Jasny",
+      "title": "Division Office - CyberSecurity - Director",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-09-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/mateuszjasny"
+    },
+    {
+      "name": "Mariusz Krzyzak",
+      "title": "DevOps Director / System Architect",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-03-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/mariusz-krzyzak-43584a68"
+    },
+    {
+      "name": "Tomasz Stachlewski",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-03-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tstachlewski"
+    },
+    {
+      "name": "Lukasz Bolikowski",
+      "title": "Chief AI Officer",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-11-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/bolikowski"
+    },
+    {
+      "name": "Iwona Wencel",
+      "title": "CPO Loyalty & eInvoicing, AI Transformation People Lead",
+      "seniority": "CXO",
+      "sub_department": "Customer Success & Retention",
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.75,
+      "url": "https://www.linkedin.com/in/iwona-wencel"
+    },
+    {
+      "name": "Marek Kwiatkowski",
+      "title": "Chief Information Systems Architect",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.57,
+      "url": "https://www.linkedin.com/in/kfiatek"
+    },
+    {
+      "name": "Rizwan Sheikh",
+      "title": "Head of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-05-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/rizwan-sheikh-"
+    },
+    {
+      "name": "Piotr Starobrat",
+      "title": "Head of AI",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-09-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/piotr-starobrat"
+    },
+    {
+      "name": "Grzegorz Sowa -",
+      "title": "IT Security R&D Director",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": null,
+      "role": "blocker",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/grzegorz-sowa-cism-cissp-34708314"
+    },
+    {
+      "name": "Wojciech Sobczak",
+      "title": "Business Unit Director ICT Cloud",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2001-11-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/wojciech-sobczak-47a11a1"
+    },
+    {
+      "name": "Marcin Wilk",
+      "title": "Cloud Business Unit Director",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2017-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/marcinwilk81"
+    },
+    {
+      "name": "Artur Baran",
+      "title": "Comarch MDM Head of Development",
+      "seniority": "Director",
+      "sub_department": "Software Engineering",
+      "start_date": "2017-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/artur-baran-7aab6a195"
+    },
+    {
+      "name": "Wojciech Wi\u015bniowski",
+      "title": "Chief BSS Product Officer",
+      "seniority": "CXO",
+      "sub_department": "Product Management",
+      "start_date": "2025-04-01",
+      "role": "adjacent",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/wojciech-wisniowski-6459342"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Team Leader, ERP XL",
+      "Business Analyst, ERP XL",
+      "Chief Product Officer for ERP Products",
+      "Business Unit Director"
+    ],
+    "economic_buyer_titles": [
+      "CTO"
+    ],
+    "use_cases": [
+      "Modernizing ERP XL, a 10-million-line legacy Clarion ERP system, into a new cloud web interface with a rebuilt backend",
+      "Extracting business logic from undocumented Clarion code into user stories for analyst review",
+      "Translating validated business logic into C#",
+      "Frontend, QA, and UX development work using a context file from business analysis to Figma mockups",
+      "Generating and maintaining automated tests",
+      "Creating epic implementation plans and user stories in Jira"
+    ],
+    "pains_before": [
+      "Modernization planned at about five years and would arrive too late given rising customer expectations",
+      "Manual refactoring by analysts reading legacy Clarion code line by line for years",
+      "Roughly 10 million lines of code built over 20 years in Clarion, a legacy language few developers know",
+      "Much of the codebase was undocumented",
+      "Two-tier architecture mixing business logic into the interface, with customers accessing the system over remote desktop",
+      "Business analysis for new functionality took more than 15 man-days",
+      "Test coverage was about 60%",
+      "Median epic cycle time was 80.5 days"
+    ],
+    "outcomes": [
+      "Modernization compressed from five years to 18 months",
+      "Median epic cycle time reduced 6x, from 80.5 days to 13.5 days",
+      "Monthly merged pull requests grew 2.8x year over year",
+      "Test coverage rose from 60% to nearly 100%",
+      "Business analysis for new functionality dropped from more than 15 man-days to 2\u20133 days",
+      "Modernized ERP XL functionality reaching customers month by month",
+      "Delivery teams restructured into taxi teams with Devin as the driver"
+    ],
+    "why_quotes": [
+      "Devin could understand a huge codebase context, the deciding factor for a 10-million-line system, and it was usable by business analysts, who validate the extracted business logic.",
+      "Devin scored best on quality, velocity, and enablement, and gave the team the most confidence they could finish the refactoring within 18 months.",
+      "\"From the first days, we were impressed. It really does the job \u2014 and even when something occurs along the way, we deal with it with Devin itself. It can help with almost every problem, even fixing its own work.\"",
+      "\"We treat Devin as an autonomous teammate who plans complex tasks for us. To be honest, I forgot how it was before.\""
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Five-year modernization compressed to 18 months",
+    "url": "https://devin.ai/customers/comarch"
+  },
+  "narrative": {
+    "why_they_bought": "The core driver was product-specific: ERP XL is a ~10M-line, largely undocumented Clarion system whose five-year modernization plan would arrive too late [81085941166abd22]. Devin won on large-codebase context and on business analysts being able to use it to validate extracted logic [dc8a69d7861a80c7], [5f785e33a3948c4c]. Context helped: GenAI training for 1,800+ R&D staff [dae3c012020fa73e], a new Chief AI Officer [98247a25d1b22bd8], and engineering/IT headcount down ~4-6% [bce73c3f3bee3a1a], [ebf46c38e9417331]. QA hiring hints at test-coverage pain [98399267259037b3]. Caveats: most AI posts are generic marketing or from the Loyalty unit, and the CTO 'hire' [633ea23c707071af] coincides with the publish date, so it is likely a data artifact.",
+    "top_signal_event_ids": [
+      "81085941166abd22",
+      "dc8a69d7861a80c7",
+      "5f785e33a3948c4c",
+      "dae3c012020fa73e",
+      "98247a25d1b22bd8",
+      "bce73c3f3bee3a1a",
+      "ebf46c38e9417331",
+      "98399267259037b3"
+    ],
+    "buying_center_pattern": "Championed bottom-up inside the ERP product line by the Team Leader, ERP XL and Business Analyst, ERP XL, and backed by the Chief Product Officer for ERP Products and the Business Unit Director. The CTO signed as economic buyer. No blocker is documented. The Cybersecurity Director and the newly hired Chief Legal & Compliance Officer [06c7babd414ebfc3] are plausible review gates, but this is inferred. The DevOps directors listed as champions in the current graph are not corroborated by the case study.",
+    "approach_order": [
+      "Team Leader of legacy product line",
+      "Business Analyst / product analyst lead",
+      "Chief Product Officer for the product line",
+      "Business Unit Director",
+      "CTO",
+      "Cybersecurity Director / Legal & Compliance"
+    ],
+    "lookalike_hint": "An enterprise software vendor with a flagship product on a legacy language (Clarion, Delphi, COBOL, PowerBuilder), a large undocumented codebase, and a multi-year rewrite or cloud-migration plan. Expect test automation hiring with low coverage, company-wide GenAI training numbers, a new AI leadership role, and mild engineering headcount contraction. Analyst-heavy requirements processes are a key fit signal."
+  },
+  "credits": 0.0,
+  "errors": []
+}

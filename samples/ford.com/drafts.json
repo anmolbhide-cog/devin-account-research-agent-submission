@@ -1,0 +1,2147 @@
+[
+ {
+  "id": "b3be40f2c751574f",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "internal_forward",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "For my cloud engineering operations org, COSMOS sets the timing: it replaces six legacy mainframe applications with a Java and GCP build. Anmol at Cognition, who is connected to Priya Raghunathan on our cloud engineering team, offered to scope one Devin playbook we could run across our repos. FE fundinfo ran playbooks across 1,800 repos and got 10% capacity back. That is roadmap capacity, and the estimate sizes the work before we commit people. I think we should take it.",
+  "body_pre_voice": "For my cloud engineering operations org, COSMOS sets the timing: it replaces six legacy mainframe applications with a Java and GCP build. Anmol at Cognition, who is connected to Priya Raghunathan on our cloud engineering team, offered to scope one Devin playbook we could run across our repos. FE fundinfo ran playbooks across 1,800 repos and got 10% capacity back. That is roadmap capacity, and the estimate sizes the work before we commit people. I think we should take it.",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a",
+   "d54a71962d8eefff"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": null,
+  "route_kind": "warm_via",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "4 claims",
+    "items": [
+     {
+      "text": "For my cloud engineering operations org",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "COSMOS sets the timing: it replaces six legacy mainframe applications with a Java and GCP build",
+      "support": "d54a71962d8eefff"
+     },
+     {
+      "text": "Anmol at Cognition, who is connected to Priya Raghunathan on our cloud engineering team",
+      "support": "4de31b2fafc12a9f"
+     },
+     {
+      "text": "FE fundinfo ran playbooks across 1,800 repos and got 10% capacity back",
+      "support": "kb:fefundinfo"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {
+    "fefundinfo": "9e367fc1a8b8"
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "80 words, 5 sentences, 475 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for internal_forward"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "0 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "4 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "n/a for internal_forward"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": ""
+   },
+   "opener": {
+    "passed": true,
+    "detail": "For my cloud engineering operations org,"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 2.0",
+    "z": {
+     "avg_sentence_len": 1.68,
+     "avg_word_len": 1.16,
+     "contraction_rate": -1.1,
+     "exclamation_rate": 0.0,
+     "question_rate": -1.19,
+     "first_person_rate": 1.71,
+     "paragraph_count": -2.0,
+     "word_count": 1.8,
+     "greeting_match": 1.5,
+     "signoff_match": 1.5
+    }
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "The message names specific internal programs (COSMOS replacing six legacy mainframe apps), a named person (Priya Raghunathan), a named vendor contact path, and a concrete reference case, so it is tied to this company's situation."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T21:00:36+00:00"
+ },
+ {
+  "id": "b61c518c2514b418",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "linkedin_message",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Hi Martyn,\nSince May 2023 you've run cloud engineering operations at Ford, where my connection Priya Raghunathan works, and that much infrastructure change quietly eats roadmap capacity; FE fundinfo ran Devin playbooks across 1,800 repos for 10% more capacity, so I can send a scoped estimate for one playbook your team could run across its repos. Which change would you start with?\n- Anmol",
+  "body_pre_voice": "Hi Martyn,\nSince May 2023 you've run cloud engineering operations at Ford, where my connection Priya Raghunathan works, and that much infrastructure change quietly eats roadmap capacity; FE fundinfo ran Devin playbooks across 1,800 repos for 10% more capacity, so I can send a scoped estimate for one playbook your team could run across its repos. Which change would you start with?\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": "Which change would you start with?",
+  "route_kind": "warm_via",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Since May 2023 you've run cloud engineering operations at Ford",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "my connection Priya Raghunathan works at Ford",
+      "support": "4de31b2fafc12a9f"
+     },
+     {
+      "text": "FE fundinfo ran Devin playbooks across 1,800 repos for 10% more capacity",
+      "support": "kb:fefundinfo"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {
+    "fefundinfo": "9e367fc1a8b8"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "64 words, 2 sentences, 390 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for linkedin_message"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one playbook your platform team could run across its repos"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Martyn,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Since May 2023 you've run cloud engineer"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal and ask"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 5.51; avg_sentence_len: z=+5.5 (draft 31.5, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 5.51,
+     "avg_word_len": 1.58,
+     "contraction_rate": -0.57,
+     "exclamation_rate": 0.0,
+     "question_rate": 2.15,
+     "first_person_rate": -0.11,
+     "paragraph_count": -2.0,
+     "word_count": 0.9,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:1ce5cb9b7847fe05": {
+    "passed": true,
+    "detail": "2 sentences",
+    "advisory": false,
+    "rule": "Keep LinkedIn messages to two sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 2023",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It names the recipient's role and start date (May 2023), a connection (Priya Raghunathan) at Ford, and a specific case study (FE fundinfo, 1,800 repos), so it is tailored rather than swappable."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T21:00:01+00:00"
+ },
+ {
+  "id": "abe8cbe73a2fbc72",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "linkedin_note",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Hi Martyn,\n\nRunning cloud engineering operations across Ford since 2023 is a big remit. The COSMOS move off six mainframe apps onto Java and GCP shows the pace. I'm connected to Priya Raghunathan at Ford. Would be glad to connect.\n\n- Anmol",
+  "body_pre_voice": "Hi Martyn,\nRunning cloud engineering operations across Ford since 2023 is a big remit, and the COSMOS move off six mainframe apps onto Java and GCP shows the pace. I'm connected to Priya Raghunathan at Ford. Would be glad to connect.\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a",
+   "d54a71962d8eefff"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": null,
+  "route_kind": "warm_via",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Running cloud engineering operations across Ford since 2023",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "the COSMOS move off six mainframe apps onto Java and GCP",
+      "support": "d54a71962d8eefff"
+     },
+     {
+      "text": "I'm connected to Priya Raghunathan at Ford.",
+      "support": "4de31b2fafc12a9f"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {},
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "applied (attempt 1) via claude:claude-haiku-5-5",
+    "applied": true,
+    "model": "claude-haiku-5-5",
+    "stage": "claude"
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "42 words, 4 sentences, 239 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for linkedin_note"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "0 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "n/a for linkedin_note"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": ""
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Martyn,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Running cloud engineering operations acr"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 1.19",
+    "z": {
+     "avg_sentence_len": -0.37,
+     "avg_word_len": 0.93,
+     "contraction_rate": -0.27,
+     "exclamation_rate": 0.0,
+     "question_rate": -1.19,
+     "first_person_rate": -0.33,
+     "paragraph_count": -1.0,
+     "word_count": -0.25,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites specific Ford details (COSMOS program moving six mainframe apps to Java and GCP, a named connection Priya Raghunathan at Ford, and the 2023 start date), so swapping in another automaker would break it."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T20:59:14+00:00"
+ },
+ {
+  "id": "31a894750710f131",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "internal_forward",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Our Core Engineer III posting from October 1 now asks for AI-native coding tool experience, so we are already hiring for agent work. The open question is what we hand off first, and whether it shows up as roadmap capacity. RV Tech (Rivian and VW) got 10 to 15x faster test generation with Devin. Cognition offered a scoped estimate for one backlog we pick, run fully by Devin, so we get a measurable first project before committing budget.",
+  "body_pre_voice": "Our Core Engineer III posting from October 1 now asks for AI-native coding tool experience, so we are already hiring for agent work. The open question is what we hand off first, and whether it shows up as roadmap capacity. RV Tech (Rivian and VW) got 10 to 15x faster test generation with Devin. Cognition offered a scoped estimate for one backlog we pick, run fully by Devin, so we get a measurable first project before committing budget.",
+  "fact_ids": [],
+  "signal_ids": [
+   "096da3d7eb8c60c4"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": null,
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Our Core Engineer III posting from October 1 now asks for AI-native coding tool experience",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "so we are already hiring for agent work",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "RV Tech (Rivian and VW) got 10 to 15x faster test generation with Devin.",
+      "support": "kb:rvtech"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {
+    "rvtech": "3d0191abff2b"
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "78 words, 4 sentences, 439 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for internal_forward"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "0 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "n/a for internal_forward"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": ""
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Our Core Engineer III posting from Octob"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 2.51; avg_sentence_len: z=+2.5 (draft 19.5, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 2.51,
+     "avg_word_len": 0.71,
+     "contraction_rate": -1.1,
+     "exclamation_rate": 0.0,
+     "question_rate": -1.19,
+     "first_person_rate": 0.97,
+     "paragraph_count": -2.0,
+     "word_count": 1.65,
+     "greeting_match": 1.5,
+     "signoff_match": 1.5
+    }
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites specific internal details like the October 1 Core Engineer III posting, a named vendor offer from Cognition, and named peer results (RV Tech, Rivian, VW), tying it to this company's hiring and backlog plans."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T20:58:27+00:00"
+ },
+ {
+  "id": "09bd1e99b5120d80",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "linkedin_message",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Hi Madhu,\nFord's Core Engineer III posting from Oct 1 asks for AI-native coding tool experience, so agents are already in the hiring bar and the next step is handing off whole backlogs, which is how Ramp gets 80 PRs a week from Devin; I can send a scoped estimate for one backlog your team picks, run by Devin end to end. Which backlog would you hand off first?\n- Anmol",
+  "body_pre_voice": "Hi Madhu,\nFord's Core Engineer III posting from Oct 1 asks for AI-native coding tool experience, so agents are already in the hiring bar and the next step is handing off whole backlogs, which is how Ramp gets 80 PRs a week from Devin; I can send a scoped estimate for one backlog your team picks, run by Devin end to end. Which backlog would you hand off first?\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "096da3d7eb8c60c4"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": "Which backlog would you hand off first?",
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Ford's Core Engineer III posting from Oct 1 asks for AI-native coding tool experience",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "agents are already in the hiring bar",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "Ramp gets 80 PRs a week from Devin",
+      "support": "kb:ramp"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {
+    "ramp": "213c4f84c054"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: voice_check_failed",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "71 words, 2 sentences, 369 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for linkedin_message"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one backlog your team picks, run by Devin end to end, buil"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Madhu,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Ford's Core Engineer III posting from Oc"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal and ask"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 6.26; avg_sentence_len: z=+6.3 (draft 34.5, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 6.26,
+     "avg_word_len": -0.03,
+     "contraction_rate": -0.62,
+     "exclamation_rate": 0.0,
+     "question_rate": 2.15,
+     "first_person_rate": -0.68,
+     "paragraph_count": -2.0,
+     "word_count": 1.2,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:1ce5cb9b7847fe05": {
+    "passed": true,
+    "detail": "2 sentences",
+    "advisory": false,
+    "rule": "Keep LinkedIn messages to two sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites Ford's specific Core Engineer III posting from Oct 1 and its AI-native coding requirement, so swapping in another automaker would break the message."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T20:57:48+00:00"
+ },
+ {
+  "id": "1382e1ec00b4b943",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "linkedin_note",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Hi Madhu,\nFord's Core Engineer III post from Oct 1 lists AI-native coding tools as a requirement, not a bonus. That's a line in the sand for a team hiring AI engineers in Dearborn. Would be glad to connect.\n- Anmol",
+  "body_pre_voice": "Hi Madhu,\nFord's Core Engineer III post from Oct 1 lists AI-native coding tools as a requirement, not a bonus. That is a real line in the sand for a team hiring AI engineers in Dearborn. Would be glad to connect.\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "096da3d7eb8c60c4",
+   "db46a19b328d6a74"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": null,
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "2 claims",
+    "items": [
+     {
+      "text": "Ford's Core Engineer III post from Oct 1 lists AI-native coding tools as a requirement, not a bonus.",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "a team hiring AI engineers in Dearborn",
+      "support": "db46a19b328d6a74"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {},
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "applied (attempt 1) via base:openai/gpt-oss-120b",
+    "applied": true,
+    "model": "openai/gpt-oss-120b",
+    "stage": "base"
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "41 words, 3 sentences, 214 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for linkedin_note"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "0 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "2 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "n/a for linkedin_note"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": ""
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Madhu,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Ford's Core Engineer III post from Oct 1"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 2.0",
+    "z": {
+     "avg_sentence_len": 0.88,
+     "avg_word_len": 0.04,
+     "contraction_rate": 0.61,
+     "exclamation_rate": 0.0,
+     "question_rate": -1.19,
+     "first_person_rate": -1.17,
+     "paragraph_count": -2.0,
+     "word_count": -0.3,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "References a specific dated job posting (Core Engineer III, Oct 1), a specific requirement, and a named location, so swapping in another automaker would break it."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T20:57:19+00:00"
+ },
+ {
+  "id": "4c5eca8cab2c4eb4",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email",
+  "variant": "use_case_led",
+  "subject": "cloud upgrade playbook",
+  "body": "Hi Martyn,\n\nPriya Raghunathan, who works in cloud engineering at Ford, is a LinkedIn connection of mine, and a VP of cloud engineering operations usually ends up owning the repo-wide upgrades that drain roadmap capacity. FE fundinfo ran Devin playbooks across 1,800 repos for dependency upgrades and security fixes and got 10% more capacity right away, with 2-4x projected. I can send a scoped estimate for one playbook your team could run across its repos, so which upgrade would you hand off first?\n\n- Anmol",
+  "body_pre_voice": "Hi Martyn,\n\nPriya Raghunathan, who works in cloud engineering at Ford, is a LinkedIn connection of mine, and a VP of cloud engineering operations usually ends up owning the repo-wide upgrades that drain roadmap capacity. FE fundinfo ran Devin playbooks across 1,800 repos for dependency upgrades and security fixes and got 10% more capacity right away, with 2-4x projected. I can send a scoped estimate for one playbook your team could run across its repos, so which upgrade would you hand off first?\n\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": "I can send a scoped estimate for one playbook your team could run across its repos, so which upgrade would you hand off first?",
+  "route_kind": "warm_via",
+  "blurb": "I'm Anmol at Cognition; FE fundinfo used Devin playbooks across 1,800 repos and got 10% more engineering capacity.\nI'd like to send Martyn a scoped estimate for one upgrade playbook his cloud team could run across its repos.",
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Priya Raghunathan, who works in cloud engineering at Ford, is a LinkedIn connection of mine",
+      "support": "4de31b2fafc12a9f"
+     },
+     {
+      "text": "a VP of cloud engineering operations usually ends up owning the repo-wide upgrades that drain roadmap capacity",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "FE fundinfo ran Devin playbooks across 1,800 repos for dependency upgrades and security fixes and got 10% more capacity right away, with 2-4x projected",
+      "support": "kb:fefundinfo"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {
+    "fefundinfo": "9e367fc1a8b8"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: Average sentence length stays near 27 words, not the rep's ~9. Reaching 9 words per sentence would need more than three sentences, which breaks the 3-sentence limit, so the first two sentences were me",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "85 words, 3 sentences, 509 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "cloud upgrade playbook"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one playbook your platform team could run across its repos"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Martyn,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Priya Raghunathan, who works in cloud en"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "n/a for use_case_led"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 2.88; avg_sentence_len: z=+2.9 (draft 21.0, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 2.88,
+     "avg_word_len": 1.35,
+     "contraction_rate": -1.1,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.48,
+     "first_person_rate": -0.37,
+     "paragraph_count": -1.0,
+     "word_count": 1.95,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:262ec45e16247386": {
+    "passed": true,
+    "detail": "3 sentences",
+    "advisory": false,
+    "rule": "Keep the email body to three sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1,800 repos",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It names a specific Ford employee (Priya Raghunathan) and a specific LinkedIn connection, so it is not interchangeable with another automaker."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T20:57:10+00:00"
+ },
+ {
+  "id": "76e64c180710b9e6",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email_followup",
+  "variant": "signal_led",
+  "subject": null,
+  "body": "Hi Madhu,\n\nBack to my last email: your October 1 Core Engineer III post asks for AI-native coding tool experience, so agents are already part of the job. RV Tech got 10-15x test generation velocity with Devin. Which backlog would you hand off first? Pick one and I'll send a scoped estimate, run by Devin end to end.\n\n- Anmol",
+  "body_pre_voice": "Hi Madhu,\n\nBack to my last email: your October 1 Core Engineer III post asks for AI-native coding tool experience, so agents are already part of the job. RV Tech got 10-15x test generation velocity with Devin. Which backlog would you hand off first? Pick one and I'll send a scoped estimate, run by Devin end to end.\n\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "096da3d7eb8c60c4"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": "Which backlog would you hand off first?",
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "2 claims",
+    "items": [
+     {
+      "text": "your October 1 Core Engineer III post asks for AI-native coding tool experience, so agents are already part of the job",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "RV Tech got 10-15x test generation velocity with Devin.",
+      "support": "kb:rvtech"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {
+    "rvtech": "3d0191abff2b"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: voiced text failed ix them: length_by_format: 62 words > 60 (62 words, 4 sentences, 348 chars); Your previous rewrite broke these code checks; fix them: length_by_format: 61 words > 60 (61 words, 4 sentences, 341 chars)",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "60 words, 4 sentences, 325 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "n/a for email_followup"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "2 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one backlog your team picks, run by Devin end to end, buil"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Madhu,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Back to my last email: your October 1 Co"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal and ask"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 1.0",
+    "z": {
+     "avg_sentence_len": 0.53,
+     "avg_word_len": 0.3,
+     "contraction_rate": -0.53,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.15,
+     "first_person_rate": -0.02,
+     "paragraph_count": -1.0,
+     "word_count": 0.65,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites a specific October 1 Core Engineer III job post and names the recipient Madhu, so swapping in another automaker would break it."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T20:56:47+00:00"
+ },
+ {
+  "id": "62ec98747943733b",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email",
+  "variant": "warm_path_led",
+  "subject": "cloud ops playbook",
+  "body": "Hi Martyn,\n\nPriya Raghunathan, a director in cloud engineering at Ford, is one of my LinkedIn connections, and your role as VP of cloud engineering operations sits in the same area. At that scope, the upgrades nobody wants to own decide how much capacity reaches the roadmap; FE fundinfo ran Devin playbooks across 1,800 repos and got 10% more capacity right away. Want a scoped estimate for one playbook your team could run across its repos, built from what Ford has shared publicly?\n\n- Anmol",
+  "body_pre_voice": "Hi Martyn,\n\nPriya Raghunathan, a director in cloud engineering at Ford, is one of my LinkedIn connections, and your role as VP of cloud engineering operations sits in the same area. At that scope, the upgrades nobody wants to own decide how much capacity reaches the roadmap; FE fundinfo ran Devin playbooks across 1,800 repos and got 10% more capacity right away. Want a scoped estimate for one playbook your team could run across its repos, built from what Ford has shared publicly?\n\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": "Want a scoped estimate for one playbook your team could run across its repos, built from what Ford has shared publicly?",
+  "route_kind": "warm_via",
+  "blurb": "I'm Anmol at Cognition; FE fundinfo ran Devin playbooks across 1,800 repos for 10% more capacity.\nI'd like to send Martyn a scoped estimate for one playbook his cloud team could run across its repos.",
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "3 claims",
+    "items": [
+     {
+      "text": "Priya Raghunathan, a director in cloud engineering at Ford, is one of my LinkedIn connections",
+      "support": "4de31b2fafc12a9f"
+     },
+     {
+      "text": "your role as VP of cloud engineering operations sits in the same area",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "FE fundinfo ran Devin playbooks across 1,800 repos and got 10% more capacity right away",
+      "support": "kb:fefundinfo"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {
+    "fefundinfo": "9e367fc1a8b8"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: Sentence length stays above the style-card average of about 9 words: keeping every fact verbatim within the 3-sentence cap leaves the middle sentence long.",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "85 words, 3 sentences, 493 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "cloud ops playbook"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "3 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one playbook your platform team could run across its repos"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Martyn,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Priya Raghunathan, a director in cloud e"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "n/a for warm_path_led"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 2.88; avg_sentence_len: z=+2.9 (draft 21.0, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 2.88,
+     "avg_word_len": 0.94,
+     "contraction_rate": -1.1,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.48,
+     "first_person_rate": -0.77,
+     "paragraph_count": -1.0,
+     "word_count": 1.95,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:262ec45e16247386": {
+    "passed": true,
+    "detail": "3 sentences",
+    "advisory": false,
+    "rule": "Keep the email body to three sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1,800 repos",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "The message names a specific Ford director (Priya Raghunathan), a specific recipient role, and references Ford's public information, so it would not make sense with another automaker swapped in."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T20:56:10+00:00"
+ },
+ {
+  "id": "a80371507bb4a4d5",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email",
+  "variant": "use_case_led",
+  "subject": "one backlog estimate",
+  "body": "Hi Madhu,\n\nFord's October 1 Core Engineer III post now asks for AI-native coding tool experience, which puts the job of turning that into merged GitHub PRs on your AI Engineering Team in Dearborn. RV Tech, the Rivian-VW software venture, hands Devin its SIL test generation and got 10-15x velocity, with 3-4 engineers redirected. Which backlog would your team hand off first, if I send a scoped estimate of Devin running it end to end?\n\n- Anmol",
+  "body_pre_voice": "Hi Madhu,\n\nFord's October 1 Core Engineer III post now asks for AI-native coding tool experience, which puts the job of turning that into merged GitHub PRs on your AI Engineering Team in Dearborn. RV Tech, the Rivian-VW software venture, hands Devin its SIL test generation and got 10-15x velocity, with 3-4 engineers redirected. Which backlog would your team hand off first, if I send a scoped estimate of Devin running it end to end?\n\n- Anmol",
+  "fact_ids": [
+   "6ba3e9849c163d44"
+  ],
+  "signal_ids": [
+   "096da3d7eb8c60c4",
+   "db46a19b328d6a74"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": "Which backlog would your team hand off first, if I send a scoped estimate of Devin running it end to end?",
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "4 claims",
+    "items": [
+     {
+      "text": "Ford's October 1 Core Engineer III post now asks for AI-native coding tool experience",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "merged GitHub PRs",
+      "support": "6ba3e9849c163d44"
+     },
+     {
+      "text": "your AI Engineering Team in Dearborn",
+      "support": "db46a19b328d6a74"
+     },
+     {
+      "text": "RV Tech, the Rivian-VW software venture, hands Devin its SIL test generation and got 10-15x velocity, with 3-4 engineers redirected",
+      "support": "kb:rvtech"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {
+    "rvtech": "3d0191abff2b"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: Dropped 'run by Devin end to end' from the estimate clause; it is kept in the closing question instead; Changed 'got 10-15x velocity' to 'with 10-15x velocity' to fit the sentence limit",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "77 words, 3 sentences, 444 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "one backlog estimate"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "4 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one backlog your team picks, run by Devin end to end, buil"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Madhu,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Ford's October 1 Core Engineer III post "
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "n/a for use_case_led"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 2.32",
+    "z": {
+     "avg_sentence_len": 2.32,
+     "avg_word_len": 1.04,
+     "contraction_rate": -0.66,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.48,
+     "first_person_rate": -0.72,
+     "paragraph_count": -1.0,
+     "word_count": 1.5,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:262ec45e16247386": {
+    "passed": true,
+    "detail": "3 sentences",
+    "advisory": false,
+    "rule": "Keep the email body to three sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites Ford's specific October 1 Core Engineer III job post, the Dearborn AI Engineering Team, and a named recipient, so swapping in another automaker would break it."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T20:55:25+00:00"
+ },
+ {
+  "id": "d5101376bd920d20",
+  "account_domain": "ford.com",
+  "contact_id": "3579806",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email",
+  "variant": "signal_led",
+  "subject": "cosmos and repo changes",
+  "body": "Hi Martyn,\n\nYou run cloud engineering operations at Ford, and Priya Raghunathan, a LinkedIn connection of mine, works there in cloud engineering too. With COSMOS replacing six legacy mainframe applications with Java on GCP, the repo-wide changes around it compete with roadmap work, and FE fundinfo runs Devin playbooks across 1,800 repos for upgrades, tests and security fixes. I can send a scoped estimate for one playbook your teams could run across their repos; which change would you start with?\n\n- Anmol",
+  "body_pre_voice": "Hi Martyn,\n\nYou run cloud engineering operations at Ford, and Priya Raghunathan, a LinkedIn connection of mine, works there in cloud engineering too. With COSMOS replacing six legacy mainframe applications with Java on GCP, the repo-wide changes around it compete with roadmap work, and FE fundinfo runs Devin playbooks across 1,800 repos for upgrades, tests and security fixes. I can send a scoped estimate for one playbook your teams could run across their repos; which change would you start with?\n\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "1ebf847126ac5e9a",
+   "d54a71962d8eefff"
+  ],
+  "warm_path_id": "4de31b2fafc12a9f",
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one playbook your platform team could run across its repos, built from what you have described publicly",
+  "ask": "which change would you start with?",
+  "route_kind": "warm_via",
+  "blurb": "I'm Anmol at Cognition; FE fundinfo runs Devin playbooks across 1,800 repos for upgrades, tests and security fixes.\nI'd like to send Martyn a scoped estimate for one playbook his cloud engineering teams could run across their repos.",
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "4 claims",
+    "items": [
+     {
+      "text": "You run cloud engineering operations at Ford",
+      "support": "1ebf847126ac5e9a"
+     },
+     {
+      "text": "Priya Raghunathan, a LinkedIn connection of mine, works there in cloud engineering too",
+      "support": "4de31b2fafc12a9f"
+     },
+     {
+      "text": "COSMOS replacing six legacy mainframe applications with Java on GCP",
+      "support": "d54a71962d8eefff"
+     },
+     {
+      "text": "FE fundinfo runs Devin playbooks across 1,800 repos for upgrades, tests and security fixes",
+      "support": "kb:fefundinfo"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "devex_platform_org",
+    "value": "devex_platform_org"
+   },
+   "kb_proof_hashes": {
+    "fefundinfo": "9e367fc1a8b8"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: Draft said 'your teams could run across their repos'; rewritten as 'your platform team could run across its repos' to match the required fact wording.; Dropped 'around it' from the repo-wide changes c",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "82 words, 3 sentences, 509 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "cosmos and repo changes"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "4 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one playbook your platform team could run across its repos"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Martyn,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "You run cloud engineering operations at "
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "warm_via"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": false,
+    "detail": "max |z| 2.7; avg_sentence_len: z=+2.7 (draft 20.25, rep 9.46)",
+    "z": {
+     "avg_sentence_len": 2.7,
+     "avg_word_len": 1.75,
+     "contraction_rate": -1.1,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.48,
+     "first_person_rate": -0.34,
+     "paragraph_count": -1.0,
+     "word_count": 1.8,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:262ec45e16247386": {
+    "passed": true,
+    "detail": "3 sentences",
+    "advisory": false,
+    "rule": "Keep the email body to three sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1,800 repos",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It names Ford-specific details such as the COSMOS program replacing mainframe applications, the named recipient Martyn, and the connection Priya Raghunathan, so swapping in another automaker would break it."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "1ebf847126ac5e9a",
+    "value": "1ebf847126ac5e9a"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "warm_via",
+    "value": "warm_via"
+   }
+  },
+  "passed_all_checks": false,
+  "status": "draft",
+  "created_at": "2026-10-10T20:54:57+00:00"
+ },
+ {
+  "id": "c68c1e7a54278c11",
+  "account_domain": "ford.com",
+  "contact_id": "177266375",
+  "rep_id": "anmol",
+  "run_id": null,
+  "persona": "champion",
+  "format": "email",
+  "variant": "signal_led",
+  "subject": "core engineer backlog",
+  "body": "Hi Madhu,\n\nFord's October 1 post for a Core Engineer III asks for experience with an AI-native coding tool, so the hiring bar has moved and the open question is who owns the backlog nobody wants. Ramp hands Devin that kind of tech debt and gets 80 PRs a week, and I can build a scoped estimate, run by Devin end to end, for one backlog your team picks. Which backlog would you hand off first?\n\n- Anmol",
+  "body_pre_voice": "Hi Madhu,\n\nFord's October 1 post for a Core Engineer III asks for experience with an AI-native coding tool, so the hiring bar has moved and the open question is who owns the backlog nobody wants. Ramp hands Devin that kind of tech debt and gets 80 PRs a week, and I can build a scoped estimate, run by Devin end to end, for one backlog your team picks. Which backlog would you hand off first?\n\n- Anmol",
+  "fact_ids": [],
+  "signal_ids": [
+   "096da3d7eb8c60c4"
+  ],
+  "warm_path_id": null,
+  "utterance_ids": [],
+  "offer": "a scoped estimate for one backlog your team picks, run by Devin end to end, built from what you have described publicly",
+  "ask": "Which backlog would you hand off first?",
+  "route_kind": "cold",
+  "blurb": null,
+  "positioning_version": "2026.10.08-1",
+  "voice_profile_id": "eeff44436520dc99",
+  "adapter_version": null,
+  "checks": {
+   "claims": {
+    "passed": true,
+    "detail": "2 claims",
+    "items": [
+     {
+      "text": "Ford's October 1 post for a Core Engineer III asks for experience with an AI-native coding tool",
+      "support": "096da3d7eb8c60c4"
+     },
+     {
+      "text": "Ramp hands Devin that kind of tech debt and gets 80 PRs a week",
+      "support": "kb:ramp"
+     }
+    ]
+   },
+   "lead_signal_cls": {
+    "passed": true,
+    "detail": "ai_native_mandate",
+    "value": "ai_native_mandate"
+   },
+   "kb_proof_hashes": {
+    "ramp": "213c4f84c054"
+   },
+   "voice_rewrite": {
+    "passed": true,
+    "detail": "kept neutral body: Ford's post is worded as 'Core Engineer III' with the question form changed from the original, and the closing question 'Which backlog would you hand off first?' is kept verbatim but a second question",
+    "applied": false
+   },
+   "no_em_dash": {
+    "passed": true,
+    "detail": ""
+   },
+   "banned_words": {
+    "passed": true,
+    "detail": ""
+   },
+   "length_by_format": {
+    "passed": true,
+    "detail": "78 words, 3 sentences, 401 chars"
+   },
+   "subject_rules": {
+    "passed": true,
+    "detail": "core engineer backlog"
+   },
+   "one_question_max": {
+    "passed": true,
+    "detail": "1 question(s)"
+   },
+   "no_meeting_ask_first_touch": {
+    "passed": true,
+    "detail": ""
+   },
+   "citation_coverage": {
+    "passed": true,
+    "detail": "2 claims covered"
+   },
+   "no_customer_outside_kb": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_banned_claims": {
+    "passed": true,
+    "detail": ""
+   },
+   "offer_present": {
+    "passed": true,
+    "detail": "a scoped estimate for one backlog your team picks, run by Devin end to end, buil"
+   },
+   "no_extra_links": {
+    "passed": true,
+    "detail": ""
+   },
+   "no_pitch_in_note": {
+    "passed": true,
+    "detail": "n/a"
+   },
+   "positioning_fresh": {
+    "passed": true,
+    "detail": "KB 2026.10.08-1"
+   },
+   "greeting_signoff": {
+    "passed": true,
+    "detail": "Hi Madhu,"
+   },
+   "opener": {
+    "passed": true,
+    "detail": "Ford's October 1 post for a Core Enginee"
+   },
+   "route_framing": {
+    "passed": true,
+    "detail": "cold"
+   },
+   "channel_consistency": {
+    "passed": true,
+    "detail": "same lead signal"
+   },
+   "voice_distance": {
+    "passed": true,
+    "detail": "max |z| 2.38",
+    "z": {
+     "avg_sentence_len": 2.38,
+     "avg_word_len": -0.21,
+     "contraction_rate": -0.66,
+     "exclamation_rate": 0.0,
+     "question_rate": 0.48,
+     "first_person_rate": -0.73,
+     "paragraph_count": -1.0,
+     "word_count": 1.55,
+     "greeting_match": 0.0,
+     "signoff_match": 0.0
+    }
+   },
+   "rep_rule:262ec45e16247386": {
+    "passed": true,
+    "detail": "3 sentences",
+    "advisory": false,
+    "rule": "Keep the email body to three sentences or fewer"
+   },
+   "rep_rule:3c5b08d9964c0038": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Drop the pleasantries; no warm-up openers or polite filler closers"
+   },
+   "rep_rule:5995136a02c04efa": {
+    "passed": true,
+    "detail": "",
+    "advisory": false,
+    "rule": "Never say 'I hope this finds you well'"
+   },
+   "rep_rule:3b880d0e7872e4ff": {
+    "passed": true,
+    "detail": "number: 1",
+    "advisory": false,
+    "rule": "Always mention a number in emails and LinkedIn messages"
+   },
+   "genericity_judge": {
+    "passed": true,
+    "detail": "It cites Ford's specific October 1 Core Engineer III job post and names the recipient Madhu, so it would not make sense with another automaker swapped in."
+   },
+   "lead_signal_id": {
+    "passed": true,
+    "detail": "096da3d7eb8c60c4",
+    "value": "096da3d7eb8c60c4"
+   },
+   "route_kind": {
+    "passed": true,
+    "detail": "cold",
+    "value": "cold"
+   }
+  },
+  "passed_all_checks": true,
+  "status": "draft",
+  "created_at": "2026-10-10T20:54:25+00:00"
+ }
+]

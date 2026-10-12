@@ -1,0 +1,38 @@
+{
+ "run_id": "scr_20261010171545_7f670c",
+ "status": "running",
+ "progress": {
+  "done": 4617,
+  "total": 4985
+ },
+ "params": {
+  "signals": [
+   "new_leader_champion_role",
+   "ai_native_mandate",
+   "devex_platform_org",
+   "applied_ai_team",
+   "efficiency_pressure"
+  ],
+  "window": "30d",
+  "universe": "fortune1000",
+  "match": "any",
+  "max_credits": 44.0,
+  "rep": "admin",
+  "limit": null
+ },
+ "window_start": "2026-09-10",
+ "window_end": "2026-10-10",
+ "companies": 997,
+ "credits_used": 13.66,
+ "started_at": "2026-10-10T21:15:45+00:00",
+ "finished_at": null,
+ "error": null,
+ "notes": [],
+ "results": [],
+ "credits_by_signal": {
+  "efficiency_pressure": 0.0,
+  "new_leader_champion_role": 0.0,
+  "applied_ai_team": 0.0,
+  "devex_platform_org": 0.0
+ }
+}

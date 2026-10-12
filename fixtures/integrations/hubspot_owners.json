@@ -1,0 +1,20 @@
+{
+  "101": {
+    "id": "101",
+    "email": "sam.patel@cognition.com",
+    "firstName": "Sam",
+    "lastName": "Patel",
+    "userId": 11,
+    "archived": false,
+    "teams": []
+  },
+  "102": {
+    "id": "102",
+    "email": "jordan.lee@cognition.com",
+    "firstName": "Jordan",
+    "lastName": "Lee",
+    "userId": 12,
+    "archived": false,
+    "teams": []
+  }
+}

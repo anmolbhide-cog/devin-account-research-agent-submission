@@ -1,0 +1,29 @@
+{
+  "deal_id": "SYN-AUTO-001",
+  "company": "Northwind Motors (fictional)",
+  "industry_group": "automotive_and_mobility",
+  "closed_at": "2026-02-14",
+  "champion_title": "SVP Cloud Platform, SRE and Developer Experience",
+  "economic_buyer_title": "Chief Technology Officer",
+  "blocker_titles": [
+    "Director, Functional Safety (ISO 26262)",
+    "Director, Vehicle Cybersecurity",
+    "Director, Indirect Procurement"
+  ],
+  "first_meeting_role": "SVP Cloud Platform, SRE and Developer Experience",
+  "meeting_sequence": [
+    "SVP Cloud Platform, SRE and Developer Experience",
+    "Chief Technology Officer",
+    "Director, Functional Safety (ISO 26262)",
+    "Director, Vehicle Cybersecurity",
+    "Director, Indirect Procurement"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "devex_platform_org",
+    "new_cto_cio",
+    "outsourcing_spend"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

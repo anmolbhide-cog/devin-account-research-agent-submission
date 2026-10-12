@@ -1,0 +1,531 @@
+{
+  "slug": "fox",
+  "name": "Fox",
+  "domain": "foxcorporation.com",
+  "industry": "media",
+  "industry_crustdata": "Broadcast Media Production and Distribution",
+  "employee_range": "5001-10000",
+  "company_id": 681268,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "26326cbc2890bd57",
+      "slug": "fox",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 11393 -> 12143 (+6.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 6.6
+      }
+    },
+    {
+      "id": "2a21484b2c9125ab",
+      "slug": "fox",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 339 -> 336 (-0.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -0.9
+      }
+    },
+    {
+      "id": "03d1337782736ba5",
+      "slug": "fox",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 503 -> 516 (+2.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.6
+      }
+    },
+    {
+      "id": "94d5b6d7d37aa0e2",
+      "slug": "fox",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Dean P.: CIO & CISO",
+      "quote": "CIO & CISO",
+      "url": "https://www.linkedin.com/in/deanperrine",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "61a48e8b8a55d9cb",
+      "slug": "fox",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Frederick Lam: SVP, AI Solutions Engineering",
+      "quote": "SVP, AI Solutions Engineering",
+      "url": "https://www.linkedin.com/in/frederick-lam-432bb332",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "6a248c35087ac349",
+      "slug": "fox",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Jason Van't Hof: Director, Global Security Operations",
+      "quote": "Director, Global Security Operations",
+      "url": "https://www.linkedin.com/in/jason-van-t-hof-329971bb",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "72b80bc1ef38a9e4",
+      "slug": "fox",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Claire Yan: Chief Ethics and Compliance Officer",
+      "quote": "Chief Ethics and Compliance Officer",
+      "url": "https://www.linkedin.com/in/claireyan",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "c1fbb0fbf99e89d3",
+      "slug": "fox",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "David Robertson: Senior Director, Infrastructure",
+      "quote": "Senior Director, Infrastructure",
+      "url": "https://www.linkedin.com/in/david-robertson-467a6010",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "c7957bf3d22195e3",
+      "slug": "fox",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Analyssa Lopez: Director, Current Programming",
+      "quote": "Director, Current Programming",
+      "url": "https://www.linkedin.com/in/analyssa",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "4eed364ce28afaaa",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "company page post by Fran\u00e7ois Veron (Founder)",
+      "quote": "Their generative AI platform already serves clients like Doctolib, Alan, and Mirakl \u2014 and Gabriel is clear:",
+      "url": "https://www.linkedin.com/posts/francoisveronatnewfund_time-to-rethink-your-us-expansion-strategy-activity-7322604859059302401-neFk",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "reactions": 34
+      }
+    },
+    {
+      "id": "fb5c3eeedb2b319a",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-12",
+      "title": "company page post by Fran\u00e7ois Veron (Founder)",
+      "quote": "Fairmarkit just launched Total Agentic Sourcing, a platform where AI agents handle procurement autonomously from a $500 purchase to a $500M contract.",
+      "url": "https://www.linkedin.com/posts/francoisveronatnewfund_fairmarkit-newfundcapital-procurement-activity-7455629037076504576-TZlR",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 22
+      }
+    },
+    {
+      "id": "84e54365bc9882b5",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-06",
+      "title": "company page post by Fran\u00e7ois Veron (Founder)",
+      "quote": "Generative AI changed expectations almost overnight.",
+      "url": "https://www.linkedin.com/posts/francoisveronatnewfund_reflecting-on-ais-consequences-critical-activity-7408888635871313921-xGZY",
+      "tier": 1,
+      "days_before_conversion": 146,
+      "meta": {
+        "reactions": 20
+      }
+    },
+    {
+      "id": "1841a7b73630ac1f",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-06",
+      "title": "company page post by Fran\u00e7ois Veron (Founder)",
+      "quote": "Gartner puts the number at 35% of point-product SaaS replaced by AI agents by 2030.",
+      "url": "https://www.linkedin.com/posts/francoisveronatnewfund_saas-venturecapital-artificialintelligence-activity-7447306462319689728-QqxV",
+      "tier": 1,
+      "days_before_conversion": 26,
+      "meta": {
+        "reactions": 14
+      }
+    },
+    {
+      "id": "fdffbc1fadcbee14",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "employee post by Diego Valencia (Software Engineer Intern)",
+      "quote": "This opportunity marks a significant milestone in my journey, and I extend my gratitude to my recruiter Peter Jakola for guiding me through the interview process and to my interviewers Phani Hari and Matt Osius for challenging me and sharing a great discussion about GenAI.",
+      "url": "https://www.linkedin.com/posts/diegovalenciamx_when-i-moved-to-the-us-from-mexico-four-years-ugcPost-7319070064815587328-Pi6j",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "reactions": 156
+      }
+    },
+    {
+      "id": "b4cdd08a0309af2e",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by John Fiedler (EVP, Product & Engineering)",
+      "quote": "Information, shopping, reviews, travel, recipes \u2014 everything is now only surfaced through conversational AI agents.",
+      "url": "https://www.linkedin.com/posts/johnfiedler_the-long-tail-of-the-internet-is-coming-to-activity-7330606911920246784-_m_j",
+      "tier": 1,
+      "days_before_conversion": 258,
+      "meta": {
+        "reactions": 116
+      }
+    },
+    {
+      "id": "e875ce2678fb1a09",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-14",
+      "title": "employee post by Tanzil Hussain (AI Product Intern)",
+      "quote": "4 sprints, 3 months, 2 AI agents, and 1 unforgettable summer later\u2026",
+      "url": "https://www.linkedin.com/posts/tanzilhussain_4-sprints-3-months-2-ai-agents-and-1-unforgettable-activity-7363261719076352000-cFcK",
+      "tier": 1,
+      "days_before_conversion": 260,
+      "meta": {
+        "reactions": 116
+      }
+    },
+    {
+      "id": "5ca90907d81e667c",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "employee post by Tanzil Hussain (AI Product Intern)",
+      "quote": "Engaging with one of their AI agents reinforced my excitement for the future of fintech.",
+      "url": "https://www.linkedin.com/posts/tanzilhussain_i-spent-a-week-in-dubai-over-spring-break-activity-7313245045128605696-6Ivy",
+      "tier": 1,
+      "days_before_conversion": 295,
+      "meta": {
+        "reactions": 71
+      }
+    },
+    {
+      "id": "9fe0fbeb318112c1",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-06",
+      "title": "employee post by Samuel Nascimento (Senior Android Engineer)",
+      "quote": "They study patterns across ecosystems, adopt the practices that improve developer experience, and use those insights to build better apps, better teams, and better technical standards.",
+      "url": "https://www.linkedin.com/posts/samuelnascimento01111_android-ios-mobile-activity-7439687006118440960-JixA",
+      "tier": 1,
+      "days_before_conversion": 56,
+      "meta": {
+        "reactions": 69
+      }
+    },
+    {
+      "id": "70c03fb4a35feb59",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-08",
+      "title": "employee post by Andrew Tefft (Staff Software Engineer)",
+      "quote": "* Exploring best practices around AI-assisted development using tools like Cursor and Claude Code",
+      "url": "https://www.linkedin.com/posts/andrew-tefft_opentowork-opentowork-softwareengineering-ugcPost-7438298749212368897-DfCf",
+      "tier": 1,
+      "days_before_conversion": 54,
+      "meta": {
+        "reactions": 63
+      }
+    },
+    {
+      "id": "a77a436fd71133db",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-28",
+      "title": "employee post by Vaibhav A. (SVP Engineering)",
+      "quote": "We need a Senior Product Manager in Bengaluru who is ready to move beyond basic algorithms and dive into GenAI, Vector Search, and LLM-driven discovery.",
+      "url": "https://www.linkedin.com/posts/adlakhavaibhav_generativeai-llm-producthiring-activity-7437053243387719680-OG2f",
+      "tier": 1,
+      "days_before_conversion": 65,
+      "meta": {
+        "reactions": 50
+      }
+    },
+    {
+      "id": "8dc56f4975cbd132",
+      "slug": "fox",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Laura Teclemariam (Head of Product Management)",
+      "quote": "*Cost Efficiency and Operational Automation",
+      "url": "https://www.linkedin.com/posts/laurateclemariam_ai-sftechweek-hsbcs-activity-7250215027960344576-mz4d",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "reactions": 47
+      }
+    },
+    {
+      "id": "782787f3412db3ef",
+      "slug": "fox",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-09",
+      "title": "employee post by Karla Villegas Gama (Director of Editorial Content at FOXDeportes.com)",
+      "quote": "I\u2019m happy to share that I\u2019ve started my Certificate in Applied Generative AI for Digital Transformation at MIT Professional Education!",
+      "url": "https://www.linkedin.com/posts/activity-7442260512450428928-_plF",
+      "tier": 1,
+      "days_before_conversion": 53,
+      "meta": {
+        "reactions": 42
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Marina Khainson",
+      "title": "Head of Security Architecture",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2019-01-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/mkhainson"
+    },
+    {
+      "name": "Rajeev Diddee",
+      "title": "Chief Information Officer, Enterprise Technology",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2019-02-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/rajeevdiddee"
+    },
+    {
+      "name": "Devon Bleak",
+      "title": "VP, Cloud Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-01-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/devon-bleak-03ab099"
+    },
+    {
+      "name": "Brian Gilbreath",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/brian-gilbreath"
+    },
+    {
+      "name": "Robert B.",
+      "title": "Director Of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/robertborchers"
+    },
+    {
+      "name": "Tissa Rathnayake",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tissa-rathnayake-767b6821"
+    },
+    {
+      "name": "Garry Y.",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/garryyao"
+    },
+    {
+      "name": "Julian Sitkevich",
+      "title": "Senior Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/julian-sitkevich"
+    },
+    {
+      "name": "Melody Hildebrandt",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-07-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/melody-hildebrandt-91094b8"
+    },
+    {
+      "name": "Daryl Bowden",
+      "title": "Executive Vice President, Technology Platforms",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2021-01-01",
+      "role": "champion",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/darylbowden"
+    },
+    {
+      "name": "Bill Walker",
+      "title": "Vice President, Enterprise Architecture",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2019-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.87,
+      "url": "https://www.linkedin.com/in/biwalker"
+    },
+    {
+      "name": "Matt Farguson",
+      "title": "Director, Data Engineering",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2019-07-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/matt-farguson-62079035"
+    },
+    {
+      "name": "Yash M.",
+      "title": "Director of Engineering, Emerging Tech",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2023-03-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/yashm01"
+    },
+    {
+      "name": "Helcon Mabesa",
+      "title": "Director, Engineering Development (News Digital)",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2019-07-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/hmabesa"
+    },
+    {
+      "name": "Susan Shelton Vigon",
+      "title": "General Counsel - Technology, AI & Privacy",
+      "seniority": "Entry Level",
+      "sub_department": null,
+      "start_date": "2026-05-01",
+      "role": "blocker",
+      "fit": 0.65,
+      "url": "https://www.linkedin.com/in/susanvigon"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and the date is approximate (logo page only, no case study or named champion). The most plausible story: a new combined CIO & CISO [94d5b6d7d37aa0e2] and a new SVP, AI Solutions Engineering [61a48e8b8a55d9cb] arrived 3-5 months before the logo appeared. Engineering leaders were already publicly framing AI agents as strategic [b4cdd08a0309af2e][a77a436fd71133db]. Engineering headcount was roughly flat [03d1337782736ba5] and IT headcount slipped [2a21484b2c9125ab], which suggests pressure to get more output from existing staff. A staff engineer's mention of Cursor and Claude Code [70c03fb4a35feb59] hints at bottom-up AI tooling use, but that was an open-to-work post. Several 'AI mandate' posts come from an outside VC or interns and are noise.",
+    "top_signal_event_ids": [
+      "94d5b6d7d37aa0e2",
+      "61a48e8b8a55d9cb",
+      "b4cdd08a0309af2e",
+      "a77a436fd71133db",
+      "03d1337782736ba5",
+      "2a21484b2c9125ab",
+      "6a248c35087ac349"
+    ],
+    "buying_center_pattern": "Inferred, not confirmed. Likely champions were the SVP, AI Solutions Engineering, the EVP, Product & Engineering and the VP, Cloud Engineering, with Senior Directors of Engineering as day-to-day sponsors. The likely signers were the CIO & CISO, who holds dual budget and security authority, or the Chief Technology Officer. Likely blockers or gatekeepers were the Head of Security Architecture and the newly hired Director, Global Security Operations. The Chief Ethics and Compliance Officer arrived at conversion, so that role probably did not gate this deal but may gate expansion.",
+    "approach_order": [
+      "SVP, AI Solutions Engineering",
+      "VP, Cloud Engineering / Senior Director of Engineering",
+      "EVP, Product & Engineering",
+      "Head of Security Architecture / Director, Global Security Operations",
+      "CIO & CISO or Chief Technology Officer"
+    ],
+    "lookalike_hint": "A media conglomerate that shows the following before buying: a new CIO/CISO or AI-engineering SVP hire; flat engineering and IT headcount despite overall company growth; engineering execs posting about agentic or conversational AI and GenAI hiring; and engineers already experimenting with AI coding tools. Expect security leadership hires to precede purchase and to need early engagement."
+  },
+  "credits": 14.69,
+  "errors": []
+}

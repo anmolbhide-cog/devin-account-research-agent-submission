@@ -1,0 +1,24 @@
+{
+  "requestId": "r2",
+  "records": {
+    "totalRecords": 2,
+    "currentPageSize": 1,
+    "currentPageNumber": 1
+  },
+  "calls": [
+    {
+      "id": "2",
+      "url": "https://app.gong.io/call?id=2",
+      "title": "B",
+      "started": "2026-10-02T10:00:00Z",
+      "duration": 10,
+      "primaryUserId": "1",
+      "direction": "Outbound",
+      "system": "Zoom",
+      "scope": "External",
+      "media": "Audio",
+      "language": "eng",
+      "workspaceId": "w"
+    }
+  ]
+}

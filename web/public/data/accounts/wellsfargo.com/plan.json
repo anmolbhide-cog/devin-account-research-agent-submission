@@ -1,0 +1,1332 @@
+{
+ "domain": "wellsfargo.com",
+ "account": {
+  "name": "Wells Fargo",
+  "domain": "wellsfargo.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:26:10+00:00",
+ "summary": "Wells Fargo engineers are already talking about Devin internally, and COO Technology is hiring an AI Engineering Productivity Lead, so the angle is turning that interest into a scoped pilot on real backlog work. Start with Brian Maher, new Head of Applied AI for CIB, and Punith Chandra as the technical evaluator, using warm intros through Jennifer and Madeeha.",
+ "why_now": [
+  {
+   "id": "4d22a470786a940e",
+   "text": "Applied AI team inside engineering: Job post 'Principal Engineer - AI Engineering Productivity Lead' mentions AI Engineering. Named 'AI Engineering Productivity Lead' for COO Technology Group, dedicated owner for AI-driven developer productivity, a direct buyer persona.",
+   "headline": "Hiring a Principal Engineer as AI Engineering Productivity Lead",
+   "so_what": "COO Technology Group is creating a dedicated owner for AI developer productivity across its engineering teams.",
+   "url": "https://www.indeed.com/viewjob?jk=9770a5e1194db792",
+   "date": "2026-10-05",
+   "cls": "applied_ai_team",
+   "strength": 5,
+   "quote": "About this role: Wells Fargo is seeking a Principal Engineer who will function as the Chief Operating Office's (COO) Technology Group's AI Engineering Productivity Lead.",
+   "deal_evidence": {
+    "cls": "applied_ai_team",
+    "seen_in": 25,
+    "of": 46,
+    "lift": 1.21,
+    "median_lead_days": 73,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Ramp",
+      "event_date": "2024-05-11",
+      "days_before_buy": 355,
+      "title": "Job post: Senior Product Designer | Applied AI",
+      "url": "https://www.linkedin.com/jobs/view/senior-product-designer-applied-ai-at-ramp-3923217102",
+      "quote": "Senior Product Designer | Applied AI"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2025-06-01",
+      "days_before_buy": 56,
+      "title": "Ravi Joshi: Director | Head of Engineering and AI Transformation - Finance Technology",
+      "url": "https://www.linkedin.com/in/jravi",
+      "quote": "Director | Head of Engineering and AI Transformation - Finance Technology"
+     },
+     {
+      "customer": "Bilt",
+      "event_date": "2024-11-25",
+      "days_before_buy": 6,
+      "title": "Job post: AI Platform Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4082686091",
+      "quote": "AI Platform Engineer"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6102e884f5d3c727",
+   "text": "Developer experience or platform org: Employee post: Rajesh Akinepalli (Everyday Leader Program - Junior Advisor) posted about Developer Productivity. Internal session with 55+ attendees explicitly discussing 'Devin AI' and tools to 'support developer productivity' at Wells Fargo.",
+   "headline": "55+ engineers joined an internal session discussing Devin AI",
+   "so_what": "Engineers are already evaluating AI tools, including Devin, for developer productivity and change request work.",
+   "url": "https://www.linkedin.com/posts/akinepalli_ai-genai-softwareengineering-activity-7491640264193757184-40-p",
+   "date": "2026-08-17",
+   "cls": "devex_platform_org",
+   "strength": 3,
+   "quote": "55+ people joined us for a practical conversation on AI in engineering, including AI-assisted ServiceNow change request creation, Devin AI, and how emerging tools can support developer productivity.",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 15,
+    "of": 46,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-11-01",
+      "days_before_buy": 87,
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "quote": "Director, Integration Platform Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e34ce6d52963226a",
+   "text": "New leader in a champion role: Brian Maher is Managing Director - Head of Applied AI for Commercial and Investment Banking (started 2026-09-01). MD 'Head of Applied AI' started 2026-09-01, a new AI leader within 180 days, potential champion.",
+   "headline": "New MD Head of Applied AI for CIB started September",
+   "so_what": "CIB has a new leader setting applied AI priorities, including how engineering teams adopt AI tools.",
+   "url": "https://www.linkedin.com/in/brian-maher-76b05a1",
+   "date": "2026-09-01",
+   "cls": "new_leader_champion_role",
+   "strength": 3,
+   "quote": "Managing Director - Head of Applied AI for Commercial and Investment Banking",
+   "deal_evidence": {
+    "cls": "new_leader_champion_role",
+    "seen_in": 28,
+    "of": 46,
+    "lift": 1.46,
+    "median_lead_days": 123,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-12-01",
+      "days_before_buy": 57,
+      "title": "Sarah Campbell: Head of Corporate Functions Technology, EMEA",
+      "url": "https://www.linkedin.com/in/sarah-campbell-61029a6",
+      "quote": "Head of Corporate Functions Technology, EMEA"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2025-07-01",
+      "days_before_buy": 26,
+      "title": "Daniel Walker: Branch Technology Enablement Manager, Sr Vice President",
+      "url": "https://www.linkedin.com/in/daniel-walker-b022776",
+      "quote": "Branch Technology Enablement Manager, Sr Vice President"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-05-01",
+      "days_before_buy": 71,
+      "title": "Karthik G V D: Vice President -  Engineering Manager",
+      "url": "https://www.linkedin.com/in/karthikgvd",
+      "quote": "Vice President -  Engineering Manager"
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "5817664",
+   "name": "Punith Chandra",
+   "title": "Executive Director & Principal Engineer",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/punithchandra",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/749c21b18ec515aa339078845776f68ceded08c507527bd7acfc44203752dbeb.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Madeeha K.👩🏻‍💻",
+    "via_title": "Data Engineer",
+    "via_company": "Wells Fargo",
+    "via_linkedin": "https://www.linkedin.com/in/madeehabk/",
+    "relationship": "Madeeha K.👩🏻‍💻 works at Wells Fargo as Data Engineer; you have been connected on LinkedIn since Aug 2019. Likely to know Punith: Data Engineer there; 32 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Madeeha for a short intro to Punith Chandra (Executive Director & Principal Engineer); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Madeeha for the intro first, then email Punith if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Devin for backlog work",
+     "body": "Hi Punith,\n\nIn August, an internal Wells Fargo session on AI in engineering drew 55+ people, and Devin came up by name. COO Technology is also now hiring an AI Engineering Productivity Lead.\n\nI work at Cognition, which builds Devin. Teams usually start by giving it a contained slice of backlog work, like migrations, test coverage or small fixes, and judging the pull requests it opens.\n\nAs a principal engineer, which kind of backlog work would you trust an agent with first?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Punith, I'm at Cognition, which builds Devin. An internal Wells Fargo session in August with 55+ engineers discussed Devin, and COO Tech is hiring an AI Engineering Productivity Lead. I'd value your view, as a principal engineer, on where an agent would actually help. Open to connecting?"
+    },
+    "intro_request": {
+     "body": "Hi Madeeha, hope things are good at Wells Fargo. Would you be open to introducing me to Punith Chandra? I think he'd be the right person to give an honest technical view on Devin. Here's a blurb you can forward:\n\nAnmol at Cognition works on Devin, the autonomous AI software engineer that came up in a recent internal AI session.\nHe'd like Punith's view on which engineering backlog work suits a small pilot.\n\nThanks either way,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "896215",
+   "name": "Brian Maher",
+   "title": "Managing Director - Head of Applied AI for Commercial and Investment Banking",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/brian-maher-76b05a1",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ee6d95adc41940e3db6e99b014da5b3757c4ca939ffc055e3cafb00402ea1720.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Jennifer Glezen",
+    "via_title": "Real Estate Banking, Portfolio Manager",
+    "via_company": "Wells Fargo",
+    "via_linkedin": "https://www.linkedin.com/in/jglezen/",
+    "relationship": "Jennifer Glezen works at Wells Fargo as Real Estate Banking, Portfolio Manager; your colleague Aarushi has been connected on LinkedIn since Mar 2023. Likely to know Brian: Real Estate Banking, Portfolio Manager there; 9 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Aarushi to connect you with Jennifer, then ask Jennifer for a short intro to Brian Maher (Managing Director - Head of Applied AI for Commercial and Investment Banking).",
+    "through_rep": {
+     "rep": "aarushi",
+     "name": "Aarushi"
+    }
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Jennifer for the intro first, then email Brian if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Applied AI in CIB",
+     "body": "Hi Brian,\n\nCongratulations on taking on Applied AI for Commercial and Investment Banking in September.\n\nI'm at Cognition, which builds Devin, an autonomous AI software engineer. Interest is already there internally. An August session on AI in engineering drew 55+ people and covered Devin directly.\n\nNew applied AI leads often pick one engineering backlog to test an agent on before going wider. Is engineering productivity part of your remit in CIB, or does it sit with another group?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Brian, congratulations on the new Head of Applied AI role for CIB. I'm at Cognition, which builds Devin. Wells Fargo engineers discussed Devin in an internal session this August, and I'd like to understand how CIB is approaching AI for engineering teams. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Jennifer, I'm Anmol, a colleague of Aarushi's at Cognition. Would you be comfortable introducing me to Brian Maher? He recently became Head of Applied AI for CIB. A blurb you could forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer already discussed by Wells Fargo engineers.\nHe'd like to hear how CIB is thinking about AI for engineering backlogs.\n\nThank you,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "3104156",
+   "name": "Atul Agrawal",
+   "title": "Executive Director, Engineering Sr Manager",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/atula",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bf4943375d8586570ccbb4d7f51cee2818fea04a5cb33e4ae84fc0357b854087.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Madeeha K.👩🏻‍💻",
+    "via_title": "Data Engineer",
+    "via_company": "Wells Fargo",
+    "via_linkedin": "https://www.linkedin.com/in/madeehabk/",
+    "relationship": "Madeeha K.👩🏻‍💻 works at Wells Fargo as Data Engineer; you have been connected on LinkedIn since Aug 2019. Likely to know Atul: Data Engineer there; 32 months; still there; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Madeeha for a short intro to Atul Agrawal (Executive Director, Engineering Sr Manager); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Madeeha for the intro first, then email Atul if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agent on your backlog",
+     "body": "Hi Atul,\n\nWells Fargo engineers held a session in August on AI in engineering. 55+ people attended, and Devin was one of the tools discussed.\n\nI'm at Cognition, which builds Devin. Engineering managers tend to see value when the agent picks up the tickets their team keeps deferring, like upgrades, tests and small fixes, and opens pull requests for review.\n\nWhat kind of work tends to sit longest in your team's backlog?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Atul, I'm at Cognition, which builds Devin. An internal Wells Fargo session in August with 55+ engineers discussed Devin and developer productivity. I'm curious which deferred backlog work your teams would hand to an agent first. Happy to connect."
+    },
+    "intro_request": {
+     "body": "Hi Madeeha, would you be open to introducing me to Atul Agrawal? I think his engineering teams could get value from a small Devin pilot. A blurb you can forward:\n\nAnmol at Cognition works on Devin, the autonomous AI software engineer discussed in a recent internal AI session.\nHe'd like to hear what deferred backlog work Atul's teams would test it on.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "3731939",
+   "name": "Muthu Ramalingam",
+   "title": "Senior Assistant Vice President - SRE",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/muthu-ramalingam",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2fb4bb87d9eaec523b5842fb76e5a715470993b36476d44450a063d570cf23b2.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Rushil Prajapati",
+    "via_title": "Software Engineer",
+    "via_company": "Wells Fargo",
+    "via_linkedin": "https://www.linkedin.com/in/rushil-prajapati/",
+    "relationship": "Rushil Prajapati works at Wells Fargo as Software Engineer; you have been connected on LinkedIn since Aug 2020. Likely to know Muthu: Software Engineer there; 14 months; still there; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Rushil for a short intro to Muthu Ramalingam (Senior Assistant Vice President - SRE); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Rushil for the intro first, then email Muthu if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "SRE toil and Devin",
+     "body": "Hi Muthu,\n\nIn August, 55+ Wells Fargo engineers joined a session on AI in engineering covering AI-assisted ServiceNow change request creation and Devin.\n\nI'm at Cognition, which builds Devin. SRE teams often try it on toil: config updates, runbook scripts, dependency bumps and small reliability fixes, with every change landing as a reviewable pull request.\n\nWhich repeat task takes the most of your SRE team's week right now?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Muthu, I'm at Cognition, which builds Devin. A Wells Fargo session in August covered AI for ServiceNow change requests and Devin. I'd like to hear which SRE toil you'd hand to an agent first. Open to connecting?"
+    },
+    "intro_request": {
+     "body": "Hi Rushil, would you be open to introducing me to Muthu Ramalingam on the SRE side? I'd like his view on Devin for reliability work. A blurb you can forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that came up in a recent internal AI session.\nHe'd like to hear which SRE toil Muthu's team would test it on.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "7445796",
+   "name": "Sandeep Kulkarni",
+   "title": "Executive Director - Product, Delivery & Transformation (CTO)",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/skulkar07",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ba72372f82d0a22472205b73b6018a3ef0937411b319ae56932e6984cbf46b38.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Rushil Prajapati",
+    "via_title": "Software Engineer",
+    "via_company": "Wells Fargo",
+    "via_linkedin": "https://www.linkedin.com/in/rushil-prajapati/",
+    "relationship": "Rushil Prajapati works at Wells Fargo as Software Engineer; you have been connected on LinkedIn since Aug 2020. Likely to know Sandeep: Software Engineer there; 14 months; still there; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Rushil for a short intro to Sandeep Kulkarni (Executive Director - Product, Delivery & Transformation (CTO)); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Rushil for the intro first, then email Sandeep if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Engineering productivity pilot",
+     "body": "Hi Sandeep,\n\nWells Fargo is hiring an AI Engineering Productivity Lead for COO Technology, and in August an internal session with 55+ engineers discussed Devin directly.\n\nI'm at Cognition, which builds Devin, an autonomous AI software engineer. With interest already present, the usual next step is a scoped pilot on one team's backlog with clear measures of delivered work.\n\nIs AI for engineering delivery part of your transformation agenda this year?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Sandeep, I'm at Cognition, which builds Devin. COO Tech is hiring an AI Engineering Productivity Lead, and engineers discussed Devin internally in August. I'd like to understand how your delivery and transformation work approaches AI for engineering. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Rushil, would you be willing to introduce me to Sandeep Kulkarni? His delivery and transformation role seems the right fit for a Devin conversation. A blurb you can forward:\n\nAnmol at Cognition works on Devin, the autonomous AI software engineer discussed in a recent internal AI session.\nHe'd like to hear how Sandeep's group thinks about AI for engineering delivery.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Send Madeeha the intro request for Punith (Executive Director & Principal Engineer)",
+   "target_contact_id": "5817664"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Send Jennifer the intro request for Brian (Managing Director - Head of Applied AI for Commercial and Investment Banking)",
+   "target_contact_id": "896215"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Wells Fargo's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Send Madeeha the intro request for Atul (Executive Director, Engineering Sr Manager)",
+   "target_contact_id": "3104156"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Send Rushil the intro request for Muthu (Senior Assistant Vice President - SRE)",
+   "target_contact_id": "3731939"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "If Madeeha has not replied, nudge once; if the intro stalls, email Punith directly",
+   "target_contact_id": "5817664"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "If Jennifer has not replied, nudge once; if the intro stalls, email Brian directly",
+   "target_contact_id": "896215"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Send Rushil the intro request for Sandeep (Executive Director - Product, Delivery & Transformation (CTO))",
+   "target_contact_id": "7445796"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "If Madeeha has not replied, nudge once; if the intro stalls, email Atul directly",
+   "target_contact_id": "3104156"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "If Rushil has not replied, nudge once; if the intro stalls, email Muthu directly",
+   "target_contact_id": "3731939"
+  }
+ ],
+ "stack": null,
+ "people": {
+  "5817664": {
+   "name": "Punith Chandra",
+   "title": "Executive Director & Principal Engineer",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/punithchandra",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/749c21b18ec515aa339078845776f68ceded08c507527bd7acfc44203752dbeb.jpg",
+   "kind": "target",
+   "contact_id": "5817664",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Punith on LinkedIn yet; Punith is Executive Director & Principal Engineer at Wells Fargo.",
+   "why_relevant": "Punith is Executive Director & Principal Engineer at Wells Fargo, the technical evaluator this plan targets; the way in is through Madeeha K.👩🏻‍💻.",
+   "relations": [
+    {
+     "to": "in/madeehabk",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Madeeha K.👩🏻‍💻, who can introduce you",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "3731939",
+     "kind": "former_colleague",
+     "text": "Both worked at Tata Consultancy Services (until Jul 2026): Muthu",
+     "count": null,
+     "last_at": "2026-07"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Executive Director & Principal Engineer at Wells Fargo since 2026-06-01 | persona keyword: /(principal|staff|distinguished|senior principal|technical fellow|fellow)[, ]+(software |cloud |platform |data |ml |ai )?(enginee",
+     "url": "https://www.linkedin.com/in/punithchandra",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "Anthropic just dropped a free 24-minute workshop showing how they actually prompt Claude internally. Built by the people who created the model. No signup. No paywall. No unnecessary hype. And honestly? The first few minu",
+     "url": "https://www.linkedin.com/posts/reshmawithai_anthropic-just-dropped-a-free-24-minute-workshop-ugcPost-7461649311907471360-MmON?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC5zKmIBnjDKMB6hfGiqfGhgyPLkz8Rumxk",
+     "date": "2026-06-12",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/madeehabk": {
+   "name": "Madeeha K.👩🏻‍💻",
+   "title": "Data Engineer",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/madeehabk/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f74785429170247a4632f961670a3a40f18c3e0e3e1f16f9f494761c3ffa415c.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol Bhide"
+   },
+   "connected_since": "2019-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2019; Madeeha is Data Engineer at Wells Fargo.",
+   "why_relevant": "Madeeha works at Wells Fargo as Data Engineer and can introduce you to Punith and Atul.",
+   "relations": [
+    {
+     "to": "5817664",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Punith (Executive Director & Principal Engineer)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "3104156",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Atul (Executive Director, Engineering Sr Manager)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/jglezen",
+     "kind": "former_colleague",
+     "text": "Both worked at University of California, Berkeley (until Jun 2023): Jennifer",
+     "count": null,
+     "last_at": "2023-06"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Data Engineer at Wells Fargo, connected 03 Aug 2019",
+     "url": "https://www.linkedin.com/in/madeehabk/",
+     "date": "2019-08-03",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "896215": {
+   "name": "Brian Maher",
+   "title": "Managing Director - Head of Applied AI for Commercial and Investment Banking",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/brian-maher-76b05a1",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ee6d95adc41940e3db6e99b014da5b3757c4ca939ffc055e3cafb00402ea1720.jpg",
+   "kind": "target",
+   "contact_id": "896215",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Brian on LinkedIn yet; Brian is Managing Director - Head of Applied AI for Commercial and Investment Banking at Wells Fargo.",
+   "why_relevant": "Brian is Managing Director - Head of Applied AI for Commercial and Investment Banking at Wells Fargo, the champion this plan targets; the way in is through Jennifer Glezen.",
+   "relations": [
+    {
+     "to": "in/jglezen",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Jennifer Glezen, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Managing Director - Head of Applied AI for Commercial and Investment Banking at Wells Fargo since 2026-09-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generati",
+     "url": "https://www.linkedin.com/in/brian-maher-76b05a1",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Applied AI / AI CoE lead' /applied ai|ai (center|centre) of excellence|\\bai coe\\b|head of ai|ai engineering|generative ai|\\bgenai\\b|enterprise ai|ai (platform|enablement|transformation|acceleratio",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/jglezen": {
+   "name": "Jennifer Glezen",
+   "title": "Real Estate Banking, Portfolio Manager",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/jglezen/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f5fab8555cbcf6748e583a1180006aeb701072166f8d3eba2a2e7ebe1002b886.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "aarushi",
+    "name": "Aarushi"
+   },
+   "connected_since": "2023-03",
+   "how_known": "Your colleague Aarushi has been connected to Jennifer on LinkedIn since Mar 2023; Jennifer is Real Estate Banking, Portfolio Manager at Wells Fargo.",
+   "why_relevant": "Jennifer works at Wells Fargo as Real Estate Banking, Portfolio Manager and can introduce you to Brian.",
+   "relations": [
+    {
+     "to": "rep/aarushi",
+     "kind": "connected_to",
+     "text": "Connected to Aarushi on LinkedIn since Mar 2023",
+     "count": null,
+     "last_at": "2023-03"
+    },
+    {
+     "to": "896215",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Brian (Managing Director - Head of Applied AI for Commercial and Investment Banking)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/madeehabk",
+     "kind": "former_colleague",
+     "text": "Both worked at University of California, Berkeley (until Jun 2023): Madeeha",
+     "count": null,
+     "last_at": "2023-06"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In Aarushi's LinkedIn connections: Real Estate Banking, Portfolio Manager at Wells Fargo, connected 07 Mar 2023",
+     "url": "https://www.linkedin.com/in/jglezen/",
+     "date": "2023-03-07",
+     "source": "rep_network:aarushi"
+    }
+   ]
+  },
+  "rep/aarushi": {
+   "name": "Aarushi",
+   "title": null,
+   "company": "Cognition",
+   "linkedin": null,
+   "photo": null,
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Aarushi is your colleague at Cognition.",
+   "why_relevant": "Aarushi is connected on LinkedIn to Jennifer Glezen at Wells Fargo, so the intro requests go through Aarushi.",
+   "relations": [
+    {
+     "to": "in/jglezen",
+     "kind": "connected_to",
+     "text": "Connected to Jennifer Glezen on LinkedIn since Mar 2023",
+     "count": null,
+     "last_at": "2023-03"
+    }
+   ],
+   "evidence": []
+  },
+  "3104156": {
+   "name": "Atul Agrawal",
+   "title": "Executive Director, Engineering Sr Manager",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/atula",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bf4943375d8586570ccbb4d7f51cee2818fea04a5cb33e4ae84fc0357b854087.jpg",
+   "kind": "target",
+   "contact_id": "3104156",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Atul on LinkedIn yet; Atul is Executive Director, Engineering Sr Manager at Wells Fargo.",
+   "why_relevant": "Atul is Executive Director, Engineering Sr Manager at Wells Fargo, the champion this plan targets; the way in is through Madeeha K.👩🏻‍💻.",
+   "relations": [
+    {
+     "to": "in/madeehabk",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Madeeha K.👩🏻‍💻, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Executive Director, Engineering Sr Manager at Wells Fargo since 2026-08-01 | persona keyword: /head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(software )?engineering|directo",
+     "url": "https://www.linkedin.com/in/atula",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP / Head of Engineering' /(vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head of (software|technology)/ weight 1.00 (evi",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "3731939": {
+   "name": "Muthu Ramalingam",
+   "title": "Senior Assistant Vice President - SRE",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/muthu-ramalingam",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2fb4bb87d9eaec523b5842fb76e5a715470993b36476d44450a063d570cf23b2.jpg",
+   "kind": "target",
+   "contact_id": "3731939",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Muthu on LinkedIn yet; Muthu is Senior Assistant Vice President - SRE at Wells Fargo.",
+   "why_relevant": "Muthu is Senior Assistant Vice President - SRE at Wells Fargo, the champion this plan targets; the way in is through Rushil Prajapati.",
+   "relations": [
+    {
+     "to": "in/rushil-prajapati",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Rushil Prajapati, who can introduce you",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "5817664",
+     "kind": "former_colleague",
+     "text": "Both worked at Tata Consultancy Services (until Jul 2026): Punith",
+     "count": null,
+     "last_at": "2026-07"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Meyyappan Lakshmanan comment on Muthu Ramalingam's post: Congratulations 🎊",
+     "url": "https://www.linkedin.com/posts/muthu-ramalingam_wellsfargo-newbeginnings-careergrowth-activity-7487502177473683456-vld5?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+     "date": "2026-07-30",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Senior Assistant Vice President - SRE at Wells Fargo since 2026-07-01 | persona keyword: /site reliability|\\bsre\\b|\\bdevops\\b|reliability engineering/",
+     "url": "https://www.linkedin.com/in/muthu-ramalingam",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP/SVP Cloud Platform, SRE and Developer Experience' /cloud (transformation|platform|engineering|infrastructure)|site reliability|\\bsre\\b|developer experience|\\bdevex\\b|\\bdevops\\b/ weight 0.42 (ev",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/rushil-prajapati": {
+   "name": "Rushil Prajapati",
+   "title": "Software Engineer",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/rushil-prajapati/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ce5fea32b526a5954fd8fb9231c0918917002676aebf66bcf618136c4adc84a3.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol Bhide"
+   },
+   "connected_since": "2020-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2020; Rushil is Software Engineer at Wells Fargo.",
+   "why_relevant": "Rushil works at Wells Fargo as Software Engineer and can introduce you to Muthu and Sandeep.",
+   "relations": [
+    {
+     "to": "3731939",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Muthu (Senior Assistant Vice President - SRE)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "7445796",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Sandeep (Executive Director - Product, Delivery & Transformation (CTO))",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Software Engineer at Wells Fargo, connected 12 Aug 2020",
+     "url": "https://www.linkedin.com/in/rushil-prajapati/",
+     "date": "2020-08-12",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "7445796": {
+   "name": "Sandeep Kulkarni",
+   "title": "Executive Director - Product, Delivery & Transformation (CTO)",
+   "company": "Wells Fargo",
+   "linkedin": "https://www.linkedin.com/in/skulkar07",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ba72372f82d0a22472205b73b6018a3ef0937411b319ae56932e6984cbf46b38.jpg",
+   "kind": "target",
+   "contact_id": "7445796",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Sandeep on LinkedIn yet; Sandeep is Executive Director - Product, Delivery & Transformation (CTO) at Wells Fargo.",
+   "why_relevant": "Sandeep is Executive Director - Product, Delivery & Transformation (CTO) at Wells Fargo, the economic buyer this plan targets; the way in is through Rushil Prajapati.",
+   "relations": [
+    {
+     "to": "in/rushil-prajapati",
+     "kind": "works_with",
+     "text": "Works at Wells Fargo with Rushil Prajapati, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Executive Director - Product, Delivery & Transformation (CTO) at Wells Fargo since 2022-04-01 | persona keyword: /chief technology officer|\\bcto\\b/",
+     "url": "https://www.linkedin.com/in/skulkar07",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "economic_buyer title pattern 'CTO' /chief technology officer|\\bcto\\b/ weight 1.00 (evidence+seed; 12 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "https://media.licdn.com/dms/image/v2/C5603AQGv1jyUoktRcA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1550720257619?e=1792022400&v=beta&t=XauMzbDGFdwayWfiC3KxvYW3S7krBKmK6eI4pAjAJKw",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol Bhide"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Wells Fargo's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Muthu Ramalingam",
+   "key": "3731939"
+  },
+  {
+   "text": "Rushil Prajapati",
+   "key": "in/rushil-prajapati"
+  },
+  {
+   "text": "Sandeep Kulkarni",
+   "key": "7445796"
+  },
+  {
+   "text": "Jennifer Glezen",
+   "key": "in/jglezen"
+  },
+  {
+   "text": "Punith Chandra",
+   "key": "5817664"
+  },
+  {
+   "text": "Madeeha K.👩🏻‍💻",
+   "key": "in/madeehabk"
+  },
+  {
+   "text": "Atul Agrawal",
+   "key": "3104156"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Brian Maher",
+   "key": "896215"
+  },
+  {
+   "text": "Jennifer",
+   "key": "in/jglezen"
+  },
+  {
+   "text": "Madeeha",
+   "key": "in/madeehabk"
+  },
+  {
+   "text": "Aarushi",
+   "key": "rep/aarushi"
+  },
+  {
+   "text": "Sandeep",
+   "key": "7445796"
+  },
+  {
+   "text": "Punith",
+   "key": "5817664"
+  },
+  {
+   "text": "Rushil",
+   "key": "in/rushil-prajapati"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Brian",
+   "key": "896215"
+  },
+  {
+   "text": "Muthu",
+   "key": "3731939"
+  },
+  {
+   "text": "Atul",
+   "key": "3104156"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Madeeha K.👩🏻‍💻",
+     "title": "Data Engineer",
+     "linkedin": "https://www.linkedin.com/in/madeehabk/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f74785429170247a4632f961670a3a40f18c3e0e3e1f16f9f494761c3ffa415c.jpg",
+     "connected_since": "2019-08",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.6,
+     "vouch_reason": "Data Engineer there; 32 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "5817664",
+      "name": "Punith Chandra",
+      "title": "Executive Director & Principal Engineer"
+     }
+    },
+    {
+     "name": "Rushil Prajapati",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/rushil-prajapati/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ce5fea32b526a5954fd8fb9231c0918917002676aebf66bcf618136c4adc84a3.jpg",
+     "connected_since": "2020-08",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.51,
+     "vouch_reason": "Software Engineer there; 14 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "5817664",
+      "name": "Punith Chandra",
+      "title": "Executive Director & Principal Engineer"
+     }
+    },
+    {
+     "name": "Bodhi Silberling",
+     "title": "Corporate & Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/bodhisilberling/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/945b0ee3d49d64cd4f94520c2404d050b9cf3c0e340f4ef9bc43756ed669ef70.jpg",
+     "connected_since": "2025-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.32,
+     "vouch_reason": "Corporate & Investment Banking Summer Analyst there; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Isaiah Jenkins",
+     "title": "Teller",
+     "linkedin": "https://www.linkedin.com/in/isaiah-jenkins/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/beb111aaac98ce3e364d336e63bf656400cfc71c72df06177f3411858a892e6b.jpg",
+     "connected_since": "2019-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.3,
+     "vouch_reason": "Teller there; 33 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Harshita Somani",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/harshita-somani/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8f087b5b2e418f41ed9481812abd73264ab9b8e2ebbfe9a67a95beb01031e374.jpg",
+     "connected_since": "2022-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Investment Banking Analyst there; 3 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jaden Griffin",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/jadengriffin/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7e95dcb12a99cbfd3a54736463531b7175aec12957249cd7b40ab70fee1c5534.jpg",
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2026-02",
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Investment Banking Analyst there; 7 months; left 2026-02; same area as the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Ishan Patel",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/ishan-patel-0584b2285/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6e5fc4d9f54737b7f861665bc3b78f344478640b60272c2cbaa72e929454fdc4.jpg",
+     "connected_since": "2025-04",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Summer Analyst there; 2 months; left 2025-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sia Desale",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/siadesale/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f35d04a277c9ec008ee603343376e536e41fb0add48b1f8b73cb770c72704a6f.jpg",
+     "connected_since": "2024-11",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Summer Analyst there; 2 months; left 2025-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ashwin Kodibagkar",
+     "title": "SWE",
+     "linkedin": "https://www.linkedin.com/in/ashwin-kodibagkar-8233591a2/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b0016241d3a26f8b2a10e6aeb3b51ba510be6b86c7c86a255799b3551be0e713.jpg",
+     "connected_since": "2025-06",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "SWE there; 2 months; left 2023-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Brian Stabile",
+     "title": "Branch Manager",
+     "linkedin": "https://www.linkedin.com/in/brianstabile/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/30051d990a7c22396dbfdbc9b9a50b86523e830a1ed44491aecf7128ddc21881.jpg",
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2013-01",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Branch Manager there; 12 months; left 2013-01; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Mitchell Leshchiner",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/mitchell-leshchiner-1aa12a229/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b19dbc9bca55a4accaf31278d35cd091a5a9636b32b8815f1a5ffd0ac26f0308.jpg",
+     "connected_since": "2024-11",
+     "former": true,
+     "left": "2024-07",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Investment Banking Analyst there; 2 months; left 2024-07; same area as the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Sahil Malhotra",
+     "title": "Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/sahilmalhotra/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bb888e4d4e80ea17a62102d0eddbf1c5da6709ed5afb536eb4ce81553b7e06d4.jpg",
+     "connected_since": "2023-01",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Investment Banking Summer Analyst there; 2 months; left 2024-08; same area as the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Bryce Ebrahimian",
+     "title": "Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/bryce-ebrahimian/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/420e0abe18956d346ad37c05750071b198fc8c91901fe9ad73a4715ca2148f60.jpg",
+     "connected_since": "2022-10",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Investment Banking Summer Analyst there; 2 months; left 2023-08; same area as the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Cole Mallinger",
+     "title": "Wealth Management Intern",
+     "linkedin": "https://www.linkedin.com/in/colemallinger/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/0a676d74b1110a84183f68be643113fd472fd7b0e1bcd0477c5a0e47203bfca3.jpg",
+     "connected_since": "2025-05",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Wealth Management Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Joseph Hulsy",
+     "title": "Investment Management Intern",
+     "linkedin": "https://www.linkedin.com/in/joseph-hulsy-31468a213/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e3aba7b95f744b1c26feb16199aa9b0f652ab7b606e78fdf18c340a123013d18.jpg",
+     "connected_since": "2023-02",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Investment Management Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Krishna Naresh",
+     "title": "CIB Fellow - Project 1st Gen",
+     "linkedin": "https://www.linkedin.com/in/krishna-naresh/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b8cd65526f3057a56871d58aa297454ad5e7d13216678b43739a23f0b1ff8bb6.jpg",
+     "connected_since": "2025-01",
+     "former": true,
+     "left": "2024-01",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (CIB Fellow - Project 1st Gen)",
+     "vouch_for": null
+    },
+    {
+     "name": "Mythri Sekar",
+     "title": "Data Science Intern",
+     "linkedin": "https://www.linkedin.com/in/mythrisekar/",
+     "photo": null,
+     "connected_since": "2020-02",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Data Science Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Sarah Lee",
+     "title": "Talent Acquisition Strategy & Delivery Intern",
+     "linkedin": "https://www.linkedin.com/in/lee-sarahsunghey/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b83a579076e597ae0133a554f29066fec4379353aabe0173be78b925c2b47754.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2019-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Talent Acquisition Strategy & Delivery Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Sruti Karthikeyan",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/sruti-karthikeyan/",
+     "photo": null,
+     "connected_since": "2020-12",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Teo Tezcan",
+     "title": "Commercial Banking Intern",
+     "linkedin": "https://www.linkedin.com/in/teotezcan/",
+     "photo": null,
+     "connected_since": "2025-05",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Commercial Banking Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 2
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "Jennifer Glezen",
+     "title": "Real Estate Banking, Portfolio Manager",
+     "linkedin": "https://www.linkedin.com/in/jglezen/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f5fab8555cbcf6748e583a1180006aeb701072166f8d3eba2a2e7ebe1002b886.jpg",
+     "connected_since": "2023-03",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.48,
+     "vouch_reason": "Real Estate Banking, Portfolio Manager there; 9 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "896215",
+      "name": "Brian Maher",
+      "title": "Managing Director - Head of Applied AI for Commercial and Investment Banking"
+     }
+    },
+    {
+     "name": "Emilie Salas",
+     "title": "Global Payments & Liquidity",
+     "linkedin": "https://www.linkedin.com/in/emiliesalas/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6f7feb397c2fa6c95d175d8b7d490b00b86842f9c09e7dfd508e0c648087d1a0.jpg",
+     "connected_since": "2022-09",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.26,
+     "vouch_reason": "Global Payments & Liquidity there; 14 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Harshita Somani",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/harshita-somani/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8f087b5b2e418f41ed9481812abd73264ab9b8e2ebbfe9a67a95beb01031e374.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Investment Banking Analyst there; 3 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Omid Asadi",
+     "title": "Corporate and Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/omasadi/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/a888afae902b2cad1c33b2010ccb3e6e9ba4350bfc52b090ff69c96bb349d7af.jpg",
+     "connected_since": "2023-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Corporate and Investment Banking Analyst there; 5 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sachin Kulkarni",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/skulkarni19/",
+     "photo": null,
+     "connected_since": "2023-11",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Investment Banking Analyst there; 3 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Arush Sharma",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/arushsharma1/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/460cc98a1b870af6aefff7ea44bce22c11d0121e0a64e903dd22172287b5bc64.jpg",
+     "connected_since": "2026-09",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Summer Analyst there; 4 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Taryn Young",
+     "title": "Financial Analyst",
+     "linkedin": "https://www.linkedin.com/in/taryn-young/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7f511251da29743869d1b6c91844579860502d88e899cfae3b0c0ba546e9ba40.jpg",
+     "connected_since": "2024-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Financial Analyst there; 2 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Loukya Kotla",
+     "title": "Contract Consultant",
+     "linkedin": "https://www.linkedin.com/in/loukyakotla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/95327de873a472c1a44d87b5bab4ed83220b743de41f765349fb70181b117e34.jpg",
+     "connected_since": "2025-10",
+     "former": true,
+     "left": "2024-12",
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Contract Consultant there; 4 months; left 2024-12; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sean Lu",
+     "title": "Project First-Gen",
+     "linkedin": "https://www.linkedin.com/in/lu-sean/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1a74bbf61cc0cebee5bf8620d29868d0160978e4be11c41a6713e052b8d408e1.jpg",
+     "connected_since": "2025-11",
+     "former": true,
+     "left": "2024-12",
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Project First-Gen there; 2 months; left 2024-12; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ishan Patel",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/ishan-patel-0584b2285/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6e5fc4d9f54737b7f861665bc3b78f344478640b60272c2cbaa72e929454fdc4.jpg",
+     "connected_since": "2024-01",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Summer Analyst there; 2 months; left 2025-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Lisa Wang",
+     "title": "Assistant Vice President",
+     "linkedin": "https://www.linkedin.com/in/lisahqwang/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/9435bbbca1ce9e8d00a0d3455faa71bb96ee288c89cd5c696abe1f78b3835403.jpg",
+     "connected_since": "2023-03",
+     "former": true,
+     "left": "2025-07",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Assistant Vice President there; 4 months; left 2025-07; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Teo Tezcan",
+     "title": "Commercial Banking Intern",
+     "linkedin": "https://www.linkedin.com/in/teotezcan/",
+     "photo": null,
+     "connected_since": "2025-06",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Commercial Banking Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 1
+  }
+ ]
+}

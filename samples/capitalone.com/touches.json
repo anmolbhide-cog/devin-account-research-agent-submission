@@ -1,0 +1,4178 @@
+[
+  {
+    "contact_id": "115742778",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "152412237",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "177490730",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924953",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4150694",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173181407",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1700822",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1700830",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "35228734",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "64200141",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049264",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4658991",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "69063925",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "115836205",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154468179",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154503801",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "167738341",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168450319",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168534026",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "191296002",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049244",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "117500874",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049234",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "92954318",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172552800",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4523085",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "72115382",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "150464451",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4043811",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "273651",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "182754292",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049214",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "13144974",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "799805",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049232",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154180117",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "177343573",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "270389",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2738573",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3172767",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "7238892",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "14157687",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "35271074",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "52912268",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "78311997",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "79863856",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "95143850",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168215141",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172950175",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173931308",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "192270772",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "72436196",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4312241",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "29543386",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "177496168",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "183325681",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "103170602",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "27186",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "818659",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924844",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924876",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924960",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "183061877",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049240",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172726531",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "67157427",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "14716532",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "17055920",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "97571741",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154380110",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "83696816",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "97194026",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924965",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924928",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3116993",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1700827",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "142506",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924914",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4529130",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "6690448",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "14135108",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "32642427",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173811213",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173901067",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "274963012",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2598394",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "188362170",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "339969",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "414623",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "527715",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924864",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1700825",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2198229",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2676634",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2965038",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3426261",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4085800",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4312459",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4553742",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "27911258",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "33391183",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "62380449",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154300726",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "167769397",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168469301",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168523876",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "171206162",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172493001",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172795847",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173181364",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173181366",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173181393",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173292424",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173613082",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173645247",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173822558",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "174043137",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "174079234",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "176858129",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "179406443",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "179656221",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "182947393",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924845",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3673259",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "10934688",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "81992979",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "115802823",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173276259",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "304095",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049230",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2458038",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3169417",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "20857472",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049404",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2676632",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2198003",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "28689934",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924750",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924906",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924941",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1378045",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "82335520",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168566576",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "183095519",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3426241",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "11557457",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154178631",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154442448",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "276131561",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2512925",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3126834",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4405158",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "79249310",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "7962675",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2676631",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172668142",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "816168",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "87754795",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "80528104",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924962",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4804441",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "115740658",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "35224434",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173664835",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "91461841",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3673714",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "156930612",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "177879497",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154242721",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4163177",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1454430",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "206337535",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "210030053",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "218189602",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "221732592",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2346969",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "120018998",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "176837343",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "8441037",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "19886421",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "168091745",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "193601256",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "423552",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3117349",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "97713",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2198305",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "27921915",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "35117841",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "223322313",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2676628",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "279158",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2663969",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2684822",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2684838",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3731578",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "27928699",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "152629113",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172152655",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "176910373",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "179624844",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "183096444",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "183559036",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "191761811",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173414785",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "114530764",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "924980",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "4248098",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "93355246",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3426250",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "90925216",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "192215727",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1118606",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3314688",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "43872445",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "35223968",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "148146",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "148148",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "148149",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "148151",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "82359524",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "899035",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049339",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "13912263",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "27950215",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "29469037",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "78748034",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "115751310",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "155963023",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "176837137",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3783575",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "353886",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2676626",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2681085",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3557730",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "28200459",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "52431200",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "82327963",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "92287355",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "154599464",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172525159",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172886777",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "172887590",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173204020",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173663369",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "188863476",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "189095216",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "15221562",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "120682712",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "193199622",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "1049432",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "14198840",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3474692",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "545021",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3368771",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "3442390",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "173081",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "259714",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "2883174",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "5686903",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "8143628",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  },
+  {
+    "contact_id": "185316",
+    "account_domain": "capitalone.com",
+    "source": "crm",
+    "kind": "none",
+    "owner": null,
+    "at": null,
+    "status": "clear",
+    "reason": "No CRM, sequencer, marketing, or run-log touch found.",
+    "detail": {
+      "rule_id": "clear",
+      "crm_match": false,
+      "checked_at": "2026-10-08T22:39:20+00:00",
+      "rep_id": "anmol"
+    }
+  }
+]

@@ -1,0 +1,531 @@
+{
+  "slug": "hertz",
+  "name": "Hertz",
+  "domain": "hertz.com",
+  "industry": "car rental",
+  "industry_crustdata": "Travel Arrangements",
+  "employee_range": "10001+",
+  "company_id": 1125557,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "680e281678586d1c",
+      "slug": "hertz",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 20982 -> 21837 (+4.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 4.1
+      }
+    },
+    {
+      "id": "0fa1cb724c58082c",
+      "slug": "hertz",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 570 -> 588 (+3.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 3.2
+      }
+    },
+    {
+      "id": "d84974df308cd53b",
+      "slug": "hertz",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 438 -> 454 (+3.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.7
+      }
+    },
+    {
+      "id": "e6a2e2460d40b08e",
+      "slug": "hertz",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Paresh Mehta: Senior Director of Software Engineering",
+      "quote": "Senior Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/paresh-mehta-171b07",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e9ba9ab00a32da26",
+      "slug": "hertz",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Jason T.: Senior Vice President / Chief Risk Officer",
+      "quote": "Senior Vice President / Chief Risk Officer",
+      "url": "https://www.linkedin.com/in/jasonturkovich",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Risk Management"
+      }
+    },
+    {
+      "id": "1602875d6568752d",
+      "slug": "hertz",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Emilio Antonio S\u00e1nchez Barr\u00f3n: Head of Cyber Security",
+      "quote": "Head of Cyber Security",
+      "url": "https://www.linkedin.com/in/emilio-antonio-sanchez-barron-014",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "f3f79058c407dee8",
+      "slug": "hertz",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "C. Emma Njoku: Director, Applied Data & AI | Palantir Products & Platform Strategy | $57M+ Business Impact",
+      "quote": "Director, Applied Data & AI | Palantir Products & Platform Strategy | $57M+ Business Impact",
+      "url": "https://www.linkedin.com/in/c-emma-njoku-mba",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "d8b4e058330cb3ba",
+      "slug": "hertz",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jessica De Bella: Vice President, Chief Counsel - Mobility & Privacy",
+      "quote": "Vice President, Chief Counsel - Mobility & Privacy",
+      "url": "https://www.linkedin.com/in/jessicadebella",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "5ff0eb41416bd8fb",
+      "slug": "hertz",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Lesi Chen: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/lesi-chen",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "299960b2a9b3b439",
+      "slug": "hertz",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-06-06",
+      "title": "Job post: Sr Operations Research Analyst",
+      "quote": "advanced academic setting.Extensive experience with scripting languages such as SQL, Python, R, SAS.Proven ability using data to drive changes, improvements and optimization in an operational environment.Competency in identifying data sources and manipulating and extracting data for dashboards, visualization, or reports.Experience with optimization models or other data science models.Proficiency using Tableau, Power BI or other data visualization tools.Well-versed in Microsoft Office",
+      "url": "https://www.linkedin.com/jobs/view/4245988405",
+      "tier": 1,
+      "days_before_conversion": 360,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "befd693713c536a0",
+      "slug": "hertz",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-06-06",
+      "title": "Job post: Sr Operations Research Analyst",
+      "quote": "and provide actionable insights.Partner with other departments to model, design, and build reporting using Tableau, Excel, Databricks, S3, Athena, etc.Develop insights from complex unstructured data and maintain data integrity to ensure information is sent in a timely manner.Lead data support to peers as well as broader team stakeholders.Ensure consistency and clarity in processes so data flow stays up-to-date and on-schedule.",
+      "url": "https://www.linkedin.com/jobs/view/4245988405",
+      "tier": 1,
+      "days_before_conversion": 360,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "91a2ae879febf81c",
+      "slug": "hertz",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-07-24",
+      "title": "Job post: Data Scientist",
+      "quote": "with cloud-based big data, machine learning, and analytics technologies \u2014 preferably with Databricks.Experience working with Google Tag Manager clickstream data is a strong plus.Proficient in SQL, with experience handling both structured and unstructured data.Strong experience in Python or similar scripting languages.Strong interpersonal and communication skills, with experience working in agile/scrum environments.Excellent problem-solving and critical thinking abilities, with a proven track",
+      "url": "https://www.linkedin.com/jobs/view/4269621438",
+      "tier": 1,
+      "days_before_conversion": 312,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "2ac7797a31510607",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-13",
+      "title": "employee post by Heramb Lonkar (Senior Data Scientist)",
+      "quote": "Just passed the Databricks Certified GenAI Engineer exam!",
+      "url": "https://www.linkedin.com/posts/heramblonkar_hertz-databrickslearning-genai-activity-7303059315223908354-CvrE",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "reactions": 124
+      }
+    },
+    {
+      "id": "0d5f4e6cfc0e8afa",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Kalyan Chintam (Global Head of Customer & Rental Platforms)",
+      "quote": "Agentic AI is set to transform operations, bringing autonomous shopping assistants, dynamic pricing models, and AI-driven supply chains into everyday retail.",
+      "url": "https://www.linkedin.com/posts/kalyanchintam_embracing-agentic-ai-the-next-evolution-activity-7303466107170893824-RuS2",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 50
+      }
+    },
+    {
+      "id": "b93496294c568679",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-17",
+      "title": "employee post by Henry Ahern (Principal Product Manager)",
+      "quote": "Spent a few weeks before Christmas learning more on building AI Product Strategies and getting hands on experience with AI Agents.",
+      "url": "https://www.linkedin.com/posts/henry-ahern-2b162917_ai-product-management-certification-henry-activity-7414264471877189632-850A",
+      "tier": 1,
+      "days_before_conversion": 135,
+      "meta": {
+        "reactions": 41
+      }
+    },
+    {
+      "id": "e6b143d288a4475d",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-06",
+      "title": "employee post by Carl Dragseth (Vice President, Applied Data & Analytics)",
+      "quote": "At this year\u2019s conference, the dominant themes were AI agents, agentic platforms, and autonomous analytics systems.",
+      "url": "https://www.linkedin.com/posts/dragseth_gartnerda-dataanalytics-ai-activity-7438997489820569600-9j7n",
+      "tier": 1,
+      "days_before_conversion": 56,
+      "meta": {
+        "reactions": 20
+      }
+    },
+    {
+      "id": "27ef55fcea8409cd",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-03",
+      "title": "employee post by Gabriel Guerrero (Chief Information Officer)",
+      "quote": "We\u2019re already seeing early warning signs: AI agents extracting sensitive data from government systems in Mexico, uncontrolled behaviors in autonomous tools, and developers struggling to contain systems that evolve faster than policies.",
+      "url": "https://www.linkedin.com/posts/guerrerogjp_theres-a-narrative-forming-around-ai-that-activity-7441498960256532480-xLWF",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 15
+      }
+    },
+    {
+      "id": "4db806f6fba65573",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-09",
+      "title": "employee post by Naveen Kapoor (Associate director products)",
+      "quote": "My course completion certificate for \"Complete Generative AI Course: RAG, AI Agents",
+      "url": "https://www.linkedin.com/posts/activity-7429651727420764160-pY4g",
+      "tier": 1,
+      "days_before_conversion": 84,
+      "meta": {
+        "reactions": 8
+      }
+    },
+    {
+      "id": "6b5cbce6af46bfe1",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-02",
+      "title": "employee post by Wasim Dia (Government & Defense Operations Manager)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI leader from Google!",
+      "url": "https://www.linkedin.com/posts/wasim-dia_im-happy-to-share-that-ive-obtained-a-new-activity-7421414791199604736-JQWw",
+      "tier": 1,
+      "days_before_conversion": 119,
+      "meta": {
+        "reactions": 7
+      }
+    },
+    {
+      "id": "66fb0c97dd784f00",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-04",
+      "title": "employee post by Wasim Dia (Government & Defense Operations Manager)",
+      "quote": "If there's interest, I'm considering a follow-up focused on developing, training, and prompting AI agents.",
+      "url": "https://www.linkedin.com/posts/wasim-dia_even-though-the-current-landscape-is-exciting-activity-7382986338310074369-eEA4",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "reactions": 4
+      }
+    },
+    {
+      "id": "668cb485ed6ad396",
+      "slug": "hertz",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-01-14",
+      "title": "Hertz drives process automation & AI innovation",
+      "quote": "# Hertz drives process automation & AI innovation with Microsoft Power Platform\n\n## Hertz, one of the world\u2019s leading car rental and mobility solutions providers, has begun developing low-code applications and agents with Power Platform\n\n[Add bookmark](https://www.processexcellencenetwork.com/user/l",
+      "url": "https://www.processexcellencenetwork.com/automation/news/hertz-drives-process-automation-ai-innovation-with-microsoft-power-platform",
+      "tier": 3,
+      "days_before_conversion": 138,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "12a492b25feb3ee3",
+      "slug": "hertz",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-26",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785326000008/htz-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 95,
+      "meta": {
+        "form": "10-K"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Syed M. Huda",
+      "title": "Director, Security Architecture and Engineering",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-10-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/smhuda"
+    },
+    {
+      "name": "Koteshwar Yarlagadda",
+      "title": "Senior Director, Platform Engineering and Operations",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-02-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/kyarlagadda"
+    },
+    {
+      "name": "Anand Agrawal",
+      "title": "Director , Security Operations",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-11-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/anand-agrawal-b7320b9"
+    },
+    {
+      "name": "Emilio Antonio S\u00e1nchez Barr\u00f3n",
+      "title": "Head of Cyber Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-08-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/emilio-antonio-sanchez-barron-014"
+    },
+    {
+      "name": "Scot Matusz",
+      "title": "Senior Director Cyber Security Operations",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-10-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/scot-matusz"
+    },
+    {
+      "name": "Paresh Mehta",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/paresh-mehta-171b07"
+    },
+    {
+      "name": "Mu Qiao",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/muqiao"
+    },
+    {
+      "name": "Lesi Chen",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/lesi-chen"
+    },
+    {
+      "name": "Gabriel Guerrero",
+      "title": "Chief Information Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-09-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/guerrerogjp"
+    },
+    {
+      "name": "Sam O'Brien",
+      "title": "Director of Engineering - Telematics & Fleet",
+      "seniority": "Director",
+      "sub_department": "Network & Telecoms Engineering",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/samjamesobrien"
+    },
+    {
+      "name": "C. Emma Njoku",
+      "title": "Director, Applied Data & AI | Palantir Products & Platform Strategy | $57M+ Business Impact",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-01-01",
+      "role": "adjacent",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/c-emma-njoku-mba"
+    },
+    {
+      "name": "Sujan Muddasani",
+      "title": "Sr. Director Of Software Development",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-08-01",
+      "role": "champion",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/sujan-muddasani-2325265"
+    },
+    {
+      "name": "Christophoros Papanicolaou",
+      "title": "Technical Director",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2013-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/christophorospapanicolaou"
+    },
+    {
+      "name": "Gabriel Kinsella",
+      "title": "Director Network and Firewall",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": null,
+      "role": "blocker",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/gabriel-kinsella-b746032bb"
+    },
+    {
+      "name": "Bass Taco",
+      "title": "Technical Director",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/bass-taco-58b514129"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and circumstantial: no named champion, no case study, and an approximate logo-page date. The likeliest story is capacity pressure. Engineering grew only 3.7% [d84974df308cd53b], IT 3.2% [0fa1cb724c58082c], and new engineering leaders arrived about 6\u20137 months before conversion [5ff0eb41416bd8fb][e6a2e2460d40b08e]. Leadership interest in AI also appears in the 10-K's 'AI'/'software development' mentions [12a492b25feb3ee3], a new Applied Data & AI director [f3f79058c407dee8], and low-code agent work [668cb485ed6ad396]. Risk scrutiny was rising at the same time. The CIO posted about agent containment [27ef55fcea8409cd], and security, privacy and risk hires were added [1602875d6568752d][d8b4e058330cb3ba][e9ba9ab00a32da26]. Most employee posts are generic upskilling, which is weak signal.",
+    "top_signal_event_ids": [
+      "e6a2e2460d40b08e",
+      "5ff0eb41416bd8fb",
+      "d84974df308cd53b",
+      "12a492b25feb3ee3",
+      "27ef55fcea8409cd",
+      "f3f79058c407dee8",
+      "1602875d6568752d"
+    ],
+    "buying_center_pattern": "Inferred, not confirmed, since there are no named champions. The probable champions are the newly hired Senior Director of Software Engineering and Director of Engineering, possibly backed by the Senior Director of Platform Engineering & Operations. The probable signer is the Chief Information Officer, whose public post is cautious about autonomous agents, so sign-off was likely conditioned on governance. Probable blockers and gatekeepers are the Head of Cyber Security, the security architecture and operations directors, the VP Chief Counsel for Mobility & Privacy, and the new Chief Risk Officer. Ownership by the VP Applied Data & Analytics or the Director of Applied Data & AI is possible but unsupported.",
+    "approach_order": [
+      "Senior Director of Software Engineering (newly hired)",
+      "Senior Director, Platform Engineering and Operations",
+      "Head of Cyber Security / Director Security Architecture",
+      "Chief Information Officer",
+      "Chief Counsel - Privacy / Chief Risk Officer"
+    ],
+    "lookalike_hint": "A legacy, ops-heavy rental or mobility firm would typically show several signs before buying. Engineering headcount is roughly flat (+3\u20134%) while new software-engineering directors are hired. The 10-K explicitly ties AI to software development. The company is already experimenting with low-code or Databricks GenAI tooling. A wave of security, privacy and risk leadership hires means governance answers are needed early. Treat employee certification posts as noise and some post dates as unreliable."
+  },
+  "credits": 0.0,
+  "errors": []
+}

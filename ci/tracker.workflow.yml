@@ -1,0 +1,95 @@
+# Weekly tracker check (ara/tracker/, context/tracker/RELEVANCE.md): every rep's tracked companies, window 30d.
+# Runs `ara track check-all` with the repository secrets, then opens a pull request with the refreshed
+# context/tracker/<rep>/checks/ files and the static console copy (web/public/data/tracker/). A person merges it;
+# nothing is sent anywhere. Spend: about 1-6 Crustdata credits per tracked company (capped at 15 per company).
+# The deployed API runs the same check from the Render cron job in render.yaml (POST /tracker/check-all).
+name: tracker
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"  # Mondays 12:00 UTC, after the watchlist refresh
+  workflow_dispatch:
+    inputs:
+      window:
+        description: window to check (7d, 30d, 90d, 180d, 365d)
+        required: false
+        default: "30d"
+      rep:
+        description: only this rep (blank = every rep with tracked companies)
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CRUSTDATA_API_KEY: ${{ secrets.CRUSTDATA_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PARALLEL_API_KEY: ${{ secrets.PARALLEL_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install
+        run: |
+          uv venv .venv --python 3.12
+          uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Restore API cache (replays are free)
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ara-cache-${{ github.run_id }}
+          restore-keys: |
+            ara-cache-
+
+      - name: Check every tracked company
+        run: |
+          WINDOW="${{ inputs.window }}"
+          REP="${{ inputs.rep }}"
+          .venv/bin/ara track check-all --window "${WINDOW:-30d}" ${REP:+--rep "$REP"} -v
+
+      - name: Static console copy
+        run: .venv/bin/python -c "from ara.export_static import export_tracker; print(export_tracker())"
+
+      - name: Summarise
+        run: |
+          {
+            echo "## Tracker"
+            for d in context/tracker/*/; do
+              rep=$(basename "$d")
+              [ -f "$d/companies.json" ] || continue
+              .venv/bin/ara track list --rep "$rep" || true
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open pull request with the refreshed checks
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/tracker
+          delete-branch: true
+          commit-message: "tracker: weekly check of tracked companies"
+          title: "Tracker: weekly check of tracked companies"
+          body: |
+            Automated by `.github/workflows/tracker.yml`.
+
+            Each check lists the updates that cleared the relevance rules (`context/tracker/RELEVANCE.md`, code in
+            `ara/tracker/relevance.py`) and every suppressed candidate with its reason. Quotes are verified verbatim
+            against their source; scores are computed in code.
+          labels: context, tracker
+          add-paths: |
+            context/tracker/
+            web/public/data/tracker/

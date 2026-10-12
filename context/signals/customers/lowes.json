@@ -1,0 +1,590 @@
+{
+  "slug": "lowes",
+  "name": "Lowe's",
+  "domain": "lowes.com",
+  "industry": "retail",
+  "industry_crustdata": "Retail",
+  "employee_range": "10001+",
+  "company_id": 681040,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "a239aa96d5e94926",
+      "slug": "lowes",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 106108 -> 112908 (+6.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 6.4
+      }
+    },
+    {
+      "id": "c164132bbc6bed40",
+      "slug": "lowes",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2733 -> 2749 (+0.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.6
+      }
+    },
+    {
+      "id": "ceb9db80202bbb99",
+      "slug": "lowes",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 2550 -> 2609 (+2.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 2.3
+      }
+    },
+    {
+      "id": "2390bacd5f6d0891",
+      "slug": "lowes",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-09-30",
+      "title": "Funding: post_ipo_debt (22000000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 244,
+      "meta": {}
+    },
+    {
+      "id": "d83ad6d1dfff25e8",
+      "slug": "lowes",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Shyam Palani: Director of Technology \u2013 Everywhere Commerce , Omni-Channel Product Content Platform & SRE",
+      "quote": "Director of Technology \u2013 Everywhere Commerce , Omni-Channel Product Content Platform & SRE",
+      "url": "https://www.linkedin.com/in/shyam-kumar-palani",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "f2e4a091235f9635",
+      "slug": "lowes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Will Saake: Senior Director, Technology - Stores Post Purchase & Mobility",
+      "quote": "Senior Director, Technology - Stores Post Purchase & Mobility",
+      "url": "https://www.linkedin.com/in/willsaake",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "ec9fa573e4269b3b",
+      "slug": "lowes",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Nicholas Rabiipour: Director - Store Ops AI & Innovation",
+      "quote": "Director - Store Ops AI & Innovation",
+      "url": "https://www.linkedin.com/in/nicholas-rabiipour-219b0267",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "254bbb4b742647d6",
+      "slug": "lowes",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Venkataraman Vaithyanathan: Sr Director of AI engineering",
+      "quote": "Sr Director of AI engineering",
+      "url": "https://www.linkedin.com/in/venkataraman-vaithyanathan-29453a29",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "069bbce0f9ebc1ec",
+      "slug": "lowes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Vetrivel Dev: Sr Director, Software Engineering",
+      "quote": "Sr Director, Software Engineering",
+      "url": "https://www.linkedin.com/in/vetrivel-dev-b9610b6b",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "fdc94d8ffc559f4f",
+      "slug": "lowes",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Erika Lopez-Tello: Corporate Board Liaison | Executive Support to SVP, Corporate Governance & Chief Compliance Officer",
+      "quote": "Corporate Board Liaison | Executive Support to SVP, Corporate Governance & Chief Compliance Officer",
+      "url": "https://www.linkedin.com/in/elopeztello",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Data Privacy & Governance"
+      }
+    },
+    {
+      "id": "b131bfcf582780dc",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-10",
+      "title": "company page post by Lowe's Companies, Inc. ()",
+      "quote": "Proven across 1,700+ stores, Meridius is not just a vendor-led upgrade, but a retailer-built platform designed for modernization without disruption.",
+      "url": "https://www.linkedin.com/posts/lowe%27s-home-improvement_nrf2026-meridius-builtbyretailersforretailers-activity-7416475337208823808-YLWk",
+      "tier": 1,
+      "days_before_conversion": 111,
+      "meta": {
+        "reactions": 172
+      }
+    },
+    {
+      "id": "6cf3a8a015a03bd2",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-01",
+      "title": "employee post by Seemantini Godbole (Executive Vice President, Chief Information and AI Officer)",
+      "quote": "We\u2019ve already seen generative AI transform how we work and serve our customers.",
+      "url": "https://www.linkedin.com/posts/seemantini-godbole-241a4a1_openai-unveils-gpt-5-its-latest-and-most-activity-7360002371625578496-IHA1",
+      "tier": 1,
+      "days_before_conversion": 273,
+      "meta": {
+        "reactions": 633
+      }
+    },
+    {
+      "id": "ab316c22f4bda372",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Neelima Sharma (SVP ECommerce and Omni Commerce Product & Technology)",
+      "quote": "Lowe's Companies, Inc.\u2019s Digital is bringing you a Generative AI based Experience to style your space.",
+      "url": "https://www.linkedin.com/posts/neelimasharma_lowesdigital-activity-7237554738572001282-kCmB",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 597
+      }
+    },
+    {
+      "id": "1bf161140cb176af",
+      "slug": "lowes",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2026-04-15",
+      "title": "employee post by Rick Adams (Sr. Director of Agile Operations)",
+      "quote": "In 1961, Dorothy Vaughan saw the IBM 7090 mainframe arrive and knew the era of manual \"human computers\" was ending.",
+      "url": "https://www.linkedin.com/posts/rick-adams-b439212b_ai-futureofwork-upskilling-activity-7440351825309896705-kGn2",
+      "tier": 1,
+      "days_before_conversion": 47,
+      "meta": {
+        "reactions": 503
+      }
+    },
+    {
+      "id": "9c5ca9d08b7d4424",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-12",
+      "title": "employee post by Dr. Srinivas Rao Ladi (Director of Software Engineering)",
+      "quote": "Alongside our talented engineers, we leveraged a powerful ecosystem of automation and agentic AI-driven tools that enabled seamless anomaly detection, intelligent alerting, and faster-than-ever issue triage.",
+      "url": "https://www.linkedin.com/posts/dr-srinivas-rao-ladi-33199b3b_celebrating-our-team-leadership-ai-driven-activity-7402357478140620801-Qrmh",
+      "tier": 1,
+      "days_before_conversion": 171,
+      "meta": {
+        "reactions": 456
+      }
+    },
+    {
+      "id": "ff89a1849ee5451c",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-02",
+      "title": "employee post by Austin Kerby (Sr. Manager, AI Product-Engineering)",
+      "quote": "With Agentic browsers on the rise, we\u2019re bringing our customers along on the AI journey as it reinvents how home improvement gets done.",
+      "url": "https://www.linkedin.com/posts/austin-e-kerby_lowes-companies-inc-x-perplexity-yesterday-activity-7379942845971046400-X_cd",
+      "tier": 1,
+      "days_before_conversion": 211,
+      "meta": {
+        "reactions": 413
+      }
+    },
+    {
+      "id": "04bf21344350041e",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-07",
+      "title": "employee post by Oguz Sarkut (Lead Product Manager - Agentic AI Experiences)",
+      "quote": "With a strong #GenAI foundation, we deliver timely and trustworthy guidance for customers and their homes.",
+      "url": "https://www.linkedin.com/posts/osarkut_mylow-llm-genai-activity-7398771542240743424-zlgD",
+      "tier": 1,
+      "days_before_conversion": 176,
+      "meta": {
+        "reactions": 310
+      }
+    },
+    {
+      "id": "03280693e23571d8",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-07",
+      "title": "employee post by Neelima Sharma (SVP ECommerce and Omni Commerce Product & Technology)",
+      "quote": "At Lowe\u2019s, our long-standing customer-first culture is what positions us to lead in this new agentic era.",
+      "url": "https://www.linkedin.com/posts/neelimasharma_lowestech-ecommerce-seo-ugcPost-7416830458711384065-druG",
+      "tier": 1,
+      "days_before_conversion": 114,
+      "meta": {
+        "reactions": 284
+      }
+    },
+    {
+      "id": "17aeea9b242d2914",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-12",
+      "title": "employee post by Neelima Sharma (SVP ECommerce and Omni Commerce Product & Technology)",
+      "quote": "Reflecting on an incredible panel discussion with Carrie Tharp Fiona Tan Jill Kramer  on AI and Agentic AI at Google Cloud Next '25!",
+      "url": "https://www.linkedin.com/posts/neelimasharma_lowestech-googlecloudnext-retailtech-ugcPost-7316583715495686145-wCFv",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 281
+      }
+    },
+    {
+      "id": "bc5fe0326820e9cb",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Monish Matthias (Senior Director of Engineering)",
+      "quote": "\u2022 Introduction to Generative AI (GenAI)",
+      "url": "https://www.linkedin.com/posts/mmonish_ai-mlops-genai-activity-7318517868197748736-SXY5",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "reactions": 267
+      }
+    },
+    {
+      "id": "c2de0f77415ef63d",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Oguz Sarkut (Lead Product Manager - Agentic AI Experiences)",
+      "quote": "Had a fantastic time at the #Lowes Tech Fair last week, where our team showcased Style Your Space \u2013 our latest #GenAI feature on the Lowe\u2019s app.",
+      "url": "https://www.linkedin.com/posts/osarkut_lowes-genai-customerexperience-activity-7261496472989220866-2oXw",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 155
+      }
+    },
+    {
+      "id": "9ff54a541c8e6516",
+      "slug": "lowes",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-25",
+      "title": "'AI Can Write Code, But It Can't Climb A 12-Foot Ladder': Lowe's CEO Draws A Line \u2014 OpenAI Chair Is Not Convinced That AI Runs All Consumer Decisions",
+      "quote": "# 'AI Can Write Code, But It Can't Climb A 12-Foot Ladder': Lowe's CEO Draws A Line \u2014 OpenAI Chair Is Not Convinced That AI Runs All Consumer Decisions\n\n'AI Can Write Code, But It Can't Climb A 12-Foot Ladder': Lowe's CEO Draws A Line \u2014 OpenAI Chair Is Not Convinced That AI Runs All Consumer Decisio",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ai-write-code-cant-climb-173116291.html",
+      "tier": 3,
+      "days_before_conversion": 37,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "29ab4711b5f2b8c3",
+      "slug": "lowes",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-02-13",
+      "title": "Lowe's cuts 600 corporate jobs in restructuring - Charlotte Business Journal",
+      "quote": "Lowe's cuts 600 corporate jobs in restructuring - Charlotte Business Journal\n\nLowe's cuts 600 corporate jobs in restructuring - Charlotte Business Journal\n\n**For the exclusive use of**\n\nFrom the Charlotte Business Journal:\n\nhttps://www.bizjournals.com/charlotte/news/2026/02/13/lowes-layoffs-jobs-tec",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/02/13/lowes-layoffs-jobs-technology-retail.html",
+      "tier": 3,
+      "days_before_conversion": 108,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "ac13f1029c2b9f1f",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-03-23",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "tier": 1,
+      "days_before_conversion": 70,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "ae82b4a751adbcce",
+      "slug": "lowes",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-08-20",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000162/exhibit2108202025.htm",
+      "tier": 1,
+      "days_before_conversion": 285,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "d2d7a6f827cbcf4e",
+      "slug": "lowes",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2026-03-23",
+      "title": "10-K mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "tier": 1,
+      "days_before_conversion": 70,
+      "meta": {
+        "form": "10-K"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "James Erwin",
+      "title": "Senior Director, Information Security | Deputy CISO",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-04-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/james-erwin-mba-cissp-a338b59"
+    },
+    {
+      "name": "Gage Saunders",
+      "title": "Director Information Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-08-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/gage-saunders"
+    },
+    {
+      "name": "Steve Campbell",
+      "title": "Director of Information Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2020-05-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/steve-campbell-cism-7447928"
+    },
+    {
+      "name": "Jefferson P.",
+      "title": "Sr. Director, Information Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-07-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/jeffersond322455532256642"
+    },
+    {
+      "name": "Venkataraman Vaithyanathan",
+      "title": "Sr Director of AI engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/venkataraman-vaithyanathan-29453a29"
+    },
+    {
+      "name": "Shyam Palani",
+      "title": "Director of Technology \u2013 Everywhere Commerce , Omni-Channel Product Content Platform & SRE",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/shyam-kumar-palani"
+    },
+    {
+      "name": "Shekar Sawant",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-05-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/shekarsawant"
+    },
+    {
+      "name": "Reyaz Shaik",
+      "title": "Director, Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/reyaz-shaik"
+    },
+    {
+      "name": "Abdul Majid",
+      "title": "Sr. Director, Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/abdulmajid1"
+    },
+    {
+      "name": "Amrita Sinha",
+      "title": "Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/amritasinha10"
+    },
+    {
+      "name": "Vijayalakshmi  Srinivasan ",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vijayalakshmi-srinivasan-b30b6b1b"
+    },
+    {
+      "name": "Roop G",
+      "title": "Director, Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/roopg"
+    },
+    {
+      "name": "Q Ali Bakhtiar",
+      "title": "Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-09-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/q-ali-bakhtiar-08280912"
+    },
+    {
+      "name": "Kunal Gupta",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rushtokunal"
+    },
+    {
+      "name": "Tarunam Verma",
+      "title": "Head of Engineering - Digital Experience, Personalization & Agentic AI",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2021-06-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/tarunamverma"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is circumstantial: there is no case study, no named champion, and only an approximate conversion date. The likely story is an exec-level AI mandate from the EVP Chief Information & AI Officer and the SVP Omni Commerce [6cf3a8a015a03bd2][ab316c22f4bda372][03280693e23571d8], echoed in the 10-K's AI/software-development language [ac13f1029c2b9f1f]. This met efficiency pressure: engineering headcount was flat [c164132bbc6bed40] and 600 corporate/tech jobs were cut [29ab4711b5f2b8c3]. Engineering leaders were already using agentic tooling [9c5ca9d08b7d4424]. A new Sr Director of AI Engineering [254bbb4b742647d6] and a new Sr Director, Software Engineering [069bbce0f9ebc1ec] arrived 4-5 months before conversion. The CEO's line that AI can write code [9ff54a541c8e6516] fits code-agent adoption. Most posts are about customer-facing GenAI, not developer tooling.",
+    "top_signal_event_ids": [
+      "29ab4711b5f2b8c3",
+      "c164132bbc6bed40",
+      "254bbb4b742647d6",
+      "069bbce0f9ebc1ec",
+      "9c5ca9d08b7d4424",
+      "6cf3a8a015a03bd2",
+      "ac13f1029c2b9f1f",
+      "9ff54a541c8e6516"
+    ],
+    "buying_center_pattern": "Inferred, not confirmed. Likely champions were the Sr Director of AI Engineering (new Jan 2026) and Sr Director / Director of Software Engineering, possibly joined by the new Director of Technology, Everywhere Commerce Platform & SRE. The executive sponsor and probable signer was the EVP, Chief Information & AI Officer, with the SVP Omni Commerce Product & Technology as a vocal AI advocate. Likely gatekeepers were the Information Security org (Deputy CISO, Directors of InfoSec), plus a compliance/governance touchpoint under the Chief Compliance Officer. There is no direct evidence of who actually signed or blocked.",
+    "approach_order": [
+      "Sr Director of AI Engineering (newly hired)",
+      "Sr Director / Director of Software Engineering",
+      "Director of Platform/SRE",
+      "Deputy CISO / Information Security",
+      "EVP Chief Information & AI Officer"
+    ],
+    "lookalike_hint": "Large retailer with a combined CIO+AI officer title and public exec GenAI/agentic posts. Engineering and IT headcount is flat (+0-2%) despite overall company growth. A corporate/tech layoff or restructuring has been announced. New Director-level AI engineering and software engineering hires appear within about 6 months. Annual filings mention AI alongside software development, and engineering directors post about agentic tooling for triage and ops."
+  },
+  "credits": 4.0,
+  "errors": []
+}

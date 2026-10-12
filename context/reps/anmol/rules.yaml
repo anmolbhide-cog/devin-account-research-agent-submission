@@ -1,0 +1,413 @@
+rep_id: anmol
+updated_at: '2026-10-10T23:07:51+00:00'
+thresholds:
+  promote_min_applicable: 8
+  promote_min_ratio: 0.75
+  demote_contradictions: 3
+rules:
+- id: 262ec45e16247386
+  scope: rep
+  scope_id: anmol
+  text: Keep the email body to three sentences or fewer
+  evidence_ids:
+  - 51073c52ceeea742
+  - 32db7e7471b6f41d
+  - b8fd1d78e93a3453
+  support: 3
+  applicable: 3
+  contradictions: 0
+  confidence: 1.0
+  status: retired
+  source: coach
+  evaluated_ids:
+  - 51073c52ceeea742
+  - 32db7e7471b6f41d
+  check:
+    kind: max_sentences
+    args:
+      n: 3
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: 7007bc941a5a6961
+  created_at: '2026-10-09T01:40:42+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: 51570bcbdb94cd2f
+  scope: rep
+  scope_id: anmol
+  text: Do not include numbers or metrics in the email
+  evidence_ids:
+  - 51073c52ceeea742
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: retired
+  source: note
+  evaluated_ids:
+  - 51073c52ceeea742
+  check: null
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: 262ec45e16247386
+  created_at: '2026-10-09T01:40:42+00:00'
+  updated_at: '2026-10-10T20:15:23+00:00'
+- id: 18580cf245248885
+  scope: rep
+  scope_id: anmol
+  text: Lead with a concrete integration relevant to the prospect's stack before any
+    other context
+  evidence_ids:
+  - 51073c52ceeea742
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: note
+  evaluated_ids:
+  - 51073c52ceeea742
+  check: null
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-09T01:40:42+00:00'
+  updated_at: '2026-10-09T04:07:51+00:00'
+- id: f059f8fc52b7d46d
+  scope: rep
+  scope_id: anmol
+  text: Do not include numeric metrics or statistics in the email
+  evidence_ids:
+  - 32db7e7471b6f41d
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: retired
+  source: note
+  evaluated_ids:
+  - 32db7e7471b6f41d
+  check: null
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: 262ec45e16247386
+  created_at: '2026-10-09T01:40:42+00:00'
+  updated_at: '2026-10-10T20:15:23+00:00'
+- id: 4175f7bd86b28949
+  scope: rep
+  scope_id: anmol
+  text: Open the email by leading with the product integration relevant to the prospect's
+    toolchain
+  evidence_ids:
+  - 32db7e7471b6f41d
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: note
+  evaluated_ids:
+  - 32db7e7471b6f41d
+  check: null
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-09T01:40:42+00:00'
+  updated_at: '2026-10-09T04:07:51+00:00'
+- id: 1ce5cb9b7847fe05
+  scope: rep
+  scope_id: anmol
+  text: Keep LinkedIn messages to two sentences or fewer
+  evidence_ids:
+  - b8fd1d78e93a3453
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - b8fd1d78e93a3453
+  check:
+    kind: max_sentences
+    args:
+      n: 2
+  enabled: true
+  formats:
+  - linkedin_message
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T20:15:23+00:00'
+  updated_at: '2026-10-10T20:15:23+00:00'
+- id: 3c5b08d9964c0038
+  scope: rep
+  scope_id: anmol
+  text: Drop the pleasantries; no warm-up openers or polite filler closers
+  evidence_ids:
+  - b8fd1d78e93a3453
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - b8fd1d78e93a3453
+  check:
+    kind: banned_phrase
+    args:
+      phrases:
+      - Hope you're doing well
+      - Hope you are doing well
+      - Hope you had a great weekend
+      - Hope all is well
+      - Thanks for your time
+      - Looking forward to hearing from you
+      - Have a great day
+      - Thank you in advance
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T20:15:23+00:00'
+  updated_at: '2026-10-10T20:15:23+00:00'
+- id: 5995136a02c04efa
+  scope: rep
+  scope_id: anmol
+  text: Never say 'I hope this finds you well'
+  evidence_ids:
+  - b8fd1d78e93a3453
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - b8fd1d78e93a3453
+  check:
+    kind: banned_phrase
+    args:
+      phrases:
+      - I hope this finds you well
+      - I hope this email finds you well
+      - Hope this finds you well
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T20:15:23+00:00'
+  updated_at: '2026-10-10T20:15:23+00:00'
+- id: 3b880d0e7872e4ff
+  scope: rep
+  scope_id: anmol
+  text: Always mention a number in emails and LinkedIn messages
+  evidence_ids:
+  - b8fd1d78e93a3453
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: retired
+  source: coach
+  evaluated_ids:
+  - b8fd1d78e93a3453
+  check:
+    kind: require_number
+    args: {}
+  enabled: true
+  formats:
+  - email
+  - linkedin_message
+  severity: gate
+  superseded_by: 53d105d6a0d557e2
+  created_at: '2026-10-10T20:15:23+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: 7007bc941a5a6961
+  scope: rep
+  scope_id: anmol
+  text: Keep emails to three sentences, counting the question as one
+  evidence_ids:
+  - 7905c944d1878b7e
+  - 51073c52ceeea742
+  - 32db7e7471b6f41d
+  - b8fd1d78e93a3453
+  support: 4
+  applicable: 4
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: max_sentences
+    args:
+      n: 3
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: ed3e800f91ae520a
+  scope: rep
+  scope_id: anmol
+  text: Never open with "Quick one" or "Hope you're well"
+  evidence_ids:
+  - 7905c944d1878b7e
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: banned_phrase
+    args:
+      phrases:
+      - Quick one
+      - Hope you're well
+      - Hope you are well
+  enabled: true
+  formats: []
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: 0becfe267e00a029
+  scope: rep
+  scope_id: anmol
+  text: Always include one real number, like a date, a headcount or a PR count
+  evidence_ids:
+  - 7905c944d1878b7e
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: require_number
+    args: {}
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: cbe127e21d4591ae
+  scope: rep
+  scope_id: anmol
+  text: End with one question they can answer in a sentence
+  evidence_ids:
+  - 7905c944d1878b7e
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: require_question
+    args: {}
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: 53d105d6a0d557e2
+  scope: rep
+  scope_id: anmol
+  text: Never ask for a meeting in the first message
+  evidence_ids:
+  - 7905c944d1878b7e
+  - b8fd1d78e93a3453
+  support: 2
+  applicable: 2
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: regex_forbid
+    args:
+      pattern: (?i)\b(call|meeting|chat|hop on|15 minutes|30 minutes|calendar|book
+        a time|grab time)\b
+      why: First touch must not ask for a meeting.
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: 9128c3d5c1e0e70b
+  scope: rep
+  scope_id: anmol
+  text: Open with "Hi <first name>," with a capital H
+  evidence_ids:
+  - 7905c944d1878b7e
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: greeting_form
+    args:
+      forms:
+      - Hi <first name>,
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'
+- id: aa9415ffb76c22c9
+  scope: rep
+  scope_id: anmol
+  text: Sign off with just "Anmol"
+  evidence_ids:
+  - 7905c944d1878b7e
+  support: 1
+  applicable: 1
+  contradictions: 0
+  confidence: 1.0
+  status: active
+  source: coach
+  evaluated_ids:
+  - 7905c944d1878b7e
+  check:
+    kind: signoff_form
+    args:
+      forms:
+      - Anmol
+  enabled: true
+  formats:
+  - email
+  severity: gate
+  superseded_by: null
+  created_at: '2026-10-10T23:07:51+00:00'
+  updated_at: '2026-10-10T23:07:51+00:00'

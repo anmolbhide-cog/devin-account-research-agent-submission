@@ -1,0 +1,31 @@
+{
+  "deal_id": "SYN-FS-002",
+  "company": "Lindqvist Capital Markets (fictional)",
+  "industry_group": "financial_services",
+  "closed_at": "2026-01-22",
+  "champion_title": "Head of Applied AI Center of Excellence",
+  "economic_buyer_title": "Group Chief Technology Officer",
+  "blocker_titles": [
+    "Head of AI Governance and Model Risk",
+    "Chief Information Security Officer",
+    "Head of Vendor Risk",
+    "General Counsel"
+  ],
+  "first_meeting_role": "Head of Applied AI Center of Excellence",
+  "meeting_sequence": [
+    "Head of Applied AI Center of Excellence",
+    "Head of AI Governance and Model Risk",
+    "Group Chief Technology Officer",
+    "Chief Information Security Officer",
+    "Head of Vendor Risk",
+    "General Counsel"
+  ],
+  "signals_before": [
+    "applied_ai_team",
+    "ai_native_mandate",
+    "devex_platform_org",
+    "data_platform_migration"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

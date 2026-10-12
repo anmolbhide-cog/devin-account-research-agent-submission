@@ -1,0 +1,1471 @@
+{
+  "slug": "nvidia",
+  "name": "Nvidia",
+  "domain": "nvidia.com",
+  "industry": "semiconductors",
+  "industry_crustdata": "Computer Hardware Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 6034612,
+  "conversion_date": "2026-09-08",
+  "window_start": "2025-09-08",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "3568324be2d76649",
+      "slug": "nvidia",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-09-06",
+      "title": "Headcount 41311 -> 51762 (+25.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 25.3
+      }
+    },
+    {
+      "id": "22e5e5618f7a59f1",
+      "slug": "nvidia",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Engineering headcount 23220 -> 23786 (+2.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 281,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.4
+      }
+    },
+    {
+      "id": "016cbefea9e075a9",
+      "slug": "nvidia",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Information Technology headcount 2877 -> 2998 (+4.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 281,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 4.2
+      }
+    },
+    {
+      "id": "766ad50ccbb5d768",
+      "slug": "nvidia",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-06-15",
+      "title": "Funding: post_ipo_debt (29095000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 85,
+      "meta": {}
+    },
+    {
+      "id": "917ed00c726d11f7",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Tashfeen Suleman: Director Engineering, Enterprise Data and AI Platform",
+      "quote": "Director Engineering, Enterprise Data and AI Platform",
+      "url": "https://www.linkedin.com/in/tashfeensuleman",
+      "tier": 2,
+      "days_before_conversion": 250,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "9b3f7f39dbbec0ec",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-08-01",
+      "title": "Ahmet O.: Director of Software Engineering. Semiconductor Inspection",
+      "quote": "Director of Software Engineering. Semiconductor Inspection",
+      "url": "https://www.linkedin.com/in/asozcan",
+      "tier": 2,
+      "days_before_conversion": 38,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b0b6098abc06f18f",
+      "slug": "nvidia",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Melissa Binde: VP, Cloud Reliability",
+      "quote": "VP, Cloud Reliability",
+      "url": "https://www.linkedin.com/in/mbinde",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "d05cdd6e34b9054b",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Snir Havdala: Director of Engineering, AI Infrastructure",
+      "quote": "Director of Engineering, AI Infrastructure",
+      "url": "https://www.linkedin.com/in/snir-havdala",
+      "tier": 2,
+      "days_before_conversion": 99,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "066bf655f113d65a",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Shung Chieh: Director of System Software and Product",
+      "quote": "Director of System Software and Product",
+      "url": "https://www.linkedin.com/in/shung-chieh",
+      "tier": 2,
+      "days_before_conversion": 219,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "aba31ff7a3d433e1",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Eric Ryan: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/ewryan",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "c9c9893e5a66e228",
+      "slug": "nvidia",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+      "quote": "Director, Open Source Ecosystem and Developer Platform",
+      "url": "https://www.linkedin.com/in/arunpgupta",
+      "tier": 2,
+      "days_before_conversion": 99,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "b2dfef2431378cb3",
+      "slug": "nvidia",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Julien S.: Deputy CISO, Vice President",
+      "quote": "Deputy CISO, Vice President",
+      "url": "https://www.linkedin.com/in/julien-s-0945019",
+      "tier": 2,
+      "days_before_conversion": 311,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "7e993c7934039dec",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-07-01",
+      "title": "Jakob Rodseth: Director, Technical Program Management",
+      "quote": "Director, Technical Program Management",
+      "url": "https://www.linkedin.com/in/jakobrodseth",
+      "tier": 2,
+      "days_before_conversion": 69,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "642d6acbc6dc524c",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Jamie Allan: Director - AI for Sports, AdTech & Enterprise Media",
+      "quote": "Director - AI for Sports, AdTech & Enterprise Media",
+      "url": "https://www.linkedin.com/in/jamieallanuk",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "88e5aa55a73420b0",
+      "slug": "nvidia",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Usha Rengaraju: Field CTO - AI and Generative AI (Developer Ecosystems)",
+      "quote": "Field CTO - AI and Generative AI (Developer Ecosystems)",
+      "url": "https://www.linkedin.com/in/usha-rengaraju-b570b7a2",
+      "tier": 2,
+      "days_before_conversion": 130,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "a43e9adba26c98c5",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Kalpesh Sanghvi: Director of Technology Enablement",
+      "quote": "Director of Technology Enablement",
+      "url": "https://www.linkedin.com/in/kalpeshsanghvi",
+      "tier": 2,
+      "days_before_conversion": 281,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "6986b25e7f072670",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Nikki P.: Sr. Director, AI Policy & Governance",
+      "quote": "Sr. Director, AI Policy & Governance",
+      "url": "https://www.linkedin.com/in/nikkidpope",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "81833ff3b71b47fa",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Esteban Papp: Director, Software Systems",
+      "quote": "Director, Software Systems",
+      "url": "https://www.linkedin.com/in/estebanpapp",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "bf553deafc4fa304",
+      "slug": "nvidia",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Christopher Stephens: Field CTO - Robotics and Industrial AI",
+      "quote": "Field CTO - Robotics and Industrial AI",
+      "url": "https://www.linkedin.com/in/pghbuckeye",
+      "tier": 2,
+      "days_before_conversion": 250,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Industrial & Process Engineering"
+      }
+    },
+    {
+      "id": "7710c85b6dc757b7",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Andrew L.: Vice President ML Compiler Software",
+      "quote": "Vice President ML Compiler Software",
+      "url": "https://www.linkedin.com/in/aling",
+      "tier": 2,
+      "days_before_conversion": 281,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "0ef914c5052c80d0",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Alexis Bruemmer: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/alexis-bruemmer-8b9a627",
+      "tier": 2,
+      "days_before_conversion": 250,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3fee66a5ace0a163",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Jasmine Jaksic: Senior Director of Engineering, GPU Software | Products",
+      "quote": "Senior Director of Engineering, GPU Software | Products",
+      "url": "https://www.linkedin.com/in/jjaksic",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "d4f62b12e3df0065",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Nathan Lord: Director, Engineering - Imaging Software",
+      "quote": "Director, Engineering - Imaging Software",
+      "url": "https://www.linkedin.com/in/lordinarynathan",
+      "tier": 2,
+      "days_before_conversion": 99,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "9c950397846f8034",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Jacob L.: Director, Deep Learning Institute",
+      "quote": "Director, Deep Learning Institute",
+      "url": "https://www.linkedin.com/in/jacobliberman",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "ec72f8a1faf8fdf6",
+      "slug": "nvidia",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-08-01",
+      "title": "AJ Nish: Director, Solutions Architecture - NVIDIA Cloud Partners",
+      "quote": "Director, Solutions Architecture - NVIDIA Cloud Partners",
+      "url": "https://www.linkedin.com/in/aj-nish",
+      "tier": 2,
+      "days_before_conversion": 38,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "f00c4406c23cde5a",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Howard Duggan: Director, Data Center Engineering Operations",
+      "quote": "Director, Data Center Engineering Operations",
+      "url": "https://www.linkedin.com/in/howardduggan",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "cf8f733be238e5a7",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Mala Devlin: Senior Director Technical Program Management - Omniverse",
+      "quote": "Senior Director Technical Program Management - Omniverse",
+      "url": "https://www.linkedin.com/in/maladevlin",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "5c619da7c7206be6",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Fan Zhang: Director of Software Engineering",
+      "quote": "Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/fanzhangfd",
+      "tier": 2,
+      "days_before_conversion": 311,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "755d563fd5bee3a5",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Hemant Malhotra: Director of Software Engineering",
+      "quote": "Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/hmalhotra",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "436fad2a6d7847d0",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Varun NotiBala: Director, Enterprise AI & Digital Transformations",
+      "quote": "Director, Enterprise AI & Digital Transformations",
+      "url": "https://www.linkedin.com/in/varun-notibala",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "8a7a4ac40f123a0a",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-09-01",
+      "title": "Santhosh Gopinath: Managing Director Energy & Utilities EMEA",
+      "quote": "Managing Director Energy & Utilities EMEA",
+      "url": "https://www.linkedin.com/in/santhoshgopinath",
+      "tier": 2,
+      "days_before_conversion": 7,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Environmental & Marine Engineering"
+      }
+    },
+    {
+      "id": "493e59c819303e24",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Nima Nejatti: Global Head of Solutions Architecture and Forward Deployed Engineering - Industries",
+      "quote": "Global Head of Solutions Architecture and Forward Deployed Engineering - Industries",
+      "url": "https://www.linkedin.com/in/nejatti",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "0c14088376446e7c",
+      "slug": "nvidia",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-08-01",
+      "title": "Sa\u0161a Zdjelar: Chief Security Officer & Head of Product Security",
+      "quote": "Chief Security Officer & Head of Product Security",
+      "url": "https://www.linkedin.com/in/sasazdjelar",
+      "tier": 2,
+      "days_before_conversion": 38,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "22ba8ed70271cf0f",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Prateek Gera: Sr Director, Product - AI Factories",
+      "quote": "Sr Director, Product - AI Factories",
+      "url": "https://www.linkedin.com/in/prateekgera",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "529f8375b8816c4f",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Firas Mahameed: Senior Director, Software Engineering",
+      "quote": "Senior Director, Software Engineering",
+      "url": "https://www.linkedin.com/in/firas-mahameed-80655790",
+      "tier": 2,
+      "days_before_conversion": 281,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "8e7ab792dabbc128",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-09-01",
+      "title": "Lisa Garrett: Director Infrastructure Engineering",
+      "quote": "Director Infrastructure Engineering",
+      "url": "https://www.linkedin.com/in/lisa-m-garrett",
+      "tier": 2,
+      "days_before_conversion": 7,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "e8943cddd0b34e33",
+      "slug": "nvidia",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Dathan Pattishall: Director of AI Factory Operations",
+      "quote": "Director of AI Factory Operations",
+      "url": "https://www.linkedin.com/in/dathan",
+      "tier": 2,
+      "days_before_conversion": 250,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "7fa2bef5262802b7",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Maximilian Baust: Senior Director Solution Architecture Industries EMEA",
+      "quote": "Senior Director Solution Architecture Industries EMEA",
+      "url": "https://www.linkedin.com/in/maximilian-baust-247b5465",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "327b9cd52a108da2",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Mahnaz M.: Director Technical Program Manager",
+      "quote": "Director Technical Program Manager",
+      "url": "https://www.linkedin.com/in/milani5",
+      "tier": 2,
+      "days_before_conversion": 250,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "d40d7938e8bce60b",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Elia Aluf-Medina: Director, Solutions Architect",
+      "quote": "Director, Solutions Architect",
+      "url": "https://www.linkedin.com/in/ealufmedina",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "862cee675b9b236b",
+      "slug": "nvidia",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Cameron Ferdinands: Director of Network and Datacenter Engineering",
+      "quote": "Director of Network and Datacenter Engineering",
+      "url": "https://www.linkedin.com/in/cameron-ferdinands-79526336",
+      "tier": 2,
+      "days_before_conversion": 219,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "c86045aba4434bc7",
+      "slug": "nvidia",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-09-09",
+      "title": "Job post: System Software Engineer, Content and Delivery",
+      "quote": "with Production experience with NVIDIA NIM as a strong plus.Experience in applying SRE principles to automate, enhance reliability, and improve performance in managed software development environments.Familiarity with Python applications and libraries such as Pytorch and Pandas, common error behaviors in GPU compute environments, and how they manifest in common frameworks as well as experience with services commonly used in DLI",
+      "url": "https://www.linkedin.com/jobs/view/4298186605",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "41c05a26a6e8e970",
+      "slug": "nvidia",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-09-09",
+      "title": "Job post: Senior HPC Support Engineer, InfiniBand - NVLink",
+      "quote": "TechnologiesAble to debug networking protocols using tools such as TCPDUMP and Wireshark or similar packet generation and analysis toolsBash/Python scripting abilitiesStrong organizational skills and able to prioritize/multi-task easily with limited supervisionIntegrating AI tools (Cursor, Gemini, ChatGPT, Copilot, Glean, etc.) into your daily workflow.Four-year degree from an accredited University, College, or equivalent experience in Computer Science, or Electrical or Computer Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4298199203",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "ae50a9d9633b9bea",
+      "slug": "nvidia",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-09-09",
+      "title": "Job post: Senior System Software Engineer, Build and Test Infrastructure",
+      "quote": "Monitor Code Coverage and perform Static Analysis (Coverity) for NVIDIA\u2019s AV software stack.",
+      "url": "https://www.linkedin.com/jobs/view/4298188539",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "code coverage"
+      }
+    },
+    {
+      "id": "94ad177996b58a6d",
+      "slug": "nvidia",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-09-09",
+      "title": "Job post: Senior System Software Engineer, Build and Test Infrastructure",
+      "quote": "Define, implement, and own the AV software code coverage strategy (statement, branch, MC/DC) for unit, integration, and safety reporting.Automate coverage collection in Bazel-based builds and integrate into CI/CD pipelines (GitLab/Jenkins/GitHub Actions).Build dashboards and reporting pipelines for developers, safety engineers, and auditors.",
+      "url": "https://www.linkedin.com/jobs/view/4298188539",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "ef379bb07d417b8d",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-14",
+      "title": "company page post by NVIDIA ()",
+      "quote": "NVIDIA and SAP are making specialized AI agents ready for enterprise work, with security, governance and execution controls built into SAP Business AI Platform.",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-sap-are-making-specialized-ai-activity-7460388397564702721-qwcp",
+      "tier": 1,
+      "days_before_conversion": 86,
+      "meta": {
+        "reactions": 5383
+      }
+    },
+    {
+      "id": "bb2e93de7a9039f0",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-15",
+      "title": "company page post by NVIDIA ()",
+      "quote": "For enterprises building the next generation of agentic AI, this means more powerful autonomous and domain-specific agents, backed by the inference performance and lowest cost per token.",
+      "url": "https://www.linkedin.com/posts/nvidia_anthropic-claude-models-are-now-generally-activity-7477420672034582528-fsr-",
+      "tier": 1,
+      "days_before_conversion": 55,
+      "meta": {
+        "reactions": 3297
+      }
+    },
+    {
+      "id": "a680893f70a3a60c",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-16",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Built on the NVIDIA Grace Blackwell architecture, DGX Spark integrates NVIDIA GPUs, CPUs, networking, CUDA libraries and NVIDIA AI software, accelerating agentic and physical AI development.",
+      "url": "https://www.linkedin.com/posts/nvidia_sparksomethingbig-activity-7383650279088410624-E-sI",
+      "tier": 1,
+      "days_before_conversion": 296,
+      "meta": {
+        "reactions": 3141
+      }
+    },
+    {
+      "id": "87fa0e74f4bc6e94",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-15",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Google Cloud and NVIDIA are expanding their partnership across agentic and physical AI.",
+      "url": "https://www.linkedin.com/posts/nvidia_googlecloudnext-activity-7452745183936561152-rwDs",
+      "tier": 1,
+      "days_before_conversion": 116,
+      "meta": {
+        "reactions": 3028
+      }
+    },
+    {
+      "id": "ceb2a97b3017d90b",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-13",
+      "title": "company page post by NVIDIA ()",
+      "quote": "What does it take to build an AI factory ready for the agentic era?",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidiagtc-nvidiagtc-ugcPost-7467671029293953024-gaSc",
+      "tier": 1,
+      "days_before_conversion": 87,
+      "meta": {
+        "reactions": 2884
+      }
+    },
+    {
+      "id": "62a693e6c6ca0311",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-09-04",
+      "title": "company page post by NVIDIA ()",
+      "quote": "NVIDIA and CrowdStrike are advancing agentic cyber defense with SafeMind, a new family of security models and harnesses built on NVIDIA Nemotron.",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-crowdstrike-advance-agentic-cyber-ugcPost-7500673714343145474-ByQD",
+      "tier": 1,
+      "days_before_conversion": 4,
+      "meta": {
+        "reactions": 2677
+      }
+    },
+    {
+      "id": "93e7bc45909a53cb",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-28",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Our CEO Jensen Huang took the stage earlier this week with Dell Technologies CEO Michael Dell to unveil a major update to the Dell AI Factory with NVIDIA, the full-stack platform powering the next wave of autonomous AI agents in the enterprise.",
+      "url": "https://www.linkedin.com/posts/nvidia_our-ceo-jensen-huang-took-the-stage-earlier-activity-7463290128933834752-ne9U",
+      "tier": 1,
+      "days_before_conversion": 103,
+      "meta": {
+        "reactions": 2498
+      }
+    },
+    {
+      "id": "6a5153ea275883d5",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-14",
+      "title": "company page post by NVIDIA ()",
+      "quote": "\ud83d\udde3\ufe0fNVIDIA Nemotron for agentic AI",
+      "url": "https://www.linkedin.com/posts/nvidia_ces2026-activity-7414061144396636160-Bban",
+      "tier": 1,
+      "days_before_conversion": 237,
+      "meta": {
+        "reactions": 2259
+      }
+    },
+    {
+      "id": "3008f32c24d9f8ab",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-26",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Introducing NVIDIA Vera \u2014 the CPU for agents, delivering 80% faster agentic task completion compared with x86 CPUs.",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidiavera-nvidiagtc-activity-7467064633657278464-eS5y",
+      "tier": 1,
+      "days_before_conversion": 74,
+      "meta": {
+        "reactions": 2199
+      }
+    },
+    {
+      "id": "f9165bbc8e394bd5",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-10",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Today we announced the NVIDIA Nemotron\u2122 3 family of open models, data, and libraries, offering a transparent and efficient foundation for building specialized agentic AI across industries.",
+      "url": "https://www.linkedin.com/posts/nvidia_today-we-announced-the-nvidia-nemotron-3-activity-7406354145550708737-Ofn3",
+      "tier": 1,
+      "days_before_conversion": 241,
+      "meta": {
+        "reactions": 2185
+      }
+    },
+    {
+      "id": "7ce6474a5910ca87",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-15",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Specialized AI agents help enterprises turn AI into systems built for their own workflows.",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidia-agent-toolkit-for-enterprise-ai-ugcPost-7475216099618340864-tr-z",
+      "tier": 1,
+      "days_before_conversion": 55,
+      "meta": {
+        "reactions": 1985
+      }
+    },
+    {
+      "id": "b65508afd3d51bfc",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-31",
+      "title": "company page post by NVIDIA ()",
+      "quote": "Vera is NVIDIA's first custom CPU, purpose-built for the age of agentic AI.",
+      "url": "https://www.linkedin.com/posts/nvidia_vera-cpu-delivery-ugcPost-7462260049533517826-bf1Z",
+      "tier": 1,
+      "days_before_conversion": 100,
+      "meta": {
+        "reactions": 1936
+      }
+    },
+    {
+      "id": "fbb9c51224934a3e",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-27",
+      "title": "employee post by Jensen Huang (Founder and CEO)",
+      "quote": "NemoClaw, Nemotron 3 Ultra, OpenShell, CUDA-X Skills \u2014 the full stack for building enterprise AI agents.",
+      "url": "https://www.linkedin.com/posts/jenhsunhuang_today-at-computex-in-taipei-i-had-the-opportunity-ugcPost-7467201890334789634-w2-d",
+      "tier": 1,
+      "days_before_conversion": 73,
+      "meta": {
+        "reactions": 17450
+      }
+    },
+    {
+      "id": "c82bccfb4d23a7e4",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-14",
+      "title": "employee post by Vishakha Sadhwani (Sr. Solutions Architect (AI Inference))",
+      "quote": "- Platform Engineering.",
+      "url": "https://www.linkedin.com/posts/vsadhwani_when-you-open-linkedin-for-5-minutes-and-activity-7478836226301554688-6aEn",
+      "tier": 1,
+      "days_before_conversion": 56,
+      "meta": {
+        "reactions": 2652
+      }
+    },
+    {
+      "id": "623c7c65e804ef10",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-30",
+      "title": "employee post by Chanran Kim (\ubd80\uc7a5 / Senior Developer Relations Manager)",
+      "quote": "\u2022 \uc81c\uc870\u00b7\ubc18\ub3c4\uccb4\u00b7\ub85c\ubd07 \ub4f1 \uad6d\ub0b4 \uc0b0\uc5c5 \ub9de\ucda4\ud615 Agentic AI",
+      "url": "https://www.linkedin.com/posts/chanran-kim_nvidia-kaist-nemotron-activity-7486329799238381568-xlus",
+      "tier": 1,
+      "days_before_conversion": 40,
+      "meta": {
+        "reactions": 2561
+      }
+    },
+    {
+      "id": "ab647e5a1c31f885",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-31",
+      "title": "employee post by Gloria Macia (Applied AI Architect | Digital Biology & AI Drug Discovery Lead)",
+      "quote": "It's a wonderful, fast-growing team at a remarkable moment agentic AI and accelerated computing are reshaping how we design molecules, model biology, and get therapies to patients.",
+      "url": "https://www.linkedin.com/posts/gloriamacia_nvidia-drugdiscovery-ai-activity-7459935772964630528-O8Wz",
+      "tier": 1,
+      "days_before_conversion": 100,
+      "meta": {
+        "reactions": 2457
+      }
+    },
+    {
+      "id": "fab7a1435c7a3c76",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-18",
+      "title": "employee post by Ingy Y. (Agents & Quantum Lead, Inception & Startups, EMEA)",
+      "quote": "Agentic AI has been central to my work for years.",
+      "url": "https://www.linkedin.com/posts/ingyyasser_nvidia-agenticai-quantumcomputing-activity-7450090627360468992-onoH",
+      "tier": 1,
+      "days_before_conversion": 143,
+      "meta": {
+        "reactions": 2445
+      }
+    },
+    {
+      "id": "0c6d939708c1e7a1",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-31",
+      "title": "employee post by Vishakha Sadhwani (Sr. Solutions Architect (AI Inference))",
+      "quote": "Learn LLM fundamentals before AI agents.",
+      "url": "https://www.linkedin.com/posts/vsadhwani_learn-linux-before-kubernetes-learn-networking-activity-7460335592573386752-aU2u",
+      "tier": 1,
+      "days_before_conversion": 100,
+      "meta": {
+        "reactions": 2381
+      }
+    },
+    {
+      "id": "7ccbe61c8dcd997e",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-13",
+      "title": "employee post by Jim Fan (Director & Distinguished Research Scientist)",
+      "quote": "Agentic robotics is here!",
+      "url": "https://www.linkedin.com/posts/drjimfan_the-power-of-the-claw-in-the-palm-of-a-robot-ugcPost-7445124430860656642-Emt0",
+      "tier": 1,
+      "days_before_conversion": 148,
+      "meta": {
+        "reactions": 2357
+      }
+    },
+    {
+      "id": "69649c7fd1c1a77c",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-14",
+      "title": "employee post by Jim Fan (Director & Distinguished Research Scientist)",
+      "quote": "There will be a full blooming industry for \"de-vibing\": dampening the slop and putting guardrails/accountability around agentic frameworks.",
+      "url": "https://www.linkedin.com/posts/drjimfan_litellm-has-been-compromised-with-a-vibe-coded-activity-7442263337607831552-6uNj",
+      "tier": 1,
+      "days_before_conversion": 147,
+      "meta": {
+        "reactions": 2229
+      }
+    },
+    {
+      "id": "882497d07a85d0c2",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-29",
+      "title": "employee post by Humphrey Shi (Vice President)",
+      "quote": "We\u2019re building the next generation of high-performance, multimodal, and agentic AI systems across the full stack: models, kernels, compilers, and hardware.",
+      "url": "https://www.linkedin.com/posts/humphreyshi_im-hiring-across-multiple-levels-ai-activity-7398082236778172416--QJr",
+      "tier": 1,
+      "days_before_conversion": 283,
+      "meta": {
+        "reactions": 2138
+      }
+    },
+    {
+      "id": "e264470f6b3e2fb1",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-01",
+      "title": "employee post by Vishakha Sadhwani (Sr. Solutions Architect (AI Inference))",
+      "quote": "\u2022 Crucial for platform engineering and internal developer platforms.",
+      "url": "https://www.linkedin.com/posts/vsadhwani_if-youre-pursuing-kubernetes-in-2026-here-ugcPost-7402400372020924416-rFt4",
+      "tier": 1,
+      "days_before_conversion": 250,
+      "meta": {
+        "reactions": 2086
+      }
+    },
+    {
+      "id": "a154f494eb16d3f8",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-08-28",
+      "title": "employee post by Vishakha Sadhwani (Sr. Solutions Architect (AI Inference))",
+      "quote": "\u2192 Agentic system design and harnessing agents effectively",
+      "url": "https://www.linkedin.com/posts/vsadhwani_just-when-you-think-youve-built-the-perfect-activity-7497666282478063616-rgal",
+      "tier": 1,
+      "days_before_conversion": 11,
+      "meta": {
+        "reactions": 2084
+      }
+    },
+    {
+      "id": "7594a5bcb343cf4e",
+      "slug": "nvidia",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-08-20",
+      "title": "Latest News | NVIDIA Newsroom",
+      "quote": "It underpins cloud computing, financial services, manufacturing, telecommunications, government and internet services by making technology accessible and observable to communities of ...\n\n[Read Blog](https://blogs.nvidia.com/blog/open-secure-ai-alliance/)\n\nJuly 26, 2026\n\n### [NVIDIA Harnesses Vera C",
+      "url": "https://nvidianews.nvidia.com/news/latest?pStoreID=bizclubgold%252525252525252525252525252525252525252525252525252F1000%252525252525252525252525252525252525252525252527%25252525252525252525252525252525252525252525255B0%25252525252525252525252525252525252525252525255D&page=157",
+      "tier": 3,
+      "days_before_conversion": 19,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "9889805fbeb95e8e",
+      "slug": "nvidia",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-03-25",
+      "title": "DGX Platform: Built for Enterprise AI | NVIDIA",
+      "quote": "# NVIDIA DGX Platform\n\nThe best of NVIDIA AI\u2014all in one place.\n\n[Watch Video](https://resources.nvidia.com/en-us-dgx-systems/eos-data-center-video)\n\n[Documentation](https://docs.nvidia.com/dgx/index.html) \u2002|\u2002 [Enterprise Support](https://www.nvidia.com/en-us/data-center/dgx-support/)\n\n### Overview\n\n",
+      "url": "https://www.nvidia.com/en-us/data-center/dgx-platform/",
+      "tier": 3,
+      "days_before_conversion": 167,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "e5380e9db2d5d730",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2026-07-10",
+      "title": "Nvidia CEO Jensen Huang Says Software Engineers Would Rather Build AI Agents Than Write Python Code",
+      "quote": "Skip to navigation Skip to main content Skip to right column\n\n### U.S. markets closed\n\nUS Markets\n\nUS Markets\n\nEurope Markets\n\nAsia Markets\n\nCryptocurrencies\n\nRates\n\nCommodities\n\nCurrencies\n\nU.S. markets closed\n\nS&P 500\n\n7,543.64\n\n\\+60.93 \\+0.81%\n\nDow 30\n\n52,487.41\n\n\\+139.02 \\+0.27%\n\nNasdaq\n\n26,158.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-says-173117209.html",
+      "tier": 3,
+      "days_before_conversion": 60,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "d5ae24b47863f7bb",
+      "slug": "nvidia",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-05-26",
+      "title": "Nvidia CEO has blunt message on AI layoffs in 2026 - TheStreet",
+      "quote": "1. Employment\n\n# Nvidia CEO has a blunt message on AI and layoffs in 2026\n\nJensen Huang stepped into one of the biggest debates in tech right now, and the position he took was not what most people expected from him\n\nMay 26, 2026 3:17 PM EDT\n\nBy [Hillary Remy](https://www.thestreet.com/author/hillary",
+      "url": "https://www.thestreet.com/employment/nvidias-ceo-has-a-blunt-message-on-ai-and-layoffs-in-2026-jensen-huang-layoffs-employments-jobs",
+      "tier": 3,
+      "days_before_conversion": 105,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "53734f6f7ca42eab",
+      "slug": "nvidia",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-05-16",
+      "title": "NVIDIA Hired 6,000 People in 2026 While Big Tech Cut Thousands",
+      "quote": "Nuvis logo mark Nuvis\n\nFeatures\n\nSmart Resume Writes the version that passes ATS. See how it works Auto-Apply Sends applications while you sleep. See how it works Interview Prep Practice with an AI that pushes back. See how it works Pipeline Tracker Every round in one schedule. See how it works Live",
+      "url": "https://nuvis.ai/blog/nvidia-hiring-2026-tech-layoffs-signal",
+      "tier": 3,
+      "days_before_conversion": 115,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "14a846d23376f2bb",
+      "slug": "nvidia",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-25",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "tier": 1,
+      "days_before_conversion": 195,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "2d8d18ca239e0731",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Chip design engineering teams",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c3b1dafe34c65082",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Aviation engineering teams",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b8e5665a894b21de",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Financial services engineering teams",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a9acf5e5b8b9367e",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Automotive engineering teams",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7caa08ad7a1e4d08",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: AI infrastructure engineering teams",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9ed38f411f88d20f",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Incident investigation (Devin Auto-Triage)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5520798d1d0a3cdc",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Security vulnerability finding and triage (Devin Security Swarm)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e8b8321b93d5455d",
+      "slug": "nvidia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-08",
+      "title": "Use case: Event-triggered task automation from Slack, GitHub, Linear, and other systems (Devin Automations)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-e",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Arun Gupta",
+      "title": "Director, Open Source Ecosystem and Developer Platform",
+      "seniority": "Director",
+      "sub_department": "Software Engineering",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/arunpgupta"
+    },
+    {
+      "name": "Rama Akkiraju",
+      "title": "VP, Enterprise AI",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2022-06-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/ramaakkiraju"
+    },
+    {
+      "name": "Ahmet O.",
+      "title": "Director of Software Engineering. Semiconductor Inspection",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/asozcan"
+    },
+    {
+      "name": "Pey Silvester",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/pey-silvester"
+    },
+    {
+      "name": "Snir Havdala",
+      "title": "Director of Engineering, AI Infrastructure",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/snir-havdala"
+    },
+    {
+      "name": "Eric Ryan",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/ewryan"
+    },
+    {
+      "name": "Tashfeen Suleman",
+      "title": "Director Engineering, Enterprise Data and AI Platform",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.9,
+      "url": "https://www.linkedin.com/in/tashfeensuleman"
+    },
+    {
+      "name": "Michael Kagan",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2020-05-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/mikagan"
+    },
+    {
+      "name": "emma parrish",
+      "title": "Regional CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2019-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/emma-parrish-a39071282"
+    },
+    {
+      "name": "Feng Han",
+      "title": "Distinguished Engineer/Director",
+      "seniority": "Director",
+      "sub_department": "Mechanical & Electrical Engineering",
+      "start_date": "2022-08-01",
+      "role": "technical_evaluator",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/hanfeng"
+    },
+    {
+      "name": "Jonathan Ross",
+      "title": "Chief Software Architect",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-12-01",
+      "role": "economic_buyer",
+      "fit": 0.85,
+      "url": "https://www.linkedin.com/in/ross-jonathan"
+    },
+    {
+      "name": "Joshua Patterson",
+      "title": "VP Data Processing, Solutions Architecture and Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2025-02-01",
+      "role": "technical_evaluator",
+      "fit": 0.8,
+      "url": "https://www.linkedin.com/in/pattersonjoshua"
+    },
+    {
+      "name": "Vanja Josifovski",
+      "title": "VP Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-05-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/vjosifovski"
+    },
+    {
+      "name": "Gail Frederick",
+      "title": "VP Software Engineering, DGX Cloud",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/gfred"
+    },
+    {
+      "name": "Nadav Eiron",
+      "title": "Vice President of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/nadav-eiron"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Chip design engineering teams",
+      "Aviation engineering teams",
+      "Financial services engineering teams",
+      "Automotive engineering teams",
+      "AI infrastructure engineering teams",
+      "Incident investigation (Devin Auto-Triage)",
+      "Security vulnerability finding and triage (Devin Security Swarm)",
+      "Event-triggered task automation from Slack, GitHub, Linear, and other systems (Devin Automations)"
+    ],
+    "pains_before": [
+      "Engineering time is finite, so ambitious, well-resourced teams leave products unbuilt",
+      "Critical upgrades are postponed",
+      "Vulnerabilities go unaddressed"
+    ],
+    "outcomes": [
+      "Cognition's run-rate revenue grew from $492M to almost $900M since the last round in May",
+      "Customers are rapidly expanding Devin adoption; monthly Devin usage in Agent Compute Units grew steeply from August 2025 to August 2026"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/series-e"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin: NVIDIA appears only as a logo in Cognition's Series E post, and its listed use cases [2d8d18ca239e0731][9ed38f411f88d20f] are generic, not NVIDIA-specific. Plausible drivers: job posts already asked engineers to use AI coding tools such as Cursor and Copilot [41c05a26a6e8e970]. Build/test teams were pushing coverage and static analysis across GitLab, Jenkins and GitHub Actions [ae50a9d9633b9bea][94ad177996b58a6d]. SRE roles carried GPU-environment toil [c86045aba4434bc7]. Top-down, the CEO framed engineers as agent builders rather than Python writers [e5380e9db2d5d730][fbb9c51224934a3e]. A new developer-platform director [c9c9893e5a66e228] and VP Cloud Reliability [b0b6098abc06f18f] are candidate sponsors. This was not cost-cutting, since headcount grew 25% [3568324be2d76649].",
+    "top_signal_event_ids": [
+      "41c05a26a6e8e970",
+      "94ad177996b58a6d",
+      "ae50a9d9633b9bea",
+      "c86045aba4434bc7",
+      "c9c9893e5a66e228",
+      "b0b6098abc06f18f",
+      "e5380e9db2d5d730",
+      "fbb9c51224934a3e",
+      "0c14088376446e7c",
+      "3568324be2d76649"
+    ],
+    "buying_center_pattern": "No champion or signer is named in the case study, so the following is inferred. Likely champions are the Director, Open Source Ecosystem and Developer Platform [c9c9893e5a66e228] and the Director of Engineering, AI Infrastructure [d05cdd6e34b9054b], with the VP, Enterprise AI a probable sponsor. The likely economic buyer is the Chief Technology Officer, with a Distinguished Engineer/Director as technical evaluator. Potential blockers are the Deputy CISO, Vice President [b2dfef2431378cb3] and the Chief Security Officer & Head of Product Security [0c14088376446e7c], hired 38 days pre-conversion. A Director & Distinguished Research Scientist publicly warned about agentic 'slop' and the need for guardrails [69649c7fd1c1a77c], so expect security and governance scrutiny.",
+    "approach_order": [
+      "Developer platform / DevEx director",
+      "Build & test infrastructure or SRE engineering director",
+      "VP Enterprise AI / AI infrastructure director",
+      "Distinguished Engineer (technical evaluator)",
+      "CISO / Product Security head (pre-empt blocker)",
+      "CTO (economic buyer)"
+    ],
+    "lookalike_hint": "A lookalike semiconductor firm would show several signals before buying. Job posts would list Cursor or Copilot as expected daily tools. Build/test roles would own coverage, MC/DC and static analysis across mixed GitLab, Jenkins and GitHub CI. SRE postings would mention GPU-environment debugging toil. Recent hires would include a developer-platform leader and a security leader. Leadership messaging would cast engineers as agent orchestrators, while headcount keeps growing (capacity expansion, not cost-cutting). Caveat: the NVIDIA case rests on a logo mention, so validate before weighting heavily."
+  },
+  "credits": 0.0,
+  "errors": []
+}

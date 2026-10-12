@@ -1,0 +1,1314 @@
+{
+ "markdown": "# Signal hierarchy (backtest)\n\nGenerated 2026-10-08T19:11:48 | customers 14 | controls 14 | window 180 days before conversion proxy | Crustdata credits this run: 42.11\n\nLift = smoothed P(feature | customer) / P(feature | control). Fisher exact is one-sided (greater). Rows with support < 6 are labelled *hypothesis*: not enough observations to rank on.\n\n## Ranked (lift > 1)\n\n| rank | feature | class | p_customer | p_control | lift | support | fisher p | median lead (days) | label |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | hiring_freeze_or_cut | efficiency_pressure | 0.07 | 0.00 | 3.00 | 1 | 0.500 | n/a | hypothesis |\n| 2 | new_leader_champion_role | new_leader_champion_role | 0.64 | 0.43 | 1.46 | 15 | 0.225 | 123 | weak |\n| 3 | ai_native_mandate | ai_native_mandate | 0.71 | 0.50 | 1.40 | 17 | 0.220 | 102 | weak |\n| 4 | devex_platform_org | devex_platform_org | 0.64 | 0.50 | 1.27 | 16 | 0.352 | 213 | weak |\n| 5 | applied_ai_team | applied_ai_team | 0.79 | 0.64 | 1.21 | 20 | 0.339 | 73 | weak |\n\n## Not predictive (lift <= 1 or no data)\n\n| feature | class | p_customer | p_control | lift | support | fisher p | label |\n|---|---|---|---|---|---|---|---|\n| headcount_acceleration | - | 0.43 | 0.43 | 1.00 | 12 | 0.648 | not predictive |\n| modernization_program | modernization_program | 0.21 | 0.29 | 0.78 | 7 | 0.808 | not predictive |\n| funding_event | - | 0.00 | 0.10 | 0.28 | 1 | 1.000 | hypothesis |\n\n## Feature definitions\n\n- `new_leader_champion_role` (class `new_leader_champion_role`): VP/Director/CXO in Engineering & Technology started inside the window\n- `devex_platform_org` (class `devex_platform_org`): leader with Developer Experience / Platform Engineering / Productivity in headline present by conversion\n- `applied_ai_team` (class `applied_ai_team`): leader with Applied AI / AI Engineering / AI CoE in headline present by conversion\n- `headcount_acceleration`: total headcount grew more than 5% over the 180 days before conversion\n- `hiring_freeze_or_cut` (class `efficiency_pressure`): total headcount fell more than 3% over the 180 days before conversion (proxy for efficiency pressure)\n- `funding_event`: last fundraise date inside the window\n- `ai_native_mandate` (class `ai_native_mandate`): employee LinkedIn post inside the window matching AI-first / coding agents / AI-native keywords\n- `modernization_program` (class `modernization_program`): employee LinkedIn post inside the window matching COBOL / mainframe / modernization keywords\n\n## Companies\n\n| slug | customer | conversion proxy | id | features present | error |\n|---|---|---|---|---|---|\n| nubank | yes | 2025-06-01 | 673667 | new_leader_champion_role, devex_platform_org, applied_ai_team, headcount_acceleration |  |\n| ctrl:phonepe.com | control | 2025-06-01 | 5729 | devex_platform_org, applied_ai_team, headcount_acceleration |  |\n| itau | yes | 2025-09-01 | 1035913 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate, modernization_program |  |\n| ctrl:hdfc.bank.in | control | 2025-09-01 | 1914 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate |  |\n| mercedes | yes | 2026-04-27 | 719991 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate, modernization_program |  |\n| ctrl:gm.com | control | 2026-04-27 | 5722 | new_leader_champion_role, devex_platform_org, applied_ai_team, headcount_acceleration, ai_native_mandate, modernization_program |  |\n| rvtech | yes | 2026-03-01 | 631519 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate |  |\n| ctrl:tatamotors.com | control | 2026-03-01 | 5038 | devex_platform_org, applied_ai_team, headcount_acceleration, ai_native_mandate, modernization_program |  |\n| geaerospace | yes | 2026-02-01 | 1137033 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate |  |\n| ctrl:safran-group.com | control | 2026-02-01 | 923300 | new_leader_champion_role, devex_platform_org, ai_native_mandate |  |\n| ramp | yes | 2025-05-01 | 689494 | applied_ai_team, headcount_acceleration |  |\n| ctrl:iciciprulife.com | control | 2025-05-01 | 2043 | funding_event |  |\n| bilt | yes | 2024-12-01 | 633062 | headcount_acceleration |  |\n| ctrl:arihantcapital.com | control | 2024-12-01 | 339 | - |  |\n| angellist | yes | 2025-08-01 | 631372 | - |  |\n| ctrl:hike.in | control | 2025-08-01 | 5740 | applied_ai_team |  |\n| ebanx | yes | 2026-07-22 | 6034174 | new_leader_champion_role, headcount_acceleration, ai_native_mandate |  |\n| ctrl:axis.bank.in | control | 2026-07-22 | 492 | applied_ai_team, headcount_acceleration |  |\n| ripple | yes | 2025-10-01 | 629266 | devex_platform_org, applied_ai_team, headcount_acceleration, ai_native_mandate |  |\n| ctrl:infoedge.in | control | 2025-10-01 | 2196 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate |  |\n| fefundinfo | yes | 2026-01-01 | 6036739 | applied_ai_team, ai_native_mandate, modernization_program |  |\n| ctrl:hdfc.com | control | 2026-01-01 | 1912 | - |  |\n| comarch | yes | 2026-03-01 | 822049 | new_leader_champion_role, devex_platform_org, applied_ai_team, hiring_freeze_or_cut, ai_native_mandate |  |\n| ctrl:airbnb.com | control | 2026-03-01 | 631480 | new_leader_champion_role, devex_platform_org, applied_ai_team, headcount_acceleration, ai_native_mandate, modernization_program |  |\n| litera | yes | 2025-11-01 | 703956 | new_leader_champion_role, devex_platform_org, applied_ai_team, ai_native_mandate |  |\n| ctrl:66degrees.com | control | 2025-11-01 | 1105720 | new_leader_champion_role, applied_ai_team, headcount_acceleration, modernization_program |  |\n| evinova | yes | 2026-02-01 | 1930052 | new_leader_champion_role, devex_platform_org, applied_ai_team, headcount_acceleration, ai_native_mandate |  |\n| ctrl:dlink.com | control | 2026-02-01 | 1097 | ai_native_mandate |  |\n",
+ "weights": {
+  "generated": "2026-10-08T19:11:49",
+  "note": null,
+  "credits": 42.11,
+  "weights": {
+   "new_leader_champion_role": {
+    "feature": "new_leader_champion_role",
+    "lift": 1.462,
+    "support": 15,
+    "p_value": 0.2247,
+    "window_days": 180,
+    "median_lead_days": 123,
+    "ceiling_override": null
+   },
+   "devex_platform_org": {
+    "feature": "devex_platform_org",
+    "lift": 1.267,
+    "support": 16,
+    "p_value": 0.3518,
+    "window_days": 180,
+    "median_lead_days": 213,
+    "ceiling_override": null
+   },
+   "applied_ai_team": {
+    "feature": "applied_ai_team",
+    "lift": 1.211,
+    "support": 20,
+    "p_value": 0.3388,
+    "window_days": 180,
+    "median_lead_days": 73,
+    "ceiling_override": null
+   },
+   "headcount_acceleration": {
+    "feature": "headcount_acceleration",
+    "lift": 1.0,
+    "support": 12,
+    "p_value": 0.6482,
+    "window_days": 180,
+    "median_lead_days": null,
+    "ceiling_override": null
+   },
+   "efficiency_pressure": {
+    "feature": "hiring_freeze_or_cut",
+    "lift": 3.0,
+    "support": 1,
+    "p_value": 0.5,
+    "window_days": 180,
+    "median_lead_days": null,
+    "ceiling_override": null
+   },
+   "funding_event": {
+    "feature": "funding_event",
+    "lift": 0.282,
+    "support": 1,
+    "p_value": 1.0,
+    "window_days": 180,
+    "median_lead_days": null,
+    "ceiling_override": null
+   },
+   "ai_native_mandate": {
+    "feature": "ai_native_mandate",
+    "lift": 1.4,
+    "support": 17,
+    "p_value": 0.22,
+    "window_days": 180,
+    "median_lead_days": 102,
+    "ceiling_override": null
+   },
+   "modernization_program": {
+    "feature": "modernization_program",
+    "lift": 0.778,
+    "support": 7,
+    "p_value": 0.8077,
+    "window_days": 180,
+    "median_lead_days": 50,
+    "ceiling_override": 4
+   }
+  }
+ },
+ "taxonomy": {
+  "version": 1,
+  "classes": [
+   {
+    "key": "modernization_program",
+    "label": "Modernization program",
+    "description": "A named legacy modernization or migration effort (COBOL, SAS, mainframe, .NET Framework, AngularJS, Clarion) that must move to a modern stack.",
+    "ceiling": 5,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "posts",
+     "web_news",
+     "edgar",
+     "transcripts"
+    ],
+    "keywords": [
+     "COBOL",
+     "mainframe",
+     "SAS",
+     ".NET Framework",
+     "AngularJS",
+     "legacy modernization",
+     "legacy migration",
+     "modernization program",
+     "application modernization",
+     "re-platform",
+     "replatform"
+    ],
+    "query_templates": [
+     "{company} legacy modernization mainframe COBOL",
+     "{company} application modernization program migration"
+    ],
+    "devin_use_case": "Legacy migration (COBOL/SAS to Python or Java, .NET Framework to .NET 8, AngularJS to React) run as parallel Devin sessions with human review on each PR.",
+    "proof_points": [
+     "itau",
+     "mercedes",
+     "comarch",
+     "cobol_automaker"
+    ]
+   },
+   {
+    "key": "version_upgrade_wave",
+    "label": "Version upgrade wave",
+    "description": "Framework or runtime upgrades in flight across many repos (Java 17/21, Spring Boot 3, .NET 8, React 18, Python 3, Angular 18), visible in PR titles, Renovate/Dependabot config, or job posts.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "github"
+    ],
+    "keywords": [
+     "Java 17",
+     "Java 21",
+     "Spring Boot 3",
+     ".NET 8",
+     ".NET 6",
+     "React 18",
+     "Python 3",
+     "Angular 18",
+     "Angular 17",
+     "Renovate",
+     "Dependabot",
+     "upgrade to",
+     "migrate to"
+    ],
+    "query_templates": [
+     "{company} Java 17 Spring Boot 3 upgrade"
+    ],
+    "devin_use_case": "Repo-by-repo dependency and framework upgrades (Java 8 to 17, Spring Boot 2 to 3, .NET Framework to 8, React 16 to 18) via Devin playbooks.",
+    "proof_points": [
+     "bilt"
+    ]
+   },
+   {
+    "key": "data_platform_migration",
+    "label": "Data platform migration",
+    "description": "Migration of a data platform or warehouse (to Snowflake, Databricks, dbt, Airflow, BigQuery) visible in data engineering roles.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "web_news"
+    ],
+    "keywords": [
+     "Snowflake",
+     "Databricks",
+     "dbt",
+     "Airflow",
+     "Redshift",
+     "BigQuery",
+     "data platform migration",
+     "warehouse migration",
+     "PySpark"
+    ],
+    "query_templates": [
+     "{company} Snowflake Databricks migration data platform"
+    ],
+    "devin_use_case": "Bulk SQL/ETL translation and data-class migrations (Redshift to Snowflake, Hive to Databricks, dbt model conversion) with parallel agents.",
+    "proof_points": [
+     "angellist",
+     "nubank"
+    ]
+   },
+   {
+    "key": "test_quality_push",
+    "label": "Test and quality push",
+    "description": "A surge in SDET/QE automation hiring, stated coverage targets, or regression automation programs.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "posts"
+    ],
+    "keywords": [
+     "SDET",
+     "test automation",
+     "code coverage",
+     "coverage target",
+     "Playwright",
+     "Selenium",
+     "quality engineering",
+     "regression suite",
+     "unit test coverage",
+     "automation framework"
+    ],
+    "query_templates": [
+     "{company} test automation quality engineering coverage"
+    ],
+    "devin_use_case": "Test generation and legacy-suite migration (Selenium to Playwright) to lift coverage from 50-60% to 80-90%.",
+    "proof_points": [
+     "litera",
+     "wpp"
+    ]
+   },
+   {
+    "key": "security_backlog",
+    "label": "Security remediation backlog",
+    "description": "Vulnerability remediation at scale (SonarQube, Veracode, Snyk, Fortify, Checkmarx findings; CVE SLAs) owned by engineering.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "posts"
+    ],
+    "keywords": [
+     "SonarQube",
+     "Veracode",
+     "Snyk",
+     "Fortify",
+     "Checkmarx",
+     "vulnerability remediation",
+     "CVE",
+     "remediation SLA",
+     "SAST",
+     "DAST"
+    ],
+    "query_templates": [
+     "{company} vulnerability remediation SonarQube Veracode"
+    ],
+    "devin_use_case": "Scan-report-driven remediation where Devin fixes findings and opens PRs with tests; security fixes in minutes instead of half-hour each.",
+    "proof_points": [
+     "itau"
+    ]
+   },
+   {
+    "key": "regulatory_code_change",
+    "label": "Regulatory code change",
+    "description": "A dated regulation or compliance deadline that forces code changes (tax ID formats, reporting standards, data residency, accessibility).",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "web_news",
+     "edgar"
+    ],
+    "keywords": [
+     "regulatory deadline",
+     "compliance deadline",
+     "DORA",
+     "PCI DSS 4",
+     "ISO 20022",
+     "accessibility compliance",
+     "WCAG",
+     "regulatory change",
+     "compliance remediation",
+     "data residency"
+    ],
+    "query_templates": [
+     "{company} regulatory deadline compliance software changes 2026"
+    ],
+    "devin_use_case": "Deadline-driven changes across many services (format changes, reporting fields) executed in parallel with traceable PRs.",
+    "proof_points": [
+     "itau"
+    ]
+   },
+   {
+    "key": "ai_native_mandate",
+    "label": "AI-native engineering mandate",
+    "description": "CEO/CTO statements about the share of code written by AI, productivity targets, or mandated adoption of coding agents.",
+    "ceiling": 5,
+    "kind": "need",
+    "sources": [
+     "posts",
+     "web_news",
+     "transcripts",
+     "jobs"
+    ],
+    "keywords": [
+     "AI-first",
+     "AI first",
+     "AI-native",
+     "AI coding agents",
+     "coding agents",
+     "written by AI",
+     "AI-generated code",
+     "AI agents",
+     "agentic",
+     "spec-driven development",
+     "AI-assisted development",
+     "engineering productivity"
+    ],
+    "query_templates": [
+     "{company} CEO AI code engineers productivity agents",
+     "{company} AI-first engineering coding agents mandate"
+    ],
+    "devin_use_case": "Standing up an agent-driven engineering program with measured PR throughput and merge rates; Devin as the autonomous track beside IDE assistants.",
+    "proof_points": [
+     "ramp",
+     "ebanx"
+    ]
+   },
+   {
+    "key": "devex_platform_org",
+    "label": "Developer experience or platform org",
+    "description": "A named Developer Experience, Developer Productivity, Engineering Effectiveness, or Platform Engineering organization with a leader.",
+    "ceiling": 5,
+    "kind": "timing",
+    "sources": [
+     "people",
+     "jobs",
+     "posts"
+    ],
+    "keywords": [
+     "Developer Experience",
+     "Developer Productivity",
+     "Engineering Effectiveness",
+     "Platform Engineering",
+     "Engineering Productivity",
+     "DevEx",
+     "Developer Platform",
+     "Internal Developer Platform"
+    ],
+    "query_templates": [
+     "{company} developer experience platform engineering"
+    ],
+    "devin_use_case": "Platform teams own the rollout; Devin playbooks and automations as a service across hundreds of repos.",
+    "proof_points": [
+     "fefundinfo"
+    ]
+   },
+   {
+    "key": "applied_ai_team",
+    "label": "Applied AI team inside engineering",
+    "description": "An Applied AI, AI Engineering, or AI Center of Excellence function inside engineering with a named lead.",
+    "ceiling": 5,
+    "kind": "timing",
+    "sources": [
+     "people",
+     "jobs",
+     "posts"
+    ],
+    "keywords": [
+     "Applied AI",
+     "AI Engineering",
+     "AI Center of Excellence",
+     "AI CoE",
+     "Enterprise AI",
+     "GenAI Engineering",
+     "AI Transformation",
+     "AI Platform"
+    ],
+    "query_templates": [
+     "{company} applied AI engineering team lead"
+    ],
+    "devin_use_case": "The applied AI team evaluates and operates coding agents; Devin API and managed sessions as a backend for internal agents.",
+    "proof_points": [
+     "ramp",
+     "citation"
+    ]
+   },
+   {
+    "key": "ai_tooling_in_jobs",
+    "label": "AI coding tools required in jobs",
+    "description": "Job posts that list Cursor, Copilot, Claude Code, Windsurf, or coding agents as required skills or daily tools.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "github"
+    ],
+    "keywords": [
+     "Cursor",
+     "GitHub Copilot",
+     "Copilot",
+     "Claude Code",
+     "Windsurf",
+     "coding agent",
+     "AI coding assistant",
+     "AI coding tools",
+     "Codex",
+     "CLAUDE.md",
+     ".cursorrules"
+    ],
+    "query_templates": [
+     "{company} engineers Cursor Copilot Claude Code"
+    ],
+    "devin_use_case": "Teams already using IDE assistants add Devin for the async, long-running backlog (migrations, test generation, triage).",
+    "proof_points": []
+   },
+   {
+    "key": "outsourcing_spend",
+    "label": "Outsourcing and SI spend",
+    "description": "Cognizant, Infosys, Endava, WPP, LTM, Accenture, TCS, Wipro, or Capgemini named as development vendors, or an SI relationship starting or ending.",
+    "ceiling": 4,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "web_news",
+     "posts"
+    ],
+    "keywords": [
+     "Cognizant",
+     "Infosys",
+     "Endava",
+     "Accenture",
+     "Tata Consultancy",
+     "TCS",
+     "Wipro",
+     "Capgemini",
+     "LTIMindtree",
+     "HCLTech",
+     "system integrator",
+     "managed services provider",
+     "offshore development"
+    ],
+    "query_templates": [
+     "{company} Cognizant OR Infosys OR Accenture OR TCS engineering contract"
+    ],
+    "devin_use_case": "Devin through the SI channel (Cognizant, Infosys, Endava, WPP, AHEAD) or as a lower-cost line beside outsourced delivery.",
+    "proof_points": [
+     "odyssey",
+     "endava",
+     "wpp"
+    ]
+   },
+   {
+    "key": "efficiency_pressure",
+    "label": "Efficiency pressure",
+    "description": "Transcript or news language about technology expense, engineering headcount constraints, hiring freezes, or layoffs.",
+    "ceiling": 4,
+    "kind": "timing",
+    "sources": [
+     "transcripts",
+     "web_news",
+     "edgar",
+     "posts"
+    ],
+    "keywords": [
+     "hiring freeze",
+     "reduction in force",
+     "layoffs",
+     "technology expense",
+     "cost reduction",
+     "headcount",
+     "cost discipline",
+     "efficiency",
+     "restructuring",
+     "do more with less",
+     "operating leverage"
+    ],
+    "query_templates": [
+     "{company} layoffs hiring freeze engineering 2026",
+     "{company} technology expense cost reduction engineering"
+    ],
+    "devin_use_case": "Hold or raise output with flat engineering headcount; measured productive engineering hours per session; the $10M productivity guarantee.",
+    "proof_points": []
+   },
+   {
+    "key": "repo_estate_multi_scm",
+    "label": "Large or multi-SCM repo estate",
+    "description": "GitHub Enterprise Server, Bitbucket Data Center, Azure DevOps, Perforce, or Gerrit in use, or a stated repo count.",
+    "ceiling": 3,
+    "kind": "need",
+    "sources": [
+     "jobs"
+    ],
+    "keywords": [
+     "GitHub Enterprise",
+     "Bitbucket",
+     "Azure DevOps",
+     "Perforce",
+     "Gerrit",
+     "GitLab",
+     "monorepo",
+     "repositories"
+    ],
+    "query_templates": [
+     "{company} GitHub Enterprise Bitbucket Azure DevOps"
+    ],
+    "devin_use_case": "Devin integrates with GHES, GitLab, Bitbucket DC, Azure DevOps, Perforce and Gerrit; playbooks across thousands of repos.",
+    "proof_points": [
+     "fefundinfo"
+    ]
+   },
+   {
+    "key": "oncall_toil",
+    "label": "On-call toil",
+    "description": "PagerDuty, Sentry, Datadog alert volume or alert fatigue in SRE/on-call roles.",
+    "ceiling": 3,
+    "kind": "need",
+    "sources": [
+     "jobs",
+     "posts"
+    ],
+    "keywords": [
+     "PagerDuty",
+     "Sentry",
+     "on-call",
+     "alert fatigue",
+     "incident response",
+     "toil",
+     "Datadog",
+     "SRE",
+     "site reliability"
+    ],
+    "query_templates": [
+     "{company} SRE on-call PagerDuty alert fatigue"
+    ],
+    "devin_use_case": "Auto-triage of incidents and Sentry issues (Slack + Datadog/Sentry MCP) with a first-pass investigation before a human is paged.",
+    "proof_points": [
+     "modal",
+     "crosby"
+    ]
+   },
+   {
+    "key": "new_leader_champion_role",
+    "label": "New leader in a champion role",
+    "description": "A VP or Director in engineering, platform, developer productivity, AI, cloud, or quality who started in the last 180 days.",
+    "ceiling": 3,
+    "kind": "timing",
+    "sources": [
+     "people"
+    ],
+    "keywords": [
+     "Engineering",
+     "Platform",
+     "Developer",
+     "Software",
+     "AI",
+     "Cloud",
+     "Data",
+     "Technology",
+     "Digital",
+     "Transformation",
+     "Architecture",
+     "Quality",
+     "SRE",
+     "DevOps",
+     "Modernization"
+    ],
+    "query_templates": [],
+    "devin_use_case": "New leaders set a 90-day agenda; an agent-driven modernization or productivity program is a visible early win.",
+    "proof_points": []
+   },
+   {
+    "key": "existing_devin_footprint",
+    "label": "Existing Devin footprint",
+    "description": "Devin or Windsurf (now Devin Desktop) named in job posts, skills, or employee posts.",
+    "ceiling": 5,
+    "kind": "timing",
+    "sources": [
+     "jobs",
+     "posts",
+     "web_news"
+    ],
+    "keywords": [
+     "Devin",
+     "Windsurf",
+     "Cognition AI",
+     "Cognition Labs",
+     "Devin Desktop"
+    ],
+    "query_templates": [
+     "{company} Devin Cognition AI software engineer agent"
+    ],
+    "devin_use_case": "Expansion from a team pilot to an org-wide program with usage dashboards and ACU governance.",
+    "proof_points": []
+   },
+   {
+    "key": "competitor_engagement",
+    "label": "Competitor engagement",
+    "description": "Target leaders posting about or reacting to Cursor, Claude Code, Copilot, Codex, or Factory content.",
+    "ceiling": 3,
+    "kind": "timing",
+    "sources": [
+     "posts"
+    ],
+    "keywords": [
+     "Cursor",
+     "Claude Code",
+     "GitHub Copilot",
+     "Copilot",
+     "Codex",
+     "Factory",
+     "coding agent"
+    ],
+    "query_templates": [],
+    "devin_use_case": "Leaders already evaluating agents; position Devin for the async, context-heavy work IDE assistants do not cover.",
+    "proof_points": []
+   },
+   {
+    "key": "earnings_tech_forward",
+    "label": "Earnings call technology-forward statement",
+    "description": "An earnings call or investor day statement about becoming more technology-forward, engineering productivity, software-defined products, or modernization timelines.",
+    "ceiling": 5,
+    "kind": "need",
+    "sources": [
+     "transcripts",
+     "web_news",
+     "edgar"
+    ],
+    "keywords": [
+     "software-defined",
+     "engineering productivity",
+     "modernization",
+     "technology investment",
+     "digital transformation",
+     "software development",
+     "AI",
+     "productivity",
+     "in-house software",
+     "software engineers"
+    ],
+    "query_templates": [
+     "{company} earnings call software engineering productivity AI"
+    ],
+    "devin_use_case": "Tie Devin to the stated program (software-defined vehicle, platform consolidation) with a scoped pilot and a measured throughput number.",
+    "proof_points": []
+   }
+  ]
+ },
+ "generated_at": "2026-10-08T19:11:48",
+ "meta": {
+  "customers": 14,
+  "controls": 14,
+  "window_days": 180,
+  "credits": 42.11,
+  "note": null,
+  "company_info_credits": 0.0,
+  "company_info_source": "context/signals/companies.crustdata.json (Crustdata /company/search by crustdata_company_id)",
+  "unresolved": []
+ },
+ "ranked": [
+  {
+   "rank": 1,
+   "feature": "hiring_freeze_or_cut",
+   "class": "efficiency_pressure",
+   "p_customer": 0.07,
+   "p_control": 0.0,
+   "lift": 3.0,
+   "support": 1,
+   "fisher_p": 0.5,
+   "median_lead_days": null,
+   "label": "hypothesis",
+   "definition": "total headcount fell more than 3% over the 180 days before conversion (proxy for efficiency pressure)"
+  },
+  {
+   "rank": 2,
+   "feature": "new_leader_champion_role",
+   "class": "new_leader_champion_role",
+   "p_customer": 0.64,
+   "p_control": 0.43,
+   "lift": 1.46,
+   "support": 15,
+   "fisher_p": 0.225,
+   "median_lead_days": 123,
+   "label": "weak",
+   "definition": "VP/Director/CXO in Engineering & Technology started inside the window"
+  },
+  {
+   "rank": 3,
+   "feature": "ai_native_mandate",
+   "class": "ai_native_mandate",
+   "p_customer": 0.71,
+   "p_control": 0.5,
+   "lift": 1.4,
+   "support": 17,
+   "fisher_p": 0.22,
+   "median_lead_days": 102,
+   "label": "weak",
+   "definition": "employee LinkedIn post inside the window matching AI-first / coding agents / AI-native keywords"
+  },
+  {
+   "rank": 4,
+   "feature": "devex_platform_org",
+   "class": "devex_platform_org",
+   "p_customer": 0.64,
+   "p_control": 0.5,
+   "lift": 1.27,
+   "support": 16,
+   "fisher_p": 0.352,
+   "median_lead_days": 213,
+   "label": "weak",
+   "definition": "leader with Developer Experience / Platform Engineering / Productivity in headline present by conversion"
+  },
+  {
+   "rank": 5,
+   "feature": "applied_ai_team",
+   "class": "applied_ai_team",
+   "p_customer": 0.79,
+   "p_control": 0.64,
+   "lift": 1.21,
+   "support": 20,
+   "fisher_p": 0.339,
+   "median_lead_days": 73,
+   "label": "weak",
+   "definition": "leader with Applied AI / AI Engineering / AI CoE in headline present by conversion"
+  }
+ ],
+ "not_predictive": [
+  {
+   "feature": "headcount_acceleration",
+   "class": null,
+   "p_customer": 0.43,
+   "p_control": 0.43,
+   "lift": 1.0,
+   "support": 12,
+   "fisher_p": 0.648,
+   "median_lead_days": null,
+   "label": "not predictive",
+   "definition": "total headcount grew more than 5% over the 180 days before conversion"
+  },
+  {
+   "feature": "modernization_program",
+   "class": "modernization_program",
+   "p_customer": 0.21,
+   "p_control": 0.29,
+   "lift": 0.78,
+   "support": 7,
+   "fisher_p": 0.808,
+   "median_lead_days": null,
+   "label": "not predictive",
+   "definition": "employee LinkedIn post inside the window matching COBOL / mainframe / modernization keywords"
+  },
+  {
+   "feature": "funding_event",
+   "class": null,
+   "p_customer": 0.0,
+   "p_control": 0.1,
+   "lift": 0.28,
+   "support": 1,
+   "fisher_p": 1.0,
+   "median_lead_days": null,
+   "label": "hypothesis",
+   "definition": "last fundraise date inside the window"
+  }
+ ],
+ "companies": [
+  {
+   "slug": "nubank",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-06-01",
+   "crustdata_id": 673667,
+   "name": "Nubank",
+   "domain": "nubank.com.br",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/b014b72d6a89a6c668e9eb81b1bfef9adca92c1a14dd2242bc4bc261020bdeac.jpg",
+   "industry": "Financial Services",
+   "country": "Brazil",
+   "headcount": 12536,
+   "linkedin_url": "https://www.linkedin.com/company/nubank",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:phonepe.com",
+   "is_customer": false,
+   "paired_with": "nubank",
+   "conversion_date": "2025-06-01",
+   "crustdata_id": 5729,
+   "name": "PhonePe",
+   "domain": "phonepe.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c89bac587afb0b9ecae4e22676a47626ce9670777e65408a379cb1806abc4943.jpg",
+   "industry": "Financial Services",
+   "country": "India",
+   "headcount": 20293,
+   "linkedin_url": "https://www.linkedin.com/company/phonepe-internet",
+   "features_present": [
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration"
+   ],
+   "error": null
+  },
+  {
+   "slug": "itau",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-09-01",
+   "crustdata_id": 1035913,
+   "name": "Itaú Unibanco",
+   "domain": "itau.com.br",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/01b41af4b17f907e0f0588ce557e5b0373602ef04631e380760ebd69956f982f.jpg",
+   "industry": "Banking",
+   "country": "Brazil",
+   "headcount": 113073,
+   "linkedin_url": "https://www.linkedin.com/company/itau",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:hdfc.bank.in",
+   "is_customer": false,
+   "paired_with": "itau",
+   "conversion_date": "2025-09-01",
+   "crustdata_id": 1914,
+   "name": "HDFC Bank",
+   "domain": "hdfc.bank.in",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8e39d9a8c43c63d52d2f562d97b25a6c1646094734fa80c1545b58736e3e212c.jpg",
+   "industry": "Banking",
+   "country": "India",
+   "headcount": 217452,
+   "linkedin_url": "https://www.linkedin.com/company/hdfc-bank",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "mercedes",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-04-27",
+   "crustdata_id": 719991,
+   "name": "Mercedes-Benz AG",
+   "domain": "mercedes-benz.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a1dde8a43b51733ce282c313c605b9be0969ea44e13cea955ed23d077986b355.jpg",
+   "industry": "Motor Vehicle Manufacturing",
+   "country": "Germany",
+   "headcount": 49334,
+   "linkedin_url": "https://www.linkedin.com/company/mercedes-benz_ag",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:gm.com",
+   "is_customer": false,
+   "paired_with": "mercedes",
+   "conversion_date": "2026-04-27",
+   "crustdata_id": 5722,
+   "name": "General Motors",
+   "domain": "gm.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/25f4b4f399793706de4baee90412ff54181017a4cfd3581ea082ecb2dfdded20.jpg",
+   "industry": "Motor Vehicle Manufacturing",
+   "country": "United States",
+   "headcount": 116521,
+   "linkedin_url": "https://www.linkedin.com/company/general-motors",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "rvtech",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-03-01",
+   "crustdata_id": 631519,
+   "name": "Rivian",
+   "domain": "rivian.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d980f40782213192bdfca6cdfbd8c1d5b2febf6e7f40a630081844e3af55259d.jpg",
+   "industry": "Motor Vehicle Manufacturing",
+   "country": "United States",
+   "headcount": 12128,
+   "linkedin_url": "https://www.linkedin.com/company/rivian",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:tatamotors.com",
+   "is_customer": false,
+   "paired_with": "rvtech",
+   "conversion_date": "2026-03-01",
+   "crustdata_id": 5038,
+   "name": "Tata Motors",
+   "domain": "tatamotors.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/dcff96e5781921eee7abcfd362c949035c11677b23111f0902e399ef15da1e38.jpg",
+   "industry": "Motor Vehicle Manufacturing",
+   "country": "India",
+   "headcount": 78356,
+   "linkedin_url": "https://www.linkedin.com/company/tata-motors",
+   "features_present": [
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "geaerospace",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-02-01",
+   "crustdata_id": 1137033,
+   "name": "GE Aerospace",
+   "domain": "geaerospace.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c04b956e76bb476013ce90ad10aa1874dd70d3aed7e80338f3cda00538e04346.jpg",
+   "industry": "Aviation and Aerospace Component Manufacturing",
+   "country": "United States",
+   "headcount": 115671,
+   "linkedin_url": "https://www.linkedin.com/company/geaerospace",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:safran-group.com",
+   "is_customer": false,
+   "paired_with": "geaerospace",
+   "conversion_date": "2026-02-01",
+   "crustdata_id": 923300,
+   "name": "Safran",
+   "domain": "safran-group.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/1a535c1d2707c1d21219799741ab084fbc49959ae2b875835ecc897920d5f812.jpg",
+   "industry": "Aviation and Aerospace Component Manufacturing",
+   "country": "France",
+   "headcount": 75730,
+   "linkedin_url": "https://www.linkedin.com/company/safran",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ramp",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-05-01",
+   "crustdata_id": 689494,
+   "name": "Ramp",
+   "domain": "ramp.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/902f40b9769d972f97dcdeb9fbca2e36a6bea5d2bf7f4047cfe307bbeb383229.jpg",
+   "industry": "Financial Services",
+   "country": "United States",
+   "headcount": 7490,
+   "linkedin_url": "https://www.linkedin.com/company/ramp",
+   "features_present": [
+    "applied_ai_team",
+    "headcount_acceleration"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:iciciprulife.com",
+   "is_customer": false,
+   "paired_with": "ramp",
+   "conversion_date": "2025-05-01",
+   "crustdata_id": 2043,
+   "name": "ICICI Prudential Life Insurance Company Limited",
+   "domain": "iciciprulife.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/2502cb419e3985245e8e578474c7159e1196c67ed32e14c65d88427cf127a483.jpg",
+   "industry": "Insurance",
+   "country": "India",
+   "headcount": 32490,
+   "linkedin_url": "https://www.linkedin.com/company/icici-prudential-life-insurance-company-limited",
+   "features_present": [
+    "funding_event"
+   ],
+   "error": null
+  },
+  {
+   "slug": "bilt",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2024-12-01",
+   "crustdata_id": 633062,
+   "name": "Bilt",
+   "domain": "bilt.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/ad670076609d260935617292fca49b73a98fd310b9abd1eb69b14f6152fa7cce.jpg",
+   "industry": "Financial Services",
+   "country": "United States",
+   "headcount": 438,
+   "linkedin_url": "https://www.linkedin.com/company/biltrewards",
+   "features_present": [
+    "headcount_acceleration"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:arihantcapital.com",
+   "is_customer": false,
+   "paired_with": "bilt",
+   "conversion_date": "2024-12-01",
+   "crustdata_id": 339,
+   "name": "Arihant Capital Markets Ltd",
+   "domain": "arihantcapital.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/9451e926960a8f990d95765cb1eea4e9fc837a7661ef407e21ead5644d5fd127.jpg",
+   "industry": "Capital Markets",
+   "country": "India",
+   "headcount": 1060,
+   "linkedin_url": "https://www.linkedin.com/company/arihant-capital-markets-ltd",
+   "features_present": [],
+   "error": null
+  },
+  {
+   "slug": "angellist",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-08-01",
+   "crustdata_id": 631372,
+   "name": "AngelList",
+   "domain": "angellist.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/17994b35311dda216d6578573c3bdc5e7c0eb4111415602fae33954aca936bd9.jpg",
+   "industry": "Technology, Information and Internet",
+   "country": "United States",
+   "headcount": 540,
+   "linkedin_url": "https://www.linkedin.com/company/angellist",
+   "features_present": [],
+   "error": null
+  },
+  {
+   "slug": "ctrl:hike.in",
+   "is_customer": false,
+   "paired_with": "angellist",
+   "conversion_date": "2025-08-01",
+   "crustdata_id": 5740,
+   "name": "Hike",
+   "domain": "hike.in",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/797210adc25634b134f30627fed20a6b8ee1626cbfa95aec2b4c780f94a3635f.jpg",
+   "industry": "Technology, Information and Internet",
+   "country": "India",
+   "headcount": 388,
+   "linkedin_url": "https://www.linkedin.com/company/hike",
+   "features_present": [
+    "applied_ai_team"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ebanx",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-07-22",
+   "crustdata_id": 6034174,
+   "name": "EBANX",
+   "domain": "ebanx.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/f41d69e89777ca55c001b5297540cd43c27a9f53d297ed697b0365fd37c2b32f.jpg",
+   "industry": "Financial Services",
+   "country": "Brazil",
+   "headcount": 926,
+   "linkedin_url": "https://www.linkedin.com/company/ebanx",
+   "features_present": [
+    "new_leader_champion_role",
+    "headcount_acceleration",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:axis.bank.in",
+   "is_customer": false,
+   "paired_with": "ebanx",
+   "conversion_date": "2026-07-22",
+   "crustdata_id": 492,
+   "name": "Axis Bank Limited",
+   "domain": "axis.bank.in",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8401b1df10988cb0e24423a41ba6e17e2577b059b8f3a9bf402a861131da4b75.jpg",
+   "industry": "Banking",
+   "country": "India",
+   "headcount": 8195,
+   "linkedin_url": "https://www.linkedin.com/company/axis-bank-limited-outsouces-",
+   "features_present": [
+    "applied_ai_team",
+    "headcount_acceleration"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ripple",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-10-01",
+   "crustdata_id": 629266,
+   "name": "Ripple",
+   "domain": "ripple.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0019a4dda26a223b61491123e6e63262a6b59cd599d7a915071bf2c6dfe5fb72.jpg",
+   "industry": "Technology, Information and Internet",
+   "country": "United States",
+   "headcount": 2249,
+   "linkedin_url": "https://www.linkedin.com/company/ripple",
+   "features_present": [
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:infoedge.in",
+   "is_customer": false,
+   "paired_with": "ripple",
+   "conversion_date": "2025-10-01",
+   "crustdata_id": 2196,
+   "name": "Info Edge India Ltd",
+   "domain": "infoedge.in",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bc58444dd32767bc387002e344144fd0b053c74b8d7e1ad9827308a02929e609.jpg",
+   "industry": "Technology, Information and Internet",
+   "country": "India",
+   "headcount": 5764,
+   "linkedin_url": "https://www.linkedin.com/company/info-edge-india-ltd",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "fefundinfo",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-01-01",
+   "crustdata_id": 6036739,
+   "name": "FE fundinfo",
+   "domain": "fefundinfo.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/6ad60f81e2af52e54cd71e7635a6996abdb574e6895c9a67c7b71369d501e4ef.jpg",
+   "industry": "Financial Services",
+   "country": "United Kingdom",
+   "headcount": 1250,
+   "linkedin_url": "https://www.linkedin.com/company/fefundinfo",
+   "features_present": [
+    "applied_ai_team",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:hdfc.com",
+   "is_customer": false,
+   "paired_with": "fefundinfo",
+   "conversion_date": "2026-01-01",
+   "crustdata_id": 1912,
+   "name": "HDFC Limited",
+   "domain": "hdfc.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/acac1921dc93856dc12c6423f2d3db2d5eecf99d200ac03fd825b24c2c554f52.jpg",
+   "industry": "Financial Services",
+   "country": "India",
+   "headcount": 11998,
+   "linkedin_url": "https://www.linkedin.com/company/hdfc",
+   "features_present": [],
+   "error": null
+  },
+  {
+   "slug": "comarch",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-03-01",
+   "crustdata_id": 822049,
+   "name": "Comarch",
+   "domain": "comarch.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d22bf7beb2d7ce90eab65f71e951c79ca44ad16fc01e183e015660fb1dbad14f.jpg",
+   "industry": "Software Development",
+   "country": "Poland",
+   "headcount": 4978,
+   "linkedin_url": "https://www.linkedin.com/company/comarch",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "hiring_freeze_or_cut",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:airbnb.com",
+   "is_customer": false,
+   "paired_with": "comarch",
+   "conversion_date": "2026-03-01",
+   "crustdata_id": 631480,
+   "name": "Airbnb",
+   "domain": "airbnb.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0fde49bc016086f183c3c0bee17d8fb4ab58fb0af264b3467400e4207871ebd0.jpg",
+   "industry": "Software Development",
+   "country": "United States",
+   "headcount": 72850,
+   "linkedin_url": "https://www.linkedin.com/company/airbnb",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "ai_native_mandate",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "litera",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2025-11-01",
+   "crustdata_id": 703956,
+   "name": "Litera",
+   "domain": "litera.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/423daca27b5c2f153749d762507072e5e9b58ebddecd7ef80623d690df4ab8fd.jpg",
+   "industry": "Artificial Intelligence",
+   "country": "United States",
+   "headcount": 1556,
+   "linkedin_url": "https://www.linkedin.com/company/literaai",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:66degrees.com",
+   "is_customer": false,
+   "paired_with": "litera",
+   "conversion_date": "2025-11-01",
+   "crustdata_id": 1105720,
+   "name": "66degrees",
+   "domain": "66degrees.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/22ac26277e7ea39059e82b7c044a1db9c34e2415a477bf4785a164b9eeb39f81.jpg",
+   "industry": "Artificial Intelligence",
+   "country": "United States",
+   "headcount": 1139,
+   "linkedin_url": "https://www.linkedin.com/company/66degrees",
+   "features_present": [
+    "new_leader_champion_role",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "modernization_program"
+   ],
+   "error": null
+  },
+  {
+   "slug": "evinova",
+   "is_customer": true,
+   "paired_with": null,
+   "conversion_date": "2026-02-01",
+   "crustdata_id": 1930052,
+   "name": "Evinova",
+   "domain": "evinova.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/baaae8cde476a173c33bf75d2e75073f044fd6f82d922a0d4a0344460a99d8ad.jpg",
+   "industry": "Software Development",
+   "country": null,
+   "headcount": 428,
+   "linkedin_url": "https://www.linkedin.com/company/evinova",
+   "features_present": [
+    "new_leader_champion_role",
+    "devex_platform_org",
+    "applied_ai_team",
+    "headcount_acceleration",
+    "ai_native_mandate"
+   ],
+   "error": null
+  },
+  {
+   "slug": "ctrl:dlink.com",
+   "is_customer": false,
+   "paired_with": "evinova",
+   "conversion_date": "2026-02-01",
+   "crustdata_id": 1097,
+   "name": "D-Link India Limited",
+   "domain": "dlink.com",
+   "logo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/5c7680cfc9efb351bc5cb1e2c66ecb8ed9bbb053a8a2871c7dacb3029abe7fb0.jpg",
+   "industry": "Computer Networking Products",
+   "country": "India",
+   "headcount": 2774,
+   "linkedin_url": "https://www.linkedin.com/company/d-link-india-limited",
+   "features_present": [
+    "ai_native_mandate"
+   ],
+   "error": null
+  }
+ ]
+}

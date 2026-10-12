@@ -1,0 +1,117 @@
+[
+ {
+  "id": "pat_20261011181333_02978b",
+  "status": "done",
+  "params": {
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "universe": "watchlist",
+   "limit": 25,
+   "domains": [],
+   "max_credits": 40.0,
+   "window_days": null,
+   "rep": "anmol"
+  },
+  "pattern_name": "AI-first post, then efficiency pressure within 90 days",
+  "started_at": "2026-10-11T22:13:35+00:00",
+  "finished_at": "2026-10-11T22:14:31+00:00",
+  "companies": 25,
+  "credits_used": 6.0,
+  "progress": {
+   "done": 25,
+   "total": 25
+  },
+  "matched": 8
+ },
+ {
+  "id": "pat_20261011181333_a5c2dd",
+  "status": "done",
+  "params": {
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "universe": "watchlist",
+   "limit": 25,
+   "domains": [],
+   "max_credits": 40.0,
+   "window_days": null,
+   "rep": "anmol"
+  },
+  "pattern_name": "New engineering leader + Efficiency pressure",
+  "started_at": "2026-10-11T22:13:33+00:00",
+  "finished_at": "2026-10-11T22:13:35+00:00",
+  "companies": 25,
+  "credits_used": 4.71,
+  "progress": {
+   "done": 25,
+   "total": 25
+  },
+  "matched": 7
+ },
+ {
+  "id": "pat_20261010171048_ed3803",
+  "status": "done",
+  "params": {
+   "pattern_id": "then:headcount_growth+ai_native_mandate",
+   "universe": "fortune1000",
+   "limit": 25,
+   "domains": [],
+   "max_credits": 40.0,
+   "window_days": null,
+   "rep": "admin"
+  },
+  "pattern_name": "Fast headcount growth, then ai-first post within 90 days",
+  "started_at": "2026-10-10T21:10:48+00:00",
+  "finished_at": "2026-10-10T21:11:07+00:00",
+  "companies": 25,
+  "credits_used": 12.0,
+  "progress": {
+   "done": 25,
+   "total": 25
+  },
+  "matched": 0
+ },
+ {
+  "id": "pat_20261010171044_112b06",
+  "status": "done",
+  "params": {
+   "pattern_id": "then:headcount_growth+ai_native_mandate",
+   "universe": "watchlist",
+   "limit": 25,
+   "domains": [],
+   "max_credits": 40.0,
+   "window_days": null,
+   "rep": "admin"
+  },
+  "pattern_name": "Fast headcount growth, then ai-first post within 90 days",
+  "started_at": "2026-10-10T21:10:44+00:00",
+  "finished_at": "2026-10-10T21:10:44+00:00",
+  "companies": 25,
+  "credits_used": 0.0,
+  "progress": {
+   "done": 25,
+   "total": 25
+  },
+  "matched": 0
+ },
+ {
+  "id": "pat_20261010171040_abe697",
+  "status": "done",
+  "params": {
+   "pattern_id": "then:headcount_growth+ai_native_mandate",
+   "universe": "watchlist",
+   "limit": 25,
+   "domains": [],
+   "max_credits": 40.0,
+   "window_days": null,
+   "rep": "admin"
+  },
+  "pattern_name": "Fast headcount growth, then ai-first post within 90 days",
+  "started_at": "2026-10-10T21:10:40+00:00",
+  "finished_at": "2026-10-10T21:10:40+00:00",
+  "companies": 25,
+  "credits_used": 0.0,
+  "progress": {
+   "done": 25,
+   "total": 25
+  },
+  "matched": 0
+ }
+]

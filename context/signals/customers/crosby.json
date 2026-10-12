@@ -1,0 +1,458 @@
+{
+  "slug": "crosby",
+  "name": "Crosby",
+  "domain": "crosby.ai",
+  "industry": "legal services",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 7436090,
+  "conversion_date": "2026-01-01",
+  "window_start": "2025-01-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "91917b35adab5e10",
+      "slug": "crosby",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-29",
+      "title": "Headcount 5 -> 48 (+860.0%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 860.0
+      }
+    },
+    {
+      "id": "7163223552b5aebb",
+      "slug": "crosby",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 1 -> 8 (+700.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Engineering",
+        "pct": 700.0
+      }
+    },
+    {
+      "id": "867c6089ad766337",
+      "slug": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-06-13",
+      "title": "Job post: Member of Technical Staff, Platform",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/e5e089e9-7074-4fd8-99aa-fbb067d0b6cd",
+      "tier": 1,
+      "days_before_conversion": 202,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "6010e8c2c1fc3dae",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-06-13",
+      "title": "Job post: Member of Technical Staff, Platform",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/e5e089e9-7074-4fd8-99aa-fbb067d0b6cd",
+      "tier": 1,
+      "days_before_conversion": 202,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "2366ccfe8c6ceddd",
+      "slug": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-06-17",
+      "title": "Job post: Operations Lead",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/9afda82f-1c36-4010-b89c-50d9ed04ed0e",
+      "tier": 1,
+      "days_before_conversion": 198,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "635a55f8d8b362f8",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-06-17",
+      "title": "Job post: Operations Lead",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/9afda82f-1c36-4010-b89c-50d9ed04ed0e",
+      "tier": 1,
+      "days_before_conversion": 198,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "2998e600a5013764",
+      "slug": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-08-14",
+      "title": "Job post: Commercial Counsel",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/dbc408c8-34b3-444b-b1b3-506073879833",
+      "tier": 1,
+      "days_before_conversion": 140,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "d1888b5396e80672",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-08-14",
+      "title": "Job post: Commercial Counsel",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/dbc408c8-34b3-444b-b1b3-506073879833",
+      "tier": 1,
+      "days_before_conversion": 140,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "b6ea53bf47dc3d27",
+      "slug": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-09-25",
+      "title": "Job post: Founding Account Executive",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/63f8f666-442f-47f3-9794-df3b002bfff5",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "5fbd0f9f2663f4ee",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-09-25",
+      "title": "Job post: Founding Account Executive",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/63f8f666-442f-47f3-9794-df3b002bfff5",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "29906a6b8f7ecd78",
+      "slug": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-10-02",
+      "title": "Job post: Strategic Project Lead",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+      "tier": 1,
+      "days_before_conversion": 91,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "acd011a1f170ef05",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-10-02",
+      "title": "Job post: Strategic Project Lead",
+      "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster.",
+      "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+      "tier": 1,
+      "days_before_conversion": 91,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "ab34fffe4e750e3e",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-11-01",
+      "title": "Job post: Contracts Manager",
+      "quote": "Crosby A.I., backed by top investors like Sequoia Capital and Bain Capital Ventures, is a successful, well funded startup building both an agentic AI tool to assist with contract automation, as well as the law firm that uses those tools.",
+      "url": "https://www.linkedin.com/jobs/view/4333577847",
+      "tier": 1,
+      "days_before_conversion": 61,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "4f6435d8a45bcafd",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-11-02",
+      "title": "Job post: Senior Backend Engineer",
+      "quote": "Welcome to Crosby, the next-generation law company!At Crosby, we\u2019re building the first AI-native law firm \u2014 combining advanced large language models with our team of attorneys to execute legal contracts in minutes instead of weeks.",
+      "url": "https://www.linkedin.com/jobs/view/4333681040",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "e8055ffe5c440416",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-11-02",
+      "title": "Job post: Senior Machine Learning Engineer",
+      "quote": "our primary AI features, including complex Retrieval Augmented Generation (RAG) pipelines and agentic workflows.Customize Models for Impact: Selectively fine tune and adapt language models to improve their performance on highly specific legal tasks where off the shelf solutions fall shortEnsure Production Quality: Develop practical evaluation methods and monitoring systems to ensure the reliability, accuracy, and efficiency of our AI features",
+      "url": "https://www.linkedin.com/jobs/view/4333659410",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "47616f2027dd244c",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-11-04",
+      "title": "Job post: Senior Software Engineer",
+      "quote": "You\u2019ll Do:Design and implement scalable systems to process contracts at scale.Build bleeding-edge agentic AI tools to help the Crosby Legal team review contracts faster.Work closely with the founders and cross-functional teams to define and execute on technical priorities.Establish the foundation for a robust and maintainable codebase as we grow.Mentor and recruit engineers to help build out the team.What We\u2019re Looking",
+      "url": "https://www.linkedin.com/jobs/view/4334097962",
+      "tier": 1,
+      "days_before_conversion": 58,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "2a2ed3441cea56a5",
+      "slug": "crosby",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-14",
+      "title": "company page post by Crosby ()",
+      "quote": "We love how the GTMEs at Clay\u00a0keep redefining the agentic sales stack.",
+      "url": "https://www.linkedin.com/posts/crosbylegal_claymation-1-gtm-engineering-newsletter-activity-7396616371410886656-ZqX-",
+      "tier": 1,
+      "days_before_conversion": 18,
+      "meta": {
+        "reactions": 36
+      }
+    },
+    {
+      "id": "560afcb64ce16e04",
+      "slug": "crosby",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "I would rather wait 5 to 10 minutes for Devin to take a first stab at it. Even if it doesn't end up being correct, it's explored one path that I would have explored.",
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "474620d0925184c9",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: First-pass investigation of bug reports and automated alerts from Slack and Sentry",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b3b9049bdef531e2",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Sorting attorney feedback from contract reviews into feature requests and bugs",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "97a5498e3f84ec3b",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Running and iterating on evals of the contract-review AI",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fbfd161fb3d3256b",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Prototyping new product flows and features",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6439bffa34801ec9",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Setting up cloud environments and running experiments against Crosby's infrastructure",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "883187e44686f360",
+      "slug": "crosby",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: End-to-end engineering work with Devin running its own VM, tests, and CI",
+      "quote": null,
+      "url": "https://devin.ai/customers/crosby",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "John Sarihan",
+      "title": "Co-Founder & CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-09-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jsarihan"
+    },
+    {
+      "name": "Ryan Daniels",
+      "title": "Cofounder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/crosbyryan"
+    },
+    {
+      "name": "Hunter M.",
+      "title": "VP Operations, Legal",
+      "seniority": "Vice President",
+      "sub_department": "Corporate Legal Affairs",
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/huntercmorales"
+    },
+    {
+      "name": "Hana Yen",
+      "title": "Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2026-06-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/hanayen"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Founding Engineer",
+      "Legal Engineer",
+      "Product Manager",
+      "Member of Technical Staff"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "First-pass investigation of bug reports and automated alerts from Slack and Sentry",
+      "Sorting attorney feedback from contract reviews into feature requests and bugs",
+      "Running and iterating on evals of the contract-review AI",
+      "Prototyping new product flows and features",
+      "Setting up cloud environments and running experiments against Crosby's infrastructure",
+      "End-to-end engineering work with Devin running its own VM, tests, and CI"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Devin takes a first pass at roughly 20 to 40 bug reports and automated alerts every day",
+      "First pass on most bugs and alerts in about 5 minutes",
+      "Reduced noise in Sentry alerts by at least 50%",
+      "Saves the on-call engineer one to two hours per day",
+      "On-call rotation kept to a single engineer while the legal workforce grew roughly 5x",
+      "A product manager can reach a working version of a new idea in about an hour"
+    ],
+    "why_quotes": [
+      "I would rather wait 5 to 10 minutes for Devin to take a first stab at it. Even if it doesn't end up being correct, it's explored one path that I would have explored."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/crosby"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and mostly post-hoc. The strongest pre-purchase signal is hypergrowth with a tiny engineering team: headcount went from 5 to 48 [91917b35adab5e10] and engineering from 1 to 8 [7163223552b5aebb]. Engineers were hiring to build agentic contract-review tooling [47616f2027dd244c][e8055ffe5c440416]. The case study says Devin lets a single on-call engineer absorb bug and alert triage [474620d0925184c9] and run evals [97a5498e3f84ec3b]. The stated why is willingness to wait minutes for a first pass [560afcb64ce16e04]. Be sceptical of the 'Cursor' tooling hits: they name Crosby's clients, not its stack [867c6089ad766337]. Cognition is also a Crosby client, so a reciprocal relationship likely helped.",
+    "top_signal_event_ids": [
+      "91917b35adab5e10",
+      "7163223552b5aebb",
+      "47616f2027dd244c",
+      "e8055ffe5c440416",
+      "474620d0925184c9",
+      "560afcb64ce16e04",
+      "6010e8c2c1fc3dae"
+    ],
+    "buying_center_pattern": "Champions per the case study: Founding Engineer, Legal Engineer, Product Manager and Member of Technical Staff, so adoption was hands-on and IC-led. No economic buyer is named. The signer is most plausibly the Co-Founder & CTO (fit 0.91), but this is inferred, not evidenced. The VP Operations, Legal and the COO started after conversion and played no role. No blocker is evidenced.",
+    "approach_order": [
+      "Founding Engineer / on-call engineer",
+      "Member of Technical Staff",
+      "Legal Engineer",
+      "Product Manager",
+      "Co-Founder & CTO"
+    ],
+    "lookalike_hint": "A seed or Series A AI-native legal-services startup that builds its own agentic or RAG contract tooling. It has a single-digit engineering team scaling fast against a growing attorney workforce, Sentry/Slack alert load on one on-caller, and active eval work on an LLM product. It may also have an existing commercial relationship with Cognition."
+  },
+  "credits": 4.92,
+  "errors": []
+}

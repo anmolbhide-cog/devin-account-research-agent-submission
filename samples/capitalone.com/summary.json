@@ -1,0 +1,55 @@
+{
+  "account": {
+    "domain": "capitalone.com",
+    "name": "Capital One",
+    "crustdata_company_id": 681508,
+    "linkedin_url": "https://www.linkedin.com/company/capital-one",
+    "linkedin_id": "1419",
+    "cik": "0000927628",
+    "ticker": "COF",
+    "is_public": true,
+    "github_org": "capitalone",
+    "hq": "Mc Lean, Virginia, United States",
+    "industries": [
+      "Financial Services"
+    ],
+    "employee_range": "10001+",
+    "description": "At Capital One, we're making things better for our customers and associates through innovation and collaboration. We were founded on the belief that everyone deserves financial freedom\u2014and are dedicated to a world where all have equal opportunity to prosper. Banking is in our DNA, but we are so much more than a bank. We always think about what\u2019s next\u2014and how we can bring our customers the tools needed to improve their financial lives. Your ideas, experiences and skills will help make banking better. You\u2019ll be part of a supportive culture while earning amazing benefits. That\u2019s life at Capital One. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws.View our Social Media Community Guidelines https://www.capitalone.com/digital/social-media/",
+    "resolution_confidence": 0.95,
+    "resolution_rationale": "Crustdata identify matched on domain capitalone.com with confidence 1.0. SEC ticker file: CAPITAL ONE FINANCIAL CORP (COF, CIK 0000927628). GitHub org capitalone verified: homepage https://www.capitalone.com/tech/open-source/ matches capitalone.com.",
+    "aliases": [
+      "CAPITAL ONE FINANCIAL CORP",
+      "COF",
+      "capitalone"
+    ]
+  },
+  "run": {
+    "run_id": "8ffec4f0ac7f1b04",
+    "account_domain": "capitalone.com",
+    "mode": "full",
+    "rep_id": "anmol",
+    "started_at": "2026-10-08T22:32:43+00:00",
+    "finished_at": "2026-10-08T22:44:21+00:00",
+    "stage": "done",
+    "cost": {
+      "crustdata_credits": 139.54,
+      "anthropic_usd": 2.16324,
+      "together_usd": 0.01698,
+      "other_usd": 0.0,
+      "calls": 200,
+      "cache_hits": 43
+    },
+    "counts": {
+      "facts": 50,
+      "contacts": 261,
+      "signals": 12,
+      "warm_paths": 15,
+      "relationships": 140,
+      "touches": 261,
+      "interactions": 0,
+      "drafts": 18
+    },
+    "errors": [],
+    "notes": []
+  }
+}

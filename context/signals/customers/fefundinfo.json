@@ -1,0 +1,747 @@
+{
+  "slug": "fefundinfo",
+  "name": "FE fundinfo",
+  "domain": "fefundinfo.com",
+  "industry": "financial data",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "1001-5000",
+  "company_id": 6036739,
+  "conversion_date": "2026-01-01",
+  "window_start": "2025-01-01",
+  "devin_first_mention": "2026-02-14",
+  "events": [
+    {
+      "id": "681f1e6f058075b9",
+      "slug": "fefundinfo",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-29",
+      "title": "Headcount 1066 -> 1161 (+8.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 8.9
+      }
+    },
+    {
+      "id": "d6e8f67107b12121",
+      "slug": "fefundinfo",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Engineering headcount 101 -> 107 (+5.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "function": "Engineering",
+        "pct": 5.9
+      }
+    },
+    {
+      "id": "eec60b337efd5f46",
+      "slug": "fefundinfo",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Information Technology headcount 381 -> 430 (+12.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 12.9
+      }
+    },
+    {
+      "id": "9bc3f1fdde3eaf5c",
+      "slug": "fefundinfo",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-03-03",
+      "title": "Funding: equity_crowdfunding (3723886.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {}
+    },
+    {
+      "id": "0164d160ec24cabe",
+      "slug": "fefundinfo",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Anna Robbi: Integration Manager (Head of Integration)",
+      "quote": "Integration Manager (Head of Integration)",
+      "url": "https://www.linkedin.com/in/annarobbi",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "6edd14414cbca186",
+      "slug": "fefundinfo",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-13",
+      "title": "Job post: Senior Developer",
+      "quote": "Azure Devops/NuGet)",
+      "url": "https://www.linkedin.com/jobs/view/4250272326",
+      "tier": 1,
+      "days_before_conversion": 202,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "b754baf6be4eb091",
+      "slug": "fefundinfo",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-08-11",
+      "title": "Job post: Senior Software Development Engineer - Contract (6 Months)",
+      "quote": "APIs, and relational databases such as MS SQL or PostgreSQLYou should have at least 1 year of experience with Azure services like App Service, Functions, SQL PaaS, and Cosmos DBYou will bring demonstrable experience working in Agile/SCRUM environments and using CI/CD pipelines via Azure DevOpsYou must have a passion for applying design patterns, unit test automation, and cloud-first development practices",
+      "url": "https://www.linkedin.com/jobs/view/4283155308",
+      "tier": 1,
+      "days_before_conversion": 143,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "ce8833630ff35855",
+      "slug": "fefundinfo",
+      "cls": "existing_devin_footprint",
+      "source": "jobs",
+      "date": "2025-08-21",
+      "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+      "quote": "You must have prior experience working extensively with AI tools such as Devin, Replit, and Co-pilot.",
+      "url": "https://www.linkedin.com/jobs/view/4289237243",
+      "tier": 1,
+      "days_before_conversion": 133,
+      "meta": {
+        "keyword": "Devin"
+      }
+    },
+    {
+      "id": "5041d2d6a104acb0",
+      "slug": "fefundinfo",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-08-21",
+      "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+      "quote": "You will bring hands-on experience with Agile methodologies and modern DevOps tooling like Azure DevOps and NuGet.",
+      "url": "https://www.linkedin.com/jobs/view/4289237243",
+      "tier": 1,
+      "days_before_conversion": 133,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "727ef9a42e9d8b80",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "company page post by FE fundinfo ()",
+      "quote": "\ud83d\udea8Generative AI is here\u2014but is your business ready?",
+      "url": "https://www.linkedin.com/posts/fefundinfo_fefundinfo-franklintempleton-generativeai-activity-7351248937548242946-P2e5",
+      "tier": 1,
+      "days_before_conversion": 144,
+      "meta": {
+        "reactions": 8
+      }
+    },
+    {
+      "id": "03465cfaf3097654",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-09",
+      "title": "company page post by FE fundinfo ()",
+      "quote": "reality: Paul Ronan, our CTDO, led a thought-provoking panel with Daniel Faggella Faggella (Emerj), Parul Gupta (Arabesque AM) and Paul Jones (Rathbones), exploring hyper-personalised portfolios, agentic capabilities and whether AI can truly deliver",
+      "url": "https://www.linkedin.com/posts/fefundinfo_betterconnected2025-assetmanagement-wealthmanagement-activity-7395083171228336128-L6x2",
+      "tier": 1,
+      "days_before_conversion": 23,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "0c0e25b51e686a69",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-04",
+      "title": "employee post by Archith Shriram Ramesh (Senior Salesforce Developer)",
+      "quote": "\ud83c\udfa4 Honored to be a **panelist** at today\u2019s discussion on **Agentic AI & Industry / Workforce Impact**, hosted by the **Chennai Salesforce Trailblazer Community**!",
+      "url": "https://www.linkedin.com/posts/archithsr_trailblazercommunity-agenticai-genai-activity-7357619866620628993-6HNn",
+      "tier": 1,
+      "days_before_conversion": 119,
+      "meta": {
+        "reactions": 256
+      }
+    },
+    {
+      "id": "653850306f51b8fc",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-07",
+      "title": "employee post by Liam Healy (Chief Executive Officer)",
+      "quote": "A clear strategy deploying AI with agentic suites, automating core operations with GenAI-enablement across the organization is fueled by ISO-certified quality across 103k+ funds, 5.9m documents, 29m static data points, 300k prices, and more through a 90%+ automated collection process and validated by AI and a best-in-class data integrity team is driving real impact...",
+      "url": "https://www.linkedin.com/posts/liammhealy_ai-assetmanagement-wealthmanagement-activity-7396544024763084801-l3Fy",
+      "tier": 1,
+      "days_before_conversion": 25,
+      "meta": {
+        "reactions": 100
+      }
+    },
+    {
+      "id": "329e2f0f3ed6c263",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "It was a pleasure to discuss the latest developments in GenAI and their implications on financial institutions alongside Anna Schneebeli and Fran\u00e7oise Monnerat.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_ubs-ai-workshop-key-insights-activity-7313525847364177920-dB-R",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 80
+      }
+    },
+    {
+      "id": "91544f44e4c680ee",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "Quantly's CTO, Ivan Kavalerov, recently spoke about AI agents in finance at the UBS Global Markets Hedge Fund Leadership Conference.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_quantlys-cto-ivan-kavalerov-recently-spoke-activity-7351265738478747650-vNU6",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 78
+      }
+    },
+    {
+      "id": "448377848e3d2f66",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-05",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "It was great to showcase Quantly and discuss AI agents and associated risks yesterday at EnterpriseTech.London\u2019s event, hosted at the London Stock Exchange.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_it-was-great-to-showcase-quantly-and-discuss-activity-7369706947723313153-MqmB",
+      "tier": 1,
+      "days_before_conversion": 88,
+      "meta": {
+        "reactions": 67
+      }
+    },
+    {
+      "id": "c38646e48df4dd48",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Ivan Kavalerov (AI Tech Lead)",
+      "quote": "Excited to launch our new website https://quantly-ai.com - finance is becoming agentic, building this future is an amazing place to be right now",
+      "url": "https://www.linkedin.com/posts/ikavalerov_quantly-activity-7348725454402473984-UsEM",
+      "tier": 1,
+      "days_before_conversion": 152,
+      "meta": {
+        "reactions": 59
+      }
+    },
+    {
+      "id": "dfdbc56878d5be02",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-04",
+      "title": "employee post by Archith Shriram Ramesh (Senior Salesforce Developer)",
+      "quote": "The 3-hour session was packed with insights on how Agentic AI is reshaping the Salesforce ecosystem\u2014helping us move from assistance to autonomy with intelligent agents powered by Agentforce and Data Cloud.",
+      "url": "https://www.linkedin.com/posts/archithsr_salesforce-agenticai-agentforce-activity-7365020107317641217-FTOf",
+      "tier": 1,
+      "days_before_conversion": 119,
+      "meta": {
+        "reactions": 54
+      }
+    },
+    {
+      "id": "e7159f2163cd06bd",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-04",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "We wrapped up the first edition of GenAI in Investment Management Conference on Tuesday.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_we-wrapped-up-the-first-edition-of-genai-activity-7379480648589398017--uzD",
+      "tier": 1,
+      "days_before_conversion": 58,
+      "meta": {
+        "reactions": 53
+      }
+    },
+    {
+      "id": "6063026677e8426b",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "We will be holding 2 break out sessions discussing the adoption of LLMs in hedge funds, AI agents and investment research use cases.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_quantly-is-back-at-ubs-we-will-be-attending-activity-7315658748151123968-XPJJ",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 52
+      }
+    },
+    {
+      "id": "e2647d8710c26cce",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "Financial institutions need a flexible and modular product that enables them to build and deploy their own hyper-personalized agentic workflows.",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_the-future-of-ai-in-capital-markets-specialised-activity-7350496451057131521-BD1m",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 51
+      }
+    },
+    {
+      "id": "c00215f97a5225e8",
+      "slug": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Vladislav Stanev (AI Product)",
+      "quote": "Now that it\u2019s the first Monday of 2025, we wanted to kick off the new year with an updated version of Quantly\u2019s GenAI Guide for Investment Research!",
+      "url": "https://www.linkedin.com/posts/vlad-stanev_docsend-simple-intelligent-modern-content-activity-7282013437184946177-s5xR",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 27
+      }
+    },
+    {
+      "id": "41cc61743eca40d3",
+      "slug": "fefundinfo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-02-14",
+      "title": "FE fundinfo () mentions Devin",
+      "quote": "We're pleased to share our collaboration with Cognition and its autonomous AI software engineer, Devin.",
+      "url": "https://www.linkedin.com/posts/fefundinfo_innovation-partnership-technologydevelopment-activity-7420470780855001088-zF9k",
+      "tier": 1,
+      "days_before_conversion": -44,
+      "meta": {}
+    },
+    {
+      "id": "7a1f819cfee44ced",
+      "slug": "fefundinfo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-04-06",
+      "title": "Shree Krishna Priya J (Technical Lead Quality Assurance) mentions Devin",
+      "quote": "\u2022 AI agents like Devin",
+      "url": "https://www.linkedin.com/posts/shree-krishna-priya-j-9737477a_automation-in-the-era-of-ai-agents-a-activity-7435682101066104832-iYD8",
+      "tier": 1,
+      "days_before_conversion": -95,
+      "meta": {}
+    },
+    {
+      "id": "49fe99fe2ce923b2",
+      "slug": "fefundinfo",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-03-04",
+      "title": "Major FE fundinfo integration set to slash costs and transform platform switching for financial advisers",
+      "quote": "In-depth research and analysis on challenges facing investment managers and wealth managers\n      \n      [Newsroom](https://www.fefundinfo.com/insights?tags=News)\n      \n      Latest company announcements, product launches and industry news from FE fundinfo\n      \n      [Articles](https://www.fefund",
+      "url": "https://www.fefundinfo.com/insights/major-fe-fundinfo-integration-set-to-slash-costs-and-transform-platform-switching-for-financial-advisers",
+      "tier": 3,
+      "days_before_conversion": 303,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "6fef4cee2e51f1d9",
+      "slug": "fefundinfo",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-10-07",
+      "title": "  FE fundinfo launches Nexus AI, its purpose-built AI enablement layer for investment professionals",
+      "quote": "Fefundinfo Logo Colour Rgb\n\nFefundinfo Logo Colour Rgb\n\n* Who we serve\n  \n  ASSET MANAGEMENT\n  \n  WEALTH MANAGEMENT\n  \n    + Asset Management\n    + Management Companies\n    + Discretionary Fund Managers\n  \n    + Financial Advisers\n    + Retail / Private Banks\n    + Platforms\n    + Insurance & Pensio",
+      "url": "https://www.fefundinfo.com/insights/fe-fundinfo-launches-nexus-ai-its-purpose-built-ai-enablement-layer-for-investment-professionals",
+      "tier": 3,
+      "days_before_conversion": 86,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "78cfc5fa15df4687",
+      "slug": "fefundinfo",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin\u2019s understanding of our codebases is substantially better than some other AI systems our teams use. It's a very nuanced difference until you compare them side by side\u201d",
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "78cfc5fa15df4687",
+      "slug": "fefundinfo",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "If we can open up the entire pipeline \u2014 not just coding \u2014 we can unlock more ideas, ship more features and grow the business faster.\u201d",
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d44b5846c01ed519",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Framework upgrades",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "71cdb3b810e41e7e",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Automating testing",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "842095f5baa376e4",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Security remediation",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d2b9576f9415fe42",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Project planning",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a9e724b388b47372",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Test generation",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bd1566d8d9b16976",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Security fixes",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4b5d47569793033c",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Dependency and framework upgrades",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d09ede2435fabd71",
+      "slug": "fefundinfo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Large-scale modernization projects",
+      "quote": null,
+      "url": "https://devin.ai/customers/fefundinfo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Shiny Aishwarya Thomas",
+      "title": "Head of AI Transformation, Revenue",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/shiny-aishwarya-thomas-05748536"
+    },
+    {
+      "name": "Richard Thorpe",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2019-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rjthorpe"
+    },
+    {
+      "name": "Paul Ronan",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/paul-ronan-58b6691"
+    },
+    {
+      "name": "Nils de Vathaire",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2022-03-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/nils-de-vathaire-557b16158"
+    },
+    {
+      "name": "Kevin Scott",
+      "title": "Head of Software Delivery - Asset Management Services",
+      "seniority": "Director",
+      "sub_department": "Software Engineering",
+      "start_date": "2022-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/kevin-scott-3250517"
+    },
+    {
+      "name": "Anna Robbi",
+      "title": "Integration Manager (Head of Integration)",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2025-01-01",
+      "role": "technical_evaluator",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/annarobbi"
+    },
+    {
+      "name": "Maxime Terrade",
+      "title": "Head of Data Systems Business Analyst",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2023-10-01",
+      "role": "technical_evaluator",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/maxime-terrade-businessanalyst"
+    },
+    {
+      "name": "Ahsan Raza",
+      "title": "CFO & COO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-12-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/ahsan-raza-b299731"
+    },
+    {
+      "name": "Rob Gleeson",
+      "title": "Chief Investment Officer FE Investments",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-10-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/robgleeson"
+    },
+    {
+      "name": "Bjoern Doehrer",
+      "title": "Chief Product Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-08-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/bjoern-doehrer-9a62bb125"
+    },
+    {
+      "name": "Lisa Maxwell",
+      "title": "Chief Legal Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-10-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/lisa-maxwell-628b7490"
+    },
+    {
+      "name": "Liam Healy",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2023-09-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/liammhealy"
+    },
+    {
+      "name": "Tim Goodhind",
+      "title": "Chief Revenue Officer",
+      "seniority": "CXO",
+      "sub_department": "Revenue Operations & Analytics",
+      "start_date": "2020-11-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/tim-goodhind-919509"
+    },
+    {
+      "name": "Kate Scarles",
+      "title": "Chief People Officer",
+      "seniority": "CXO",
+      "sub_department": "HR Operations & Administration",
+      "start_date": "2019-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/kate-scarles-382a374"
+    },
+    {
+      "name": "Diana Eadington ",
+      "title": "Chief Marketing Officer",
+      "seniority": "CXO",
+      "sub_department": "Marketing Strategy & Planning",
+      "start_date": "2024-02-01",
+      "role": "economic_buyer",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/dianaeadingtonreed"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Head of Engineering"
+    ],
+    "economic_buyer_titles": [
+      "Head of Engineering"
+    ],
+    "use_cases": [
+      "Framework upgrades",
+      "Automating testing",
+      "Security remediation",
+      "Project planning",
+      "Test generation",
+      "Security fixes",
+      "Dependency and framework upgrades",
+      "Large-scale modernization projects"
+    ],
+    "pains_before": [
+      "Maintenance work, security updates, dependency upgrades, testing coverage gaps, and technical debt remediation crowded out new feature development",
+      "AI coding assistants embedded in IDEs offered limited productivity gains",
+      "Existing AI tools lacked deep codebase understanding, required frequent developer intervention, and often failed to complete tasks end-to-end",
+      "Long-standing backlogs accumulated over years"
+    ],
+    "outcomes": [
+      "10% immediate increase in engineering capacity from automated test generation, security fixes, and modernization work",
+      "Projected 2-4x engineering capacity increase over the next 2-5 years as Devin expands across the full SDLC",
+      "3 days of manual QA work saved every two weeks through automated testing tools",
+      "1,800 repositories managed with automated Devin playbooks via custom Replit app",
+      "End-to-end automation achieved for low-risk changes with auto-merged PRs"
+    ],
+    "why_quotes": [
+      "Devin\u2019s understanding of our codebases is substantially better than some other AI systems our teams use. It's a very nuanced difference until you compare them side by side\u201d",
+      "If we can open up the entire pipeline \u2014 not just coding \u2014 we can unlock more ideas, ship more features and grow the business faster.\u201d"
+    ],
+    "prior_tools_tried": [
+      "AI coding assistants embedded in IDEs"
+    ],
+    "stated_timeline": "Projected 2-4x engineering capacity increase over the next 2-5 years",
+    "url": "https://devin.ai/customers/fefundinfo"
+  },
+  "narrative": {
+    "why_they_bought": "Primary driver is maintenance load: per the case study, security updates, dependency upgrades, test gaps and years of backlog crowded out feature work, and IDE assistants underdelivered. The Head of Engineering chose Devin for deeper codebase understanding and end-to-end pipeline automation [78cfc5fa15df4687]. Stated use cases match this: upgrades, test generation and security fixes across 1,800 repos [4b5d47569793033c][a9e724b388b47372][bd1566d8d9b16976]. Devin already appeared in a job requirement 133 days earlier [ce8833630ff35855], which suggests a trial before the case study date. Supporting context includes an Azure DevOps estate [5041d2d6a104acb0], a test-automation push [b754baf6be4eb091] and a CEO agentic-AI mandate [653850306f51b8fc]. The AI Product posts and the crowdfunding event look unrelated and are weak evidence.",
+    "top_signal_event_ids": [
+      "78cfc5fa15df4687",
+      "ce8833630ff35855",
+      "4b5d47569793033c",
+      "a9e724b388b47372",
+      "bd1566d8d9b16976",
+      "b754baf6be4eb091",
+      "5041d2d6a104acb0",
+      "653850306f51b8fc",
+      "eec60b337efd5f46"
+    ],
+    "buying_center_pattern": "Champion and economic buyer: Head of Engineering, who is the only role named in the case study. The CTO probably gave sign-off but this is not evidenced. The CEO set top-down cover through an agentic-AI strategy post. The Head of AI Transformation started after conversion, so that role was not part of the deal. No blocker is visible in the data; procurement and security review are unknown.",
+    "approach_order": [
+      "Head of Engineering",
+      "Chief Technology Officer",
+      "Technical Lead / QA Lead (technical evaluator)",
+      "CFO & COO (capacity ROI sign-off)"
+    ],
+    "lookalike_hint": "A financial data or fintech firm with a large legacy repo estate (hundreds or thousands of repos, often Azure DevOps/.NET or PHP) showing the following before buying: job posts asking for test automation and AI-agent experience, IT headcount growing faster than engineering, and a CEO or CTO publicly pushing agentic AI. Leadership typically complains that IDE copilots failed to clear upgrade and security backlogs. Evidence for timing is thin, so expect the trial to precede any public announcement by months."
+  },
+  "credits": 0.0,
+  "errors": []
+}

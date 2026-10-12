@@ -1,0 +1,27 @@
+{
+  "deal_id": "SYN-IND-002",
+  "company": "Ironvale Industrial (fictional)",
+  "industry_group": "industrial_and_aerospace",
+  "closed_at": "2026-04-22",
+  "champion_title": "Head of Digital Engineering and Cloud Platforms",
+  "economic_buyer_title": "Chief Digital Officer",
+  "blocker_titles": [
+    "Chief Information Security Officer",
+    "VP Procurement",
+    "Director, Product Compliance"
+  ],
+  "first_meeting_role": "Head of Digital Engineering and Cloud Platforms",
+  "meeting_sequence": [
+    "Head of Digital Engineering and Cloud Platforms",
+    "Chief Digital Officer",
+    "Chief Information Security Officer",
+    "VP Procurement"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "outsourcing_spend",
+    "efficiency_pressure"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

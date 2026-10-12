@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "0UWHs0000000001",
+    "Provider": "salesforce_cadence",
+    "TargetId": "003Hs00000Limaye",
+    "ActionCadenceId": "0UXHs00000Q4DEVX",
+    "ActionCadenceName": "Q4 DevEx Leaders",
+    "State": "Running",
+    "Owner": {"Id": "005Hs00000SamPat", "Name": "Sam Patel", "Email": "sam.patel@cognition.com"},
+    "CreatedDate": "2026-10-02T15:04:00Z",
+    "LastStepCompletedDate": "2026-10-06T14:02:00Z",
+    "CurrentStepNumber": 2,
+    "TotalSteps": 5
+  },
+  {
+    "Id": "0UWHs0000000002",
+    "Provider": "salesforce_cadence",
+    "TargetId": "003Hs00000Sayee1",
+    "ActionCadenceId": "0UXHs00000PLTFRM",
+    "ActionCadenceName": "Platform Eng Directors Aug",
+    "State": "Complete",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"},
+    "CreatedDate": "2026-08-20T12:05:00Z",
+    "LastStepCompletedDate": "2026-08-29T15:45:00Z",
+    "CurrentStepNumber": 4,
+    "TotalSteps": 4
+  }
+]

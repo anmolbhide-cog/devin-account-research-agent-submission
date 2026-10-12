@@ -1,0 +1,559 @@
+# Publicly named Devin (Cognition) customers. Used by ara/signals/backtest.py and as the allowed-customer list for drafts.
+# conversion_date_proxy: ISO date; the case-study/partnership publish date or a stated date, never a guess at contract date.
+# date_basis: where the proxy comes from. Logo-only customers: "logo page; date approximate".
+# champions: title strings when publicly known (never names here; names live in the KB with URLs).
+version: 1
+customers:
+- slug: nubank
+  name: Nubank
+  domain: nubank.com.br
+  industry: fintech
+  conversion_date_proxy: '2025-06-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/nubank/
+  champions: []
+- slug: itau
+  name: Itau Unibanco
+  domain: itau.com.br
+  industry: banking
+  conversion_date_proxy: '2025-09-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/itau
+  champions: []
+- slug: mercedes
+  name: Mercedes-Benz
+  domain: mercedes-benz.com
+  industry: automotive
+  conversion_date_proxy: '2026-04-27'
+  date_basis: partnership announcement post
+  source_url: https://cognition.com/blog/mercedes-benz-cognition
+  champions: []
+- slug: rvtech
+  name: RV Tech (Rivian and VW Group Technologies)
+  domain: rivian.com
+  industry: automotive software
+  conversion_date_proxy: '2026-03-01'
+  date_basis: case study publish date; RV Tech is the Rivian-VW joint venture, resolved via rivian.com
+  source_url: https://devin.ai/customers/rvtech
+  champions: []
+  search_name: Rivian
+- slug: geaerospace
+  name: GE Aerospace
+  domain: geaerospace.com
+  industry: aerospace
+  conversion_date_proxy: '2026-02-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/geaerospace
+  champions: []
+- slug: ramp
+  name: Ramp
+  domain: ramp.com
+  industry: fintech
+  conversion_date_proxy: '2025-05-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/ramp/
+  champions: []
+- slug: bilt
+  name: Bilt
+  domain: bilt.com
+  industry: fintech
+  conversion_date_proxy: '2024-12-01'
+  date_basis: closed preview start stated in case study; org-wide rollout 2025-02-01
+  source_url: https://devin.ai/customers/bilt
+  champions: []
+- slug: angellist
+  name: AngelList
+  domain: angellist.com
+  industry: fintech
+  conversion_date_proxy: '2025-08-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/angellist
+  champions: []
+- slug: ebanx
+  name: EBANX
+  domain: ebanx.com
+  industry: payments
+  conversion_date_proxy: '2026-07-22'
+  date_basis: CEO engaging Cognition 62 days before the LatAm launch
+  source_url: https://devin.ai/customers/ebanx
+  champions: []
+- slug: ripple
+  name: Ripple
+  domain: ripple.com
+  industry: fintech
+  conversion_date_proxy: '2025-10-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/ripple
+  champions: []
+- slug: fefundinfo
+  name: FE fundinfo
+  domain: fefundinfo.com
+  industry: financial data
+  conversion_date_proxy: '2026-01-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/fefundinfo
+  champions: []
+- slug: comarch
+  name: Comarch
+  domain: comarch.com
+  industry: enterprise software
+  conversion_date_proxy: '2026-03-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/comarch
+  champions: []
+- slug: litera
+  name: Litera
+  domain: litera.com
+  industry: legal tech
+  conversion_date_proxy: '2025-11-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/litera
+  champions: []
+- slug: evinova
+  name: Evinova (AstraZeneca)
+  domain: evinova.com
+  industry: health tech
+  conversion_date_proxy: '2026-02-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/evinova
+  champions: []
+- slug: wpp
+  name: WPP Enterprise Solutions
+  domain: wpp.com
+  industry: professional services
+  conversion_date_proxy: '2026-05-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/wpp-enterprise-solutions
+  champions: []
+- slug: ahead
+  name: AHEAD
+  domain: ahead.com
+  industry: IT services
+  conversion_date_proxy: '2026-04-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/ahead
+  champions: []
+  role: channel_partner
+- slug: endava
+  name: Endava
+  domain: endava.com
+  industry: IT services
+  conversion_date_proxy: '2025-11-15'
+  date_basis: 'case study: started with 200 seats in late 2025'
+  source_url: https://devin.ai/customers/endava
+  champions: []
+- slug: odyssey
+  name: Odyssey Logistics
+  domain: odysseylogistics.com
+  industry: logistics
+  conversion_date_proxy: '2026-09-23'
+  date_basis: Cognizant press release date
+  source_url: https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving
+  champions: []
+- slug: citation
+  name: The Citation Group
+  domain: citation.co.uk
+  industry: compliance SaaS
+  conversion_date_proxy: '2026-01-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/thecitationgroup
+  champions: []
+- slug: airbyte
+  name: Airbyte
+  domain: airbyte.com
+  industry: data infrastructure
+  conversion_date_proxy: '2025-12-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/airbyte
+  champions: []
+- slug: modal
+  name: Modal
+  domain: modal.com
+  industry: AI infrastructure
+  conversion_date_proxy: '2025-11-15'
+  date_basis: 'case study: using Devin day to day about six months before the May 2026 post'
+  source_url: https://devin.ai/customers/modal
+  champions: []
+- slug: rohlik
+  name: Rohlik Group
+  domain: rohlik.group
+  industry: grocery e-commerce
+  conversion_date_proxy: '2026-02-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/rohlikgroup
+  champions: []
+- slug: eightsleep
+  name: Eight Sleep
+  domain: eightsleep.com
+  industry: consumer hardware
+  conversion_date_proxy: '2025-09-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/eight-sleep
+  champions: []
+- slug: gumroad
+  name: Gumroad
+  domain: gumroad.com
+  industry: commerce
+  conversion_date_proxy: '2024-12-01'
+  date_basis: 'case study: Nov 2024 trial, Dec 2024 team rollout (was publish date)'
+  source_url: https://devin.ai/customers/gumroad
+  champions: []
+- slug: finch
+  name: Finch Legal
+  domain: finchlegal.com
+  industry: legal tech
+  conversion_date_proxy: '2025-10-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/finch
+  champions: []
+- slug: crosby
+  name: Crosby
+  domain: crosby.ai
+  industry: legal services
+  conversion_date_proxy: '2026-01-01'
+  date_basis: case study publish date
+  source_url: https://devin.ai/customers/crosby
+  champions: []
+- slug: hippo
+  name: Hippo
+  domain: hippo.com
+  industry: insurance
+  conversion_date_proxy: '2026-07-19'
+  date_basis: company LinkedIn announcement 2026-07-19 (was case study proxy 2026-03-01)
+  source_url: https://devin.ai/customers/hippo
+  champions: []
+- slug: goldman
+  name: Goldman Sachs
+  domain: goldmansachs.com
+  industry: investment banking
+  conversion_date_proxy: '2025-07-11'
+  date_basis: CNBC/Argenti pilot announcement, July 2025 (was 2024-07-01)
+  source_url: https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin
+  champions:
+  - Chief Information Officer
+- slug: citi
+  name: Citi
+  domain: citi.com
+  industry: banking
+  conversion_date_proxy: '2025-07-27'
+  date_basis: American Banker announcement; employee post 66 days before the old proxy
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: santander
+  name: Santander
+  domain: santander.com
+  industry: banking
+  conversion_date_proxy: '2025-11-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: natura
+  name: Natura
+  domain: natura.com.br
+  industry: consumer goods
+  conversion_date_proxy: '2026-09-22'
+  date_basis: LatAm launch announcement
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: dena
+  name: DeNA
+  domain: dena.com
+  industry: internet services
+  conversion_date_proxy: '2025-07-01'
+  date_basis: DeNA AI Link resale partnership, July 2025; Devin Enterprise rollout post 2025-10-13
+  source_url: https://devin.ai/customers
+  champions: []
+  role: channel_partner
+- slug: mizuho
+  name: Mizuho Securities
+  domain: mizuho-sc.com
+  industry: securities
+  conversion_date_proxy: '2026-01-27'
+  date_basis: Jan 2026 press on adoption via ULS Consulting
+  source_url: https://devin.ai/customers
+  champions: []
+  crustdata_company_id: 1053204
+- slug: dell
+  name: Dell
+  domain: dell.com
+  industry: hardware
+  conversion_date_proxy: '2026-05-27'
+  date_basis: Series D announcement names Dell; logo page; date approximate
+  source_url: https://cognition.com/blog/series-d
+  champions: []
+- slug: nvidia
+  name: Nvidia
+  domain: nvidia.com
+  industry: semiconductors
+  conversion_date_proxy: '2026-09-08'
+  date_basis: Series E announcement names NVIDIA; logo page; date approximate
+  source_url: https://cognition.com/blog/series-e
+  champions: []
+- slug: lowes
+  name: Lowe's
+  domain: lowes.com
+  industry: retail
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: cisco
+  name: Cisco
+  domain: cisco.com
+  industry: networking
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: servicenow
+  name: ServiceNow
+  domain: servicenow.com
+  industry: enterprise software
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: hertz
+  name: Hertz
+  domain: hertz.com
+  industry: car rental
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: cloudflare
+  name: Cloudflare
+  domain: cloudflare.com
+  industry: internet infrastructure
+  conversion_date_proxy: '2026-02-25'
+  date_basis: Bloomberg Law 2026-02-25 names Cloudflare as a private-sector Devin user (was logo page, 2026-06-01)
+  source_url: https://news.bloomberglaw.com/artificial-intelligence/ai-software-engineer-devin-rolled-out-for-government-use
+  champions: []
+- slug: elevance
+  name: Elevance Health
+  domain: elevancehealth.com
+  industry: health insurance
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: fox
+  name: Fox
+  domain: foxcorporation.com
+  industry: media
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: att
+  name: AT&T
+  domain: att.com
+  industry: telecommunications
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: wayfair
+  name: Wayfair
+  domain: wayfair.com
+  industry: e-commerce
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: mongodb
+  name: MongoDB
+  domain: mongodb.com
+  industry: databases
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: palantir
+  name: Palantir
+  domain: palantir.com
+  industry: data software
+  conversion_date_proxy: '2026-06-01'
+  date_basis: logo page; date approximate
+  source_url: https://devin.ai/customers
+  champions: []
+- slug: visma
+  name: Visma
+  domain: visma.com
+  industry: software
+  conversion_date_proxy: '2025-05-29'
+  date_basis: Microsoft Azure customer story publish date (Visma .NET/PHP modernization with Devin)
+  source_url: https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure
+  champions: []
+- slug: fiserv
+  name: Fiserv
+  domain: fiserv.com
+  industry: fintech infrastructure
+  conversion_date_proxy: '2026-05-28'
+  date_basis: partnership press release date (Fiserv deploys Devin for core banking modernization)
+  source_url: https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html
+  champions: []
+- slug: infosys
+  name: Infosys
+  domain: infosys.com
+  industry: IT services
+  conversion_date_proxy: '2025-07-07'
+  date_basis: press release 2026-01-07 says Infosys had used Devin for the past six months; proxy six months earlier
+  source_url: https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html
+  champions: []
+  role: channel_partner
+- slug: cognizant
+  name: Cognizant
+  domain: cognizant.com
+  industry: IT services
+  conversion_date_proxy: '2026-01-28'
+  date_basis: partnership press release date
+  source_url: https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations
+  champions: []
+  role: channel_partner
+- slug: mercadolibre
+  name: Mercado Libre
+  domain: mercadolibre.com
+  industry: e-commerce
+  conversion_date_proxy: '2025-09-08'
+  date_basis: Cognition funding post naming Mercado Libre as a customer
+  source_url: https://cognition.com/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents
+  champions: []
+- slug: b3
+  name: B3
+  domain: b3.com.br
+  industry: stock exchange
+  conversion_date_proxy: '2026-09-22'
+  date_basis: Brazil office announcement coverage naming B3 as a client; date approximate
+  source_url: https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/
+  champions: []
+- slug: ifood
+  name: iFood
+  domain: ifood.com.br
+  industry: food delivery
+  conversion_date_proxy: '2026-09-22'
+  date_basis: Brazil office announcement coverage naming iFood as a client; date approximate
+  source_url: https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/
+  champions: []
+- slug: linktree
+  name: Linktree
+  domain: linktr.ee
+  industry: consumer internet
+  conversion_date_proxy: '2025-02-13'
+  date_basis: case study publish date
+  source_url: https://cognition.com/blog/linktree
+  champions: []
+- slug: crossmint
+  name: Crossmint
+  domain: crossmint.com
+  industry: web3
+  conversion_date_proxy: '2025-01-14'
+  date_basis: case study publish date
+  source_url: https://cognition.com/blog/crossmint-devin
+  champions: []
+- slug: ocbcbank
+  name: OCBC Bank
+  domain: ocbc.com
+  industry: banking
+  conversion_date_proxy: '2026-04-29'
+  date_basis: EDB Singapore release naming OCBC (hundreds of engineers on the platform)
+  source_url: https://www.edb.gov.sg/en/about-edb/media-releases-publications/cognition-expands-to-asia-with-singapore-regional-headquarters.html
+  champions: []
+- slug: bny
+  name: BNY
+  domain: bny.com
+  industry: banking
+  conversion_date_proxy: '2026-01-28'
+  date_basis: London office post names BNY as a partner; date approximate
+  source_url: https://cognition.com/blog/cognition-london
+  champions: []
+- slug: theaccessgroup
+  name: The Access Group
+  domain: theaccessgroup.com
+  industry: enterprise software
+  conversion_date_proxy: '2026-01-28'
+  date_basis: London office post names The Access Group as a partner; date approximate
+  source_url: https://cognition.com/blog/cognition-london
+  champions: []
+- slug: exa
+  name: Exa
+  domain: exa.ai
+  industry: AI search
+  conversion_date_proxy: '2026-05-27'
+  date_basis: Series D post names Exa; date approximate
+  source_url: https://cognition.com/blog/series-d
+  champions: []
+- slug: openrouter
+  name: OpenRouter
+  domain: openrouter.ai
+  industry: AI infrastructure
+  conversion_date_proxy: '2026-05-27'
+  date_basis: Series D post names OpenRouter; date approximate
+  source_url: https://cognition.com/blog/series-d
+  champions: []
+- slug: synechron
+  name: Synechron
+  domain: synechron.com
+  industry: IT services
+  conversion_date_proxy: '2026-02-21'
+  date_basis: partnership press release date
+  source_url: https://www.synechron.com/press-releases/synechron-partners-with-cognition-to-bring-autonomous-ai-engineering-to-global-financial-institutions
+  champions: []
+  role: channel_partner
+- slug: ltimindtreeltm
+  name: LTIMindtree (LTM)
+  domain: ltimindtree.com
+  industry: IT services
+  conversion_date_proxy: '2026-07-27'
+  date_basis: partnership post date (Devin onboarded into LTM's cybersecurity framework)
+  source_url: https://cognition.com/blog/ltm-cognition-partnership
+  champions: []
+  role: channel_partner
+- slug: suntoryholdings
+  name: Suntory Holdings
+  domain: suntory.com
+  industry: beverages
+  conversion_date_proxy: '2026-07-16'
+  date_basis: ULS Consulting press release date (Cognition Platform rollout)
+  source_url: https://www.ulsconsulting.co.jp/news/press/2026-07-16.html
+  champions: []
+- slug: belluna
+  name: Belluna
+  domain: belluna.co.jp
+  industry: retail
+  conversion_date_proxy: '2025-10-01'
+  date_basis: ULS press release 2025-12-18 says the trial started October 2025
+  source_url: https://prtimes.jp/main/html/rd/p/000000046.000116275.html
+  champions: []
+- slug: pia
+  name: Pia
+  domain: pia.jp
+  industry: ticketing
+  conversion_date_proxy: '2025-03-01'
+  date_basis: ULS press release 2025-06-17 says the IT co-creation team started using Devin in March 2025
+  source_url: https://prtimes.jp/main/html/rd/p/000000032.000116275.html
+  champions: []
+- slug: opensea
+  name: OpenSea
+  domain: opensea.io
+  industry: web3 marketplace
+  conversion_date_proxy: '2026-01-31'
+  date_basis: Contrary Research report lists as a customer as of January 2026; date approximate
+  source_url: https://research.contrary.com/company/cognition
+  champions: []
+- slug: lumos
+  name: Lumos
+  domain: lumos.com
+  industry: identity software
+  conversion_date_proxy: '2026-01-31'
+  date_basis: Contrary Research report lists as a customer as of January 2026; date approximate
+  source_url: https://research.contrary.com/company/cognition
+  champions: []
+- slug: curaihealth
+  name: Curai Health
+  domain: curaihealth.com
+  industry: health tech
+  conversion_date_proxy: '2026-01-31'
+  date_basis: Contrary Research report lists as a customer as of January 2026; date approximate
+  source_url: https://research.contrary.com/company/cognition
+  champions: []

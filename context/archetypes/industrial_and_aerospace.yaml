@@ -1,0 +1,307 @@
+group: industrial_and_aerospace
+description: Industrial, aerospace and manufacturing. Digital or software platform leaders champion; the CIO/CDO signs; export
+  control, compliance, security and procurement gate.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 1
+n_synthetic_deals: 2
+weighted_sources: 2.0
+confidence: low
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- geaerospace
+synthetic_examples:
+- SYN-IND-001
+- SYN-IND-002
+champion:
+- title: Engineers on the pilot team
+  pattern: (software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - geaerospace
+- title: Quality / test engineering lead
+  pattern: quality engineering|\bqa\b|test automation|software quality
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - geaerospace
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - geaerospace
+- title: VP Product Management
+  pattern: product.*management
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - geaerospace
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 1.0
+  weight: 1.0
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-IND-001
+  - synthetic:SYN-IND-002
+economic_buyer:
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 1.5
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - synthetic
+  examples:
+  - geaerospace
+  - synthetic:SYN-IND-001
+- title: CTO
+  pattern: chief technology officer|\bcto\b
+  support: 1.0
+  weight: 0.67
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - geaerospace
+- title: President & General Manager, Software
+  pattern: general.*software
+  support: 1.0
+  weight: 0.67
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - geaerospace
+- title: Chief Software / Digital / Data Officer
+  pattern: chief (software|digital|data|product and technology) (and \w+ )?officer|\bcdo\b|\bcdio\b|\bcso\b
+  support: 0.5
+  weight: 0.33
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-IND-002
+blocker:
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 2.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - geaerospace
+  - synthetic:SYN-IND-001
+  - synthetic:SYN-IND-002
+- title: Procurement / sourcing
+  pattern: procurement|sourcing|purchasing
+  support: 2.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - geaerospace
+  - synthetic:SYN-IND-001
+  - synthetic:SYN-IND-002
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 1.0
+  weight: 0.5
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-IND-001
+  - synthetic:SYN-IND-002
+- title: Regulatory / validation (GxP, export control)
+  pattern: \bgxp\b|validation|quality assurance|regulatory|export control
+  support: 0.5
+  weight: 0.25
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-IND-001
+sub_departments:
+- name: IT Leadership & Management
+  n: 5
+- name: Cybersecurity & Security Engineering
+  n: 2
+- name: Technology & Engineering Leadership
+  n: 2
+- name: Mechanical & Electrical Engineering
+  n: 1
+- name: Software Quality Assurance & Testing
+  n: 1
+approach_order:
+- business sponsor
+- platform / DevEx / SRE leader
+- regulatory / validation (GxP, export control)
+- CTO / CIO / Chief Software Officer
+- AI governance / model risk
+- legal / compliance / privacy
+- CISO / security / third-party risk
+approach_order_basis: evidence+seed
+approach_order_method: consensus of 3 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: business sponsor
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.5
+  mean_position: 0.0
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.5
+  mean_position: 0.0
+  basis: seed
+- step: regulatory / validation (GxP, export control)
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.5
+  mean_position: 0.25
+  basis: evidence
+- step: CTO / CIO / Chief Software Officer
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.5
+  mean_position: 0.29
+  basis: seed
+- step: AI governance / model risk
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.5
+  mean_position: 0.5
+  basis: evidence
+- step: legal / compliance / privacy
+  n_real: 0
+  n_synthetic: 1
+  presence: 0.25
+  mean_position: 0.5
+  basis: seed
+- step: CISO / security / third-party risk
+  n_real: 1
+  n_synthetic: 2
+  presence: 1.0
+  mean_position: 0.73
+  basis: evidence+seed
+- step: procurement / sourcing
+  n_real: 1
+  n_synthetic: 2
+  presence: 1.0
+  mean_position: 1.0
+  basis: evidence+seed
+approach_order_default:
+- platform / DevEx / SRE leader
+- digital / transformation leader
+- CTO / CIO / Chief Software Officer
+- legal / compliance / privacy
+- CISO / security / third-party risk
+- procurement / sourcing
+lead_signals:
+- cls: modernization_program
+  n_real: 1
+  n_synthetic: 2
+  support: 2.0
+  share_of_customers: 1.0
+- cls: efficiency_pressure
+  n_real: 1
+  n_synthetic: 1
+  support: 1.5
+  share_of_customers: 1.0
+- cls: ai_native_mandate
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: eng_headcount_acceleration
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: funding_event
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: new_blocker_role
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: new_cto_cio
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: new_leader_champion_role
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: test_quality_push
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 1.0
+- cls: devex_platform_org
+  n_real: 0
+  n_synthetic: 1
+  support: 0.5
+  share_of_customers: 0.0
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

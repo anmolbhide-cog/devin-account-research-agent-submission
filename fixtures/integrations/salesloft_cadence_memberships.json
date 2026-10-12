@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "paging": {
+      "per_page": 100,
+      "current_page": 1
+    }
+  },
+  "data": [
+    {
+      "id": 610,
+      "added_at": "2026-10-02T09:00:00.000000-04:00",
+      "created_at": "2026-10-02T09:00:00.000000-04:00",
+      "updated_at": "2026-10-06T09:00:00.000000-04:00",
+      "person_deleted": false,
+      "currently_on_cadence": true,
+      "current_state": "processing",
+      "cadence": {
+        "id": 320,
+        "_href": "https://api.salesloft.com/v2/cadences/320"
+      },
+      "step": {
+        "id": 2,
+        "_href": "https://api.salesloft.com/v2/steps/2"
+      },
+      "person": {
+        "id": 40001,
+        "_href": "https://api.salesloft.com/v2/people/40001"
+      },
+      "user": {
+        "id": 77,
+        "_href": "https://api.salesloft.com/v2/users/77"
+      },
+      "latest_action": {
+        "id": 5
+      },
+      "counts": {
+        "views": 3,
+        "clicks": 1,
+        "replies": 0,
+        "calls": 0,
+        "sent_emails": 2,
+        "bounces": 0
+      }
+    },
+    {
+      "id": 611,
+      "added_at": "2026-05-01T09:00:00.000000-04:00",
+      "created_at": "2026-05-01T09:00:00.000000-04:00",
+      "updated_at": "2026-06-01T09:00:00.000000-04:00",
+      "person_deleted": false,
+      "currently_on_cadence": false,
+      "current_state": "completed",
+      "cadence": {
+        "id": 300,
+        "_href": "https://api.salesloft.com/v2/cadences/300"
+      },
+      "person": {
+        "id": 40001,
+        "_href": "https://api.salesloft.com/v2/people/40001"
+      },
+      "user": {
+        "id": 77,
+        "_href": "https://api.salesloft.com/v2/users/77"
+      },
+      "counts": {
+        "views": 0,
+        "clicks": 0,
+        "replies": 1,
+        "calls": 0,
+        "sent_emails": 4,
+        "bounces": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+# ARA suppression policy. The PRD decision rules as data; ara/researchers/touches.py applies them.
+# Status precedence (most restrictive wins per contact): blocked > suppressed > owner_review > align_to_campaign > clear.
+version: 1
+
+cooldowns:
+  touched_no_reply_days: 30      # rep (or the agent's own run log) touched the contact, no reply yet
+  closed_lost_days: 90           # account closed lost inside this window: do not re-open
+  sales_yields_to_marketing_days: 14   # non-named accounts: sales stays out this long after an ABM campaign starts
+  sequence_stale_days: 45        # an "active" enrollment with no step for this long is treated as paused (owner_review)
+
+signal_override:
+  # a touched-no-reply contact may be contacted again when a NEW signal of this strength exists
+  min_strength: 4
+  resulting_status: clear
+  reason: "follow-up style"
+  require_signal_after_last_touch: true
+
+rules:  # evaluated in order; each rule that fires produces a Touch row with this id in detail.rule_id
+  - id: dnc
+    status: blocked
+    scope: contact
+    message: "{name} opted out ({reason}). Never contact."
+  - id: account_restriction
+    status: blocked
+    scope: account
+    message: "Account restriction: {restriction}"
+  - id: closed_lost_recent
+    status: blocked
+    scope: account
+    message: "Closed lost {days_ago}d ago ({opp}; {loss_reason}). Cooldown {cooldown}d."
+  - id: active_sequence_other_owner
+    status: suppressed
+    scope: contact
+    message: "In {owner}'s sequence '{sequence}' since {since} (step {step}). Ask {owner} before touching."
+  - id: active_sequence_own
+    status: suppressed
+    scope: contact
+    message: "Already in your sequence '{sequence}' since {since}. Let it run or exit them first."
+  - id: touched_no_reply
+    status: suppressed
+    scope: contact
+    message: "Touched {days_ago}d ago by {owner}, no reply. Cooldown {cooldown}d."
+  - id: own_run_log_sent
+    status: suppressed
+    scope: contact
+    message: "ARA draft sent {days_ago}d ago ({format}/{variant}), no reply logged. Cooldown {cooldown}d."
+  - id: open_opportunity
+    status: owner_review
+    scope: account
+    message: "Open opportunity '{opp}' ({stage}) owned by {owner}. Owner reviews every touch."
+  - id: abm_campaign_active
+    status: align_to_campaign
+    scope: account
+    message: "ABM campaign '{campaign}' (theme: {theme}) started {started_at}. Align messaging to the theme."
+  - id: product_signups
+    status: clear
+    scope: account
+    message: "{count} product signup(s) at {domain}. Lead with the product-usage angle."
+  - id: clear
+    status: clear
+    scope: contact
+    message: "No CRM, sequencer, marketing, or run-log touch found."
+
+campaign_alignment:
+  # what the drafter must do when status == align_to_campaign
+  mention_theme: true
+  reuse_creative_hook: false         # do not copy the campaign creative; reference the theme only
+  avoid_contradicting_campaign_claims: true
+  max_days_after_start_to_align: 120
+
+collisions:
+  # who yields when sales and marketing both want the account
+  named_account_tier_1:
+    leads: sales
+    marketing: aligns          # marketing keeps running but the rep's thread sets the message
+    contact_status: align_to_campaign
+  others:
+    leads: marketing
+    sales: suppressed          # for cooldowns.sales_yields_to_marketing_days after campaign start
+    contact_status: suppressed
+
+owner_review:
+  when:
+    - open_opportunity
+    - account_owner_is_not_rep      # the running rep is not the CRM account owner
+    - sequence_stale                # enrollment active but idle past sequence_stale_days
+  who_reviews: account_owner_or_opportunity_owner

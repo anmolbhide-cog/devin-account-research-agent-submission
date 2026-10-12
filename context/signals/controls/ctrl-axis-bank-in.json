@@ -1,0 +1,174 @@
+{
+  "slug": "ctrl-axis-bank-in",
+  "name": "Axis Bank Limited",
+  "domain": "axis.bank.in",
+  "is_customer": false,
+  "paired_with": "ebanx",
+  "industry": "Financial Services",
+  "industry_crustdata": "Banking",
+  "employee_range": "501-1000",
+  "company_id": 492,
+  "conversion_date": "2026-07-22",
+  "window_start": "2025-07-22",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "94f66798e607279e",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-07-20",
+      "title": "Headcount 6921 -> 8017 (+15.8%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 15.8
+      }
+    },
+    {
+      "id": "0bba85cd0db280cf",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 78 -> 76 (-2.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 263,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -2.6
+      }
+    },
+    {
+      "id": "f612715107de763c",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 21 -> 21 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 263,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "37b5d6ddccf299cc",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Samee\u20b9 S\u20b9ivastava: Geography Head",
+      "quote": "Geography Head",
+      "url": "https://www.linkedin.com/in/samee%E2%82%B9-s%E2%82%B9ivastava-3033721",
+      "tier": 2,
+      "days_before_conversion": 294,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Geoscience & Geology Engineering"
+      }
+    },
+    {
+      "id": "7fe755f64020111e",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-05",
+      "title": "employee post by Yash Doshi (Vice President)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Agentic AI and AI Agents: A Primer for Leaders from Vanderbilt University!",
+      "url": "https://www.linkedin.com/posts/doshiyashdigital_im-happy-to-share-that-ive-obtained-a-new-activity-7395014836826394624-8v-f",
+      "tier": 1,
+      "days_before_conversion": 229,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "7dd1feb2d17aa3d4",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-12",
+      "title": "employee post by Aman Kumar (Axis Bank Limited | Assistant Vice President & National Process Head)",
+      "quote": "Excited to share that I have completed the \u201cGet Friendly with GenAI - The Beginners Course\u201d on Coursera, sponsored by Axis Bank.",
+      "url": "https://www.linkedin.com/posts/amankr_excited-to-share-that-i-have-completed-the-activity-7377525684077842432-TNOO",
+      "tier": 1,
+      "days_before_conversion": 283,
+      "meta": {
+        "reactions": 20
+      }
+    },
+    {
+      "id": "84fcba4b564f79cc",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-05",
+      "title": "employee post by MANOJ CHOUDHARY (MIS Specialist (Data Analyst) Business Analyst@ Axis Bank Ltd)",
+      "quote": "#DataStreaming #ApacheKafka #GenAI #BangaloreEvents #Confluent #DSWT2026",
+      "url": "https://www.linkedin.com/posts/manoj-choudhary-72122044_datastreaming-apachekafka-genai-activity-7450427309775327232-dZiz",
+      "tier": 1,
+      "days_before_conversion": 78,
+      "meta": {
+        "reactions": 11
+      }
+    },
+    {
+      "id": "42c96fb45f8b1422",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-06-22",
+      "title": "Axis Bank hires McKinsey veteran as AI officer to drive enterprise-wide push | Company Business News",
+      "quote": "Dubashi, who spent two decades at the global consulting firm, joined the bank last week. She will report to Subrat Mohanty, the executive director in charge of banking operations and transformation at Axis Bank.\n\nA spokesperson for the bank confirmed the development in an emailed statement. Meanwhil",
+      "url": "https://www.livemint.com/companies/news/axis-bank-hires-mckinsey-veteran-as-ai-officer-to-drive-enterprise-wide-push/amp-11782124767059.html",
+      "tier": 3,
+      "days_before_conversion": 30,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "aa87280020e6cad8",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-04-28",
+      "title": "Axis Bank Layoffs: 3,000 Employees' Job Cuts in FY26, AI Used for Process Optimisation, Not Job Replacement - Goodreturns ",
+      "quote": "Get Updates\n\nGet notified about market trends, financial advice, and investment tips!\n\n[](https://www.facebook.com/goodreturns.in) [](https://x.com/GoodReturns_)\n\n[English](https://www.goodreturns.in/) [\u0939\u093f\u0928\u094d\u0926\u0940](https://hindi.goodreturns.in/) [\u0c95\u0ca8\u0ccd\u0ca8\u0ca1](https://kannada.goodreturns.in/) [\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02](https://",
+      "url": "http://goodreturns.in/news/axis-bank-layoffs-3-000-employees-job-cuts-in-fy26-ai-used-for-process-optimisation-job-replacement-011-1504945.html",
+      "tier": 3,
+      "days_before_conversion": 85,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "0f9db5fc9b3ea7b9",
+      "slug": "ctrl-axis-bank-in",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-04-27",
+      "title": "Axis Bank Q4 Results: Headcount falls by 3,100 employees as bank seeks higher productivity, technology spends up 14% YoY | Today News",
+      "quote": "# Axis Bank Q4 Results: Headcount falls by 3,100 employees as bank seeks higher productivity, technology spends up 14% YoY\n\n## Axis Bank reduced its headcount by 3,100 employees in Q4 FY26 even as it expanded its physical presence. The private lender opened 166 new branches during the quarter and 40",
+      "url": "https://www.livemint.com/news/india/axis-bank-q4-results-headcount-falls-by-3-100-employees-as-bank-seeks-higher-productivity-technology-spends-up-14-yoy-11777273822826.html",
+      "tier": 3,
+      "days_before_conversion": 86,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "credits": 3.77,
+  "errors": [
+    "filings: EDGAR match 'bank of america corp /de/' does not look like Axis Bank Limited; skipped"
+  ],
+  "built_at": "2026-10-10"
+}

@@ -1,0 +1,694 @@
+group: financial_services
+description: Banks, fintech, payments, capital markets. The champion is the head of engineering platforms, developer productivity
+  or an Applied AI / AI CoE lead; the signer is a divisional CIO/CTO or Group CTO. AI governance, model risk, the CISO, third-party
+  risk and legal sit on the path and must be met early.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 15
+n_synthetic_deals: 3
+weighted_sources: 16.5
+confidence: high
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- angellist
+- b3
+- bilt
+- citi
+- ebanx
+- fefundinfo
+- fiserv
+- goldman
+- itau
+- mizuho
+- nubank
+- ocbcbank
+- ramp
+- ripple
+- santander
+synthetic_examples:
+- SYN-FS-001
+- SYN-FS-002
+- SYN-FS-003
+champion:
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 11.5
+  weight: 1.0
+  n_real: 11
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  - synthetic
+  examples:
+  - angellist
+  - b3
+  - bilt
+  - citi
+  - ebanx
+  - fefundinfo
+  - synthetic:SYN-FS-001
+- title: Applied AI / AI CoE lead
+  pattern: applied ai|ai (center|centre) of excellence|\bai coe\b|head of ai|ai engineering|generative ai|\bgenai\b|enterprise
+    ai|ai (platform|enablement|transformation|acceleration)
+  support: 7.5
+  weight: 0.65
+  n_real: 7
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - citi
+  - fefundinfo
+  - fiserv
+  - goldman
+  - itau
+  - ocbcbank
+  - synthetic:SYN-FS-002
+- title: Engineers on the pilot team
+  pattern: (software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)
+  support: 7.0
+  weight: 0.61
+  n_real: 7
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - b3
+  - bilt
+  - citi
+  - fiserv
+  - nubank
+  - ramp
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 5.0
+  weight: 0.43
+  n_real: 5
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - b3
+  - citi
+  - goldman
+  - itau
+  - mizuho
+- title: Head of Engineering Platforms
+  pattern: engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms
+  support: 4.5
+  weight: 0.39
+  n_real: 4
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - citi
+  - fiserv
+  - ocbcbank
+  - ramp
+  - synthetic:SYN-FS-001
+- title: Modernization / legacy program lead
+  pattern: moderni[sz]ation|legacy (systems|platforms?)|mainframe|migration
+  support: 3.0
+  weight: 0.26
+  n_real: 3
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - angellist
+  - goldman
+  - nubank
+- title: Developer Productivity / Engineering Effectiveness
+  pattern: developer productivity|engineering (productivity|effectiveness|excellence|enablement|operations)|developer (tools|tooling|platform)
+  support: 1.5
+  weight: 0.13
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - citi
+  - synthetic:SYN-FS-003
+- title: Architecture lead
+  pattern: architect
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - itau
+- title: CTO as hands-on champion (smaller org)
+  pattern: \bcto\b|chief technology officer
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  - narrative
+  examples:
+  - ebanx
+- title: Data Engineer
+  pattern: data.*engineer
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - angellist
+- title: Goldman CIO
+  pattern: goldman.*cio
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - goldman
+- title: Head of Itaú's Institute of Science and Technology
+  pattern: ita.*s.*institute.*science.*technology
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - itau
+- title: Leads the team that builds the financial instruments side of the Ripple Treasury
+  pattern: leads.*team.*that.*builds.*financial.*instruments.*side.*ripple.*treasury.*product.*no.*formal.*title.*stated
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - ripple
+- title: Product Manager for Emerging Technologies at Itaú
+  pattern: product.*emerging.*technologies.*ita
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - itau
+- title: Quality / test engineering lead
+  pattern: quality engineering|\bqa\b|test automation|software quality
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - itau
+- title: Senior Product Manager
+  pattern: product
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - nubank
+economic_buyer:
+- title: CTO
+  pattern: chief technology officer|\bcto\b
+  support: 11.0
+  weight: 1.0
+  n_real: 10
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  - synthetic
+  examples:
+  - bilt
+  - citi
+  - ebanx
+  - fefundinfo
+  - fiserv
+  - itau
+  - synthetic:SYN-FS-002
+  - synthetic:SYN-FS-003
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 5.5
+  weight: 0.5
+  n_real: 5
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - fiserv
+  - goldman
+  - itau
+  - mizuho
+  - santander
+  - synthetic:SYN-FS-001
+- title: CEO / founder
+  pattern: \bceo\b|founder|chief executive
+  support: 5.0
+  weight: 0.45
+  n_real: 5
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - angellist
+  - b3
+  - citi
+  - ebanx
+  - nubank
+- title: Divisional / Group CTO or CIO
+  pattern: (divisional|division|group|business unit|\bbu\b|regional|global)[\w ,]*\b(cto|cio)\b|\b(cto|cio)\b[\w ,]*(division|group|business
+    unit)
+  support: 2.5
+  weight: 0.23
+  n_real: 2
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - fiserv
+  - santander
+  - synthetic:SYN-FS-003
+- title: SVP/EVP Engineering or Technology
+  pattern: (svp|evp|senior vice president|executive vice president)[\w ,]*(engineering|technology|\bit\b|digital|software)
+  support: 2.0
+  weight: 0.18
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - citi
+  - fiserv
+- title: Chief AI Officer
+  pattern: chief ai officer|chief artificial intelligence|\bcaio\b
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - santander
+- title: Chief Architect
+  pattern: chief (software |enterprise |technology )?architect
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - itau
+- title: Co-President of Fiserv
+  pattern: co.*fiserv
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - fiserv
+- title: Head of Applied AI
+  pattern: applied.*ai
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - ramp
+- title: Head of Engineering
+  pattern: engineering
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - fefundinfo
+- title: VP Engineering (signs in smaller orgs)
+  pattern: (vp|vice president)[, ]+(of )?(software )?engineering
+  support: 1.0
+  weight: 0.09
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  - narrative
+  examples:
+  - bilt
+blocker:
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 13.5
+  weight: 1.0
+  n_real: 12
+  n_synthetic: 3
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - b3
+  - citi
+  - ebanx
+  - fefundinfo
+  - fiserv
+  - goldman
+  - synthetic:SYN-FS-001
+  - synthetic:SYN-FS-002
+  - synthetic:SYN-FS-003
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 8.0
+  weight: 0.59
+  n_real: 7
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - angellist
+  - b3
+  - bilt
+  - fiserv
+  - mizuho
+  - ripple
+  - synthetic:SYN-FS-001
+  - synthetic:SYN-FS-002
+- title: AI governance / model risk
+  pattern: ai governance|responsible ai|model risk|ai (risk|ethics|policy|compliance|assurance|safety)|trustworthy ai
+  support: 2.5
+  weight: 0.19
+  n_real: 1
+  n_synthetic: 3
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - synthetic
+  examples:
+  - santander
+  - synthetic:SYN-FS-001
+  - synthetic:SYN-FS-002
+  - synthetic:SYN-FS-003
+- title: Procurement / sourcing
+  pattern: procurement|sourcing|purchasing
+  support: 1.5
+  weight: 0.11
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - fefundinfo
+  - synthetic:SYN-FS-003
+- title: Regulatory / validation (GxP, export control)
+  pattern: \bgxp\b|validation|quality assurance|regulatory|export control
+  support: 1.0
+  weight: 0.07
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - mizuho
+- title: Third-party / vendor risk
+  pattern: third[- ]party risk|vendor risk|vendor management|supplier (risk|management)
+  support: 1.0
+  weight: 0.07
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-FS-001
+  - synthetic:SYN-FS-002
+sub_departments:
+- name: IT Leadership & Management
+  n: 25
+- name: Machine Learning & AI Engineering
+  n: 18
+- name: Cloud & DevOps Engineering
+  n: 15
+- name: Cybersecurity & Security Engineering
+  n: 13
+- name: Technology & Engineering Leadership
+  n: 10
+- name: IT Infrastructure & Support
+  n: 3
+- name: Systems & Solutions Architecture
+  n: 3
+- name: Military & Defense Operations
+  n: 1
+approach_order:
+- platform / DevEx / SRE leader
+- Applied AI / AI CoE lead
+- VP / Head of Engineering
+- CTO / CIO / Chief Software Officer
+- AI governance / model risk
+- CISO / security / third-party risk
+- legal / compliance / privacy
+approach_order_basis: evidence+seed
+approach_order_method: consensus of 18 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: data / analytics leader
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.06
+  mean_position: 0.0
+  basis: evidence
+- step: systems integrator partner
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.06
+  mean_position: 0.0
+  basis: evidence
+- step: digital / transformation leader
+  n_real: 2
+  n_synthetic: 0
+  presence: 0.12
+  mean_position: 0.1
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 11
+  n_synthetic: 2
+  presence: 0.73
+  mean_position: 0.23
+  basis: evidence+seed
+- step: engineers on the pilot team
+  n_real: 4
+  n_synthetic: 0
+  presence: 0.24
+  mean_position: 0.27
+  basis: evidence
+- step: Applied AI / AI CoE lead
+  n_real: 7
+  n_synthetic: 1
+  presence: 0.45
+  mean_position: 0.37
+  basis: evidence+seed
+- step: VP / Head of Engineering
+  n_real: 7
+  n_synthetic: 0
+  presence: 0.42
+  mean_position: 0.45
+  basis: evidence
+- step: architecture / technical evaluation
+  n_real: 4
+  n_synthetic: 0
+  presence: 0.24
+  mean_position: 0.5
+  basis: evidence
+- step: CTO / CIO / Chief Software Officer
+  n_real: 11
+  n_synthetic: 3
+  presence: 0.76
+  mean_position: 0.58
+  basis: evidence+seed
+- step: business sponsor
+  n_real: 4
+  n_synthetic: 0
+  presence: 0.24
+  mean_position: 0.6
+  basis: evidence
+- step: AI governance / model risk
+  n_real: 4
+  n_synthetic: 3
+  presence: 0.33
+  mean_position: 0.66
+  basis: evidence+seed
+- step: CISO / security / third-party risk
+  n_real: 8
+  n_synthetic: 3
+  presence: 0.58
+  mean_position: 0.68
+  basis: evidence+seed
+- step: CEO / founder
+  n_real: 2
+  n_synthetic: 0
+  presence: 0.12
+  mean_position: 1.0
+  basis: evidence
+- step: legal / compliance / privacy
+  n_real: 1
+  n_synthetic: 2
+  presence: 0.12
+  mean_position: 1.0
+  basis: evidence+seed
+- step: QA / quality leader
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.06
+  mean_position: 1.0
+  basis: evidence
+- step: customer support / solutions lead
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.06
+  mean_position: 1.0
+  basis: evidence
+- step: procurement / sourcing
+  n_real: 0
+  n_synthetic: 1
+  presence: 0.03
+  mean_position: 1.0
+  basis: seed
+approach_order_default:
+- Applied AI / AI CoE lead
+- platform / DevEx / SRE leader
+- AI governance / model risk
+- CTO / CIO / Chief Software Officer
+- CISO / security / third-party risk
+- legal / compliance / privacy
+lead_signals:
+- cls: ai_native_mandate
+  n_real: 13
+  n_synthetic: 1
+  support: 13.5
+  share_of_customers: 0.87
+- cls: applied_ai_team
+  n_real: 9
+  n_synthetic: 2
+  support: 10.0
+  share_of_customers: 0.6
+- cls: new_blocker_role
+  n_real: 9
+  n_synthetic: 0
+  support: 9.0
+  share_of_customers: 0.6
+- cls: new_leader_champion_role
+  n_real: 9
+  n_synthetic: 0
+  support: 9.0
+  share_of_customers: 0.6
+- cls: oncall_toil
+  n_real: 9
+  n_synthetic: 0
+  support: 9.0
+  share_of_customers: 0.6
+- cls: modernization_program
+  n_real: 8
+  n_synthetic: 1
+  support: 8.5
+  share_of_customers: 0.53
+- cls: eng_headcount_acceleration
+  n_real: 8
+  n_synthetic: 0
+  support: 8.0
+  share_of_customers: 0.53
+- cls: headcount_acceleration
+  n_real: 7
+  n_synthetic: 1
+  support: 7.5
+  share_of_customers: 0.47
+- cls: devex_platform_org
+  n_real: 6
+  n_synthetic: 2
+  support: 7.0
+  share_of_customers: 0.4
+- cls: earnings_tech_forward
+  n_real: 6
+  n_synthetic: 2
+  support: 7.0
+  share_of_customers: 0.4
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

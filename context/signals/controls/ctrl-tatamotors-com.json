@@ -1,0 +1,159 @@
+{
+  "slug": "ctrl-tatamotors-com",
+  "name": "Tata Motors",
+  "domain": "tatamotors.com",
+  "is_customer": false,
+  "paired_with": "rvtech",
+  "industry": "Motor Vehicle Manufacturing",
+  "industry_crustdata": "Motor Vehicle Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 5038,
+  "conversion_date": "2026-03-01",
+  "window_start": "2025-03-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "ed3d2140b9a97518",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 61975 -> 73158 (+18.0%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 18.0
+      }
+    },
+    {
+      "id": "17774f573a8d05b3",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 2323 -> 2595 (+11.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 11.7
+      }
+    },
+    {
+      "id": "1cbec0659bd43cdb",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 7539 -> 8021 (+6.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Engineering",
+        "pct": 6.4
+      }
+    },
+    {
+      "id": "03826d34e97477c6",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Aditya Anand: General Manager - Enterprise Architect",
+      "quote": "General Manager - Enterprise Architect",
+      "url": "https://www.linkedin.com/in/aditya-anand02",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "1c5f15541cb9a246",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Dr.Prashant Bhat: Head of AI CoE (General Manager) | Enterprise AI Strategy & Execution",
+      "quote": "Head of AI CoE (General Manager) | Enterprise AI Strategy & Execution",
+      "url": "https://www.linkedin.com/in/prashantbhat10",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "7db8409c49e5dc9b",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Ranjan Kumar: General Counsel, Chief - Ethics, Compliance & Secretarial",
+      "quote": "General Counsel, Chief - Ethics, Compliance & Secretarial",
+      "url": "https://www.linkedin.com/in/ranjan-kumar-41b51a108",
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Corporate Legal Affairs"
+      }
+    },
+    {
+      "id": "94abffe1fb1e793c",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Sitendu Roy (General Manager & Head - Go to Market & Pricing Excellence)",
+      "quote": "Widest range of innovation domains:  space science, manufacturing excellence, financial products, cancer treatment, engineering research, futuristic designs, sustainability, energy innovation, digital excellence, generative AI & many more",
+      "url": "https://www.linkedin.com/posts/sitenduroy_innovation-tata-generativeai-activity-7273018636972277760-3fRd",
+      "tier": 1,
+      "days_before_conversion": 212,
+      "meta": {
+        "reactions": 342
+      }
+    },
+    {
+      "id": "ea01cf9b7a6adb2e",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-05",
+      "title": "employee post by Lalit Sharma (Senior Data Scientist)",
+      "quote": "\ud83d\ude80 Hothouse 2026 | Agentic Operating System Redefining Service Experience",
+      "url": "https://www.linkedin.com/posts/lalit-sharma-46a572154_hothouse2026-agenticoperatingsystem-customerservice-activity-7418349549951373312-DQmN",
+      "tier": 1,
+      "days_before_conversion": 24,
+      "meta": {
+        "reactions": 307
+      }
+    },
+    {
+      "id": "e42df5ccdfbd19f2",
+      "slug": "ctrl-tatamotors-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-12",
+      "title": "employee post by Khushi Askari (Internship Trainee)",
+      "quote": "\ud83c\udf1f Smart Designing with Generative AI 2025!",
+      "url": "https://www.linkedin.com/posts/khushi-askari-2b1a1b299_ai-generativeai-engineersday-activity-7380223457462120448-gSzW",
+      "tier": 1,
+      "days_before_conversion": 140,
+      "meta": {
+        "reactions": 201
+      }
+    }
+  ],
+  "credits": 5.52,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

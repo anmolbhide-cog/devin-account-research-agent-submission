@@ -1,0 +1,325 @@
+group: healthcare_and_pharma
+description: Providers, payers' tech arms, pharma and health tech. Digital / data platform leaders champion; the CIO or CDO
+  signs; privacy, compliance and validation (GxP) gate.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 2
+n_synthetic_deals: 2
+weighted_sources: 3.0
+confidence: medium
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- curaihealth
+- evinova
+synthetic_examples:
+- SYN-HC-001
+- SYN-HC-002
+champion:
+- title: Applied AI / AI CoE lead
+  pattern: applied ai|ai (center|centre) of excellence|\bai coe\b|head of ai|ai engineering|generative ai|\bgenai\b|enterprise
+    ai|ai (platform|enablement|transformation|acceleration)
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - evinova
+- title: Lead, Future Product Discovery and AI initiatives
+  pattern: future.*product.*discovery.*ai.*initiatives
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - evinova
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 1.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - curaihealth
+- title: Engineers on the pilot team
+  pattern: (software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)
+  support: 0.5
+  weight: 0.5
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-HC-002
+- title: Head of Engineering Platforms
+  pattern: engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms
+  support: 0.5
+  weight: 0.5
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-HC-001
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 0.5
+  weight: 0.5
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-HC-002
+economic_buyer:
+- title: Chief Software / Digital / Data Officer
+  pattern: chief (software|digital|data|product and technology) (and \w+ )?officer|\bcdo\b|\bcdio\b|\bcso\b
+  support: 1.5
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - evinova
+  - synthetic:SYN-HC-001
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 0.5
+  weight: 0.33
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-HC-002
+blocker:
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 3.0
+  weight: 1.0
+  n_real: 2
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - curaihealth
+  - evinova
+  - synthetic:SYN-HC-001
+  - synthetic:SYN-HC-002
+- title: Data privacy / protection
+  pattern: privacy|data protection|\bdpo\b
+  support: 1.5
+  weight: 0.5
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - evinova
+  - synthetic:SYN-HC-001
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 1.5
+  weight: 0.5
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - curaihealth
+  - synthetic:SYN-HC-001
+- title: Regulatory / validation (GxP, export control)
+  pattern: \bgxp\b|validation|quality assurance|regulatory|export control
+  support: 1.5
+  weight: 0.5
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - evinova
+  - synthetic:SYN-HC-002
+- title: Procurement / sourcing
+  pattern: procurement|sourcing|purchasing
+  support: 1.0
+  weight: 0.33
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-HC-001
+  - synthetic:SYN-HC-002
+sub_departments:
+- name: Cybersecurity & Security Engineering
+  n: 2
+- name: Machine Learning & AI Engineering
+  n: 2
+- name: Technology & Engineering Leadership
+  n: 1
+- name: Product Management Technical
+  n: 1
+approach_order:
+- digital / transformation leader
+- platform / DevEx / SRE leader
+- VP / Head of Engineering
+- CTO / CIO / Chief Software Officer
+- Chief Operating Officer
+- CISO / security / third-party risk
+- CEO / founder
+approach_order_basis: evidence+seed
+approach_order_method: consensus of 4 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: digital / transformation leader
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.0
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.33
+  mean_position: 0.0
+  basis: seed
+- step: VP / Head of Engineering
+  n_real: 2
+  n_synthetic: 0
+  presence: 0.67
+  mean_position: 0.17
+  basis: evidence
+- step: CTO / CIO / Chief Software Officer
+  n_real: 1
+  n_synthetic: 2
+  presence: 0.67
+  mean_position: 0.46
+  basis: evidence+seed
+- step: Chief Operating Officer
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.5
+  basis: evidence
+- step: regulatory / validation (GxP, export control)
+  n_real: 0
+  n_synthetic: 1
+  presence: 0.17
+  mean_position: 0.5
+  basis: seed
+- step: CISO / security / third-party risk
+  n_real: 2
+  n_synthetic: 2
+  presence: 1.0
+  mean_position: 0.67
+  basis: evidence+seed
+- step: CEO / founder
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.75
+  basis: evidence
+- step: legal / compliance / privacy
+  n_real: 1
+  n_synthetic: 1
+  presence: 0.5
+  mean_position: 0.83
+  basis: evidence+seed
+- step: procurement / sourcing
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.33
+  mean_position: 1.0
+  basis: seed
+approach_order_default:
+- platform / DevEx / SRE leader
+- digital / transformation leader
+- CTO / CIO / Chief Software Officer
+- legal / compliance / privacy
+- CISO / security / third-party risk
+- procurement / sourcing
+lead_signals:
+- cls: ai_native_mandate
+  n_real: 2
+  n_synthetic: 1
+  support: 2.5
+  share_of_customers: 1.0
+- cls: eng_headcount_acceleration
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 1.0
+- cls: test_quality_push
+  n_real: 1
+  n_synthetic: 1
+  support: 1.5
+  share_of_customers: 0.5
+- cls: applied_ai_team
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: eng_headcount_cut
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: headcount_acceleration
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: hiring_freeze_or_cut
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: new_leader_champion_role
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: repo_estate_multi_scm
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: data_platform_migration
+  n_real: 0
+  n_synthetic: 1
+  support: 0.5
+  share_of_customers: 0.0
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

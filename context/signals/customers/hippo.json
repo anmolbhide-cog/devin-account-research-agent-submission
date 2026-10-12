@@ -1,0 +1,484 @@
+{
+  "slug": "hippo",
+  "name": "Hippo",
+  "domain": "hippo.com",
+  "industry": "insurance",
+  "industry_crustdata": "Insurance",
+  "employee_range": "501-1000",
+  "company_id": 631732,
+  "conversion_date": "2026-03-01",
+  "window_start": "2025-03-01",
+  "devin_first_mention": "2026-07-01",
+  "events": [
+    {
+      "id": "3de87d4dafa0d1e4",
+      "slug": "hippo",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 573 -> 601 (+4.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 4.9
+      }
+    },
+    {
+      "id": "5f8f9deedc938e5d",
+      "slug": "hippo",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 29 -> 37 (+27.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 27.6
+      }
+    },
+    {
+      "id": "6df3b16ae76b2ed7",
+      "slug": "hippo",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 76 -> 76 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "0f36e84d81d75347",
+      "slug": "hippo",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Eli Zilbershtein: Director of Infrastructure",
+      "quote": "Director of Infrastructure",
+      "url": "https://www.linkedin.com/in/eli-zilbershtein",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "06768bf922a6450d",
+      "slug": "hippo",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Pamela Lodge: Head of Integration, New Ventures",
+      "quote": "Head of Integration, New Ventures",
+      "url": "https://www.linkedin.com/in/pamela-lodge-8621a978",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "87b1bf468d2aec66",
+      "slug": "hippo",
+      "cls": "regulatory_code_change",
+      "source": "jobs",
+      "date": "2025-07-21",
+      "title": "Job post: VP, Regulatory Intelligence & Compliance",
+      "quote": "and maintain periodic/annual compliance risk assessment to drive prioritization of compliance resourcesTranslate Regulatory Change into ActionTrack evolving regulatory requirements at both the federal and state levels, particularly within the insurance and financial services landscapeAssess the impact of regulatory developments in partnership with Legal, Enterprise Risk, and business stakeholdersRecommend updates to processes, policies, and training programs based on regulatory shiftsDrive Training",
+      "url": "https://www.linkedin.com/jobs/view/4270515972",
+      "tier": 1,
+      "days_before_conversion": 223,
+      "meta": {
+        "keyword": "regulatory change"
+      }
+    },
+    {
+      "id": "eeaeb39bce3187c6",
+      "slug": "hippo",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-08-14",
+      "title": "Job post: Lead Product Manager, MGA Data",
+      "quote": "Working knowledge of modern data stacks (Snowflake, BigQuery, dbt, Airflow, Fivetran, Looker/Tableau/Power\u202fBI) and proficiency in SQL.",
+      "url": "https://www.linkedin.com/jobs/view/4285239688",
+      "tier": 1,
+      "days_before_conversion": 199,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "c9baf62096dddbbb",
+      "slug": "hippo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-12",
+      "title": "company page post by Hippo Insurance ()",
+      "quote": "At Hippo, AI agents help support our teams and improve customer experiences, while continuously learning from user interactions.",
+      "url": "https://www.linkedin.com/posts/hippo-insurance_heres-how-insurers-are-using-gen-ai-really-activity-7389417356839796736-SbUP",
+      "tier": 1,
+      "days_before_conversion": 109,
+      "meta": {
+        "reactions": 49
+      }
+    },
+    {
+      "id": "9eb5592f27ec4edf",
+      "slug": "hippo",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Hippo Insurance ()",
+      "quote": "McCathron, shares a look ahead at how AI agents and large language models will increasingly support everything from underwriting and claims to customer service\u2014while elevating human judgment, not replacing it.",
+      "url": "https://www.linkedin.com/posts/hippo-insurance_ai-and-insurtech-predictions-for-2026-activity-7414322180496474112-OBbG",
+      "tier": 1,
+      "days_before_conversion": 49,
+      "meta": {
+        "reactions": 37
+      }
+    },
+    {
+      "id": "dd9d4b1aeb5b37e7",
+      "slug": "hippo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-01",
+      "title": "Richard L. McCathron (President & CEO) mentions Devin",
+      "quote": "That's why we deployed Devin, Cognition AI software engineer, across our team \u2014 so our engineers can focus on the work that requires human judgment and actually moves the needle.",
+      "url": "https://www.linkedin.com/posts/richard-l-mccathron-514a4a4_hippo-deploys-devin-cognitions-ai-software-activity-7475948299838193664-6uGq",
+      "tier": 1,
+      "days_before_conversion": -122,
+      "meta": {}
+    },
+    {
+      "id": "d7dbc3f64988575b",
+      "slug": "hippo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-19",
+      "title": "Hippo Insurance () mentions Devin",
+      "quote": "Today, we announced that our team is now working with Devin, Cognition's AI software engineer.",
+      "url": "https://www.linkedin.com/posts/hippo-insurance_hippo-deploys-devin-cognitions-ai-software-activity-7475930226603077632-gVSj",
+      "tier": 1,
+      "days_before_conversion": -140,
+      "meta": {}
+    },
+    {
+      "id": "b87c6f0fe6b0c1b7",
+      "slug": "hippo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-24",
+      "title": "Richard L. McCathron (President & CEO) mentions Devin",
+      "quote": "This builds on the real momentum we've already created with Hannah and Clara in service and claims, and Devin accelerating our engineering work.",
+      "url": "https://www.linkedin.com/posts/richard-l-mccathron-514a4a4_im-excited-to-step-into-the-role-of-chief-activity-7486174045726613504-MEyZ",
+      "tier": 1,
+      "days_before_conversion": -145,
+      "meta": {}
+    },
+    {
+      "id": "2aa89a160e985086",
+      "slug": "hippo",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-08-20",
+      "title": "Marcin (Martin) Mincer (VP of Engineering) mentions Devin",
+      "quote": "We're not a 'dark software factory' like recent x.com threads describe (happy to chat about that if you reach out), but we're one of the very few in the insurance industry that deployed Claude to all employees and fully embraced Devin, including Devin Cloud.",
+      "url": "https://www.linkedin.com/posts/activity-7495062280909508608-E7kS",
+      "tier": 1,
+      "days_before_conversion": -172,
+      "meta": {}
+    },
+    {
+      "id": "5ff1ee0072309d25",
+      "slug": "hippo",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-03-06",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1828105/000182810525000013/hippo-20241231.htm",
+      "tier": 1,
+      "days_before_conversion": 360,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "febc763dab94686a",
+      "slug": "hippo",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Hippo builds and owns its core technology in-house",
+      "url": "https://devin.ai/customers/hippo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5c462bbfe1bf9411",
+      "slug": "hippo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Deploying Devin, an AI software engineer, across Hippo's engineering organization",
+      "quote": null,
+      "url": "https://devin.ai/customers/hippo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4e6b43bcc6226065",
+      "slug": "hippo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Building and testing software that holds up across all fifty states",
+      "quote": null,
+      "url": "https://devin.ai/customers/hippo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bb6d8cb3629a429a",
+      "slug": "hippo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Initiatives including Hannah, an AI-powered service representative",
+      "quote": null,
+      "url": "https://devin.ai/customers/hippo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7b5f75e5521d3f9a",
+      "slug": "hippo",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Partner data ingestion across Hippo's MGA network",
+      "quote": null,
+      "url": "https://devin.ai/customers/hippo",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Ben Yaco",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2019-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/benyaco"
+    },
+    {
+      "name": "Jo Overline",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/overline"
+    },
+    {
+      "name": "John Grogg",
+      "title": "VP of Engineering",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/john-grogg-643195a9"
+    },
+    {
+      "name": "Marcin Mincer",
+      "title": "VP of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/marcinmincer"
+    },
+    {
+      "name": "Albert Pitera",
+      "title": "VP, Product Management",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-05-01",
+      "role": "adjacent",
+      "fit": 0.55,
+      "url": "https://www.linkedin.com/in/albertpitera"
+    },
+    {
+      "name": "Pamela Lodge",
+      "title": "Head of Integration, New Ventures",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2026-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/pamela-lodge-8621a978"
+    },
+    {
+      "name": "Sav Gadoo",
+      "title": "VP of Product \u2013 Owned Carrier Programs",
+      "seniority": "Vice President",
+      "sub_department": "Product Management",
+      "start_date": "2026-08-01",
+      "role": "adjacent",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/savgadoo"
+    },
+    {
+      "name": "Eli Zilbershtein",
+      "title": "Director of Infrastructure",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/eli-zilbershtein"
+    },
+    {
+      "name": "Jesse Willmott",
+      "title": "President, Reinsurance & Portfolio Management",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/jessewillmott"
+    },
+    {
+      "name": "Tracy Letzerich",
+      "title": "Chief People Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/tracyletzerich"
+    },
+    {
+      "name": "Guy Zeltser",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/guy-zeltser-4a122a59"
+    },
+    {
+      "name": "Stewart Ellis",
+      "title": "EVP and Chief Strategy Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/stewartellis"
+    },
+    {
+      "name": "Kyle Ramsay",
+      "title": "Chief Product & AI Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/ramsaykyle"
+    },
+    {
+      "name": "Richard L. McCathron",
+      "title": "President & CEO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2022-06-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/richard-l-mccathron-514a4a4"
+    },
+    {
+      "name": "Yuval Harry",
+      "title": "Chief Revenue Officer",
+      "seniority": "CXO",
+      "sub_department": "Revenue Operations & Analytics",
+      "start_date": "2020-10-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/yuvalharry"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Deploying Devin, an AI software engineer, across Hippo's engineering organization",
+      "Building and testing software that holds up across all fifty states",
+      "Initiatives including Hannah, an AI-powered service representative",
+      "Partner data ingestion across Hippo's MGA network"
+    ],
+    "pains_before": [
+      "Most carriers spend the majority of IT budgets maintaining legacy systems instead of building new ones",
+      "Testing and defect-resolution cycles in insurance modernization are historically slow and expensive",
+      "Products must comply with fifty states' differing rules, filings, and edge cases"
+    ],
+    "outcomes": [
+      "Engineers freed to spend more time on product and risk work",
+      "Building and testing across fifty states without multiplying manual effort"
+    ],
+    "why_quotes": [
+      "Hippo builds and owns its core technology in-house"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/hippo"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is mostly post-hoc. The case study cites in-house core tech [febc763dab94686a] and fifty-state build/test burden [4e6b43bcc6226065], plus MGA partner data ingestion [7b5f75e5521d3f9a], which matches an earlier MGA data PM hire [eeaeb39bce3187c6]. Pre-conversion signals: a 10-K AI mention [5ff1ee0072309d25], company AI-agent posts [c9baf62096dddbbb][9eb5592f27ec4edf], a regulatory-change hire [87b1bf468d2aec66], and flat engineering headcount (76) [6df3b16ae76b2ed7] while IT grew [5f8f9deedc938e5d]. This suggests leverage without hiring. The CEO's framing came later: freeing engineers for judgment work [dd9d4b1aeb5b37e7]. The VP Engineering says Devin was embraced org-wide [2aa89a160e985086]. No named champion or timeline in the case study.",
+    "top_signal_event_ids": [
+      "febc763dab94686a",
+      "4e6b43bcc6226065",
+      "6df3b16ae76b2ed7",
+      "9eb5592f27ec4edf",
+      "eeaeb39bce3187c6",
+      "dd9d4b1aeb5b37e7"
+    ],
+    "buying_center_pattern": "The case study lists no champion or economic buyer, so this is inferred. Engineering leadership (the VP of Engineering, who publicly advocates for Devin, and the Director of Engineering) likely championed it. The CTO is the probable signer. The President & CEO acted as the top-down AI sponsor and public voice. No blocker is evidenced. Compliance (VP Regulatory Intelligence) is a plausible reviewer, but that is unconfirmed.",
+    "approach_order": [
+      "VP of Engineering",
+      "Director of Engineering",
+      "Chief Technology Officer",
+      "President & CEO",
+      "Head of Integration / Systems Architecture"
+    ],
+    "lookalike_hint": "Look for an insurtech or carrier that builds its core stack in-house and has flat engineering headcount despite AI-forward CEO messaging. It would also show public posts on AI agents in claims and service, multi-state regulatory or compliance hiring, and MGA or partner data-platform work (Snowflake/dbt) in the 6\u201312 months before purchase."
+  },
+  "credits": 0.0,
+  "errors": []
+}

@@ -1,0 +1,1389 @@
+[
+ {
+  "id": "6cb2c44901885f68",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "200239126",
+  "via": "Colleen Tartow (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/colleen-tartow-phd",
+  "via_name": "Colleen Tartow",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/4e346a674975aeeb.jpg",
+  "via_email": "colleen.tartow@capitalone.com",
+  "via_phone": "+1 617-800-3434",
+  "route": "Reach Quan Luu through Colleen Tartow. They comment on each other's posts (2 comments, 1 reply, 28 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Quan trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.683,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_e97-growing-beyond-technical-expertise-activity-7490772225847939072-EA6X?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Quan Luu reaction on Colleen Tartow's post: Hey nerds 👋 I had a blast speaking with Jess Carter on the Data-Driven Leadership podcast! We talked about Artemis II 👩‍🚀 #moonjoy, going from astrophysics to data 🤓, the …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_e97-growing-beyond-technical-expertise-activity-7490772225847939072-EA6X?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Quan Luu comment on Colleen Tartow's post: A must-watch for every leader!\nLove the MC^2!  Me (“I am Me. This is Me”), Confidence and Curiosity! \nThanks for sharing these inspiring insights, Colleen.",
+    "observed_at": "2026-08-07",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_actual-question-asked-by-the-8yo-in-the-tartow-activity-7483509505264336896-0jAI",
+    "quote": "Quan Luu reaction on Colleen Tartow's post: Actual question asked by the 8yo in the Tartow house this morning: “Mom, why do some people say day-tah and some people say dah-tah? Which one’s right?”",
+    "observed_at": "2026-07-20",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_why-ai-that-works-in-the-lab-often-fails-activity-7472347948190814208-EJVH",
+    "quote": "Quan Luu reaction on Colleen Tartow's post: Incredibly wise words from Liz Boschee!💡 \"Building impactful AI isn’t about chasing every new breakthrough. It’s about thoughtfully guiding ideas from research to reality through evaluation, collaboration, and a culture …",
+    "observed_at": "2026-07-04",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_job-titles-are-bs-until-they-are-not-activity-7465094266910982144-q8Ov",
+    "quote": "Quan Luu reaction on Colleen Tartow's post: Veronika nails it as usual 🔨 If job titles didn’t matter, we wouldn’t tie comp to them, but they’re still BS 🙈",
+    "observed_at": "2026-06-04",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_womenintech-activity-7455636583002669057-5iq6",
+    "quote": "Quan Luu reaction on Colleen Tartow's post: That’s a wrap on Capital One’s 2026 #WomenInTech conference 👏👯‍♀️ I am inspired, energized, and proud… The highlights were seeing my dear friend Miriam and interviewing the incredible Ellen K. …",
+    "observed_at": "2026-05-05",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "0e86e1ed2c6e312b",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "192270772",
+  "via": "Jess Szmajda (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/jszmajda",
+  "via_name": "Jess Szmajda",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/4a0842f157f95f7d.jpg",
+  "via_email": "jess.szmajda@capitalone.com",
+  "via_phone": "+1 240-687-7190",
+  "route": "Reach Aswin Kothakota through Jess Szmajda. They engage with each other's posts (18 reactions, latest Oct 2026).",
+  "suggested_ask": "You and Aswin trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.683,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_well-hello-again-seattle-its-been-like-activity-7510581137019162624-A9SV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: Well hello again Seattle! It's been like.. a year? I see you've fixed up your airport 😄",
+    "observed_at": "2026-10-02",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_i-had-an-interesting-turn-with-opus-55-on-activity-7509963890923900928-KlD5?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: I had an interesting turn with Opus 5.5 on model welfare. I've been thinking about this after Steve Yegge wrote about it in https://lnkd.in/gP6Zf56d In this session I was working …",
+    "observed_at": "2026-10-02",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_distinguished-software-engineer-cicd-activity-7496219347216936960-GYLc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: My team is hiring a staff-level engineer for our core ci/cd and infrastructure as code teams! This role can be based in Plano, TX, McLean, VA, or, Chicago, IL. This …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_ive-moved-to-montclair-nj-and-will-be-working-activity-7481488129829318656-iu-l",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: I've moved to Montclair, NJ and will be working in NYC! See you around!",
+    "observed_at": "2026-07-15",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_jess-szmajda-your-code-doesnt-remember-activity-7462266818066419712-A71X?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: New post: Your Code Doesn't Remember What You Meant. \"Spec-driven development\" has diffused into \"write something down before you code\" — which everyone generally agrees with. But that doesn't solve …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_linked-intent-development-activity-7451484545247461376-xGrd?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Aswin Kothakota reaction on Jess Szmajda's post: Your compiler speaks English now. If you've felt the drift—ask for a thing, patch the code, re-prompt, patch again, look up and realize you can't remember what you originally wanted—that's …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "f921132db7af4abe",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "154300726",
+  "via": "Shyam Khakharia (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/shyamkhakharia",
+  "via_name": "Shyam Khakharia",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": null,
+  "via_email": "shyam.khakharia@capitalone.com",
+  "via_phone": null,
+  "route": "Reach Tom Morton through Shyam Khakharia. They comment on each other's posts (1 comment, 1 reply, 14 reactions, latest Oct 2026).",
+  "suggested_ask": "You and Tom trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.683,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-noticed-something-slightly-odd-about-activity-7513254892937953280-4CAe?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Shyam Khakharia reaction on Tom Morton's post: I've noticed something slightly odd about how I'm using AI at the moment. It's very... bursty. I'll have a few days where I'm using it constantly. Chats everywhere, agents running, …",
+    "observed_at": "2026-10-06",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-noticed-something-slightly-odd-about-activity-7513254892937953280-4CAe?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Shyam Khakharia comment on Tom Morton's post: Funny timing, I was having the exact same reflection the other day. I've gone back to the old-school method: writing down everything I have on the go in a notebook and crossing off anything that isn't worth prioritising. I've found that because it's so e",
+    "observed_at": "2026-10-06",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-noticed-something-slightly-odd-about-activity-7513254892937953280-4CAe?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Tom Morton reply on Shyam Khakharia's post: Shyam Khakharia sounds ideal, although I was never organised enough to write things down reliably",
+    "observed_at": "2026-10-06",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-been-thinking-about-why-the-latest-generation-activity-7510709219424239616-WWcV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Shyam Khakharia reaction on Tom Morton's post: I’ve been thinking about why the latest generation of AI tools feels so much more useful to me than the earlier versions. And I think a big part of it …",
+    "observed_at": "2026-10-02",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-published-my-first-openclaw-skill-activity-7448499411040702464-DNR_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Shyam Khakharia reaction on Tom Morton's post: I've published my first OpenClaw skill! https://lnkd.in/e7ubNAyu It's pretty basic but I'm finding it really useful. A bit of background. OpenClaw is a personal assistant AI you run locally (I …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_theres-another-chance-to-hear-me-speak-next-activity-7383451973678735361-nflj?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Shyam Khakharia reaction on Tom Morton's post: There's another chance to hear me speak next week, this time at the Developer Experience Summit, where I'll discuss our journey to agile delivery in the Cloud. It's been a …",
+    "observed_at": "2025-11-13",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "cdbefc777ef30b30",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "1049234",
+  "via": "Ryan Gibbons (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/ryandavidgibbons",
+  "via_name": "Ryan Gibbons",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": null,
+  "via_email": "rgibbons@drfirst.com",
+  "via_phone": "(440) 856-5252",
+  "route": "Reach Frank Johnston through Ryan Gibbons. They engage with each other's posts (15 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Frank trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.683,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7507834370565554177-IcVT?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: Valuing work life balance and family time is not mutually exclusive with taking pride in your work. Too many times I’ve seen people perform poorly at a job because “it’s …",
+    "observed_at": "2026-09-25",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7504609656569524224-wDs3?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: One of the things that I’m thankful for here at Capital One is the variety of thought that our engineers and product managers bring to the table. I’ve been championing …",
+    "observed_at": "2026-09-18",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7499457049311772672-lcoa?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: I’ve been thinking about what “self-improving” should actually mean for agentic software development. A useful agent harness can accumulate knowledge about the repository it works in: where important files live, …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7498800353904152576-ckk8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: Along came Claude and every engineer seems to have forgotten the ethos of simplicity. Now, every project has 50 arbitrarily unique skills, everything-as-context, the entire lifecycle compressed into an AI …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7478879713470525440-yXWi?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: This weekend is a pivotal bookmark in my career at Capital One. I decided to jump into a fantastic opportunity with Arjun Roychowdhury to help our Card Tech teams become …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7442353625600901120-E6p9?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Frank Johnston reaction on Ryan Gibbons's post: If you’re still using e5-BERT for your long context RAG pipeline in 2026, you’re essentially running a high-performance engine on a tin can fuel tank. Consider the switch to Qwen3-Embedding …",
+    "observed_at": "2026-04-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "5767846688303b24",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "92954318",
+  "via": "Suman Garrepalli (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/suman-garrepalli-8217675",
+  "via_name": "Suman Garrepalli",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/2ec3cdd9520990b8.jpg",
+  "via_email": "suman.garrepalli@capitalone.com",
+  "via_phone": "+1 949-326-8001",
+  "route": "Reach Jared J. through Suman Garrepalli. They engage with each other's posts (19 reactions, latest Jul 2026).",
+  "suggested_ask": "You and Jared trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.654,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/suman-garrepalli-8217675_aiengineering-agenticai-softwarearchitecture-activity-7477740674386255872-31W9?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Jared J. reaction on Suman Garrepalli's post: Last month, I promised a family member to set up their online store before dinner. A day later: brittle site, $142 API bill. The model wasn't the problem. It's a …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jkjordan_godawgs-uwhuskies-activity-7470168941798010880-xfV0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADgutMQB7J4sudKsJMmoNKOLLE0ShyJm4Yg",
+    "quote": "Suman Garrepalli reaction on Jared J.'s post: Tomorrow I give the commencement speech for the Electrical and Computer Engineering graduates at the University of Washington, where I earned my own ECE degree. I'm not a natural speaker. …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jkjordan_senior-director-product-management-auto-activity-7437325777978675200-rCYQ",
+    "quote": "Suman Garrepalli reaction on Jared J.'s post: Sunil is building something real here. Developer experience as a product is still an underrated idea. Most companies treat it like a side project. Capital One treats it like a …",
+    "observed_at": "2026-04-01",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jkjordan_lifeatcapitalone-sdlc-idp-activity-7427033458704805888-F1DF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADgutMQB7J4sudKsJMmoNKOLLE0ShyJm4Yg",
+    "quote": "Suman Garrepalli reaction on Jared J.'s post: I’m hiring an Executive Individual Contributor to lead our shift to agentic AI workflows. This will be the new core system for how we build and run Capital One Auto …",
+    "observed_at": "2026-03-13",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/suman-garrepalli-8217675_enterpriseai-techleadership-engineering-activity-7421922442878660608-qsvp?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Jared J. reaction on Suman Garrepalli's post: In the AI world, we're all obsessed by the \"engine\", those AI models that dazzle like a Ferrari's powerhouse. But enterprise reality hits different: a supercar isn't made for off-roads. …",
+    "observed_at": "2026-02-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/suman-garrepalli-8217675_agenticai-aifailures-techleadership-activity-7412159609542660096-paEN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Jared J. reaction on Suman Garrepalli's post: As 2025 comes to a close, agentic AI has proven to be transformative, yet it has also presented significant challenges. From tool mishaps to goal drifts, I have encountered and …",
+    "observed_at": "2026-01-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "8362e136a9c7d7e8",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "179406443",
+  "via": "Karthik Raman (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/karthik-raman-a51a307",
+  "via_name": "Karthik Raman",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/1f9bc7691804727d.jpg",
+  "via_email": "karthik02@gmail.com",
+  "via_phone": "+19402060581",
+  "route": "Reach Jason McGinthy through Karthik Raman. They comment on each other's posts (1 comment, 1 reply, 5 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Jason trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.652,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_aiagents-contentautomation-knowledgemanagement-activity-7499437478173519872-pmy_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Karthik Raman comment on Jason McGinthy's post: Looks incredible",
+    "observed_at": "2026-09-18",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_aiagents-contentautomation-knowledgemanagement-activity-7499437478173519872-pmy_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Jason McGinthy reply on Karthik Raman's post: Karthik Raman coming from you, that means a lot!",
+    "observed_at": "2026-09-18",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_aireadyrva-richmondva-ailiteracy-activity-7504127302084087809-LF2l?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABCQK5MB1cBeXmCo0T2LK0_kjjQ4TYH_Qzo",
+    "quote": "Karthik Raman reaction on Jason McGinthy's post: There is no shortage of places to learn about AI. At some point, watching demonstrations and listening to presentations stops being enough (101 learning). You need a place to open …",
+    "observed_at": "2026-09-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_aiagents-contentautomation-knowledgemanagement-activity-7499437478173519872-pmy_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Karthik Raman reaction on Jason McGinthy's post: 🔥 Experiment, coming in hot ... 🧑‍🚒 🔥 Most podcast websites are static brochures. \"Inspire AI Content Studio\" is a factory. https://lnkd.in/gsaaDwZu Every episode of Inspire AI gets ingested by …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_agent-factory-ai-ready-rva-activity-7426357375676092416-0leJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Karthik Raman reaction on Jason McGinthy's post: Why build an elaborate Agent Factory? I wanted to learn to build AI Agents in a safe, structured way and to leverage our platform AI Ready RVA to bring others …",
+    "observed_at": "2026-02-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jasonmcginthy_engineeringleadership-strategicthinking-purposedriven-activity-7354888603019214849-N3L3?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Karthik Raman reaction on Jason McGinthy's post: After years of navigating diverse roles across the technology landscape, from production support to engineering, from individual contributor to technology leader, I’m thrilled to share that I’ve started a new …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "a84efe424a547e70",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "12192707",
+  "via": "Jess Szmajda (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/jszmajda",
+  "via_name": "Jess Szmajda",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/4a0842f157f95f7d.jpg",
+  "via_email": "jess.szmajda@capitalone.com",
+  "via_phone": "+1 240-687-7190",
+  "route": "Reach Debprakash Patnaik, PhD through Jess Szmajda. They comment on each other's posts (1 comment, 1 reply, 6 reactions, latest Oct 2026).",
+  "suggested_ask": "You and Debprakash trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.637,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_well-hello-again-seattle-its-been-like-activity-7510581137019162624-A9SV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Debprakash Patnaik, PhD reaction on Jess Szmajda's post: Well hello again Seattle! It's been like.. a year? I see you've fixed up your airport 😄",
+    "observed_at": "2026-10-02",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_well-hello-again-seattle-its-been-like-activity-7510581137019162624-A9SV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Debprakash Patnaik, PhD comment on Jess Szmajda's post: Welcome to Seattle, although not the best weather today!",
+    "observed_at": "2026-09-29",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_well-hello-again-seattle-its-been-like-activity-7510581137019162624-A9SV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Jess Szmajda reply on Debprakash Patnaik, PhD's post: Debprakash Patnaik, PhD I'll take it after the nor'easter I was experiencing back in NYC! 😄",
+    "observed_at": "2026-09-29",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_the-story-of-mel-activity-7502489723731529728-gnnK?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Debprakash Patnaik, PhD reaction on Jess Szmajda's post: As we move to stochastic English compilers (Agentic coding), I'm reminded of Mel, Real Programmer from the days before the first compilers. Truly a legend. https://lnkd.in/g-jVMdW6",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_separate-intent-specification-from-cascade-activity-7470287324292038656-Xw9s",
+    "quote": "Debprakash Patnaik, PhD reaction on Jess Szmajda's post: Wheee Fable 5 burns tokens SO FAST lol but hot damn if it isn't smart! I had it analyze LID to give me feedback and it found some really interesting …",
+    "observed_at": "2026-07-06",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jszmajda_i-just-shipped-lid-120-linked-intent-activity-7467027130636357632-zOZ0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Debprakash Patnaik, PhD reaction on Jess Szmajda's post: I just shipped LID 1.2.0! (Linked-Intent Development: https://linked-intent.dev) This update focuses on how LID handles complex projects and monorepos. Previously LID only supported one level of low-level intent. v1.2.0 restructures …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "02706b67bafd818b",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "154300726",
+  "via": "Piyush Jain (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/piyush-jain-16953288",
+  "via_name": "Piyush Jain",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/b3d94e186a63e8f9.jpg",
+  "via_email": "jainpiyushb@outlook.com",
+  "via_phone": "+91 88843 96333",
+  "route": "Reach Tom Morton through Piyush Jain. They comment on each other's posts (1 comment, 1 reply, 5 reactions, latest Oct 2026).",
+  "suggested_ask": "You and Tom trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.62,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_i-recently-had-a-great-opportunity-to-speak-activity-7513625973649768449-3gC1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Piyush Jain reaction on Tom Morton's post: I recently had a great opportunity to speak at the Amazon FSI Symposium about how Capital One has implemented Customer engagement via Amazon Connect Customer. AWS is such a key …",
+    "observed_at": "2026-10-07",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_ive-been-thinking-about-why-the-latest-generation-activity-7510709219424239616-WWcV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Piyush Jain reaction on Tom Morton's post: I’ve been thinking about why the latest generation of AI tools feels so much more useful to me than the earlier versions. And I think a big part of it …",
+    "observed_at": "2026-10-02",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/piyush-jain-16953288_better-late-than-never-back-in-may-i-spoke-activity-7485880258001473538-cZh8",
+    "quote": "Piyush Jain reply on Tom Morton's post: Thank you Tom Morton for this unique opportunity!",
+    "observed_at": "2026-07-25",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/piyush-jain-16953288_better-late-than-never-back-in-may-i-spoke-activity-7485880258001473538-cZh8",
+    "quote": "Tom Morton comment on Piyush Jain's post: You did great stepping up to the big lights. Fascinating talk.",
+    "observed_at": "2026-07-23",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_last-week-was-one-of-my-favourite-weeks-of-activity-7460805343472766976-wCjP?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Piyush Jain reaction on Tom Morton's post: Last week was one of my favourite weeks of the year; TechCon, our internal tech conference. I've been organising this event for 6 years now - ever since Chris Richardson …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/errantx_this-week-hasnt-started-well-our-oven-activity-7266770616685412354-BFO1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADxEodIB2NRVR99h6eyWkOIpM7-KJaKblfU",
+    "quote": "Piyush Jain reaction on Tom Morton's post: This week hasn't started well.... Our oven packed up a while ago and now the newish Dishwasher has given up too. Makes me think of two things; - Obviously you …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "3515044330490018",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "176462317",
+  "via": "Colleen Tartow (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/colleen-tartow-phd",
+  "via_name": "Colleen Tartow",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/4e346a674975aeeb.jpg",
+  "via_email": "colleen.tartow@capitalone.com",
+  "via_phone": "+1 617-800-3434",
+  "route": "Reach Ling Hung, PhD through Colleen Tartow. They comment on each other's posts (2 comments, 1 reply, 25 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Ling trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.615,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_e97-growing-beyond-technical-expertise-activity-7490772225847939072-EA6X?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: Hey nerds 👋 I had a blast speaking with Jess Carter on the Data-Driven Leadership podcast! We talked about Artemis II 👩‍🚀 #moonjoy, going from astrophysics to data 🤓, the …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_womenintech-activity-7455636583002669057-5iq6",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: That’s a wrap on Capital One’s 2026 #WomenInTech conference 👏👯‍♀️ I am inspired, energized, and proud… The highlights were seeing my dear friend Miriam and interviewing the incredible Ellen K. …",
+    "observed_at": "2026-05-05",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_distinguished-data-engineer-activity-7447330675789066241-2RpT?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: I’m looking to hire a Distinguished Data Engineer, come work with me!! 🤓 Spark, Snowflake, Databricks, Flink, Airflow, AWS 📍 Boston, NYC, or Northern VA 🙌 Hands-on development, technical leadership …",
+    "observed_at": "2026-04-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_international-day-of-women-and-girls-in-science-activity-7427414267127169024-0Kk0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: 👩‍🔬👩‍💻👩‍🏫 Happy International Day of Women and Girls in Science!! 👩‍⚕️👩‍🎓👩‍🚀 https://lnkd.in/eJeM2Jyp",
+    "observed_at": "2026-03-13",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_this-thursday-im-thrilled-to-speak-with-activity-7419375357193064449-0Axg",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: This Thursday I’m ✨thrilled✨ to speak with Ryan and Eric on the Super Data Brothers podcast! Having made the journey through startups and now living that corporate life, I’ll be …",
+    "observed_at": "2026-02-04",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_in-this-episode-were-joined-by-colleen-activity-7420100941116248064-h5Jy",
+    "quote": "Ling Hung, PhD reaction on Colleen Tartow's post: This might get spicy! 🌶️ Join us on Super Data Brothers today at noon ET!",
+    "observed_at": "2026-02-04",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "5536cacbdbe58922",
+  "account_domain": "capitalone.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "1127240",
+  "via": "Colleen Tartow (colleague at Capital One)",
+  "via_url": "https://www.linkedin.com/in/colleen-tartow-phd",
+  "via_name": "Colleen Tartow",
+  "via_title": "colleague at Capital One",
+  "via_photo_url": "/faces/4e346a674975aeeb.jpg",
+  "via_email": "colleen.tartow@capitalone.com",
+  "via_phone": "+1 617-800-3434",
+  "route": "Reach Marty Andolino through Colleen Tartow. They comment on each other's posts (3 comments, 2 replies, 23 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Marty trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.615,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_e97-growing-beyond-technical-expertise-activity-7490772225847939072-EA6X?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: Hey nerds 👋 I had a blast speaking with Jess Carter on the Data-Driven Leadership podcast! We talked about Artemis II 👩‍🚀 #moonjoy, going from astrophysics to data 🤓, the …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_senior-distinguished-data-engineer-at-capital-activity-7414682721483898881-WJf8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: We're building a modern data platform with all of the latest & greatest technologies at Capital One 🤓 Come work with me!! 🙌 👩‍💻 https://lnkd.in/e2nDk2g4",
+    "observed_at": "2026-01-12",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_ai-agents-nvidia-activity-7377067900186279936-aNgM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: Capital One is doing some incredible cutting-edge work with #AI and #agents 🚀 Listen to our EVP Prem Natarajan, PhD on the #NVIDIA podcast! 🙌 https://bit.ly/3Km5RzK",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_womeninleadership-boston-activity-7331328328802443265-zzhS?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: Calling all aspiring #WomenInLeadership in the #Boston area 🗣️ Join the Bentley University Center for Women in Business for their 20th annual ✨Gearing Up✨ conference on June 12. I’ll be …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_datamesh-ai-dataleadership-activity-7323681356796805120-XVh8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: I’ll be speaking about #DataMesh in Age of #AI at the Disruptive #DataLeadership Summit and just look at this lineup! 🤩Honored to be sharing the virtual stage with these luminaries …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/colleen-tartow-phd_datasecurity-tokenization-activity-7323333329657790464-1npb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "Marty Andolino reaction on Colleen Tartow's post: Fun fact: Capital One isn't just a bank, we're also a commercial software vendor! 😎 Check out our second product: Databolt, a #DataSecurity product for #tokenization at scale 🔒🔑 https://bit.ly/44gaao7",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-10T03:42:06+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "7df577ba5cfdf463",
+  "account_domain": "capitalone.com",
+  "type": "alumni_bridge",
+  "target_contact_id": null,
+  "via": "Charity Quinn (Applied AI Engineer, Cognition; ex-Capital One)",
+  "via_url": "https://www.linkedin.com/in/charity-quinn",
+  "via_name": "Charity Quinn",
+  "via_title": "Applied AI Engineer, Cognition; ex-Capital One",
+  "via_photo_url": null,
+  "via_email": "charity.quinn@cognition.ai",
+  "via_phone": null,
+  "route": "Ask Charity Quinn at Cognition, formerly Senior Associate Software Engineer Capital One, who they still know there and for a warm intro.",
+  "suggested_ask": "Who on the Capital One engineering side would you introduce us to, and what did they care about when you were there?",
+  "score": 0.5,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/charity-quinn",
+    "quote": "Charity Quinn: Applied AI Engineer at Cognition; previously Senior Associate Software Engineer at Capital One",
+    "observed_at": "2025-06-01T00:00:00",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:alumni_bridge"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "a215694844329274",
+  "account_domain": "capitalone.com",
+  "type": "prior_exposure",
+  "target_contact_id": null,
+  "via": "Samuel Amorin (Product Manager - AI Enablement), formerly at Citi",
+  "via_url": "https://www.linkedin.com/in/sam-amorin",
+  "via_name": "Samuel Amorin",
+  "via_title": "Product Manager - AI Enablement, formerly at Citi",
+  "via_photo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/66bff4b253e5afd7f3ef4332faef16dac3a076fd54ad577057dc8d8d596c5417.jpg",
+  "via_email": "samorin@mdsol.com",
+  "via_phone": "+18622520026",
+  "route": "Open with Samuel Amorin's time at Citi, a Devin customer, and ask what they saw of Devin there before pitching.",
+  "suggested_ask": "You were at Citi around the time they rolled out Devin. Worth comparing notes on whether the same playbooks fit Capital One?",
+  "score": 0.478,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/sam-amorin",
+    "quote": "Samuel Amorin: Product Manager - AI Enablement at Capital One; previously External Innovation Technical Lead - Innovation Labs at Citi until 2026-07-01",
+    "observed_at": "2026-07-01T00:00:00",
+    "retrieved_at": "2026-10-08T22:35:27+00:00",
+    "extractor": "ara.researchers.warm_paths:prior_exposure"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "864527f927123f44",
+  "account_domain": "capitalone.com",
+  "type": "prior_exposure",
+  "target_contact_id": null,
+  "via": "Umair Aslam (Lead Software Engineer), formerly at Citi",
+  "via_url": "https://www.linkedin.com/in/umair-aslam-edison",
+  "via_name": "Umair Aslam",
+  "via_title": "Lead Software Engineer, formerly at Citi",
+  "via_photo_url": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1c3fd11c0fe7e2edcc9f8e80a4a81bffb803a264f2e92dddfd0b8170d5c5d680.jpg",
+  "via_email": "umair.aslam@capitalone.com",
+  "via_phone": "+18626845827",
+  "route": "Open with Umair Aslam's time at Citi, a Devin customer, and ask what they saw of Devin there before pitching.",
+  "suggested_ask": "You were at Citi around the time they rolled out Devin. Worth comparing notes on whether the same playbooks fit Capital One?",
+  "score": 0.35,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/umair-aslam-edison",
+    "quote": "Umair Aslam: Lead Software Engineer at Capital One; previously Senior Lead Java Software Engineer at Citi until 2025-10-01",
+    "observed_at": "2025-10-01T00:00:00",
+    "retrieved_at": "2026-10-08T22:35:27+00:00",
+    "extractor": "ara.researchers.warm_paths:prior_exposure"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "49d83a9c00298b6c",
+  "account_domain": "capitalone.com",
+  "type": "prior_exposure",
+  "target_contact_id": null,
+  "via": "Kailash A. (Software Delivery and Technology lead), formerly at Citi",
+  "via_url": "https://www.linkedin.com/in/way2kailash",
+  "via_name": "Kailash A.",
+  "via_title": "Software Delivery and Technology lead, formerly at Citi",
+  "via_photo_url": null,
+  "via_email": "kailash.aurangabadkar@citi.com",
+  "via_phone": "+1 952-393-6213",
+  "route": "Open with Kailash A.'s time at Citi, a Devin customer, and ask what they saw of Devin there before pitching.",
+  "suggested_ask": "You were at Citi around the time they rolled out Devin. Worth comparing notes on whether the same playbooks fit Capital One?",
+  "score": 0.35,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/way2kailash",
+    "quote": "Kailash A.: Software Delivery and Technology lead at Capital One; previously SVP Software Development at Citi until 2025-09-01",
+    "observed_at": "2025-09-01T00:00:00",
+    "retrieved_at": "2026-10-08T22:35:27+00:00",
+    "extractor": "ara.researchers.warm_paths:prior_exposure"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "db388f015052b278",
+  "account_domain": "capitalone.com",
+  "type": "profile_similarity",
+  "target_contact_id": "177490730",
+  "via": "Nima Vadiee (Managing Vice President of Engineering, Global Payment Network)",
+  "via_url": "https://www.linkedin.com/in/nimavadiee",
+  "via_name": null,
+  "via_title": "Managing Vice President of Engineering, Global Payment Network",
+  "via_photo_url": "/faces/813df08303de3292.jpg",
+  "via_email": "nima.vadiee@capitalone.com",
+  "via_phone": "+1 505-459-0700",
+  "route": "Reach Nima directly and open with what you share: you both worked at Amazon (you 2024, them 2018 to 2020); you both are Amazon alumni; you both have worked in aviation and aerospace component manufacturing; you both have worked in software development.",
+  "suggested_ask": "Hi Nima, we both spent time at Amazon, now on the Cognition side. Would you be open to 20 minutes comparing notes on how Capital One is using AI in engineering, no pitch unless it is useful?",
+  "score": 0.216,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nimavadiee",
+    "quote": "Amazon: you 2024 (PM); them 2018 to 2020 (Head of WW Solutions Architecture - Alexa Smart Home)",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:30+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nimavadiee",
+    "quote": "industry on both work histories: Aviation and Aerospace Component Manufacturing",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:30+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nimavadiee",
+    "quote": "industry on both work histories: Software Development",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:30+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nimavadiee",
+    "quote": "skills on both profiles: Strategy, Leadership",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:30+00:00",
+    "extractor": "ara.reps.similarity"
+   }
+  ],
+  "reasons": [
+   "You both worked at Amazon (you 2024, them 2018 to 2020)",
+   "You both are Amazon alumni",
+   "You both have worked in aviation and aerospace component manufacturing",
+   "You both have worked in software development",
+   "You both list Strategy and Leadership as skills"
+  ],
+  "similarity": 0.412,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "a8709854ac4b4bfd",
+  "account_domain": "capitalone.com",
+  "type": "vendor_cluster",
+  "target_contact_id": null,
+  "via": "South China Morning Post SCMP",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Capital One engineers (Richard H.) react to South China Morning Post SCMP's company posts; ask the South China Morning Post SCMP partner team which of their account contacts at Capital One they would introduce.",
+  "suggested_ask": "Which of your Capital One contacts would be open to a joint session on autonomous engineering?",
+  "score": 0.102,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/south-china-morning-post_china-economy-work-activity-7488211507957116928-FAq-",
+    "quote": "Richard H. (Documentation Engineer | Technical Writer | Content Developer | Information Architect) reacted to a South China Morning Post SCMP post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/south-china-morning-post_china-patents-technology-activity-7488156368173117440-9fer",
+    "quote": "Richard H. (Documentation Engineer | Technical Writer | Content Developer | Information Architect) reacted to a South China Morning Post SCMP post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/south-china-morning-post_hongkong-hk-economy-activity-7487454249258332160-S8Pm",
+    "quote": "Richard H. (Documentation Engineer | Technical Writer | Content Developer | Information Architect) reacted to a South China Morning Post SCMP post",
+    "observed_at": "2026-07-28",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "f43386a569325708",
+  "account_domain": "capitalone.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "152412237",
+  "via": "Cigna",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Cigna (a vendor) people engaged with Jeremiah Pierson's posts: Bryan Wood (engineer), John Scullin (engineer). Ask the Cigna team covering Capital One to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Jeremiah Pierson at Capital One, or co-host a working session on autonomous engineering with them?",
+  "score": 0.095,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Matt Webb (Information Protection Senior Advisor at Cigna) reaction on Jeremiah Pierson's post",
+    "observed_at": "2026-04-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "John Scullin (Senior IT Engineer at CIGNA) reaction on Jeremiah Pierson's post",
+    "observed_at": "2026-04-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "NAZIR ALAM (Information Protection Senior Advisor at Cigna) reaction on Jeremiah Pierson's post",
+    "observed_at": "2026-04-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Bryan Wood (Infrastructure Engineer Director at Cigna) reaction on Jeremiah Pierson's post",
+    "observed_at": "2026-04-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Matt Webb (Information Protection Senior Advisor at Cigna) comment on Jeremiah Pierson's post",
+    "observed_at": "2026-03-31",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "70afff969b5760fa",
+  "account_domain": "capitalone.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "152412237",
+  "via": "SailPoint (IdentityIQ",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "SailPoint (IdentityIQ (a vendor) people engaged with Jeremiah Pierson's posts: Mohi A. (engineer). Ask the SailPoint (IdentityIQ team covering Capital One to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Jeremiah Pierson at Capital One, or co-host a working session on autonomous engineering with them?",
+  "score": 0.087,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Mohi A. (Identity Security Engineer | SailPoint (IdentityIQ • IdentityNow • ISC) | IAM • RBAC • Access Governance | Security+) reaction on Jeremiah Pierson's post",
+    "observed_at": "2026-04-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Mohi A. (Identity Security Engineer | SailPoint (IdentityIQ • IdentityNow • ISC) | IAM • RBAC • Access Governance | Security+) comment on Jeremiah Pierson's post",
+    "observed_at": "2026-04-01",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "1745e6225b685303",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "64200141",
+  "via": "accessibility",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Casey Picker posted about accessibility; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about accessibility; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.07,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/saveonenergy-com_employeespotlight-engineering-marketplace-activity-7478107701382737920-PTO3?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAB-bpoYBKYrlMH4j1GG0v9Tho1wzbk-iL0c",
+    "quote": "Behind every great customer experience is a real person building it with intention. As a staff front-end engineer, Jack Sharkey helps construct the digital experiences that connect Texans with energy plans that fit their needs. Working on a marketplace means",
+    "observed_at": "2026-07-10",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "c1919859b030fcc0",
+  "account_domain": "capitalone.com",
+  "type": "vendor_cluster",
+  "target_contact_id": null,
+  "via": "Cybersecurity and Infrastructure Security Agency",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Capital One engineers (Peter P. Petrianni, Sean Letona) react to Cybersecurity and Infrastructure Security Agency's company posts; ask the Cybersecurity and Infrastructure Security Agency partner team which of their account contacts at Capital One they would introduce.",
+  "suggested_ask": "Which of your Capital One contacts would be open to a joint session on autonomous engineering?",
+  "score": 0.068,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cisagov_this-morning-acting-director-nick-andersen-activity-7487593179907772416-iT16",
+    "quote": "Peter P. Petrianni (Chief of Staff, AI/ML Product Engineering) reacted to a Cybersecurity and Infrastructure Security Agency post",
+    "observed_at": "2026-07-28",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cisagov_this-morning-acting-director-nick-andersen-activity-7487593179907772416-iT16",
+    "quote": "Sean Letona (Senior Manager Offensive Security) reacted to a Cybersecurity and Infrastructure Security Agency post",
+    "observed_at": "2026-07-28",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "762cd1f2ff0da366",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "152412237",
+  "via": "accessmanagement",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Jeremiah Pierson posted about accessmanagement; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about accessmanagement; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.06,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/jeremiahpierson_ai-identity-accessmanagement-activity-7428057346842468352-h8AB?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+    "quote": "We’re entering the “shadow IT” era of AI—except now it’s not just apps… it’s autonomous agents. If you deploy AI agents without agent-specific IAM controls, the risk surface grows every time someone spins up a new agent. Three issues jump",
+    "observed_at": "2026-03-12",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "1740775517705902",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "4658991",
+  "via": "reinvent",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Raminder Saluja posted about reinvent; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about reinvent; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/redux-ai_karsun10-goredux-ai-activity-7412161891663380480-1cl6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "As the ReDuX team wrapped up 2025 at AWS re:Invent, we were also thrilled share our biggest announcement of the year. ReDuX is an AWS Transform Composability Co-Innovation Partner! We look forward to a 2026 filled with new opportunities to",
+    "observed_at": "2026-01-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "09dac047172b609b",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "4658991",
+  "via": "ces",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Raminder Saluja posted about ces; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about ces; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/karsun-solutions-llc_ces2026-ces-cesaihouse-activity-7411403647756021761-Y90D?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Meet the Karsun Solutions ReDuX team at CES next week in Las Vegas. #CES2026 #CES #CESAIHouse #AI #innovationcenter #GoReDuX with Badri Sriraman Amanda Mahoney",
+    "observed_at": "2026-01-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "e008de1df6ae1578",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "4658991",
+  "via": "ces2026",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Raminder Saluja posted about ces2026; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about ces2026; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/karsun-solutions-llc_ces2026-ces-cesaihouse-activity-7411403647756021761-Y90D?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Meet the Karsun Solutions ReDuX team at CES next week in Las Vegas. #CES2026 #CES #CESAIHouse #AI #innovationcenter #GoReDuX with Badri Sriraman Amanda Mahoney",
+    "observed_at": "2026-01-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "757650a5e758f804",
+  "account_domain": "capitalone.com",
+  "type": "shared_community",
+  "target_contact_id": "4658991",
+  "via": "cesaihouse",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Raminder Saluja posted about cesaihouse; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about cesaihouse; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/karsun-solutions-llc_ces2026-ces-cesaihouse-activity-7411403647756021761-Y90D?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Meet the Karsun Solutions ReDuX team at CES next week in Las Vegas. #CES2026 #CES #CESAIHouse #AI #innovationcenter #GoReDuX with Badri Sriraman Amanda Mahoney",
+    "observed_at": "2026-01-11",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "e6dd644b8887ecbd",
+  "account_domain": "capitalone.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "115742778",
+  "via": "Johns Hopkins",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Johns Hopkins (a vendor) people engaged with Rashmi Shetty's posts: Anasheh Ohanian (engineer). Ask the Johns Hopkins team covering Capital One to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Rashmi Shetty at Capital One, or co-host a working session on autonomous engineering with them?",
+  "score": 0.053,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7501719144124493824-7onG?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+    "quote": "Anasheh Ohanian (MS AI Engineering Student at Johns Hopkins | CCNA Certified IT & Network Specialist | Python & AI Developer) reaction on Rashmi Shetty's post",
+    "observed_at": "2026-09-08",
+    "retrieved_at": "2026-10-10T03:23:40+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ }
+]

@@ -1,0 +1,65 @@
+{
+ "exported_at": "2026-10-11T22:28:19+00:00",
+ "runs": [
+  {
+   "domain": "capitalone.com",
+   "run_id": "8ffec4f0ac7f1b04"
+  },
+  {
+   "domain": "ford.com",
+   "run_id": "9fffcaa1ff858694"
+  },
+  {
+   "domain": "galaxy.app",
+   "run_id": "7f0d56a4b666b75d"
+  },
+  {
+   "domain": "bankofamerica.com",
+   "run_id": "64070c9d15b238c4"
+  },
+  {
+   "domain": "wellsfargo.com",
+   "run_id": "37c9d79868e168f7"
+  },
+  {
+   "domain": "jpmorganchase.com",
+   "run_id": "ea569dd6129172b3"
+  },
+  {
+   "domain": "walmart.com",
+   "run_id": "bcd1573a3c8c2963"
+  }
+ ],
+ "reps": [
+  "aarushi",
+  "anmol",
+  "default",
+  "jordan",
+  "rep1"
+ ],
+ "networks": [
+  "aarushi",
+  "anmol"
+ ],
+ "customers": 64,
+ "kb_files": [
+  "banned_claims.md",
+  "competitors.md",
+  "enterprise.md",
+  "framing.md",
+  "partners.md",
+  "positioning.md",
+  "pricing.md",
+  "products.md",
+  "proof.md",
+  "roi.md",
+  "use_cases.md"
+ ],
+ "files": 67,
+ "bytes": 107597387,
+ "rep_backgrounds": [
+  "aarushi",
+  "anmol",
+  "jordan"
+ ]
+}

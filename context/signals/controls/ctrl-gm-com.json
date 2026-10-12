@@ -1,0 +1,520 @@
+{
+  "slug": "ctrl-gm-com",
+  "name": "General Motors",
+  "domain": "gm.com",
+  "is_customer": false,
+  "paired_with": "mercedes",
+  "industry": "Motor Vehicle Manufacturing",
+  "industry_crustdata": "Motor Vehicle Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 5722,
+  "conversion_date": "2026-04-27",
+  "window_start": "2025-04-27",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "b6b6e5383d0d2275",
+      "slug": "ctrl-gm-com",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-04-27",
+      "title": "Headcount 93792 -> 99357 (+5.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 5.9
+      }
+    },
+    {
+      "id": "10abcd2f400b5853",
+      "slug": "ctrl-gm-com",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 23781 -> 22698 (-4.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Engineering",
+        "pct": -4.6
+      }
+    },
+    {
+      "id": "e657b86a51d4dafa",
+      "slug": "ctrl-gm-com",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 6978 -> 6697 (-4.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -4.0
+      }
+    },
+    {
+      "id": "caa951a9e9984f14",
+      "slug": "ctrl-gm-com",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-05-05",
+      "title": "Funding: post_ipo_debt (8508505310.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 357,
+      "meta": {}
+    },
+    {
+      "id": "76667d40c351fee0",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Sony Mohapatra: Engineering Director, AV ML Infrastructure",
+      "quote": "Engineering Director, AV ML Infrastructure",
+      "url": "https://www.linkedin.com/in/sonymohapatra",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "e7fa6cb22a7f4ae8",
+      "slug": "ctrl-gm-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Ben Snyder: Director of AI Research (Distinguished Engineer)",
+      "quote": "Director of AI Research (Distinguished Engineer)",
+      "url": "https://www.linkedin.com/in/ben-snyder-3b777b10",
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "d94f5a1fef8ae74d",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Anne Marie Stephen: Senior Group Manager, GM Energy",
+      "quote": "Senior Group Manager, GM Energy",
+      "url": "https://www.linkedin.com/in/annemariestephen",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Environmental & Marine Engineering"
+      }
+    },
+    {
+      "id": "9f6f257d97800b4b",
+      "slug": "ctrl-gm-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Malisa Dubal: Deputy Chief Compliance Officer, Director and Lead Counsel",
+      "quote": "Deputy Chief Compliance Officer, Director and Lead Counsel",
+      "url": "https://www.linkedin.com/in/malisa-dubal-305b021",
+      "tier": 2,
+      "days_before_conversion": 85,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Corporate Legal Affairs"
+      }
+    },
+    {
+      "id": "20d2226f8cd4444d",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Daniel Cohen: Director of Software Program Management:  Propulsion and Chassis SW",
+      "quote": "Director of Software Program Management:  Propulsion and Chassis SW",
+      "url": "https://www.linkedin.com/in/daniel-cohen-1541a622",
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "5a1e375d1bcaf613",
+      "slug": "ctrl-gm-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Allison Sands: Deputy Chief Security Officer, Director Security Operations",
+      "quote": "Deputy Chief Security Officer, Director Security Operations",
+      "url": "https://www.linkedin.com/in/allisonsandssecurity",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "bf1969adbc930acd",
+      "slug": "ctrl-gm-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Michael Ortwein: Chief Compliance Officer and Assistant General Counsel - Mexico and Canada",
+      "quote": "Chief Compliance Officer and Assistant General Counsel - Mexico and Canada",
+      "url": "https://www.linkedin.com/in/michael-ortwein",
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "9ac335d8215a793f",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jason Antrim: Head of Security Operations Engineering",
+      "quote": "Head of Security Operations Engineering",
+      "url": "https://www.linkedin.com/in/jantrim",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "366b357bbd2ccb7a",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Srishti Iyer: Director, Autonomy Software - Validation, Evaluation & Release",
+      "quote": "Director, Autonomy Software - Validation, Evaluation & Release",
+      "url": "https://www.linkedin.com/in/srishti-iyer05",
+      "tier": 2,
+      "days_before_conversion": 238,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "49650de257d7dda3",
+      "slug": "ctrl-gm-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Rizwan Chaudhry: Senior Manager, AI / ML - Head of Embodied AI Scaling Foundations",
+      "quote": "Senior Manager, AI / ML - Head of Embodied AI Scaling Foundations",
+      "url": "https://www.linkedin.com/in/rizwan-chaudhry-4b868310",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "7af4e6d70fd6549e",
+      "slug": "ctrl-gm-com",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Joseph Lee: Head of Cloud and Enterprise Technology Partnerships",
+      "quote": "Head of Cloud and Enterprise Technology Partnerships",
+      "url": "https://www.linkedin.com/in/leejosephc",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "6384f58fee2d2b8f",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Alan Faulkner: Head of Navigation Engineering",
+      "quote": "Head of Navigation Engineering",
+      "url": "https://www.linkedin.com/in/faulkneralan",
+      "tier": 2,
+      "days_before_conversion": 300,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "8764f17a708aaef2",
+      "slug": "ctrl-gm-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Ramzi Abdelmoula: Head of AI - Global Sales, Service & Marketing",
+      "quote": "Head of AI - Global Sales, Service & Marketing",
+      "url": "https://www.linkedin.com/in/ramzi-abdelmoula",
+      "tier": 2,
+      "days_before_conversion": 85,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "92490ed43bc95211",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Alison Joseph: Staff Design Engineer, GM Design System",
+      "quote": "Staff Design Engineer, GM Design System",
+      "url": "https://www.linkedin.com/in/alison-joseph",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "CAD Design & Technical Drafting"
+      }
+    },
+    {
+      "id": "68bf5861adf05086",
+      "slug": "ctrl-gm-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Christina Montgomery: Chief Privacy and Trust Officer, Assistant General Counsel",
+      "quote": "Chief Privacy and Trust Officer, Assistant General Counsel",
+      "url": "https://www.linkedin.com/in/christina-montgomery-8776b1a",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "253b058e3afe5534",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Michael Tran: Firmware Deployment",
+      "quote": "Firmware Deployment",
+      "url": "https://www.linkedin.com/in/mikeqtran",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "Entry Level",
+        "sub_department": "Embedded Systems & Firmware Engineering"
+      }
+    },
+    {
+      "id": "602793511defecf2",
+      "slug": "ctrl-gm-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Mark Stanislav: Executive Director, Product Cybersecurity",
+      "quote": "Executive Director, Product Cybersecurity",
+      "url": "https://www.linkedin.com/in/mstanislav",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "f97890e6d1e6fbb9",
+      "slug": "ctrl-gm-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Yiping Li: China CIO",
+      "quote": "China CIO",
+      "url": "https://www.linkedin.com/in/yiping-li-54708469",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "cb5d9c455765e1f7",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Nick Horvath: Executive Director Physical and Virtual Test Platforms",
+      "quote": "Executive Director Physical and Virtual Test Platforms",
+      "url": "https://www.linkedin.com/in/nickjhorvath",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "a26cdf12f9091cff",
+      "slug": "ctrl-gm-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Petic L.: Director, Data Engineering Program Management Office",
+      "quote": "Director, Data Engineering Program Management Office",
+      "url": "https://www.linkedin.com/in/petic-l-1361334",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "f37a8e586b15cc6c",
+      "slug": "ctrl-gm-com",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Maxim Z.: Director, Program Management - Platform Engineering OS",
+      "quote": "Director, Program Management - Platform Engineering OS",
+      "url": "https://www.linkedin.com/in/maxim-zarzhetskiy",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "d3a6fce93e0c24f5",
+      "slug": "ctrl-gm-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-28",
+      "title": "Job post: HR Data Engineer",
+      "quote": "In this role, you\u2019ll be responsible for enhancing our existing HR data foundation (Databricks) by designing, building, and maintaining scalable data pipelines and integrations that enable accurate, secure, and timely access to HR data across the organization.",
+      "url": "https://www.linkedin.com/jobs/view/4219007576",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "0b21212672878b78",
+      "slug": "ctrl-gm-com",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-05-15",
+      "title": "Job post: Senior Validation & Verification Engineer \u2013 System Integration Tech Lead",
+      "quote": "Test Automation: Design and implement automated test cases in Python, using and extending existing automation infrastructure - Advantage.",
+      "url": "https://www.linkedin.com/jobs/view/4230753000",
+      "tier": 1,
+      "days_before_conversion": 347,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "acf439cdb24b705f",
+      "slug": "ctrl-gm-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-16",
+      "title": "Job post: Senior Site Reliability Engineer",
+      "quote": "processes, improve system reliability, and reduce manual intervention.Observability and Monitoring: Lead, Implement and improve monitoring and observability frameworks, enabling proactive detection and resolution of incidents.Incident Response: Participate in an on-call rotation to diagnose, troubleshoot, and mitigate production incidents, ensuring minimal downtime and swift resolution.Collaboration with Development Teams: Work alongside developers to ensure the quality, scalability, and reliability of our services.",
+      "url": "https://www.linkedin.com/jobs/view/4231716239",
+      "tier": 1,
+      "days_before_conversion": 346,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "7066f7557c6cfce1",
+      "slug": "ctrl-gm-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-16",
+      "title": "employee post by Behrad Toghi (AI & Robotics Leadership)",
+      "quote": "#IWorkForGM #hiring #AI #robotics #genai",
+      "url": "https://www.linkedin.com/posts/toghi_iworkforgm-hiring-ai-activity-7389722531932467200-U1KH",
+      "tier": 1,
+      "days_before_conversion": 162,
+      "meta": {
+        "reactions": 1343
+      }
+    },
+    {
+      "id": "20d8765a27a07f5a",
+      "slug": "ctrl-gm-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-15",
+      "title": "employee post by Yue Ma (Subject Matter Expert- Propulsion Systems)",
+      "quote": "Through joint ventures beginning in the 1980s, Chinese manufacturers learned how to build cars at scale: manufacturing discipline, quality systems, supplier coordination, and platform engineering.",
+      "url": "https://www.linkedin.com/posts/yue-ma-32902a10_china-autoindustry-volkswagen-activity-7410423633506054144-TBLL",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "reactions": 909
+      }
+    },
+    {
+      "id": "5d7225e364c63612",
+      "slug": "ctrl-gm-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-19",
+      "title": "employee post by Polina Zvyagina (Director & Exec. Lead Counsel)",
+      "quote": "- Leading the charge on DEFCON and entering the GenAI frontier model arena (Ayaz Minhas, Austin Carson)",
+      "url": "https://www.linkedin.com/posts/polina-zvyagina_farewell-meta-i-have-always-loved-traditionsthey-activity-7405006381092712448-tOZ0",
+      "tier": 1,
+      "days_before_conversion": 129,
+      "meta": {
+        "reactions": 558
+      }
+    },
+    {
+      "id": "d5fd223f8125138f",
+      "slug": "ctrl-gm-com",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-08-20",
+      "title": "GM Raided Silicon Valley to Build Its New AI Team. Here\u2019s What It\u2019s Doing. - WSJ",
+      "quote": "Aug 20, 2025 \u2014 General Motors' top software engineering executive David Richardson says the automaker isn't trying to be Apple or Google. Its latest hiring spree might suggest\n > \nGM Raided Silicon Valley to Build Its New AI Team. Here's ...\nAug 20, 2025 \u2014 Richardson, GM's senior vice president of s",
+      "url": "https://www.wsj.com/articles/gm-raided-silicon-valley-to-build-its-new-ai-team-heres-what-its-doing-758fd0d9",
+      "tier": 3,
+      "days_before_conversion": 250,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "credits": 7.8,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

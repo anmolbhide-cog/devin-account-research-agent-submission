@@ -1,0 +1,214 @@
+{
+  "slug": "opensea",
+  "name": "OpenSea",
+  "domain": "opensea.io",
+  "industry": "web3 marketplace",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 6069870,
+  "conversion_date": "2026-01-31",
+  "window_start": "2025-01-31",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "35e53efb36c9e5ff",
+      "slug": "opensea",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 688 -> 708 (+2.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 2.9
+      }
+    },
+    {
+      "id": "e106db3d60726b87",
+      "slug": "opensea",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Engineering headcount 42 -> 47 (+11.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Engineering",
+        "pct": 11.9
+      }
+    },
+    {
+      "id": "1e921e4decdc6296",
+      "slug": "opensea",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Information Technology headcount 11 -> 13 (+18.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 18.2
+      }
+    },
+    {
+      "id": "e508ab025b86eab7",
+      "slug": "opensea",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Chris Maddern: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/chrismaddern",
+      "tier": 2,
+      "days_before_conversion": 244,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "12c1ac81956fd63d",
+      "slug": "opensea",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-13",
+      "title": "company page post by OpenSea ()",
+      "quote": "We talked daily fantasy, agentic AI, and why future-proof design matters.",
+      "url": "https://www.linkedin.com/posts/opensea-io_in-conversation-with-hantao-yuan-opensea-activity-7375989766615572480-au2r",
+      "tier": 1,
+      "days_before_conversion": 110,
+      "meta": {
+        "reactions": 10
+      }
+    },
+    {
+      "id": "d6283087ef9b9247",
+      "slug": "opensea",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-11",
+      "title": "company page post by OpenSea ()",
+      "quote": "Live NFT and token data for AI agents.",
+      "url": "https://www.linkedin.com/posts/opensea-io_were-in-nyc-for-ethglobal-private-beta-activity-7362210757029105664-TOsr",
+      "tier": 1,
+      "days_before_conversion": 142,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "d5b1d6b3e2bb7ef3",
+      "slug": "opensea",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Chris Korhonen (Principle Engineer, AI Platform)",
+      "quote": "OpenSea MCP is optimized for AI agents, offering easy setup, efficient data formatting, and natural language search.",
+      "url": "https://www.linkedin.com/posts/ckorhonen_ai-web3-nfts-activity-7366784602402615298-mT-F",
+      "tier": 1,
+      "days_before_conversion": 137,
+      "meta": {
+        "reactions": 24
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Chris Maddern",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/chrismaddern"
+    },
+    {
+      "name": "Phinehas Daniels",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/phinehas-daniels-159249249"
+    },
+    {
+      "name": "Maurice Cohen",
+      "title": "Chief Legal Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/maurice-cohen-80630673"
+    },
+    {
+      "name": "Raj Desh",
+      "title": "Sr. Manager/Vice President",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/desh-raj-a163413a"
+    },
+    {
+      "name": "Devin Finzer",
+      "title": "Co-Founder and CEO",
+      "seniority": "CXO",
+      "sub_department": "Founder & Entrepreneurship Leadership",
+      "start_date": "2017-12-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/dfinzer"
+    },
+    {
+      "name": "Paul Jefferson",
+      "title": "Vice President at open sea",
+      "seniority": "Vice President",
+      "sub_department": "Sales & Marketing Leadership",
+      "start_date": "2016-04-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/paul-jefferson-3965b1209"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [],
+    "pains_before": [],
+    "outcomes": [],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://research.contrary.com/company/cognition"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and circumstantial. The conversion date is only approximate, based on a January 2026 third-party customer list, and there is no case study, no quotes and no named champion. The most plausible story is that a new Chief Technology Officer, hired roughly 8 months earlier [e508ab025b86eab7], led a company-wide push toward AI agents. That push is visible in the agent-facing MCP and data products [d6283087ef9b9247][d5b1d6b3e2bb7ef3] and in agentic-AI messaging [12c1ac81956fd63d]. Engineering headcount grew about 12% [e106db3d60726b87] and IT about 18% [1e921e4decdc6296] in the quarter before conversion, while total headcount stayed roughly flat [35e53efb36c9e5ff]. That pattern suggests engineering demand outpacing hiring. None of this proves causation for buying Devin.",
+    "top_signal_event_ids": [
+      "e508ab025b86eab7",
+      "d5b1d6b3e2bb7ef3",
+      "d6283087ef9b9247",
+      "e106db3d60726b87"
+    ],
+    "buying_center_pattern": "Unconfirmed. The likely signer is the Chief Technology Officer, a new hire with a 0.88 fit score. A possible technical champion is the Principal Engineer, AI Platform, who publicly championed agent tooling [d5b1d6b3e2bb7ef3]. That person is not listed in the buying center. The CEO and Chief Legal Officer may have had a sign-off or procurement role. No blocker is evidenced. The VP-level 'champion' entries have low fit and look like noise.",
+    "approach_order": [
+      "Principal Engineer / AI Platform lead",
+      "Chief Technology Officer",
+      "CEO (budget sign-off)",
+      "Chief Legal Officer (procurement/security review)"
+    ],
+    "lookalike_hint": "Look for a web3 marketplace whose CTO is a recent hire (within about 6\u201312 months). It is likely publicly shipping AI-agent or MCP integrations, with an AI platform engineer posting about them. It is probably growing engineering headcount by 10% or more per quarter while total headcount stays roughly flat."
+  },
+  "credits": 3.74,
+  "errors": []
+}

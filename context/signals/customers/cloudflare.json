@@ -1,0 +1,749 @@
+{
+  "slug": "cloudflare",
+  "name": "Cloudflare",
+  "domain": "cloudflare.com",
+  "industry": "internet infrastructure",
+  "industry_crustdata": "Computer and Network Security",
+  "employee_range": "1001-5000",
+  "company_id": 631303,
+  "conversion_date": "2026-02-25",
+  "window_start": "2025-02-25",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "e4e58c55b76aa0f7",
+      "slug": "cloudflare",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 5438 -> 6976 (+28.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 28.3
+      }
+    },
+    {
+      "id": "d0470742be5ffc38",
+      "slug": "cloudflare",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 1170 -> 1469 (+25.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 25.6
+      }
+    },
+    {
+      "id": "a3632bd2fbb40bf9",
+      "slug": "cloudflare",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 1045 -> 1311 (+25.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "function": "Engineering",
+        "pct": 25.5
+      }
+    },
+    {
+      "id": "5dfaf9c804436063",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Paul Gunter: Senior Director of Engineering",
+      "quote": "Senior Director of Engineering",
+      "url": "https://www.linkedin.com/in/paul-m-gunter",
+      "tier": 2,
+      "days_before_conversion": 55,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "40ea0977757769a6",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Tyson Trautmann: Senior Director of Engineering, Storage & Databases",
+      "quote": "Senior Director of Engineering, Storage & Databases",
+      "url": "https://www.linkedin.com/in/tysontrautmann",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "0146117ed6845b56",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Morgan Dollard: Vice President, Infrastructure Strategy, Hardware Engineering & Capacity Planning",
+      "quote": "Vice President, Infrastructure Strategy, Hardware Engineering & Capacity Planning",
+      "url": "https://www.linkedin.com/in/morgandollard",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "d97f3bcdead94ba8",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jack Galilee: Senior Director, Engineering",
+      "quote": "Senior Director, Engineering",
+      "url": "https://www.linkedin.com/in/jgalilee",
+      "tier": 2,
+      "days_before_conversion": 55,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "0ae1c226ea9593c2",
+      "slug": "cloudflare",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Fabio Picoli: Director, Brazil @ Cloudflare",
+      "quote": "Director, Brazil @ Cloudflare",
+      "url": "https://www.linkedin.com/in/fpicoli",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "5990cfe21511a2a4",
+      "slug": "cloudflare",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Dane Knecht: CTO",
+      "quote": "CTO",
+      "url": "https://www.linkedin.com/in/dknecht",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "0a661aae950f8c6c",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Ruben Alexandre Teixeira: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/ruben--teixeira",
+      "tier": 2,
+      "days_before_conversion": 24,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "bd41356e02079513",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Brandon Plost: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/bplost",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "6de391fcd862f0a2",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "KJ A.: Senior Director, IT Operations & Infrastructure",
+      "quote": "Senior Director, IT Operations & Infrastructure",
+      "url": "https://www.linkedin.com/in/kjaponte",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "89b4df3e7f535f68",
+      "slug": "cloudflare",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Rishabh Pandey: Director of Cyber Security (West Asia)",
+      "quote": "Director of Cyber Security (West Asia)",
+      "url": "https://www.linkedin.com/in/rishabh-pandey-234bb1322",
+      "tier": 2,
+      "days_before_conversion": 86,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "4cf742e3f3363092",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Craig Strubhart: Head of Threat Response, Detection and Emulation",
+      "quote": "Head of Threat Response, Detection and Emulation",
+      "url": "https://www.linkedin.com/in/craig-strubhart-66a77a1",
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "bef2826b2b17368b",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Dan Lapid: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/dan-lapid",
+      "tier": 2,
+      "days_before_conversion": 24,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "63e144db0b0fb50c",
+      "slug": "cloudflare",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Jackie Dutton: Director, Cybersecurity + Threat Intelligence Comms",
+      "quote": "Director, Cybersecurity + Threat Intelligence Comms",
+      "url": "https://www.linkedin.com/in/jackie-dutton-946077113",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "d4fa2f284411b440",
+      "slug": "cloudflare",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Derek Pitts: Senior Director of Security Engineering",
+      "quote": "Senior Director of Security Engineering",
+      "url": "https://www.linkedin.com/in/derek-pitts",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "d97dacce73ab87cf",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Michael King: Director, Infrastructure Strategy",
+      "quote": "Director, Infrastructure Strategy",
+      "url": "https://www.linkedin.com/in/kingm",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "9745861206ca98f1",
+      "slug": "cloudflare",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Juliette Cash: Director, Cloudforce One - PREDICT",
+      "quote": "Director, Cloudforce One - PREDICT",
+      "url": "https://www.linkedin.com/in/juliettecash",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "b67225744fb5c2cb",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Rohit C.: Insider Risk Program Lead",
+      "quote": "Insider Risk Program Lead",
+      "url": "https://www.linkedin.com/in/crohitreddy",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Senior",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "87cb5ec9e1c7d715",
+      "slug": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Peter John: Senior Director for Engineering",
+      "quote": "Senior Director for Engineering",
+      "url": "https://www.linkedin.com/in/peter-john-5a6755396",
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "d3e8f2919866074a",
+      "slug": "cloudflare",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-02-26",
+      "title": "Job post: Technical Account Manager",
+      "quote": "Ensure rapid Incident response.",
+      "url": "https://www.linkedin.com/jobs/view/4165422223",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "219ac11fc57164d7",
+      "slug": "cloudflare",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2025-02-27",
+      "title": "Job post: Principal Global Account Manager, GSI's",
+      "quote": "Responsible for defining, managing and executing the partner strategy with GSI\u2019s (examples include: Accenture, HCL, Wipro, Kyndryl, TCS, Atos etc) in EMEA Responsible for driving partnerships, partner leverage, partner sales and nurturing relationships with GSIs.",
+      "url": "https://www.linkedin.com/jobs/view/4166295898",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "keyword": "Accenture"
+      }
+    },
+    {
+      "id": "8ac04005f7490b59",
+      "slug": "cloudflare",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-03-06",
+      "title": "Job post: Incident Response Engineer",
+      "quote": "Incident Response Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4175333794",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "0ee3c0f34eecbc64",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-03-10",
+      "title": "Job post: Field Solutions Engineer ",
+      "quote": "We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools.",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/6660802?gh_jid=6660802",
+      "tier": 1,
+      "days_before_conversion": 352,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "f6853e8460180961",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-02",
+      "title": "company page post by Cloudflare ()",
+      "quote": "dollar-backed stablecoin that will enable instant, secure transactions for the agentic web.",
+      "url": "https://www.linkedin.com/posts/cloudflare_cloudflare-introduces-net-dollar-to-support-activity-7376976988676317193-okNg",
+      "tier": 1,
+      "days_before_conversion": 146,
+      "meta": {
+        "reactions": 263
+      }
+    },
+    {
+      "id": "749ab2bde7eb3af7",
+      "slug": "cloudflare",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Cloudflare ()",
+      "quote": "Unlock value through simplified security, accelerate application modernization, dive into scalable AI, and build a future-proofed network.",
+      "url": "https://www.linkedin.com/posts/cloudflare_cloudflareconnect-ugcPost-7318252178689695744-oZbZ",
+      "tier": 1,
+      "days_before_conversion": 195,
+      "meta": {
+        "reactions": 179
+      }
+    },
+    {
+      "id": "a599ee3f759d5fcc",
+      "slug": "cloudflare",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-22",
+      "title": "company page post by Cloudflare ()",
+      "quote": "This wasn\u2019t just another event\u2014it was a bold step forward in revolutionizing application, security, and network modernization as we shape the future of Indonesia\u2019s digital infrastructure.",
+      "url": "https://www.linkedin.com/posts/cloudflare_immerseasean2025-immersejakarta2025-aiindependence-ugcPost-7351555747341619200-Af9i",
+      "tier": 1,
+      "days_before_conversion": 187,
+      "meta": {
+        "reactions": 149
+      }
+    },
+    {
+      "id": "dfb14edd0edbd014",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Khushboo Verma (Distributed Systems Engineer)",
+      "quote": "I also got to chat with the hackathon champions who walked away with a massive \u20b950 Lakh prize for their innovative AI agents.",
+      "url": "https://www.linkedin.com/posts/verma-khushboo_ai-agenticai-agentforce-activity-7326551773085663232-gvi8",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "reactions": 2327
+      }
+    },
+    {
+      "id": "64172f3a8327deaa",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Khushboo Verma (Distributed Systems Engineer)",
+      "quote": "It was fascinating to learn about the daily advancements in AI and how AI agents will be powering many industries.",
+      "url": "https://www.linkedin.com/posts/verma-khushboo_ai-aiagents-salesforceai-activity-7275867411646464000-WRbf",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "reactions": 678
+      }
+    },
+    {
+      "id": "65f193e849807174",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by R\u00e9mi Durand-Gasselin (Area VP for Southern Europe)",
+      "quote": "Cloudflare\u2019s unique ability to deliver security, performance, and AI inference at the edge makes us poised to lead in this exciting new era of\u00a0#EdgeAI\u00a0and\u00a0#GenAI.",
+      "url": "https://www.linkedin.com/posts/remidurandgasselin_zerotrust-intelligentdevops-edgeai-activity-7274808256236011520-h17A",
+      "tier": 1,
+      "days_before_conversion": 206,
+      "meta": {
+        "reactions": 581
+      }
+    },
+    {
+      "id": "c8aeaaa1ba0fb705",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-07-31",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733325000137/cloud-20250630.htm",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "8df6900fe8f0a95e",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-05-08",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733325000082/cloud-20250331.htm",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "9ccb0dd987fb7229",
+      "slug": "cloudflare",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-10-30",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733325000141/cloud-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 118,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "09b713cd8f1f58f2",
+      "slug": "cloudflare",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-25",
+      "title": "Use case: Migrating government agencies' outdated computer systems to modern programming languages",
+      "quote": null,
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/ai-software-engineer-devin-rolled-out-for-government-use",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Allan Leinwand",
+      "title": "Chief Engineering Officer",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/aleinwand"
+    },
+    {
+      "name": "Ling W.",
+      "title": "Head of Information Security Governance, Risk and Compliance",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2019-06-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/ling-w-9142ab1"
+    },
+    {
+      "name": "Rishabh Pandey",
+      "title": "Director of Cyber Security (West Asia)",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-12-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/rishabh-pandey-234bb1322"
+    },
+    {
+      "name": "Brayden Wilmoth",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/brayden-wilmoth"
+    },
+    {
+      "name": "Paul Gunter",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/paul-m-gunter"
+    },
+    {
+      "name": "Howard Rauscher",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/howardr"
+    },
+    {
+      "name": "Jack Galilee",
+      "title": "Senior Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jgalilee"
+    },
+    {
+      "name": "Chris Haag",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/chaag"
+    },
+    {
+      "name": "Alex Viana",
+      "title": "Senior Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-05-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/alex-viana-0831b849"
+    },
+    {
+      "name": "Ruben Alexandre Teixeira",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/ruben--teixeira"
+    },
+    {
+      "name": "Rob S.",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/robsutter"
+    },
+    {
+      "name": "Meigy Tsai",
+      "title": "Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/meigy"
+    },
+    {
+      "name": "Brandon Plost",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/bplost"
+    },
+    {
+      "name": "Rajesh Bhatia",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2018-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rajeshbh"
+    },
+    {
+      "name": "Dimitris Antonellis",
+      "title": "Director Of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/antonel"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Migrating government agencies' outdated computer systems to modern programming languages"
+    ],
+    "pains_before": [
+      "Agencies' outdated computer systems"
+    ],
+    "outcomes": [],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://news.bloomberglaw.com/artificial-intelligence/ai-software-engineer-devin-rolled-out-for-government-use"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. The only conversion source is a Bloomberg Law mention of Cloudflare as a private-sector Devin user [09b713cd8f1f58f2]. Its government legacy-migration use case describes the agency rollout, not Cloudflare's own use, so there is no stated pain, champion or outcome. Circumstantially, rapid scaling (Engineering +25.5% [a3632bd2fbb40bf9], total headcount +28.3% [e4e58c55b76aa0f7]) and a cluster of new engineering Directors and Senior Directors in the 55 days before conversion [5dfaf9c804436063][d97f3bcdead94ba8][0a661aae950f8c6c][bef2826b2b17368b] suggest throughput pressure and new leaders open to tooling. AI-native hiring language [0ee3c0f34eecbc64] and a CTO in seat since 2025-03 [5990cfe21511a2a4] fit this picture. The 10-Q AI mentions [9ccb0dd987fb7229] and incident-response job posts are generic.",
+    "top_signal_event_ids": [
+      "09b713cd8f1f58f2",
+      "a3632bd2fbb40bf9",
+      "e4e58c55b76aa0f7",
+      "5dfaf9c804436063",
+      "d97f3bcdead94ba8",
+      "0a661aae950f8c6c",
+      "bef2826b2b17368b",
+      "0ee3c0f34eecbc64",
+      "5990cfe21511a2a4"
+    ],
+    "buying_center_pattern": "No documented champion or signer. The inferred champions are recently hired Directors and Senior Directors of Engineering, several of whom started 2026-01 to 2026-02, just before conversion. The likely signer at the time was the CTO (in seat since 2025-03). The current Chief Engineering Officer started 2026-06, after conversion, so that role cannot have signed. Probable gatekeepers are the Head of Information Security GRC and the security engineering directors, including the Senior Director of Security Engineering hired 2025-10. There is no evidence that any of them actually blocked or slowed the deal.",
+    "approach_order": [
+      "Director / Senior Director of Engineering (newly hired)",
+      "Senior Director of Software Engineering",
+      "CTO / Chief Engineering Officer",
+      "Head of Information Security GRC",
+      "Senior Director of Security Engineering"
+    ],
+    "lookalike_hint": "A lookalike internet-infrastructure company would show about 25%+ year-on-year engineering headcount growth and a wave of new engineering Director and Senior Director hires in the prior quarter. It would also use AI-native language in job posts and have a relatively new CTO. Treat it as weak: no Cloudflare-specific use case or quote confirms which pain Devin addressed."
+  },
+  "credits": 10.86,
+  "errors": []
+}

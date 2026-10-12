@@ -1,0 +1,334 @@
+{
+  "slug": "linktree",
+  "name": "Linktree",
+  "domain": "linktr.ee",
+  "industry": "consumer internet",
+  "industry_crustdata": "Software Development",
+  "employee_range": "201-500",
+  "company_id": 663203,
+  "conversion_date": "2025-02-13",
+  "window_start": "2024-02-14",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "9e0cafa4dd2f3655",
+      "slug": "linktree",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-02-10",
+      "title": "Headcount 242 -> 281 (+16.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 16.1
+      }
+    },
+    {
+      "id": "e624e845f1a3db6a",
+      "slug": "linktree",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-02-01",
+      "title": "Information Technology headcount 9 -> 7 (-22.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 12,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -22.2
+      }
+    },
+    {
+      "id": "e4445234b1a27c5e",
+      "slug": "linktree",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-02-01",
+      "title": "Engineering headcount 80 -> 79 (-1.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 12,
+      "meta": {
+        "function": "Engineering",
+        "pct": -1.2
+      }
+    },
+    {
+      "id": "0e2bcf0652832969",
+      "slug": "linktree",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-04-21",
+      "title": "Job post: Staff Backend Engineer, Commerce",
+      "quote": "A plus is experience with the rest of our stack: AWS (S3, EventBridge, SQS, Lambdas, ECS, CDK), PHP, Snowflake for our data warehouse..",
+      "url": "https://www.linkedin.com/jobs/view/staff-backend-engineer-commerce-at-linktree-3905772800",
+      "tier": 1,
+      "days_before_conversion": 298,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "0d4e5a49a108ac72",
+      "slug": "linktree",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-04-21",
+      "title": "Job post: Senior Frontend Engineer",
+      "quote": "The rest of our stack includes MySQL, Postgres, AWS (DynamoDB, Lambda, ECS, CDK, Glue, Firehose, EventBridge), Snowflake.",
+      "url": "https://www.linkedin.com/jobs/view/senior-frontend-engineer-at-linktree-3905776059",
+      "tier": 1,
+      "days_before_conversion": 298,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "145a9c3bf321a0cd",
+      "slug": "linktree",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-04-21",
+      "title": "Job post: Senior Software Engineer",
+      "quote": "The rest of our stack includes GraphQL, AWS (S3, EventBridge, SQS, Lambda, ECS, CDK) and Snowflake.",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-linktree-3905777022",
+      "tier": 1,
+      "days_before_conversion": 298,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "b685f102a0197396",
+      "slug": "linktree",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-04-23",
+      "title": "Job post: Staff Software Engineer, Growth",
+      "quote": "Experience in data-driven optimization, including familiarity with databases, data modeling, and data analysis tools and techniques (e.g., SQL, NoSQL, data warehouses, Snowflake, BigQuery, etc.).",
+      "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-growth-at-linktree-3907621496",
+      "tier": 1,
+      "days_before_conversion": 296,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "e5f3b60fc3f608d9",
+      "slug": "linktree",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2024-07-05",
+      "title": "Job post: Platform Engineering Manager",
+      "quote": "Platform Engineering Manager",
+      "url": "https://www.linkedin.com/jobs/view/platform-engineering-manager-at-linktree-3967904065",
+      "tier": 1,
+      "days_before_conversion": 223,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "4763eb26ebb39d28",
+      "slug": "linktree",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-07-11",
+      "title": "Job post: Chief Information Security Officer",
+      "quote": "Be actively involved in the day-to-day security operations, including incident response, threat analysis, and vulnerability management..",
+      "url": "https://www.linkedin.com/jobs/view/chief-information-security-officer-at-linktree-3973050399",
+      "tier": 1,
+      "days_before_conversion": 217,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "d858451c12340bf8",
+      "slug": "linktree",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Customer on why they chose Devin",
+      "quote": "That\u2019s why we started exploring Devin as soon as it became generally available.",
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "aed4981feff919ce",
+      "slug": "linktree",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Use case: Adding new social media platform support (e.g., RedNote and Lemon8) across multiple repos",
+      "quote": null,
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e548dfe87a7c275e",
+      "slug": "linktree",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Use case: Streamlining multi-PR feature work by using the Devin API to spawn multiple Devins",
+      "quote": null,
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "93ddecd0d9229640",
+      "slug": "linktree",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Use case: Instrumenting analytics event tracking",
+      "quote": null,
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "28deb6abcc479108",
+      "slug": "linktree",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Use case: Implementing a cron job in the legacy PHP backend to notify users about expiring social connections",
+      "quote": null,
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "81ff365ed6a27c7b",
+      "slug": "linktree",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-02-13",
+      "title": "Use case: Fixing customer-reported bugs and implementing small features",
+      "quote": null,
+      "url": "https://cognition.com/blog/linktree",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Jiayao Yu",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jiayao-yu-a6b3203"
+    },
+    {
+      "name": "Amit Adur",
+      "title": "Director, Data Engineering",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2026-01-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/amit-adur"
+    },
+    {
+      "name": "Robert Erdin",
+      "title": "VP of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/roberterdin"
+    },
+    {
+      "name": "Alex Zaccaria",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2011-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/alex-zaccaria-3b2a55322"
+    },
+    {
+      "name": "Rosanna Biggs",
+      "title": "Chief Operating Officer (COO)",
+      "seniority": "CXO",
+      "sub_department": "Investment & Asset Management",
+      "start_date": "2026-02-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/rosanna-biggs-56775477"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Director of Engineering"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Adding new social media platform support (e.g., RedNote and Lemon8) across multiple repos",
+      "Streamlining multi-PR feature work by using the Devin API to spawn multiple Devins",
+      "Instrumenting analytics event tracking",
+      "Implementing a cron job in the legacy PHP backend to notify users about expiring social connections",
+      "Fixing customer-reported bugs and implementing small features"
+    ],
+    "pains_before": [
+      "Prioritizing and debating new social platform additions took considerable time before Devin",
+      "Ticket-level bugs and features often did not make the team's prioritization and scheduling cut",
+      "Limited PHP expertise made scoping the legacy backend change time-consuming",
+      "Manual management of multiple Devins for complex, multi-repo changes"
+    ],
+    "outcomes": [
+      "Devin authored ~300 PRs and merged ~100 in the past month",
+      "Analytics event tracking workload eliminated from feature work",
+      "New social platform support shipped the same day",
+      "Feature prioritization process skipped by giving tasks directly to Devin"
+    ],
+    "why_quotes": [
+      "That\u2019s why we started exploring Devin as soon as it became generally available."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/linktree"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is mostly the vendor case study, so treat it sceptically. The stated pain was backlog triage: small bugs and features missed the prioritization cut [81ff365ed6a27c7b], new social-platform additions were debated at length [aed4981feff919ce], and limited PHP expertise slowed legacy work [28deb6abcc479108]. The team adopted Devin as soon as it became generally available [d858451c12340bf8], then scaled through API-spawned parallel sessions [e548dfe87a7c275e] and analytics instrumentation [93ddecd0d9229640]. Pre-purchase signals are weak. Engineering headcount was flat (80->79) [e4445234b1a27c5e] and IT shrank [e624e845f1a3db6a] while total headcount grew 16% [9e0cafa4dd2f3655], which suggests capacity pressure. The 2024 Snowflake job posts [0e2bcf0652832969] show stack breadth, not migration intent.",
+    "top_signal_event_ids": [
+      "d858451c12340bf8",
+      "81ff365ed6a27c7b",
+      "28deb6abcc479108",
+      "aed4981feff919ce",
+      "e4445234b1a27c5e",
+      "9e0cafa4dd2f3655",
+      "e548dfe87a7c275e"
+    ],
+    "buying_center_pattern": "The case study names a Director of Engineering as champion. No economic buyer or blocker is documented in the data. The current buying center lists a Senior Director of Engineering and a VP of Engineering as champions, and the CEO and COO as likely economic buyers, but most of these people started after the conversion date, so they did not drive the purchase. The signer is unknown.",
+    "approach_order": [
+      "Director of Engineering",
+      "VP of Engineering",
+      "Director, Data Engineering",
+      "Chief Executive Officer"
+    ],
+    "lookalike_hint": "Look for a consumer internet company of around 250-300 staff whose engineering headcount is flat while the company grows overall. It runs a multi-repo AWS stack with a legacy PHP backend that current staff lack expertise in. It has a long tail of customer-reported bugs and small integration requests (such as new social platforms) that lose out in prioritization. Expect an engineering director to be eager to trial AI coding agents as soon as they become available."
+  },
+  "credits": 4.54,
+  "errors": []
+}

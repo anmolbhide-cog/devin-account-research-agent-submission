@@ -1,0 +1,1017 @@
+{
+  "slug": "goldman",
+  "name": "Goldman Sachs",
+  "domain": "goldmansachs.com",
+  "industry": "investment banking",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "10001+",
+  "company_id": 681157,
+  "conversion_date": "2025-07-11",
+  "window_start": "2024-07-11",
+  "devin_first_mention": "2024-08-06",
+  "events": [
+    {
+      "id": "f366c1da1da43eea",
+      "slug": "goldman",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-07-07",
+      "title": "Headcount 55989 -> 60564 (+8.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 4,
+      "meta": {
+        "pct": 8.2
+      }
+    },
+    {
+      "id": "a45f6212dc524dd5",
+      "slug": "goldman",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Information Technology headcount 2184 -> 2353 (+7.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 10,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 7.7
+      }
+    },
+    {
+      "id": "925a804e3c4b77bd",
+      "slug": "goldman",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Engineering headcount 5109 -> 5732 (+12.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 10,
+      "meta": {
+        "function": "Engineering",
+        "pct": 12.2
+      }
+    },
+    {
+      "id": "6564ce4ec7ab7235",
+      "slug": "goldman",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Rajneesh Singh: Technology Fellow & Vice President, Goldman Sachs, Cloud Engineering",
+      "quote": "Technology Fellow & Vice President, Goldman Sachs, Cloud Engineering",
+      "url": "https://www.linkedin.com/in/rajneesh-singh-9993a38",
+      "tier": 2,
+      "days_before_conversion": 222,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "9de40f83beee5641",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Sumit Rastogi: Technology Fellow & Vice President",
+      "quote": "Technology Fellow & Vice President",
+      "url": "https://www.linkedin.com/in/sumit-rastogi-07ba4b19",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "e67f9827c2eefff7",
+      "slug": "goldman",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Sri Harsha Mogali: Vice President & Technology Fellow, Global Head of Cloud Platforms",
+      "quote": "Vice President & Technology Fellow, Global Head of Cloud Platforms",
+      "url": "https://www.linkedin.com/in/harshamogali",
+      "tier": 2,
+      "days_before_conversion": 252,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "fa55220bbd6bc858",
+      "slug": "goldman",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Sourabh Bodkhe: VP - Product Management | Portfolio Strategy & Management | Engg CIO/COO Office",
+      "quote": "VP - Product Management | Portfolio Strategy & Management | Engg CIO/COO Office",
+      "url": "https://www.linkedin.com/in/sourabhbodkhe",
+      "tier": 2,
+      "days_before_conversion": 40,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Product Management"
+      }
+    },
+    {
+      "id": "e678e28522835ea9",
+      "slug": "goldman",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Geoff Brown: Vice President, Site Reliability Engineering",
+      "quote": "Vice President, Site Reliability Engineering",
+      "url": "https://www.linkedin.com/in/ge0ff-br0wn",
+      "tier": 2,
+      "days_before_conversion": 283,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "e45f20b903fbfeb8",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Kunjan Shah: Global Head of Application Security (AppRisk) & Techfellow",
+      "quote": "Global Head of Application Security (AppRisk) & Techfellow",
+      "url": "https://www.linkedin.com/in/kunjan-shah-53b9166",
+      "tier": 2,
+      "days_before_conversion": 40,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "14a8f4f8b5e2bbb4",
+      "slug": "goldman",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Akhilesh Reddy: Vice President  & Technology Fellow | Cloud Engineering",
+      "quote": "Vice President  & Technology Fellow | Cloud Engineering",
+      "url": "https://www.linkedin.com/in/akhilesh-reddy-t",
+      "tier": 2,
+      "days_before_conversion": 252,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "ccd94079e6aec61c",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Vernon Francis: Vice President - Identity & Access Management Security Engineer",
+      "quote": "Vice President - Identity & Access Management Security Engineer",
+      "url": "https://www.linkedin.com/in/vernon-francis-mba-gsec-524a6759",
+      "tier": 2,
+      "days_before_conversion": 222,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "5d3b44be33185e27",
+      "slug": "goldman",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "c3a8cb40193793a9",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Douglas Quimby Jr: Head of Information & Cybersecurity Operational Risk Metrics & Monitoring",
+      "quote": "Head of Information & Cybersecurity Operational Risk Metrics & Monitoring",
+      "url": "https://www.linkedin.com/in/douglasquimbyjr",
+      "tier": 2,
+      "days_before_conversion": 222,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "8485dfd7002589f0",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Karthik G V D: Vice President -  Engineering Manager",
+      "quote": "Vice President -  Engineering Manager",
+      "url": "https://www.linkedin.com/in/karthikgvd",
+      "tier": 2,
+      "days_before_conversion": 71,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "2a4c74b99c2ecd46",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Suhail Manzoor: Vice President (Infra / Integration Engineering)",
+      "quote": "Vice President (Infra / Integration Engineering)",
+      "url": "https://www.linkedin.com/in/suhail-manzoor",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "f178005534604fca",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Niket Sagar: Vice President, Information Security Officer - Asset & Wealth Management Technology Risk",
+      "quote": "Vice President, Information Security Officer - Asset & Wealth Management Technology Risk",
+      "url": "https://www.linkedin.com/in/niket-sagar",
+      "tier": 2,
+      "days_before_conversion": 222,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "9e338fb060a0eb47",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Peter Oram: V.P. / Exec Director - Core Engineering",
+      "quote": "V.P. / Exec Director - Core Engineering",
+      "url": "https://www.linkedin.com/in/peter-oram",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3dd821f611d38728",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Krishnendu Gupta: SDE - III ( VP \u2013 Goldman Sachs)",
+      "quote": "SDE - III ( VP \u2013 Goldman Sachs)",
+      "url": "https://www.linkedin.com/in/krishnendu-gupta-4b2579b2",
+      "tier": 2,
+      "days_before_conversion": 132,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "a9d1eef61a7321df",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Stefanie Ash: Managing Director and Global Chief Privacy Officer",
+      "quote": "Managing Director and Global Chief Privacy Officer",
+      "url": "https://www.linkedin.com/in/stefanie-ash-816a084",
+      "tier": 2,
+      "days_before_conversion": 132,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "5c84127f6e48aab9",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Travis H.: Chief Information Security Officer | Asset and Wealth Management",
+      "quote": "Chief Information Security Officer | Asset and Wealth Management",
+      "url": "https://www.linkedin.com/in/heinstrom",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "7cdc120f490d984b",
+      "slug": "goldman",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Matthew Haberacker: VP, Markets Surveillance Compliance - COO and Head of Governance",
+      "quote": "VP, Markets Surveillance Compliance - COO and Head of Governance",
+      "url": "https://www.linkedin.com/in/matthew-haberacker",
+      "tier": 2,
+      "days_before_conversion": 222,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "eda83f9c0d7382e7",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Henry Shalders: Executive Director, Infrastructure Investing",
+      "quote": "Executive Director, Infrastructure Investing",
+      "url": "https://www.linkedin.com/in/henry-shalders-582696100",
+      "tier": 2,
+      "days_before_conversion": 191,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "fdd0ff9f92bc98df",
+      "slug": "goldman",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Viktoria K.: Executive Director (VP), CTO",
+      "quote": "Executive Director (VP), CTO",
+      "url": "https://www.linkedin.com/in/viktoria-k-576a71139",
+      "tier": 2,
+      "days_before_conversion": 160,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "93e3b0633a2698ed",
+      "slug": "goldman",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Rajesh Tripathi: Vice President (network infrastructure and security)",
+      "quote": "Vice President (network infrastructure and security)",
+      "url": "https://www.linkedin.com/in/rajesh-tripathi-76217919a",
+      "tier": 2,
+      "days_before_conversion": 40,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "dc29e498c185ab06",
+      "slug": "goldman",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-08-13",
+      "title": "Job post: Site Reliability Engineering - Systems Engineer - Vice President - Jersey City",
+      "quote": "Site Reliability Engineering - Systems Engineer - Vice President - Jersey City",
+      "url": "https://www.linkedin.com/jobs/view/3998809217",
+      "tier": 1,
+      "days_before_conversion": 332,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "ab19d91ddd980189",
+      "slug": "goldman",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-08-22",
+      "title": "Job post: Experienced Software Engineer - Equity Derivatives Engineering - Global Banking & Markets",
+      "quote": "Gitlab CI/CD  One click deployment  Prometheus  Grafana",
+      "url": "https://www.linkedin.com/jobs/view/experienced-software-engineer-equity-derivatives-engineering-global-banking-markets-at-goldman-sachs-4006004607",
+      "tier": 1,
+      "days_before_conversion": 323,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "42acccd95275f965",
+      "slug": "goldman",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-08-22",
+      "title": "Job post: Experienced Software Engineer - Equity Derivatives Engineering - Global Banking & Markets",
+      "quote": "SRE",
+      "url": "https://www.linkedin.com/jobs/view/experienced-software-engineer-equity-derivatives-engineering-global-banking-markets-at-goldman-sachs-4006004607",
+      "tier": 1,
+      "days_before_conversion": 323,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "39e38b144ca69b5c",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-14",
+      "title": "company page post by Goldman Sachs ()",
+      "quote": "Our Chief Information Officer Marco Argenti expects we are already on the cusp of a hybrid AI ecosystem that will help companies take advantage of the opportunities generative AI presents.",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_a-new-generation-of-ai-tools-and-models-is-activity-7145439383431626752-_2Ve",
+      "tier": 1,
+      "days_before_conversion": 331,
+      "meta": {
+        "reactions": 1102
+      }
+    },
+    {
+      "id": "186fc6a0dcc2bc46",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-11",
+      "title": "company page post by Goldman Sachs ()",
+      "quote": "As generative AI booms, a new class of traders is investing in US power markets, according to Goldman Sachs Global Banking & Markets.",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_as-generative-ai-booms-a-new-class-of-traders-activity-7220092798199361539-M96X",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "reactions": 785
+      }
+    },
+    {
+      "id": "9d69266af2a75d68",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "company page post by Goldman Sachs ()",
+      "quote": "This week we held our Communacopia + Technology conference, where over 2,400 senior leaders gathered in San Francisco to discuss the latest industry insights in tech, media and telecom, the evolution of generative AI and their outlook for the remainder of the year.",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_gscommunacopiatech-ugcPost-7105676920473718784-dMLP",
+      "tier": 1,
+      "days_before_conversion": 333,
+      "meta": {
+        "reactions": 618
+      }
+    },
+    {
+      "id": "9c042f4ef8364e7e",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-10",
+      "title": "company page post by Goldman Sachs ()",
+      "quote": "Investor enthusiasm for AI has boosted the US stock market to new highs, led by Nvidia, the maker of specialized chips used to run generative AI models.",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_investor-enthusiasm-for-ai-has-boosted-the-activity-7196149636166733824-Nebi",
+      "tier": 1,
+      "days_before_conversion": 335,
+      "meta": {
+        "reactions": 442
+      }
+    },
+    {
+      "id": "cc483e827f36d142",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-07-27",
+      "title": "company page post by Goldman Sachs ()",
+      "quote": "Goldman Sachs Research predicted last year that generative AI could boost GDP and labor productivity growth.",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_goldman-sachs-research-predicted-last-year-activity-7199405740153843712-LV5m",
+      "tier": 1,
+      "days_before_conversion": 349,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "dfc7ddca0f411ee9",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-12",
+      "title": "employee post by Jared Cohen (President of Global Affairs & Co-Head Goldman Sachs Global Institute)",
+      "quote": "Since I joined the firm a year ago, we have engaged with clients on a range of topics as diverse and impactful as the evolving US-China relationship, wars in Europe and the Middle East, shifting supply chains, and the advent of generative AI.",
+      "url": "https://www.linkedin.com/posts/jared-cohen-13b071a_today-were-announcing-the-launch-of-the-activity-7123292790028922880-HBT1",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "reactions": 1376
+      }
+    },
+    {
+      "id": "19ff2fc4b959f049",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-17",
+      "title": "employee post by Marco Argenti (Engineer)",
+      "quote": "Goldman Sachs has a long history of leveraging machine learning and artificial intelligence, but as the rise of generative AI has taken place, we have been focused on considering the areas of the firm where the technology could have the most impact for our people and our clients.",
+      "url": "https://www.linkedin.com/posts/marcoargenti_goldman-sachs-deploys-its-first-generative-activity-7212528625579945987-Qyso",
+      "tier": 1,
+      "days_before_conversion": 297,
+      "meta": {
+        "reactions": 788
+      }
+    },
+    {
+      "id": "aa50c43ab301c89e",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-13",
+      "title": "employee post by Gunjan Samtani (Partner, Co-Chairman of Goldman Sachs in India and Country Head of Goldman Sachs Services India)",
+      "quote": "Generative AI is expected to a have significant impact on economic growth, with a 10-15% cumulative long-run boost to GDP globally, according to Goldman Sachs Research.",
+      "url": "https://www.linkedin.com/posts/gunjan-samtani-3b57045_going-into-2024-the-global-macroeconomic-ugcPost-7140326073094885376-G4X9",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 695
+      }
+    },
+    {
+      "id": "2f1d88adf1179ae2",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-03",
+      "title": "employee post by Omer Zaki (Managing Director, GS AI Platform)",
+      "quote": "I\u2019m happy to share that I\u2019m starting a new position as General Manager, Stealth Generative AI app at Amazon Web Services (AWS)!",
+      "url": "https://www.linkedin.com/posts/oazaki_im-happy-to-share-that-im-starting-a-new-activity-7188673080406298624-OirY",
+      "tier": 1,
+      "days_before_conversion": 342,
+      "meta": {
+        "reactions": 575
+      }
+    },
+    {
+      "id": "0366b74e595f1d4a",
+      "slug": "goldman",
+      "cls": "security_backlog",
+      "source": "posts",
+      "date": "2024-08-24",
+      "title": "employee post by Peter McKay (Value Accelerator Advisor)",
+      "quote": "The need for Snyk and our solutions to the Developer Security community are ever more crucial.",
+      "url": "https://www.linkedin.com/posts/pemckay_generative-ai-continues-to-be-a-challenge-activity-7160731296762114049-cBPp",
+      "tier": 1,
+      "days_before_conversion": 321,
+      "meta": {
+        "reactions": 546
+      }
+    },
+    {
+      "id": "9c9a8917996936fc",
+      "slug": "goldman",
+      "cls": "security_backlog",
+      "source": "posts",
+      "date": "2024-08-11",
+      "title": "employee post by Peter McKay (Value Accelerator Advisor)",
+      "quote": "I'm thrilled to announce that Snyk has once again been recognized on the prestigious Forbes Cloud 100 List, coming in at #27!",
+      "url": "https://www.linkedin.com/posts/pemckay_forbescloud100-snyk-developersecurity-activity-7227718765092708352-GqS8",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "reactions": 437
+      }
+    },
+    {
+      "id": "e66f2d5ec1a031a2",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-10",
+      "title": "employee post by Marco Argenti (Engineer)",
+      "quote": "2023 was the year of the rise of generative AI, and I expect we\u2019ll start to see some transformational shifts in 2024.",
+      "url": "https://www.linkedin.com/posts/marcoargenti_ai-was-the-buzzword-of-2023-what-happens-activity-7142639107293290497-nFwD",
+      "tier": 1,
+      "days_before_conversion": 335,
+      "meta": {
+        "reactions": 352
+      }
+    },
+    {
+      "id": "f1026000d8f09f82",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "employee post by George Lee (Co-Head Goldman Sachs Global Institute)",
+      "quote": "Read more below about how generative AI can drive productivity gains, complement our current workforce and allow for new functions to emerge.",
+      "url": "https://www.linkedin.com/posts/george-lee-5b596_how-ai-will-shake-up-goldman-sachs-according-activity-7213545987271712768-fcgi",
+      "tier": 1,
+      "days_before_conversion": 333,
+      "meta": {
+        "reactions": 340
+      }
+    },
+    {
+      "id": "640bdc92db24e27a",
+      "slug": "goldman",
+      "cls": "oncall_toil",
+      "source": "posts",
+      "date": "2024-08-06",
+      "title": "employee post by Sharanya Sisodia (Cloud Security Associate)",
+      "quote": "I also got demos from Lacework, Tenable, Datadog, and others, gaining a closer look at how these vendors secure our cloud environments.",
+      "url": "https://www.linkedin.com/posts/sharanyasisodia_aws-networking-cloudsecurity-activity-7207880159436099584-vY53",
+      "tier": 1,
+      "days_before_conversion": 339,
+      "meta": {
+        "reactions": 339
+      }
+    },
+    {
+      "id": "5c1ba89800e3776d",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-10",
+      "title": "employee post by Angie Gifford (Technology & Strategy Advisor for Goldman Sachs Portfolio Companies)",
+      "quote": "Yesterday, Meta launched a new mixed reality headset, the Meta Quest 3, as well as a number of new AI experiences, including generative AI-powered assistants and characters.",
+      "url": "https://www.linkedin.com/posts/angelika-gifford_say-hello-to-ray-ban-meta-smart-glasses-activity-7113491784655101952-Yfx4",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 332
+      }
+    },
+    {
+      "id": "3847daee682ff6bb",
+      "slug": "goldman",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "employee post by Marco Argenti (Engineer)",
+      "quote": "It was wonderful to be able to showcase the work our teams have done over the past year to scale our AI efforts, all of which revolve around three key pillars: driving business growth while enhancing client experience, improving developer productivity, and increasing operating efficiency.",
+      "url": "https://www.linkedin.com/posts/marcoargenti_ai-ugcPost-7129975631877976064-igve",
+      "tier": 1,
+      "days_before_conversion": 333,
+      "meta": {
+        "reactions": 330
+      }
+    },
+    {
+      "id": "44177cbd2e7bb62e",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "employee post by Kim Posnett (Global Co-Head of Investment Banking)",
+      "quote": "Industry leaders will require the right mindset, tech infrastructure and data to optimize outcomes and their strategic position given the advent of Generative AI.",
+      "url": "https://www.linkedin.com/posts/kimposnett_a-pleasure-to-join-george-lee-ken-hirsch-activity-7173372360358641664-I__o",
+      "tier": 1,
+      "days_before_conversion": 333,
+      "meta": {
+        "reactions": 316
+      }
+    },
+    {
+      "id": "35f12eb16e1d8dbd",
+      "slug": "goldman",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-06",
+      "title": "Wubeshet Yimam (Software Engineer) mentions Devin",
+      "quote": "We're propagating forward and backward manually, though it's the world of Devin AI \ud83d\ude04.",
+      "url": "https://www.linkedin.com/posts/wubeshet_machinelearning-studyjams-gdsc-activity-7175221059615375360-wbdQ",
+      "tier": 1,
+      "days_before_conversion": 339,
+      "meta": {}
+    },
+    {
+      "id": "e63142b2f34c7052",
+      "slug": "goldman",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-06",
+      "title": "Saksham Vedi (Associate Software Engineer) mentions Devin",
+      "quote": "Is their Linkedin Account of Devin AI , also ...?\ud83e\udd14\ud83e\udd14\ud83e\udd14\ud83e\udd14\ud83e\udd14",
+      "url": "https://www.linkedin.com/posts/sakshamvedi_devinai-artificialintelligence-fresher-activity-7174085576768315393-vQzJ",
+      "tier": 1,
+      "days_before_conversion": 339,
+      "meta": {}
+    },
+    {
+      "id": "9ef096425926e7f3",
+      "slug": "goldman",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-07-27",
+      "title": "Marco Argenti (Engineer) mentions Devin",
+      "quote": "Goldman Sachs recently began collaborating with leading coding agent company Cognition to pilot the use of Devin, an autonomous generative AI agent designed to transform software development and maintenance.",
+      "url": "https://www.linkedin.com/posts/marcoargenti_goldman-sachs-is-piloting-its-first-autonomous-activity-7351316904235397120-zRch",
+      "tier": 1,
+      "days_before_conversion": -16,
+      "meta": {}
+    },
+    {
+      "id": "329cf1999517f95e",
+      "slug": "goldman",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2025-05-07",
+      "title": "AI Agents to Boost Productivity and Size of Software Market | Goldman Sachs",
+      "quote": "## Artificial Intelligence\n\n# AI Agents to Boost Productivity and Size of Software Market\n\nJul 3, 2025\n\nShare\n\nPhoto of people with computer screens in the background\n\nPhoto of people with computer screens in the background\n\nThe next milestone in the development of generative [artificial intelligenc",
+      "url": "https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market",
+      "tier": 3,
+      "days_before_conversion": 65,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "676af92b75990046",
+      "slug": "goldman",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-07-11",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"Devin is going to be like our new employee,\" said Argenti, \"who's going to start doing stuff on the behalf of our developers.\"",
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "1dcb45c4d6c5d7ca",
+      "slug": "goldman",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-11",
+      "title": "Use case: Full-stack app development from natural-language prompts",
+      "quote": null,
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f17238f52c39a5e5",
+      "slug": "goldman",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-11",
+      "title": "Use case: AI software engineering as a hybrid-workforce teammate for developers",
+      "quote": null,
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ebf44cd9321d3bd4",
+      "slug": "goldman",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-11",
+      "title": "Use case: Incorporating new information into trading models (hypothetical commodities trader example)",
+      "quote": null,
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0effa363e43ee7d5",
+      "slug": "goldman",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-11",
+      "title": "Use case: Streamlining and accelerating the software development life cycle",
+      "quote": null,
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Niket Sagar",
+      "title": "Vice President, Information Security Officer - Asset & Wealth Management Technology Risk",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-12-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/niket-sagar"
+    },
+    {
+      "name": "Timo Skytta",
+      "title": "Managing Director, CyberSecurity",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2020-08-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/timoskytta"
+    },
+    {
+      "name": "Omer Zaki",
+      "title": "Managing Director, GS AI Platform",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/oazaki"
+    },
+    {
+      "name": "Rajneesh Singh",
+      "title": "Technology Fellow & Vice President, Goldman Sachs, Cloud Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-12-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/rajneesh-singh-9993a38"
+    },
+    {
+      "name": "Sri Harsha Mogali",
+      "title": "Vice President & Technology Fellow, Global Head of Cloud Platforms",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/harshamogali"
+    },
+    {
+      "name": "Geoff Brown",
+      "title": "Vice President, Site Reliability Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/ge0ff-br0wn"
+    },
+    {
+      "name": "Satya Munaganuri",
+      "title": "Vice President, Platform and Cloud Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-12-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/satya-munaganuri-766320112"
+    },
+    {
+      "name": "Akhilesh Reddy",
+      "title": "Vice President  & Technology Fellow | Cloud Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/akhilesh-reddy-t"
+    },
+    {
+      "name": "Douglas Quimby Jr",
+      "title": "Head of Information & Cybersecurity Operational Risk Metrics & Monitoring",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-12-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/douglasquimbyjr"
+    },
+    {
+      "name": "Rahul Gupta",
+      "title": "Executive Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rahul-gupta-00049610"
+    },
+    {
+      "name": "Anand Gupta",
+      "title": "Managing Director Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/anandguptags"
+    },
+    {
+      "name": "Manjari Medha",
+      "title": "Head of Data Platform Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-01-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/manjarimedha"
+    },
+    {
+      "name": "Peter Bugaj",
+      "title": "Vice President, Data Engineering (Senior IC Role)",
+      "seniority": "Vice President",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2022-08-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/peter-bugaj"
+    },
+    {
+      "name": "Kerry McCave Deal",
+      "title": "Managing Director - Head of Foundational Platforms Modernization",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.85,
+      "url": "https://www.linkedin.com/in/kerry-mccave-deal-39169a8"
+    },
+    {
+      "name": "Michael Callahan",
+      "title": "Principal Engineer / Observability Platform Architect (VP)",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-06-01",
+      "role": "technical_evaluator",
+      "fit": 0.84,
+      "url": "https://www.linkedin.com/in/michaelacallahan"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Goldman CIO"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Full-stack app development from natural-language prompts",
+      "AI software engineering as a hybrid-workforce teammate for developers",
+      "Incorporating new information into trading models (hypothetical commodities trader example)",
+      "Streamlining and accelerating the software development life cycle"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Hypothetical: if Devin increases productivity by 20%, Goldman's 12,000 technologists could operate like 14,400 technologists (IBM estimate, not a reported result)",
+      "Goldman deployed Devin as an 'employee #1' in its hybrid workforce"
+    ],
+    "why_quotes": [
+      "\"Devin is going to be like our new employee,\" said Argenti, \"who's going to start doing stuff on the behalf of our developers.\""
+    ],
+    "prior_tools_tried": [
+      "GitHub Copilot"
+    ],
+    "stated_timeline": "",
+    "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin"
+  },
+  "narrative": {
+    "why_they_bought": "Top-down CIO mandate, not bottom-up pain. Months before the pilot, the CIO named developer productivity as one of three AI pillars [3847daee682ff6bb], pitched a 'hybrid AI ecosystem' [39e38b144ca69b5c], and shipped an internal gen-AI assistant first [19ff2fc4b959f049]. Devin was framed as a 'new employee' working for developers [676af92b75990046], a hybrid-workforce teammate and SDLC accelerator [f17238f52c39a5e5][0effa363e43ee7d5]. Engineering headcount grew 12.2% [925a804e3c4b77bd], so this was augmentation, not cost-cutting. Caveats: this is a pilot [9ef096425926e7f3]. Outcomes are hypothetical, no pains are documented, and no economic buyer is named. Copilot was used before. The Snyk posts, macro research posts and junior Devin jokes are noise.",
+    "top_signal_event_ids": [
+      "676af92b75990046",
+      "3847daee682ff6bb",
+      "39e38b144ca69b5c",
+      "19ff2fc4b959f049",
+      "9ef096425926e7f3",
+      "925a804e3c4b77bd",
+      "f17238f52c39a5e5",
+      "0effa363e43ee7d5"
+    ],
+    "buying_center_pattern": "Champion: Chief Information Officer, who publicly owned the AI strategy and the Devin announcement. Signer: not identified in the data; it was presumably the CIO's own budget, but this is unverified. Likely gatekeepers, inferred only from timing: newly hired security and risk roles, namely the Global Head of Application Security [e45f20b903fbfeb8], the CISO for Asset & Wealth Management [5c84127f6e48aab9], and the Head of Info & Cyber Operational Risk Metrics [c3a8cb40193793a9]. There is no evidence any of them actually blocked. Cloud/platform VP and Technology Fellow hires [e67f9827c2eefff7][6564ce4ec7ab7235] are plausible technical evaluators, but their involvement is not shown.",
+    "approach_order": [
+      "Chief Information Officer / CTO",
+      "Managing Director, AI Platform",
+      "VP / Technology Fellow, Cloud & Platform Engineering",
+      "Global Head of Application Security",
+      "Divisional CISO / Technology Risk Officer"
+    ],
+    "lookalike_hint": "A bank whose CIO publicly ties gen-AI to developer productivity, has already rolled out an internal gen-AI assistant and Copilot, keeps growing engineering headcount, and is staffing up AppSec and tech-risk leadership. Expect a framed 'pilot' or 'AI employee' announcement rather than a pain-driven purchase."
+  },
+  "credits": 15.8,
+  "errors": []
+}

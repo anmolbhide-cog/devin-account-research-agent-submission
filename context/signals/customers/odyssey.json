@@ -1,0 +1,468 @@
+{
+  "slug": "odyssey",
+  "name": "Odyssey Logistics",
+  "domain": "odysseylogistics.com",
+  "industry": "logistics",
+  "industry_crustdata": "Transportation, Logistics, Supply Chain and Storage",
+  "employee_range": "1001-5000",
+  "company_id": 665923,
+  "conversion_date": "2026-09-23",
+  "window_start": "2025-09-23",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "ea792786ec825b83",
+      "slug": "odyssey",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-09-04",
+      "title": "Headcount 783 -> 827 (+5.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 19,
+      "meta": {
+        "pct": 5.6
+      }
+    },
+    {
+      "id": "6923746fcc72dfa1",
+      "slug": "odyssey",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 27 -> 28 (+3.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 326,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.7
+      }
+    },
+    {
+      "id": "a4646b63128dcccd",
+      "slug": "odyssey",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 72 -> 73 (+1.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 326,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 1.4
+      }
+    },
+    {
+      "id": "e9afc246c17f57ba",
+      "slug": "odyssey",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2026-05-08",
+      "title": "Job post: Manager, Data Engineering - Hybrid Schedule",
+      "quote": "Own and evolve the modern data stack, including Databricks, Delta Lake, Sigma Computing, Snowflake, Airflow, and AWS.",
+      "url": "https://www.linkedin.com/jobs/view/4411388063",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "bff37234239dc90d",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-10",
+      "title": "company page post by Odyssey Logistics ()",
+      "quote": "From his foundational work on the ShipRite application to leading cloud migration and software modernization efforts that have transformed operations along the way.",
+      "url": "https://www.linkedin.com/posts/odyssey-logistics-technology_employee-spotlight-josh-thomas-activity-7468320722764038144-I5iq",
+      "tier": 1,
+      "days_before_conversion": 105,
+      "meta": {
+        "reactions": 61
+      }
+    },
+    {
+      "id": "e5cd0a015b075c3e",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-10",
+      "title": "company page post by Odyssey Logistics ()",
+      "quote": "At Odyssey, she has helped build and deliver solutions across agentic AI, predictive modeling, and optimization projects \u2014 work defined by one consistent standard: does it create real impact for the business?",
+      "url": "https://www.linkedin.com/posts/odyssey-logistics-technology_employee-spotlight-faizeh-hatami-activity-7475925320336924672-P76O",
+      "tier": 1,
+      "days_before_conversion": 75,
+      "meta": {
+        "reactions": 47
+      }
+    },
+    {
+      "id": "95fd5f114d7cd039",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-04",
+      "title": "company page post by Odyssey Logistics ()",
+      "quote": "\u201cSecurity programs stall when leaders chase the appearance of modernization instead of modernization itself.\u201d",
+      "url": "https://www.linkedin.com/posts/odyssey-logistics-technology_security-programs-stall-when-leaders-chase-activity-7388653332401250304-_Px5",
+      "tier": 1,
+      "days_before_conversion": 323,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "7d098b227b9f6ddb",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-08",
+      "title": "employee post by Mike Beckwith, CTB (VP, Operations)",
+      "quote": "Through AI-powered pricing, automation, and continued modernization of our brokerage platform, we're creating the foundation for the next generation of transportation management.",
+      "url": "https://www.linkedin.com/posts/mike-beckwith1991_odysseytothemoon-activity-7479900558380879873-mczn",
+      "tier": 1,
+      "days_before_conversion": 77,
+      "meta": {
+        "reactions": 202
+      }
+    },
+    {
+      "id": "6bfd5f7243a30478",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-28",
+      "title": "employee post by Faizeh Hatami (Data Science Manager)",
+      "quote": "If you enjoy solving real-world supply chain problems with ML, Agentic AI, and analytics, join us.",
+      "url": "https://www.linkedin.com/posts/faizeh-hatami_were-hiring-if-you-enjoy-solving-real-world-activity-7459719436132958208-UPci",
+      "tier": 1,
+      "days_before_conversion": 118,
+      "meta": {
+        "reactions": 58
+      }
+    },
+    {
+      "id": "82afa52582144028",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-06",
+      "title": "employee post by Michael Irwin (CISO and VP, Technology Operations)",
+      "quote": "GenAI success isn\u2019t about the tools you deploy, it\u2019s about the leadership, governance, and culture you build around how those tools are deployed and used.",
+      "url": "https://www.linkedin.com/posts/michaeljamesirwin_ai-for-organizational-leaders-by-microsoft-activity-7417617046357598208-QI4-",
+      "tier": 1,
+      "days_before_conversion": 229,
+      "meta": {
+        "reactions": 6
+      }
+    },
+    {
+      "id": "5f71e5e57e069835",
+      "slug": "odyssey",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-08",
+      "title": "employee post by Michael Irwin (CISO and VP, Technology Operations)",
+      "quote": "Just finished the course \u201cAgentic AI Fundamentals: Architectures, Frameworks, and Applications\u201d!",
+      "url": "https://www.linkedin.com/posts/michaeljamesirwin_aiagents-activity-7430624464184295425-MDzG",
+      "tier": 1,
+      "days_before_conversion": 199,
+      "meta": {
+        "reactions": 4
+      }
+    },
+    {
+      "id": "47d8dceac0ce04df",
+      "slug": "odyssey",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-02-27",
+      "title": "Our Technology - Odyssey Logistics",
+      "quote": "Technology\n\n# Technology that powers your supply chain\n\nOdyssey\u2019s investments in connected, integrated logistics technology are designed to sharpen decisions with data driven insights and optimize costs over time.\n\n[Talk to an expert](https://www.odysseylogistics.com/contact-solutions/)\n\n## AI-power",
+      "url": "https://www.odysseylogistics.com/our-technology",
+      "tier": 3,
+      "days_before_conversion": 208,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "0043da42914bc490",
+      "slug": "odyssey",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-09-23",
+      "title": "Customer on why they chose Devin",
+      "quote": "For us, this was about moving faster without compromising discipline.",
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0043da42914bc490",
+      "slug": "odyssey",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-09-23",
+      "title": "Customer on why they chose Devin",
+      "quote": "Cognizant and Cognition helped us turn a complex legacy rebuild into a practical, governed path to production, with clear accountability around every change.",
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "59e45031a4dfa64c",
+      "slug": "odyssey",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-23",
+      "title": "Use case: Legacy transportation management platform rebuild from Microsoft Access and VBA forms into cloud-native applications",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "932da65a8c59d3c1",
+      "slug": "odyssey",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-23",
+      "title": "Use case: Consolidating order intake and full shipment lifecycle onto the OdysseyONE platform",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4cb673657ef9305e",
+      "slug": "odyssey",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-23",
+      "title": "Use case: Pilot modernization of a separate standalone legacy application",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Maneet Singh",
+      "title": "CIO & Chief Digital Officer",
+      "seniority": "CXO",
+      "sub_department": "Digital & Social Media Marketing",
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/maneet"
+    },
+    {
+      "name": "Michael Irwin",
+      "title": "CISO and VP, Technology Operations",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2022-12-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/michaeljamesirwin"
+    },
+    {
+      "name": "Danielle Baker",
+      "title": "Sr. Director Enterprise Applications",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2024-03-01",
+      "role": "adjacent",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/danielle-baker-073b0980"
+    },
+    {
+      "name": "Leonid Podoshev",
+      "title": "SVP, Software Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2003-01-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/leonid-podoshev-691b61"
+    },
+    {
+      "name": "Nirab Kumar",
+      "title": "Vice President of Digital Transformation",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-03-01",
+      "role": "adjacent",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/nirab-kumar"
+    },
+    {
+      "name": "Ian Reid",
+      "title": "Vice President Managed Services",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2021-10-01",
+      "role": "adjacent",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/ian-reid-a19681102"
+    },
+    {
+      "name": "Vasu Damotharan",
+      "title": "Director of Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-10-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/vasu-damotharan"
+    },
+    {
+      "name": "Lauren Veres",
+      "title": "Vice President, Divisional Strategy and Integration",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2022-02-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/lauren-veres-1888ab21"
+    },
+    {
+      "name": "Jason Mauric",
+      "title": "Sr. Director of IT Operations, West Coast",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2020-10-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/jason-mauric-51460421"
+    },
+    {
+      "name": "Hans Stig Moller",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/hans-stig-moller"
+    },
+    {
+      "name": "Charlie Taylor",
+      "title": "Vice President Commercial, Transport and Warehouse",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-09-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/charlie-taylor-2445569"
+    },
+    {
+      "name": "Toby Gao",
+      "title": "Vice President",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2008-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/toby-gao-70909372"
+    },
+    {
+      "name": "John Loniewski",
+      "title": "Vice President, Corporate Controller",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2014-07-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/john-loniewski-cpa-532a177"
+    },
+    {
+      "name": "Barbara Slawter",
+      "title": "President, Odyssey Chemical Intermodal",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2019-02-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/barbara-slawter-b5950ba0"
+    },
+    {
+      "name": "Toby Gao",
+      "title": "Vice President, APAC",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2008-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/toby-gao-b208b4151"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "CIO and CDO, Odyssey Logistics"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Legacy transportation management platform rebuild from Microsoft Access and VBA forms into cloud-native applications",
+      "Consolidating order intake and full shipment lifecycle onto the OdysseyONE platform",
+      "Pilot modernization of a separate standalone legacy application"
+    ],
+    "pains_before": [
+      "Workflow logic sat in legacy Microsoft Access and Visual Basic for Applications forms that were hard to scale, maintain, or integrate",
+      "Original business rules had to survive the migration intact",
+      "Fixed budget and tight delivery window ruled out a conventional rewrite"
+    ],
+    "outcomes": [
+      "37 percent net cost saving against the conventional approach",
+      "Delivery throughput rose by roughly a third",
+      "Transportation management platform is in production; current phase is live and the program continues",
+      "Standalone pilot closed 21 days after kickoff"
+    ],
+    "why_quotes": [
+      "For us, this was about moving faster without compromising discipline.",
+      "Cognizant and Cognition helped us turn a complex legacy rebuild into a practical, governed path to production, with clear accountability around every change."
+    ],
+    "prior_tools_tried": [
+      "Conventional rewrite approach (ruled out due to fixed budget and tight delivery window)"
+    ],
+    "stated_timeline": "Standalone pilot closed 21 days after kickoff; no overall program timeline stated, only a fixed budget and tight delivery window",
+    "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is mostly the vendor/SI press release, so treat it with caution. Core business logic sat in Microsoft Access/VBA forms, and a fixed budget plus tight window ruled out a conventional rewrite [59e45031a4dfa64c][932da65a8c59d3c1]. A small, flat engineering team (27->28) [6923746fcc72dfa1] alongside flat IT headcount [a4646b63128dcccd] suggests capacity, not intent, was the constraint. Public modernization messaging preceded the deal [bff37234239dc90d][7d098b227b9f6ddb], as did security-leadership posts stressing AI governance [82afa52582144028][5f71e5e57e069835]. The purchase was Cognizant-led and pilot-first, with a 21-day standalone pilot [4cb673657ef9305e]. The stated reason was speed with governed accountability [0043da42914bc490]. No pre-purchase Devin-specific signal exists.",
+    "top_signal_event_ids": [
+      "59e45031a4dfa64c",
+      "0043da42914bc490",
+      "932da65a8c59d3c1",
+      "6923746fcc72dfa1",
+      "7d098b227b9f6ddb",
+      "82afa52582144028",
+      "4cb673657ef9305e"
+    ],
+    "buying_center_pattern": "Champion: the CIO & Chief Digital Officer, the only title named in the case study. This executive joined about 16 months before conversion, consistent with a new-leader modernization push. Signer: not disclosed. The CIO/CDO is the likely economic buyer, with the CEO possible given the fixed-budget framing. Blocker/gatekeeper: the CISO and VP, Technology Operations is inferred, not evidenced. That inference rests on posts about AI governance and avoiding 'appearance of modernization' [82afa52582144028][95fd5f114d7cd039]. The 'governed path, clear accountability' language [0043da42914bc490] suggests governance concerns had to be satisfied. Likely operators: the SVP, Software Engineering and the Sr. Director Enterprise Applications, though neither role is confirmed. The deal was routed through the SI partner, Cognizant.",
+    "approach_order": [
+      "Systems integrator partner (Cognizant account team)",
+      "CIO / Chief Digital Officer",
+      "CISO / VP Technology Operations (governance pre-clearance)",
+      "SVP Software Engineering",
+      "Sr. Director Enterprise Applications",
+      "CEO (budget sign-off if needed)"
+    ],
+    "lookalike_hint": "Look for a mid-size 3PL or freight broker with these traits:\n- Under ~100 engineering/IT staff and flat engineering headcount.\n- A recently hired CIO/CDO.\n- Core TMS or order workflows still in Access/VBA or similar desktop tools.\n- Public 'platform modernization' or cloud-migration messaging.\n- A security leader posting about AI governance.\n- An existing relationship with a large SI.\n- A fixed-budget modernization program where a full rewrite is unaffordable.\nOffer a short, scoped pilot on one standalone legacy app first."
+  },
+  "credits": 0.5,
+  "errors": []
+}

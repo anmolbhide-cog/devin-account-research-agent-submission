@@ -1,0 +1,540 @@
+{
+  "slug": "natura",
+  "name": "Natura",
+  "domain": "natura.com.br",
+  "industry": "consumer goods",
+  "industry_crustdata": "Personal Care Product Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 1523980,
+  "conversion_date": "2026-09-22",
+  "window_start": "2025-09-22",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "732116fbad238cae",
+      "slug": "natura",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-09-02",
+      "title": "Headcount 46003 -> 48434 (+5.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 20,
+      "meta": {
+        "pct": 5.3
+      }
+    },
+    {
+      "id": "c81fc0ce52f7219e",
+      "slug": "natura",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Information Technology headcount 1296 -> 1275 (-1.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -1.6
+      }
+    },
+    {
+      "id": "5ffd530548f7380f",
+      "slug": "natura",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Engineering headcount 726 -> 756 (+4.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Engineering",
+        "pct": 4.1
+      }
+    },
+    {
+      "id": "bd05801f9dbfb744",
+      "slug": "natura",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-03-31",
+      "title": "Funding: post_ipo_secondary (243609810.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 175,
+      "meta": {}
+    },
+    {
+      "id": "05bfd2df49749726",
+      "slug": "natura",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Gabriel Nishimoto: CIO Southern Market (Argentina, Chile & Uruguay)",
+      "quote": "CIO Southern Market (Argentina, Chile & Uruguay)",
+      "url": "https://www.linkedin.com/in/gabriel-nishimoto-38b19929",
+      "tier": 2,
+      "days_before_conversion": 233,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "0b4edffa71b79ec8",
+      "slug": "natura",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Ticiano Benetti: CISO & CRO | Director of Security, Risks and Controls | Diretor de Seguran\u00e7a, Riscos e Controles",
+      "quote": "CISO & CRO | Director of Security, Risks and Controls | Diretor de Seguran\u00e7a, Riscos e Controles",
+      "url": "https://www.linkedin.com/in/ticiano-benetti-74ab2",
+      "tier": 2,
+      "days_before_conversion": 233,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "48a3e2a50edfe64d",
+      "slug": "natura",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-13",
+      "title": "Job post: Cientista de dados ",
+      "quote": "e automatizar pipelines de c\u00e1lculo de PD, LGD e EAD em ambiente Databricks (PySpark/SQL), integrando os modelos \u00e0s bases de produ\u00e7\u00e3o e garantindo rastreabilidade e governan\u00e7a.Conduzir an\u00e1lises retroativas e de performance dos modelos (backtesting, estabilidade de vari\u00e1veis, KS, AUC, PSI, curing rate, hazard e survival curves) para identificar desvios e propor evolu\u00e7\u00f5es metodol\u00f3gicas.Trabalhar em parceria com as \u00e1reas de Cr\u00e9dito,",
+      "url": "https://www.linkedin.com/jobs/view/4311457081",
+      "tier": 1,
+      "days_before_conversion": 344,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "a6dff96eb63fbd40",
+      "slug": "natura",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-17",
+      "title": "Job post: Data Engineer",
+      "quote": "SQL; Conocimiento avanzado de lenguaje Python / Framework Spark; Experiencia avanzada con Airflow; Conocimiento avanzado de Cloud AWS, Google y Azure; Conocimientos avanzados en servicios en la nube AWS (Glue, Athena, Presto, EMR, DynamoDB); Conocimiento en arquitectura de datos en la nube; Habilidad en dimensionamiento de proyectos; Experiencia en liderazgo de equipo t\u00e9cnico; Dominio de metodolog\u00edas de BI Waterfall y",
+      "url": "https://www.linkedin.com/jobs/view/4316365306",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "56dcb012ccddf558",
+      "slug": "natura",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-10-23",
+      "title": "Job post: Pessoa Coordenadora de Transportes Last Mile RJ/ES",
+      "quote": "Conhecimento em SQL, Databricks, Tableau, etc;Ter atuado em E-commerce.",
+      "url": "https://www.linkedin.com/jobs/view/4317929878",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "7b69703e2a1db7c8",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-11",
+      "title": "employee post by Larissa \u00c1rabe Machado (Sr. Manager Intelig\u00eancia Artificial | Automa\u00e7\u00e3o | Ci\u00eancia de Dados)",
+      "quote": "#ai #genai",
+      "url": "https://www.linkedin.com/posts/lariarabe_ia-dataintelligence-retail-activity-7386414576373743616-RqhA",
+      "tier": 1,
+      "days_before_conversion": 315,
+      "meta": {
+        "reactions": 233
+      }
+    },
+    {
+      "id": "c19073d3bd901d5c",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-12",
+      "title": "employee post by Alexandre Lima (Digital Product Lead)",
+      "quote": "Junto com o Ian Borges, da metaKosmos e o Anselmo Sousa da Lojas Marisa vamos conversar sobre o State of Immersive & Agentic Commerce 2026, explorando como IA, realidade aumentada, 3D, XR, CGI e experi\u00eancias phygital est\u00e3o transformando a forma como pessoas e marcas se relacionam no e-commerce.",
+      "url": "https://www.linkedin.com/posts/alexandrelimaa_forumecommercebrasil-ecommerce-ia-activity-7480214045539749888-tIq3",
+      "tier": 1,
+      "days_before_conversion": 72,
+      "meta": {
+        "reactions": 188
+      }
+    },
+    {
+      "id": "66684c408d66c68d",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-18",
+      "title": "employee post by Luciano Beja (Cloud DevOps Specialist)",
+      "quote": "Foi demais poder trocar ideias com a comunidade, contar um pouco sobre como \u00e9 fazer parte de um time de Platform Engineering e bater um papo sobre os caminhos pra construir uma Plataforma IDP e os benef\u00edcios que ela traz.",
+      "url": "https://www.linkedin.com/posts/luciano-beja_fala-pessoal-tudo-certo-venho-aqui-deixar-activity-7389035878322614273-GMBD",
+      "tier": 1,
+      "days_before_conversion": 308,
+      "meta": {
+        "reactions": 101
+      }
+    },
+    {
+      "id": "4f59c03630204334",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-09",
+      "title": "employee post by Vitoria Marquini (Specialist Solutions Architect)",
+      "quote": "We talked about solutions and services that have worked very well with various clients in contexts such as development productivity with Kiro, migration and modernization with AWS Transform, working with multiple agents using Amazon Bedrock AgentCore, and much more.",
+      "url": "https://www.linkedin.com/posts/vitoriamarquini_yesterday-i-attended-the-upd8-executive-activity-7450514045834551300-3bDj",
+      "tier": 1,
+      "days_before_conversion": 136,
+      "meta": {
+        "reactions": 85
+      }
+    },
+    {
+      "id": "83c2742935023352",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-19",
+      "title": "employee post by Sergio Reis (Gerente de Dados e Automa\u00e7\u00e3o Latam)",
+      "quote": "De quebra, Leonardo Litz compartilhou um case de sucesso do #CRM da Natura que utilizou GenAI e Databricks para hiperpersonalizar mensagens de push, resultando em mais convers\u00e3o e resultado pro neg\u00f3cio.",
+      "url": "https://www.linkedin.com/posts/sergio-reis_agentes-experiaeancia-crm-activity-7440157807901048833-Kmua",
+      "tier": 1,
+      "days_before_conversion": 156,
+      "meta": {
+        "reactions": 71
+      }
+    },
+    {
+      "id": "b19a35395cf53b3f",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-04",
+      "title": "employee post by Yeferson Albornoz (Practicante de BI and Performance)",
+      "quote": "#Natura #Innovacion #InteligenciaArtificial #GenAI #Comunidad #ExperienciaDeUsuario #PUCP",
+      "url": "https://www.linkedin.com/posts/yefersonalbornoz_natura-innovacion-inteligenciaartificial-activity-7381393724347400192-BxHm",
+      "tier": 1,
+      "days_before_conversion": 322,
+      "meta": {
+        "reactions": 54
+      }
+    },
+    {
+      "id": "272c8e136633febf",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-07",
+      "title": "employee post by Rodrigo Matos (CX Intelligence & Performance)",
+      "quote": "\u2022\tAgentic Commerce deixa de ser conceito e come\u00e7a a ganhar tra\u00e7\u00e3o: agentes recomendam, decidem e compram \u2014 exigindo dados de produto muito mais estruturados e confi\u00e1veis.",
+      "url": "https://www.linkedin.com/posts/rodrigo-matos-s_nrf2026-customerexperience-cx-ugcPost-7424912230955163648-sxNq",
+      "tier": 1,
+      "days_before_conversion": 199,
+      "meta": {
+        "reactions": 36
+      }
+    },
+    {
+      "id": "f3252ae79b08365b",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-03",
+      "title": "employee post by Darlan Gontijo Borges (Gerente de Sustenta\u00e7\u00e3o de TI)",
+      "quote": "\ud83d\ude80 Voc\u00ea j\u00e1 ouviu falar em Agentic Commerce?",
+      "url": "https://www.linkedin.com/posts/darlanborges_agenticcommerce-inteligenciaartificial-varejo-activity-7454295992696266752-VXu-",
+      "tier": 1,
+      "days_before_conversion": 142,
+      "meta": {
+        "reactions": 36
+      }
+    },
+    {
+      "id": "c7ca4291c4dbcdf2",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-20",
+      "title": "employee post by Priscila Moreira (Coordenadora de Plataforma de Dados)",
+      "quote": "#Hackathon #Data #AI #AgentesDeIA #GenAI #Inova\u00e7\u00e3o #EmanaPay #DataCommunity #Natura",
+      "url": "https://www.linkedin.com/posts/priscilapmoreira_hackathon-data-ai-activity-7483233928967933952-r7CP",
+      "tier": 1,
+      "days_before_conversion": 64,
+      "meta": {
+        "reactions": 32
+      }
+    },
+    {
+      "id": "90838b20747ea09f",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-07-17",
+      "title": "employee post by Thiago Ara\u00fajo Jota Correia (Data Platform | Analytics & Data Engineering Manager Natura &Co Pay Latam)",
+      "quote": "#Hackathon #Data #AI #AgentesDeIA #GenAI #Inova\u00e7\u00e3o #EmanaPay #DataCommunity #Natura",
+      "url": "https://www.linkedin.com/posts/thiagojota_hackathon-data-ai-activity-7483285121777856512-Zggi",
+      "tier": 1,
+      "days_before_conversion": 67,
+      "meta": {
+        "reactions": 32
+      }
+    },
+    {
+      "id": "e78aff6e5b59fd20",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-22",
+      "title": "employee post by Thiago Medeiros, xBA (Intelig\u00eancia de Expans\u00e3o | Diretoria de Varejo & B2B LATAM)",
+      "quote": "Fayner Costa (Head de GenAi Digital Products do Ita\u00fa)",
+      "url": "https://www.linkedin.com/posts/activity-7462896689155112960-EB5z",
+      "tier": 1,
+      "days_before_conversion": 123,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "df042aee83d22c20",
+      "slug": "natura",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-06-06",
+      "title": "employee post by Yehudi Nascimento (Coordenador de Transortes | Last Mile)",
+      "quote": "Gostaria de compartilhar que recebi uma nova certifica\u00e7\u00e3o: Unleashing the Power of AI Agents da empresa IBM!",
+      "url": "https://www.linkedin.com/posts/yehudinascimento_gostaria-de-compartilhar-que-recebi-uma-nova-activity-7462470193269858304-W98M",
+      "tier": 1,
+      "days_before_conversion": 108,
+      "meta": {
+        "reactions": 26
+      }
+    },
+    {
+      "id": "20909fd83e5160b4",
+      "slug": "natura",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-07-08",
+      "title": "\n        Modernize Apps with Natural for AJAX\u00a0 | Software AG\n    ",
+      "quote": "Recent releases have introduced responsive controls, mobile optimization, and seamless integration with modern web standards like Bootstrap 5. The built-in demo environment makes it easy to explore new capabilities, and ongoing R&D investments ensure continued product innovation.\n\n### **Invest where",
+      "url": "https://www.softwareag.com/en/blog/mainframe-optimization/natural-for-ajax-application-modernization",
+      "tier": 3,
+      "days_before_conversion": 76,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "08e401467b5df65c",
+      "slug": "natura",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-09-01",
+      "title": "Natura announces change in leadership as part of restructuring",
+      "quote": "Menu\n\n[Valor International / Business](https://valorinternational.globo.com/)\n\n## [Business](https://valorinternational.globo.com/business/)\n\n[Business](https://valorinternational.globo.com/business/)\n\n# Natura announces change in leadership as part of restructuring\n\n## Alessandro Carlucci returns a",
+      "url": "https://valorinternational.globo.com/business/news/2026/09/01/natura-announces-change-in-leadership-as-part-of-restructuring.ghtml",
+      "tier": 3,
+      "days_before_conversion": 21,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Felipe Stuff",
+      "title": "CTO/COO Natura & Co Pay Latam",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-10-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/felipe-stuff-60867b9"
+    },
+    {
+      "name": "Gabriel Nishimoto",
+      "title": "CIO Southern Market (Argentina, Chile & Uruguay)",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-02-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/gabriel-nishimoto-38b19929"
+    },
+    {
+      "name": "Marcelo Toniolo",
+      "title": "Executive Director | CRO | Compliance | AML | Fraud Prevention | CyberSecurity | NaturaPay",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "blocker",
+      "fit": 0.85,
+      "url": "https://www.linkedin.com/in/marcelo-toniolo-msc-cca-132504"
+    },
+    {
+      "name": "Manuel Rios Krauss",
+      "title": "Chief R&D and Innovation Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-05-01",
+      "role": "adjacent",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/manuel-rios-krauss"
+    },
+    {
+      "name": "Alexia Ruf Marchessi",
+      "title": "Analista CRO Regional | Operaciones LATAM (CL, AR, MX)",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/alexia-ruf-marchessi"
+    },
+    {
+      "name": "Agenor Le\u00e3o",
+      "title": "Vice-President, LATAM Business Operations & Commercial Strategy",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/agenorleao"
+    },
+    {
+      "name": "Francisco Demesa",
+      "title": "CEO Natura Avon Mexico",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/fdemesa"
+    },
+    {
+      "name": "Kelvin Swarly",
+      "title": "ceo",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "1995-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/kelvin-swarly-266b9b69"
+    },
+    {
+      "name": "Jo\u00e3o Paulo Ferreira",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2016-10-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/jo\u00e3o-paulo-ferreira-b92245"
+    },
+    {
+      "name": "Lelvis Cortes",
+      "title": "Coordinador de CRO Latam",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-12-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/lelviscortes"
+    },
+    {
+      "name": "Marcelo Cardoso",
+      "title": "Vice President",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/marcelo-cardoso-bb9416a"
+    },
+    {
+      "name": "Paula Carvalho Benevides",
+      "title": "VP Pessoas, Cultura e Organiza\u00e7\u00e3o",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/paulabenevides"
+    },
+    {
+      "name": "Louise Gallagher",
+      "title": "Chief Executive",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/louise-gallagher-15840a284"
+    },
+    {
+      "name": "Deric James Ballejo",
+      "title": "Chief",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/deric-james-ballejo-8403aa33a"
+    },
+    {
+      "name": "Odalid Diaz",
+      "title": "Vice President",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/odalid-diaz-345997141"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. No named champion and no customer case study; the conversion date is only a LatAm launch-announcement proxy. The plausible story starts with a broad GenAI and agentic culture: data and IT managers posting about agents and hackathons [7b69703e2a1db7c8][83c2742935023352][90838b20747ea09f][c7ca4291c4dbcdf2]. It also includes a platform-engineering push [66684c408d66c68d] and heavy Databricks/Spark/Airflow pipeline work [48a3e2a50edfe64d][a6dff96eb63fbd40]. The trigger appears to be a new Southern Market CIO [05bfd2df49749726], followed by restructuring and a leadership change three weeks before conversion [08e401467b5df65c]. IT headcount was flat to declining over the same period [c81fc0ce52f7219e]. None of this proves causation. Agentic posts are mostly event recaps, not engineering mandates.",
+    "top_signal_event_ids": [
+      "08e401467b5df65c",
+      "05bfd2df49749726",
+      "c81fc0ce52f7219e",
+      "66684c408d66c68d",
+      "83c2742935023352",
+      "90838b20747ea09f",
+      "a6dff96eb63fbd40"
+    ],
+    "buying_center_pattern": "Unverified, inferred from current titles only. Likely economic buyers are the CTO/COO of Natura &Co Pay Latam (tenured, high fit) and the newly hired CIO Southern Market. Probable hands-on champions sit in data platform and engineering management, such as the Data Platform / Analytics & Data Engineering Manager and the Data Platform Coordinator in the Pay hackathon, though none are confirmed. Likely blockers are the newly hired CISO & CRO (Director of Security, Risks and Controls) and the NaturaPay Executive Director for CRO/Compliance/Cybersecurity, given that this is a regulated fintech arm. The tagged 'champion' VP of LATAM Business Operations has low fit (0.31) and is probably mislabeled.",
+    "approach_order": [
+      "Data platform / data engineering manager (champion)",
+      "Platform engineering / Cloud DevOps lead",
+      "Regional CIO or fintech-unit CTO (economic buyer)",
+      "CISO / CRO security and compliance (blocker, engage early)",
+      "Chief R&D and Innovation Officer (adjacent sponsor)"
+    ],
+    "lookalike_hint": "A LatAm consumer-goods or direct-sales group with an embedded fintech arm. Before buying it would likely show: Databricks/Spark/Airflow pipeline hiring; an internal developer platform (IDP) effort; employee GenAI and agent hackathons; a new regional CIO or CISO hire; and IT headcount flat while total headcount grows. A formal restructuring or leadership change would serve as the near-term efficiency trigger."
+  },
+  "credits": 0.0,
+  "errors": []
+}

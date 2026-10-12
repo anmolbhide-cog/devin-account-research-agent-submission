@@ -1,0 +1,3298 @@
+[
+  {
+    "id": "cbe6ab8118e11dd3",
+    "entity_id": "ford.com",
+    "field": "company.business_model",
+    "value": "both",
+    "unit": "b2b | b2c | both | marketplace | public_sector",
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "SIC 3711 Motor Vehicles & Passenger Car Bodies: prior both",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "rule:company.business_model:v1"
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "We don't just make history -- we make the future. Ford put the world on wheels over a century ago, and our teams are re-inventing icons and creating groundbreaking connected and electric vehicles for the next century. We believe in serving our customers, our communities, and the world. If you do, too, come move the world and make the future",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "rule:company.business_model:v1"
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old. Rule: SIC prior both; keyword hits {\"b2c\": [\"consumer\", \"consumers\", \"retail customers\", \"personal\"], \"b2b\": [\"fleet\", \"dealers\", \"commercial\"], \"public_sector\": [\"government\"]}; scores {\"b2b\": 4, \"b2c\": 5, \"marketplace\": 0, \"public_sector\": 1}; text includes the 10-K / about-page sells_to extraction.",
+    "conflicts": []
+  },
+  {
+    "id": "c32ef47923b759cc",
+    "entity_id": "ford.com",
+    "field": "company.competitors",
+    "value": [
+      "kengarff.com",
+      "fordav.com",
+      "daimler-truckfinancial.com",
+      "dhootfinance.com",
+      "hbleasingkent.co.uk",
+      "otocapital.in",
+      "winrocommercial.com",
+      "royer.com",
+      "gm.com",
+      "autolineind.com"
+    ],
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "kengarff.com, fordav.com, daimler-truckfinancial.com, dhootfinance.com, hbleasingkent.co.uk, otocapital.in, winrocommercial.com, royer.com, gm.com, autolineind.com",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 0 days old. Crustdata competitor set (web similarity); can include dealers and finance arms for large companies.",
+    "conflicts": []
+  },
+  {
+    "id": "fed05e4256d3dc4f",
+    "entity_id": "ford.com",
+    "field": "company.description",
+    "value": "Ford Motor Company manufactures motor vehicles, including connected and electric vehicles, and is pursuing autonomous vehicle and advanced materials development. It sells its vehicles and related financial services to consumers and commercial customers around the world.",
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "We don't just make history -- we make the future. Ford put the world on wheels over a century ago, and our teams are re-inventing icons and creating groundbreaking connected and electric vehicles for the next century. We believe in serving our customers, our communities, and the world. If you do, too, come move the world and make the future",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.description:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 0 days old. Model-written from the Crustdata description and taxonomy.",
+    "conflicts": []
+  },
+  {
+    "id": "5c067cb048590a7f",
+    "entity_id": "ford.com",
+    "field": "company.earnings_themes",
+    "value": [
+      {
+        "theme": "Ford+ strategy driving profitable growth",
+        "quote": "The most important part of the quarter is the growing evidence that our strategy is working.",
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall"
+      },
+      {
+        "theme": "Software and physical services growth",
+        "quote": "Our software and physical services keep getting stronger.",
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall"
+      },
+      {
+        "theme": "Quality improvement and cost reduction",
+        "quote": "For more than three years, we've been relentless about building top quality, and that work is showing up.",
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall"
+      },
+      {
+        "theme": "Ford Energy battery storage expansion",
+        "quote": "By late next year, we expect to reach 20 GWh of annual capacity for Ford Energy, and we have potential to expand beyond that.",
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall"
+      },
+      {
+        "theme": "Capital discipline and shareholder returns",
+        "quote": "We remain committed to our investment-grade rating in returning capital to shareholders.",
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall"
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "The most important part of the quarter is the growing evidence that our strategy is working.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.earnings_themes:v1"
+      },
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "Our software and physical services keep getting stronger.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.earnings_themes:v1"
+      },
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "For more than three years, we've been relentless about building top quality, and that work is showing up.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.earnings_themes:v1"
+      },
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "By late next year, we expect to reach 20 GWh of annual capacity for Ford Energy, and we have potential to expand beyond that.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.earnings_themes:v1"
+      },
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "We remain committed to our investment-grade rating in returning capital to shareholders.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.earnings_themes:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.6,
+    "rationale": "1 independent source(s) agree; best tier 3; newest evidence 0 days old. Quotes verified verbatim against 2 fetched page(s): https://stockanalysis.com/stocks/f/transcripts, https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall.",
+    "conflicts": []
+  },
+  {
+    "id": "98cbd03fb7cb2e88",
+    "entity_id": "ford.com",
+    "field": "company.engineering_culture",
+    "value": [
+      {
+        "observation": "Ford treats internal test failures as a positive signal, feeding race-track and lab findings back into production engine design rather than treating them only as defects.",
+        "quote": "\"This requires us to look at failure differently. We now celebrate internal test failures,\" said Charles Poon, Ford vice president of Vehicle Hardware and Software Engineering, and the Powertrain Engineering team.",
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/how-ford-builds-ultra-durable-v8-engines"
+      },
+      {
+        "observation": "Engineering improvements are coupled tightly between Ford Racing teams and Ford Product Development engineers, who turn telemetry-driven weaknesses found in tear-down into design changes.",
+        "quote": "On the other end, you have Ford Product Development engineers who collaborate with the racing teams to deliver improved designs for issues found in the data analysis.",
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/how-ford-builds-ultra-durable-v8-engines"
+      },
+      {
+        "observation": "Ford is pursuing vertical integration of its vehicle electronics, building core hardware and software in-house to control the full stack and cut per-module cost.",
+        "quote": "By bringing this development in-house and expanding the team, we are simultaneously increasing our internal capabilities while decreasing the total number of physical modules in the vehicle.",
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-in-house-smarter-cheaper-vehicle-technology"
+      },
+      {
+        "observation": "Ford is consolidating infotainment, ADAS, audio and networking onto a single in-house high-performance compute module to reduce complexity and size for its future architecture.",
+        "quote": "unifying infotainment (IVI), ADAS (Advanced Driver Assistance Systems), audio, and networking into a single, compact powerhouse.",
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-in-house-smarter-cheaper-vehicle-technology"
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "web:fromtheroad.ford.com",
+        "tier": 1,
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/how-ford-builds-ultra-durable-v8-engines",
+        "quote": "\"This requires us to look at failure differently. We now celebrate internal test failures,\" said Charles Poon, Ford vice president of Vehicle Hardware and Software Engineering, and the Powertrain Engineering team.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.engineering_culture:v1"
+      },
+      {
+        "source": "web:fromtheroad.ford.com",
+        "tier": 1,
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/how-ford-builds-ultra-durable-v8-engines",
+        "quote": "On the other end, you have Ford Product Development engineers who collaborate with the racing teams to deliver improved designs for issues found in the data analysis.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.engineering_culture:v1"
+      },
+      {
+        "source": "web:fromtheroad.ford.com",
+        "tier": 1,
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-in-house-smarter-cheaper-vehicle-technology",
+        "quote": "By bringing this development in-house and expanding the team, we are simultaneously increasing our internal capabilities while decreasing the total number of physical modules in the vehicle.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.engineering_culture:v1"
+      },
+      {
+        "source": "web:fromtheroad.ford.com",
+        "tier": 1,
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-in-house-smarter-cheaper-vehicle-technology",
+        "quote": "unifying infotainment (IVI), ADAS (Advanced Driver Assistance Systems), audio, and networking into a single, compact powerhouse.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.engineering_culture:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.95,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 0 days old. Observations are model-written from the cited pages; quotes verified verbatim.",
+    "conflicts": []
+  },
+  {
+    "id": "2651a0ec826ab4b5",
+    "entity_id": "ford.com",
+    "field": "company.engineering_leaders",
+    "value": [
+      {
+        "name": "Mano Mannoochahr",
+        "title": "Chief AI and Data Officer",
+        "linkedin_url": "https://www.linkedin.com/in/mano1",
+        "group": "cxos"
+      },
+      {
+        "name": "Anaf Durrani",
+        "title": "Chief Technology Officer | Ford Pro | Service Distribution",
+        "linkedin_url": "https://www.linkedin.com/in/anafd",
+        "group": "cxos"
+      },
+      {
+        "name": "Dave Albracht",
+        "title": "Chief Product Officer, Sales & Marketing Technology | Pro & Retail | Ford.xx | LL2 (VP Equivalent)",
+        "linkedin_url": "https://www.linkedin.com/in/davealbracht",
+        "group": "cxos"
+      },
+      {
+        "name": "Suresh Kandula",
+        "title": "Chief Technology Officer, Integrated Services",
+        "linkedin_url": "https://www.linkedin.com/in/nsk",
+        "group": "cxos"
+      },
+      {
+        "name": "Rajib Ahmed",
+        "title": "Functional CTO, Retail & Pro Services Technology",
+        "linkedin_url": "https://www.linkedin.com/in/rajibahmed",
+        "group": "cxos"
+      },
+      {
+        "name": "Srinivas Nudurupati",
+        "title": "Chief Product Officer",
+        "linkedin_url": "https://www.linkedin.com/in/srinivasnudurupati",
+        "group": "cxos"
+      },
+      {
+        "name": "Sucheta Walimbe",
+        "title": "CTO, Enterprise Platform Engineering and Operations",
+        "linkedin_url": "https://www.linkedin.com/in/suchetawalimbe",
+        "group": "cxos"
+      },
+      {
+        "name": "Rekha Wunnava",
+        "title": "CTO - Industrial System",
+        "linkedin_url": "https://www.linkedin.com/in/rekhawunnava",
+        "group": "cxos"
+      },
+      {
+        "name": "Vinitha M",
+        "title": "Lead - Strategic & Corporate Communications, Office of CIO",
+        "linkedin_url": "https://www.linkedin.com/in/vinitha-m-99684a16",
+        "group": "cxos"
+      },
+      {
+        "name": "Robert Hou",
+        "title": "Ford China - CIO, and Director of Mobility Platforms and Products",
+        "linkedin_url": "https://www.linkedin.com/in/robert-hou-895574",
+        "group": "cxos"
+      },
+      {
+        "name": "CENK CEYHAN",
+        "title": "Chief Technology Officer",
+        "linkedin_url": "https://www.linkedin.com/in/cenk-ceyhan-24b8051b3",
+        "group": "cxos"
+      },
+      {
+        "name": "rudolf menne",
+        "title": "prof.dr. chief technical officer",
+        "linkedin_url": "https://www.linkedin.com/in/rudolf-menne-542159a",
+        "group": "cxos"
+      },
+      {
+        "name": "Sam Burnette",
+        "title": "Chief Technology Officer",
+        "linkedin_url": "https://www.linkedin.com/in/sam-burnette-ab459b156",
+        "group": "cxos"
+      },
+      {
+        "name": "Mustafa \u0130bar",
+        "title": "Group Chief Information Officer",
+        "linkedin_url": "https://www.linkedin.com/in/mustafa-ibar-362063173",
+        "group": "cxos"
+      },
+      {
+        "name": "Matt Jones",
+        "title": "Executive Director - Global Technology Platforms",
+        "linkedin_url": "https://www.linkedin.com/in/mattjonesprofile",
+        "group": "decision_makers"
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "Mano Mannoochahr: Chief AI and Data Officer; Anaf Durrani: Chief Technology Officer | Ford Pro | Service Distribution; Dave Albracht: Chief Product Officer, Sales & Marketing Technology | Pro & Retail | Ford.xx | LL2 (VP Equivalent); Suresh Kandula: Chief Technology Officer, Integrated Services; Rajib Ahmed: Functional CTO, Retail & Pro Services Technology",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 0 days old. Filtered from people.cxos/decision_makers by engineering/technology title keywords and current employer.",
+    "conflicts": []
+  },
+  {
+    "id": "c95bfd751d012149",
+    "entity_id": "ford.com",
+    "field": "company.engineering_locations",
+    "value": [
+      {
+        "location": "Dearborn, MI",
+        "postings": 14
+      },
+      {
+        "location": "Allen Park, MI",
+        "postings": 8
+      },
+      {
+        "location": "Chennai, Tamil Nadu",
+        "postings": 6
+      }
+    ],
+    "unit": "engineering postings in the last 60 days, from 50 indexed listings",
+    "as_of": "2026-10-09",
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 2,
+        "url": "https://www.indeed.com/viewjob?jk=dfbf5011e801e14a",
+        "quote": "Dearborn, MI (14); Allen Park, MI (8); Chennai, Tamil Nadu (6)",
+        "observed_at": "2026-10-09",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 1 days old. Where engineering roles are posted, not an engineering headcount by location: Crustdata's headcount by region covers all functions.",
+    "conflicts": []
+  },
+  {
+    "id": "32ffb5da34e74a0f",
+    "entity_id": "ford.com",
+    "field": "company.fiscal_year_end",
+    "value": {
+      "month": 12,
+      "day": 31,
+      "label": "December 31",
+      "month_name": "December"
+    },
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "fiscalYearEnd = 1231",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.95,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 0 days old. From the SEC filer record. Budgets for the next fiscal year are usually settled in the quarter before this date.",
+    "conflicts": []
+  },
+  {
+    "id": "1274f76919382703",
+    "entity_id": "ford.com",
+    "field": "company.founded",
+    "value": 1903,
+    "unit": "year",
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "year_founded = 1903",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 0 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "798ac660e00b7822",
+    "entity_id": "ford.com",
+    "field": "company.github",
+    "value": {
+      "org": "Ford",
+      "url": "https://github.com/Ford",
+      "public_repos": 6,
+      "last_pushed_at": "2026-10-06T10:00:31Z",
+      "pushed_90d": 1,
+      "archived_share": 0.0,
+      "fork_share": 0.5
+    },
+    "unit": null,
+    "as_of": "2026-10-06T10:00:31Z",
+    "evidence": [
+      {
+        "source": "github.org",
+        "tier": 1,
+        "url": "https://github.com/Ford",
+        "quote": "6 public repos, last push 2026-10-06T10:00:31Z",
+        "observed_at": "2026-10-06T10:00:31Z",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.947,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 4 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "83b980da575f43f2",
+    "entity_id": "ford.com",
+    "field": "company.headcount.by_country",
+    "value": [
+      {
+        "country": "United States",
+        "people": 66581,
+        "share_pct": 51.6
+      },
+      {
+        "country": "India",
+        "people": 26717,
+        "share_pct": 20.7
+      },
+      {
+        "country": "Mexico",
+        "people": 7942,
+        "share_pct": 6.2
+      },
+      {
+        "country": "United Kingdom",
+        "people": 7669,
+        "share_pct": 5.9
+      },
+      {
+        "country": "Brazil",
+        "people": 7667,
+        "share_pct": 5.9
+      }
+    ],
+    "unit": "people on LinkedIn by country, all functions",
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "United States: 66,581; India: 26,717; Mexico: 7,942; United Kingdom: 7,669; Brazil: 7,667",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 0 days old. Country rows only (Crustdata mixes countries, states and metro areas in by_region_absolute); share is of the country rows summed.",
+    "conflicts": []
+  },
+  {
+    "id": "d04d8eec168e5828",
+    "entity_id": "ford.com",
+    "field": "company.headcount.engineering",
+    "value": 33587,
+    "unit": "people in engineering functions, LinkedIn-derived",
+    "as_of": "2026-09-11",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "by_role_absolute engineering functions = 33,587 (current snapshot)",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "by_function_timeseries: Engineering=29,572",
+        "observed_at": "2025-11-01",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.775,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 29 days old. Functions counted: Engineering. Monthly series last point 2025-11-01: 29,572; current snapshot (as of 2026-09-11): 33,587. Same source, so no independent agreement credit.",
+    "conflicts": []
+  },
+  {
+    "id": "2df0fe07781e6f0d",
+    "entity_id": "ford.com",
+    "field": "company.headcount.growth_12m",
+    "value": 28.8,
+    "unit": "percent over 12 months, LinkedIn-derived headcount",
+    "as_of": "2026-09-11",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "headcount.growth_percent.yoy = 28.842434212790565",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.775,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 29 days old. Growth absolute: 41902 over 12 months; as of 2026-09-11.",
+    "conflicts": []
+  },
+  {
+    "id": "597be95c10ab400a",
+    "entity_id": "ford.com",
+    "field": "company.headcount.growth_6m",
+    "value": 17.4,
+    "unit": "percent over 6 months, LinkedIn-derived headcount",
+    "as_of": "2026-09-11",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "headcount.growth_percent.six_months = 17.433638867453404",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.775,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 29 days old. Growth absolute: 27788 over 6 months; as of 2026-09-11.",
+    "conflicts": []
+  },
+  {
+    "id": "06de78b26023d13a",
+    "entity_id": "ford.com",
+    "field": "company.headcount.sec_reported",
+    "value": 169000,
+    "unit": "employees, as reported in the latest 10-K",
+    "as_of": "2026-02-11",
+    "evidence": [
+      {
+        "source": "sec.10-K",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+        "quote": "With about 169,000 employees worldwide, the Company is committed to helping build a better world, where every person is free to move and pursue their dreams.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.7,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 241 days old. Official count at fiscal year end 2025-12-31, filed 2026-02-11. company.headcount.total is the LinkedIn-derived figure (fresher, counts profiles not payroll).",
+    "conflicts": []
+  },
+  {
+    "id": "e2041c403de91f33",
+    "entity_id": "ford.com",
+    "field": "company.headcount.series",
+    "value": {
+      "cadence": "monthly",
+      "months": 24,
+      "points": [
+        {
+          "date": "2024-10-28",
+          "total": 128024,
+          "engineering": null
+        },
+        {
+          "date": "2024-11-25",
+          "total": 129246,
+          "engineering": null
+        },
+        {
+          "date": "2024-12-30",
+          "total": 130060,
+          "engineering": 26775
+        },
+        {
+          "date": "2025-01-27",
+          "total": 131997,
+          "engineering": 27144
+        },
+        {
+          "date": "2025-02-24",
+          "total": 133485,
+          "engineering": 27934
+        },
+        {
+          "date": "2025-03-31",
+          "total": 135013,
+          "engineering": 28119
+        },
+        {
+          "date": "2025-04-28",
+          "total": 136543,
+          "engineering": 28228
+        },
+        {
+          "date": "2025-05-26",
+          "total": 138354,
+          "engineering": 28410
+        },
+        {
+          "date": "2025-06-30",
+          "total": 140329,
+          "engineering": 28339
+        },
+        {
+          "date": "2025-07-28",
+          "total": 141987,
+          "engineering": 28910
+        },
+        {
+          "date": "2025-08-25",
+          "total": 143229,
+          "engineering": 28957
+        },
+        {
+          "date": "2025-09-29",
+          "total": 145279,
+          "engineering": 29192
+        },
+        {
+          "date": "2025-10-27",
+          "total": 146709,
+          "engineering": 29336
+        },
+        {
+          "date": "2025-11-24",
+          "total": 149127,
+          "engineering": 29572
+        },
+        {
+          "date": "2025-12-29",
+          "total": 150692,
+          "engineering": null
+        },
+        {
+          "date": "2026-01-26",
+          "total": 153234,
+          "engineering": null
+        },
+        {
+          "date": "2026-02-23",
+          "total": 155952,
+          "engineering": null
+        },
+        {
+          "date": "2026-03-30",
+          "total": 159393,
+          "engineering": null
+        },
+        {
+          "date": "2026-04-27",
+          "total": 170463,
+          "engineering": null
+        },
+        {
+          "date": "2026-05-25",
+          "total": 175217,
+          "engineering": null
+        },
+        {
+          "date": "2026-06-29",
+          "total": 180130,
+          "engineering": null
+        },
+        {
+          "date": "2026-07-27",
+          "total": 183777,
+          "engineering": null
+        },
+        {
+          "date": "2026-08-31",
+          "total": 186207,
+          "engineering": null
+        },
+        {
+          "date": "2026-09-11",
+          "total": 187181,
+          "engineering": null
+        }
+      ],
+      "as_of": "2026-09-11",
+      "engineering_as_of": "2025-11-24",
+      "growth_6m_pct": 17.4,
+      "growth_12m_pct": 28.8,
+      "engineering_growth_12m_pct": 10.4,
+      "functions": [
+        "Engineering"
+      ],
+      "raw_points": 238,
+      "raw_window": [
+        "2021-06-28",
+        "2026-09-11"
+      ]
+    },
+    "unit": "people per month, last 24 months, LinkedIn-derived",
+    "as_of": "2026-09-11",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "headcount.timeseries: 238 weekly points 2021-06-28 to 2026-09-11; by_function_timeseries Engineering: engineering to 2025-11-24",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "rule:headcount.series:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.775,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 29 days old. Monthly points are the last weekly observation in each month (24 months); engineering is the sum of the 'Engineering' function series, which Crustdata publishes monthly and with a lag.",
+    "conflicts": []
+  },
+  {
+    "id": "ddc0e204e7a95f67",
+    "entity_id": "ford.com",
+    "field": "company.headcount.total",
+    "value": 187181,
+    "unit": "employees",
+    "as_of": "2026-09-11",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "headcount.total = 187181",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "sec.10-K",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+        "quote": "With about 169,000 employees worldwide, the Company is committed to helping build a better world, where every person is free to move and pursue their dreams.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree_within_tolerance",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 29 days old. 10-K figure 169,000 is official (FY-end 2025-12-31, filed 2026-02-11). Crustdata figure 187,181 is LinkedIn-derived as of 2026-09-11.",
+    "conflicts": []
+  },
+  {
+    "id": "75bafb4457fbfd9e",
+    "entity_id": "ford.com",
+    "field": "company.hiring.devin_relevant_jobs",
+    "value": [
+      {
+        "title": "ai engineer",
+        "url": "https://sumble.com/l/job/igjThbx0BA17",
+        "posted": "2026-10-09",
+        "location": null,
+        "technologies": [
+          "Autogen",
+          "Claude Code",
+          "CrewAI",
+          "Deepagents",
+          "Docker",
+          "FastAPI",
+          "GCP Vertex AI",
+          "GitHub Copilot",
+          "Google ADK",
+          "Google Gemini",
+          "LangChain",
+          "LangGraph",
+          "LangSmith",
+          "Next.js",
+          "OpenTelemetry",
+          "Phoenix",
+          "Python",
+          "React",
+          "TypeScript",
+          "Cursor"
+        ],
+        "matched": [
+          "Claude Code",
+          "GitHub Copilot",
+          "Cursor"
+        ],
+        "teams": []
+      },
+      {
+        "title": "automation & data analyst",
+        "url": "https://sumble.com/l/job/MDIzmI3GNYQ3",
+        "posted": "2026-10-07",
+        "location": null,
+        "technologies": [
+          "Azure",
+          "Azure Functions",
+          "CSV",
+          "GitHub",
+          "GitHub Copilot",
+          "Google Colab",
+          "JSON",
+          "Jupyter",
+          "Logic Apps",
+          "Microsoft 365",
+          "Microsoft Copilot",
+          "Microsoft Excel",
+          "Microsoft Power Apps",
+          "Microsoft Power Automate",
+          "Microsoft Power BI",
+          "Microsoft Power Platform",
+          "Microsoft SharePoint Online",
+          "Microsoft VBA",
+          "OpenAI ChatGPT",
+          "Python"
+        ],
+        "matched": [
+          "GitHub Copilot"
+        ],
+        "teams": [
+          "Digital Transformation team"
+        ]
+      },
+      {
+        "title": "Director, Cloud & AI Infrastructure Operations",
+        "url": "https://sumble.com/l/job/Zo1FDQiNhuga",
+        "posted": "2026-10-03",
+        "location": null,
+        "technologies": [
+          "AI Runtime",
+          "AI agents",
+          "API Security",
+          "Anthropic Claude",
+          "DAST",
+          "Feature Store",
+          "GCP",
+          "Google Gemini",
+          "IaC",
+          "Kubernetes",
+          "LLMs",
+          "MCP",
+          "OpenShift",
+          "RAG",
+          "SAST",
+          "SCA",
+          "Vertex AI Search",
+          "Cursor"
+        ],
+        "matched": [
+          "Cursor"
+        ],
+        "teams": [
+          "Cloud & AI Infrastructure Operations"
+        ]
+      },
+      {
+        "title": "Software and AI Engineer",
+        "url": "https://sumble.com/l/job/xPjFWItctFDK",
+        "posted": "2026-10-03",
+        "location": null,
+        "technologies": [
+          "AWS Neptune",
+          "CICS",
+          "COBOL",
+          "Docker",
+          "GCP",
+          "GCP BigQuery",
+          "GCP Cloud Run",
+          "GCP Vertex AI",
+          "Google ADK",
+          "IBM DB2",
+          "Java",
+          "Kafka",
+          "Kotlin",
+          "Kubernetes",
+          "Neo4j",
+          "PostgreSQL",
+          "Pub/Sub",
+          "Python",
+          "REST OpenAPI",
+          "Splunk"
+        ],
+        "matched": [
+          "CICS",
+          "COBOL",
+          "IBM DB2"
+        ],
+        "teams": [
+          "Pinnacle Loan Originations platform"
+        ]
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.jobs",
+        "tier": 2,
+        "url": "https://sumble.com/l/job/igjThbx0BA17",
+        "quote": "ai engineer (2026-10-09); automation & data analyst (2026-10-07); Director, Cloud & AI Infrastructure Operations (2026-10-03); Software and AI Engineer (2026-10-03)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Job posts from the last 12 months that name coding agents, legacy or SCM tools Devin works with.",
+    "conflicts": []
+  },
+  {
+    "id": "b14f3f2fbbbcf386",
+    "entity_id": "ford.com",
+    "field": "company.hq",
+    "value": "Dearborn, Michigan, United States",
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "business address: Dearborn, MI",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "locations.headquarters = Dearborn, Michigan, United States",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "db812c408ad02b94",
+    "entity_id": "ford.com",
+    "field": "company.industry",
+    "value": {
+      "primary": "Motor Vehicle Manufacturing",
+      "sic": "3711",
+      "sic_description": "Motor Vehicles & Passenger Car Bodies",
+      "naics": "336110",
+      "naics_description": "Automobile and Light Duty Motor Vehicle Manufacturing",
+      "linkedin": [
+        "Motor Vehicle Manufacturing",
+        "Transportation Equipment Manufacturing",
+        "Manufacturing"
+      ]
+    },
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "SEC filer record: SIC 3711 Motor Vehicles & Passenger Car Bodies",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "LinkedIn industry: Motor Vehicle Manufacturing; SIC 3711 Motor Vehicles and Car Bodies; NAICS 336110 Automobile and Light Duty Motor Vehicle Manufacturing",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old. Plain label from LinkedIn; SIC from the SEC filer record, NAICS from Crustdata; one merged value attributed to both.",
+    "conflicts": []
+  },
+  {
+    "id": "f3ffbea8a2419fbf",
+    "entity_id": "ford.com",
+    "field": "company.is_public",
+    "value": true,
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.tickers",
+        "tier": 1,
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "quote": "SEC ticker file: FORD MOTOR CO (F)",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "company_type = Public Company; markets = ['NYSE']",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "f78ebb57d6eddece",
+    "entity_id": "ford.com",
+    "field": "company.legal_name",
+    "value": "Ford Motor Company",
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+        "quote": "SEC entity name: Ford Motor Co",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "basic_info.name = Ford Motor Company",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "7db30ea0ed78c68f",
+    "entity_id": "ford.com",
+    "field": "company.net_income",
+    "value": -8182000000.0,
+    "unit": "USD",
+    "as_of": "2025-12-31",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/",
+        "quote": "NetIncomeLossAvailableToCommonStockholdersBasic FY2025 (2025-01-01 to 2025-12-31) = -8,182,000,000 USD, 10-K filed 2026-02-11",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.7,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 241 days old. Fiscal year ending 2025-12-31; annual figure from XBRL tag NetIncomeLossAvailableToCommonStockholdersBasic in the 10-K filed 2026-02-11.",
+    "conflicts": []
+  },
+  {
+    "id": "0fecbbf4f075161a",
+    "entity_id": "ford.com",
+    "field": "company.net_income.prior_year",
+    "value": 5879000000.0,
+    "unit": "USD",
+    "as_of": "2024-12-31",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/",
+        "quote": "NetIncomeLossAvailableToCommonStockholdersBasic FY2025 (to 2024-12-31) = 5,879,000,000 USD, filed 2026-02-11",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.7,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 241 days old. The fiscal year before 2025-12-31, for direction; same XBRL tag NetIncomeLossAvailableToCommonStockholdersBasic.",
+    "conflicts": []
+  },
+  {
+    "id": "838be4b320209b01",
+    "entity_id": "ford.com",
+    "field": "company.news_180d",
+    "value": [
+      {
+        "title": "Ford held off Hyundai for the No. 3 U.S. sales spot by fewer than 1,200 vehicles",
+        "url": "https://qz.com/ford-hyundai-us-sales-third-quarter-100226",
+        "date": "2026-10-02",
+        "publisher": "Quartz"
+      },
+      {
+        "title": "Micron sues YMTC over alleged engineer poaching, Tom's Hardware reports",
+        "url": "https://thefly.com/MU",
+        "date": "2026-10-02",
+        "publisher": "legacy.thefly.com"
+      },
+      {
+        "title": "Ford says total Ford, F-series sales increased in September",
+        "url": "https://thefly.com/F",
+        "date": "2026-10-02",
+        "publisher": "legacy.thefly.com"
+      },
+      {
+        "title": "Larry Fink on the lost \u2018bedrock of America\u2019 and \u2018a big divide\u2019 between wages and investment wealth",
+        "url": "https://fortune.com/2026/10/02/larry-fink-on-the-lost-bedrock-of-america-and-a-big-divide-between-wages-and-investment-wealth/",
+        "date": "2026-10-02",
+        "publisher": "Fortune"
+      },
+      {
+        "title": "Tesla sold a lot more EVs than Wall Street expected, and the stock is surging",
+        "url": "https://www.morningstar.com/news/marketwatch/20261002140/tesla-sold-a-lot-more-evs-than-wall-street-expected-and-the-stock-is-surging",
+        "date": "2026-10-02",
+        "publisher": "Morningstar.com"
+      },
+      {
+        "title": "Ford Q3 sales fall 6.6%, says F-150 disruption contained within guidance",
+        "url": "https://www.investing.com/news/stock-market-news/ford-q3-sales-fall-66-says-f150-disruption-contained-within-guidance-4929975",
+        "date": "2026-10-02",
+        "publisher": "Investing.com"
+      },
+      {
+        "title": "Get unlimited access to articles from Dow Jones Newswires and every other news source on TradingView.",
+        "url": "https://www.tradingview.com/news/DJN_DN20261001003064:0/",
+        "date": "2026-10-01",
+        "publisher": "TradingView"
+      },
+      {
+        "title": "Ford Is Worried About a Labor Shortage and What That Means for Manufacturing \u2014 Barrons.com",
+        "url": "https://www.tradingview.com/news/DJN_DN20260930005426:0/",
+        "date": "2026-09-30",
+        "publisher": "TradingView"
+      },
+      {
+        "title": "Ford's F-150 supplier disruption is weighing on the company's third-quarter sales",
+        "url": "https://qz.com/ford-f150-supplier-disruption-third-quarter-sales-093026",
+        "date": "2026-09-30",
+        "publisher": "Quartz"
+      },
+      {
+        "title": "Ford participates in \u2018Michigan LIFT\u2019 to boost US automotive supply chains",
+        "url": "https://www.just-auto.com/news/ford-participates-in-michigan-lift-to-boost-us-automotive-supply-chains/",
+        "date": "2026-09-30",
+        "publisher": "Just-Auto"
+      },
+      {
+        "title": "The U.S. needs 1.7 million skilled trades workers a year. Ford wants to help train them",
+        "url": "https://fortune.com/2026/09/30/ford-skilled-trades-workers-jobs-openings-training/",
+        "date": "2026-09-30",
+        "publisher": "Fortune"
+      },
+      {
+        "title": "Google data center head says that there are 'hundreds of thousands' of skilled trade jobs across the US as the company launches commitment to help 25,000 ...",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-data-center-head-says-that-there-are-hundreds-of-thousands-of-skilled-trade-jobs-across-the-us-as-the-company-launches-commitment-to-help-25000-/articleshow/134579416.cms",
+        "date": "2026-09-30",
+        "publisher": "IndiaTimes"
+      },
+      {
+        "title": "Ford\u2019s Jim Farley says Gen Z needs its own \u2018Smokey Bear\u2019 moment for the forest fire of AI paranoia, the jobs apocalypse and the skilled trades",
+        "url": "https://fortune.com/2026/09/30/gen-z-hiring-ai-paranoia-ford-ad-council-home-depot-wallace-dycom/",
+        "date": "2026-09-30",
+        "publisher": "Fortune"
+      },
+      {
+        "title": "Ford, JPMorganChase, Michigan Central, and Others Launch Michigan LIFT",
+        "url": "https://www.dbusiness.com/daily-news/ford-jpmorganchase-michigan-central-and-others-launch-michigan-lift/",
+        "date": "2026-09-30",
+        "publisher": "DBusiness Magazine"
+      },
+      {
+        "title": "Google data center lead says \u2018hundreds of thousands\u2019 of skilled trade jobs are open across the U.S.\u2014and they\u2019re \u2018just waiting to be filled\u2019",
+        "url": "https://fortune.com/2026/09/29/skilled-trades-job-openings-by-the-hundreds-of-thousands-plumbers-electricans-gen-z-six-figure-careers-data-center-investment-google/",
+        "date": "2026-09-29",
+        "publisher": "Fortune"
+      },
+      {
+        "title": "Ford Motor Company | Official Ford Corporate Site",
+        "url": "https://corporate.ford.com/",
+        "date": null,
+        "publisher": "corporate.ford.com"
+      },
+      {
+        "title": "Ford\u00ae - New Hybrid & Electric Vehicles, SUVs, Crossovers, Trucks, Vans & Cars",
+        "url": "https://www.ford.com/",
+        "date": null,
+        "publisher": "ford.com"
+      },
+      {
+        "title": "Ford Motor Company - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+        "date": null,
+        "publisher": "en.wikipedia.org"
+      },
+      {
+        "title": "A Little Good News for Ford Motor Company - The Globe and Mail",
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/F/pressreleases/2520493/a-little-good-news-for-ford-motor-company",
+        "date": "2026-06-17",
+        "publisher": "theglobeandmail.com"
+      },
+      {
+        "title": "Ford Motor Company Board Declares Dividend for Second-Quarter 2026",
+        "url": "https://www.businesswire.com/news/home/20260428236541/en/Ford-Motor-Company-Board-Declares-Dividend-for-Second-Quarter-2026",
+        "date": "2026-04-28",
+        "publisher": "businesswire.com"
+      },
+      {
+        "title": "Ford recalls more than half a million Broncos due to engine fire risk - ABC News",
+        "url": "https://abcnews.com/Business/wireStory/ford-recalls-half-million-broncos-due-engine-fire-135051635",
+        "date": "2026-07-24",
+        "publisher": "abcnews.com"
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "web:corporate.ford.com",
+        "tier": 1,
+        "url": "https://corporate.ford.com/",
+        "quote": "Ford Motor Company | Official Ford Corporate Site",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "web:ford.com",
+        "tier": 1,
+        "url": "https://www.ford.com/",
+        "quote": "Ford\u00ae - New Hybrid & Electric Vehicles, SUVs, Crossovers, Trucks, Vans & Cars",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "web:en.wikipedia.org",
+        "tier": 3,
+        "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+        "quote": "Ford Motor Company - Wikipedia",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 3,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "Ford held off Hyundai for the No. 3 U.S. sales spot by fewer than 1,200 vehicles; Micron sues YMTC over alleged engineer poaching, Tom's Hardware reports; Ford says total Ford, F-series sales increased in September",
+        "observed_at": "2026-10-02",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "web:abcnews.com",
+        "tier": 3,
+        "url": "https://abcnews.com/Business/wireStory/ford-recalls-half-million-broncos-due-engine-fire-135051635",
+        "quote": "Ford recalls more than half a million Broncos due to engine fire risk - ABC News",
+        "observed_at": "2026-07-24",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "web:theglobeandmail.com",
+        "tier": 3,
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/F/pressreleases/2520493/a-little-good-news-for-ford-motor-company",
+        "quote": "A Little Good News for Ford Motor Company - The Globe and Mail",
+        "observed_at": "2026-06-17",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "web:businesswire.com",
+        "tier": 3,
+        "url": "https://www.businesswire.com/news/home/20260428236541/en/Ford-Motor-Company-Board-Declares-Dividend-for-Second-Quarter-2026",
+        "quote": "Ford Motor Company Board Declares Dividend for Second-Quarter 2026",
+        "observed_at": "2026-04-28",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old. 100 Crustdata-indexed articles since 2026-04-13, 6 from web news search. Web-search dates may be missing.",
+    "conflicts": []
+  },
+  {
+    "id": "36d0354db3b665ff",
+    "entity_id": "ford.com",
+    "field": "company.one_liner",
+    "value": "Ford Motor Company is a publicly traded automaker that makes cars, trucks, SUVs and vans and sells them to retail, commercial and government customers worldwide, with about 187,000 employees.",
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+        "quote": "SEC entity name: Ford Motor Co",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:51+00:00",
+        "extractor": "llm:company.one_liner:v1"
+      },
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "SEC filer record: SIC 3711 Motor Vehicles & Passenger Car Bodies",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:51+00:00",
+        "extractor": "llm:company.one_liner:v1"
+      },
+      {
+        "source": "sec.10-K",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+        "quote": "Substantially all of our vehicles, parts, and accessories are sold through distributors and dealers (collectively, \u201cdealerships\u201d), the substantial majority of which are independently owned.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:51+00:00",
+        "extractor": "llm:company.one_liner:v1"
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "headcount.total = 187181",
+        "observed_at": "2026-09-11",
+        "retrieved_at": "2026-10-10T22:13:51+00:00",
+        "extractor": "llm:company.one_liner:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 1.0,
+    "rationale": "Written by the model from these facts only: f78ebb57d6eddece (company.legal_name), db812c408ad02b94 (company.industry), 685bf82bb5a04221 (company.sells_to), ddc0e204e7a95f67 (company.headcount.total), dbb6ce787b3c1a75 (company.ownership). Confidence = min of the facts used (1.0). Replaces the LinkedIn description for display.",
+    "conflicts": []
+  },
+  {
+    "id": "aa878d60ff53ba80",
+    "entity_id": "ford.com",
+    "field": "company.open_engineering_roles_60d",
+    "value": 565,
+    "unit": "postings added since 2026-08-10, title matching 'engineer'",
+    "as_of": "2026-10-09",
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 2,
+        "url": "https://www.indeed.com/viewjob?jk=dfbf5011e801e14a",
+        "quote": "Full Stack Engineer, Back-end/Edge Development; Ford Racing Chassis Engineer; Quality Process Engineer- VRT Lead",
+        "observed_at": "2026-10-09",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 1 days old. Examples: Full Stack Engineer, Back-end/Edge Development; Ford Racing Chassis Engineer; Quality Process Engineer- VRT Lead. Indexed postings, not necessarily still open; Crustdata hiring.openings_count (all functions, current) = 41.",
+    "conflicts": []
+  },
+  {
+    "id": "c7a60e57d88eae61",
+    "entity_id": "ford.com",
+    "field": "company.open_engineering_roles_60d.examples",
+    "value": [
+      {
+        "title": "Full Stack Engineer, Back-end/Edge Development",
+        "url": "https://www.indeed.com/viewjob?jk=dfbf5011e801e14a",
+        "date_added": "2026-10-09",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Ford Racing Chassis Engineer",
+        "url": "https://www.indeed.com/viewjob?jk=955fe4cdc4ed9d55",
+        "date_added": "2026-10-09",
+        "location": "Allen Park, MI"
+      },
+      {
+        "title": "Quality Process Engineer- VRT Lead",
+        "url": "https://ca.indeed.com/viewjob?jk=5938f754231fb491",
+        "date_added": "2026-10-09",
+        "location": "Oakville, ON"
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-09",
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 2,
+        "url": "https://www.indeed.com/viewjob?jk=dfbf5011e801e14a",
+        "quote": "Full Stack Engineer, Back-end/Edge Development; Ford Racing Chassis Engineer; Quality Process Engineer- VRT Lead",
+        "observed_at": "2026-10-09",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 1 days old.",
+    "conflicts": []
+  },
+  {
+    "id": "dbb6ce787b3c1a75",
+    "entity_id": "ford.com",
+    "field": "company.ownership",
+    "value": {
+      "kind": "public",
+      "ticker": "F",
+      "exchange": "NYSE",
+      "parent": null
+    },
+    "unit": null,
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "SEC filer record: tickers ['F', 'F-PB', 'F-PC', 'F-PD'], exchanges ['NYSE']",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "company_type = Public Company; markets = ['NYSE']",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old. kind: public | private | subsidiary | nonprofit | government | education. A parent is read from the description ('subsidiary of X', 'owned by X', 'an X company'); public needs a ticker on the SEC filer record or a LinkedIn 'Public Company' type.",
+    "conflicts": []
+  },
+  {
+    "id": "6fe1c97e3ac91c2d",
+    "entity_id": "ford.com",
+    "field": "company.revenue",
+    "value": 187267000000.0,
+    "unit": "USD",
+    "as_of": "2025-12-31",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/",
+        "quote": "RevenueFromContractWithCustomerExcludingAssessedTax FY2025 (2025-01-01 to 2025-12-31) = 187,267,000,000 USD, 10-K filed 2026-02-11",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.7,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 241 days old. Fiscal year ending 2025-12-31; annual figure from XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax in the 10-K filed 2026-02-11.",
+    "conflicts": []
+  },
+  {
+    "id": "5ad9c966bfeefe6d",
+    "entity_id": "ford.com",
+    "field": "company.revenue.prior_year",
+    "value": 184992000000.0,
+    "unit": "USD",
+    "as_of": "2024-12-31",
+    "evidence": [
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/",
+        "quote": "RevenueFromContractWithCustomerExcludingAssessedTax FY2025 (to 2024-12-31) = 184,992,000,000 USD, filed 2026-02-11",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.7,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 241 days old. The fiscal year before 2025-12-31, for direction; same XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.",
+    "conflicts": []
+  },
+  {
+    "id": "685bf82bb5a04221",
+    "entity_id": "ford.com",
+    "field": "company.sells_to",
+    "value": {
+      "segments": [
+        {
+          "name": "Ford Blue",
+          "who": "Retail customers buying gas-powered and hybrid Ford and Lincoln vehicles"
+        },
+        {
+          "name": "Ford Model e",
+          "who": "Retail customers buying electric vehicles, including EREVs, and digital services"
+        },
+        {
+          "name": "Ford Pro",
+          "who": "Commercial, government, and rental customers buying vans, trucks, and fleet services"
+        },
+        {
+          "name": "Ford Credit",
+          "who": "Dealers and consumers financing or leasing Ford vehicles"
+        }
+      ],
+      "summary": "Ford sells cars, trucks, SUVs, vans, and related parts and services to retail, commercial, government, and rental customers.",
+      "how": "Independently owned dealerships and distributors; Ford Credit financing",
+      "where": "United States, Canada, Europe, China, Mexico, and other markets worldwide",
+      "basis": "10-K Item 1 Business"
+    },
+    "unit": null,
+    "as_of": "2026-02-11",
+    "evidence": [
+      {
+        "source": "sec.10-K",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+        "quote": "Substantially all of our vehicles, parts, and accessories are sold through distributors and dealers (collectively, \u201cdealerships\u201d), the substantial majority of which are independently owned.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.sells_to:v1"
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "We don't just make history -- we make the future. Ford put the world on wheels over a century ago, and our teams are re-inventing icons and creating groundbreaking connected and electric vehicles for the next century. We believe in",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": "llm:company.sells_to:v1"
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 0 days old. Model-extracted from 10-K Item 1 Business, linkedin_description; supporting quote verified verbatim.",
+    "conflicts": []
+  },
+  {
+    "id": "713542dc2b7b53ba",
+    "entity_id": "ford.com",
+    "field": "company.stack.ai_coding",
+    "value": "GitHub Copilot (67), Cursor (19), Claude Code (13), Windsurf (5)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.organizations",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/zda354uxxBhrY/jobs",
+        "quote": "GitHub Copilot (67), Cursor (19), Claude Code (13), Windsurf (5)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "AI coding tools: count = job posts confirming use (Sumble). Already paying for AI coding: position Devin as the agent that finishes tickets end to end, alongside or instead of IDE assistants.",
+    "conflicts": []
+  },
+  {
+    "id": "17854a63b31deb77",
+    "entity_id": "ford.com",
+    "field": "company.stack.ai_platform",
+    "value": "GCP Vertex AI (179), HuggingFace (52), LangChain (45), PyTorch (36), TensorFlow (29), scikit-learn (20), Kubeflow (20), Ray (9), XGBoost (3), AWS Bedrock (2)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "GCP Vertex AI (179), HuggingFace (52), LangChain (45), PyTorch (36), TensorFlow (29), scikit-learn (20), Kubeflow (20), Ray (9), XGBoost (3), AWS Bedrock (2)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "AI and ML platforms: count = job posts confirming use (Sumble). An internal LLM platform means AI governance exists; bring the security and deployment story early.",
+    "conflicts": []
+  },
+  {
+    "id": "03c7938743c7e7a1",
+    "entity_id": "ford.com",
+    "field": "company.stack.ci_cd",
+    "value": "Jenkins (307), GitHub Actions (65), CloudBuild (11), Concourse (3)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "Jenkins (307), GitHub Actions (65), CloudBuild (11), Concourse (3)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "CI/CD: count = job posts confirming use (Sumble). Devin runs the existing pipeline on every PR it opens; no new CI to adopt.",
+    "conflicts": []
+  },
+  {
+    "id": "696b212e36f6f0f1",
+    "entity_id": "ford.com",
+    "field": "company.stack.cloud",
+    "value": "GCP (1813), Terraform (669), Azure (107), AWS (79), Ansible (50), Oracle Cloud (11), Chef (8), IBM Cloud (5), Azure Automation (2)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "GCP (1813), Terraform (669), Azure (107), AWS (79), Ansible (50), Oracle Cloud (11), Chef (8), IBM Cloud (5), Azure Automation (2)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Cloud and infrastructure: count = job posts confirming use (Sumble). Infrastructure-as-code and cloud migrations are repo work Devin can take.",
+    "conflicts": []
+  },
+  {
+    "id": "976c3d2bf3d57bad",
+    "entity_id": "ford.com",
+    "field": "company.stack.data",
+    "value": "GCP BigQuery (719), GCP Dataflow (205), Apache Beam (30), Snowflake (13), Databricks (11), ClickHouse (3), Flink (3), Microsoft Fabric (2), Spark Streaming (2), AWS Redshift (1)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "GCP BigQuery (719), GCP Dataflow (205), Apache Beam (30), Snowflake (13), Databricks (11), ClickHouse (3), Flink (3), Microsoft Fabric (2), Spark Streaming (2), AWS Redshift (1)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Data platform: count = job posts confirming use (Sumble). Warehouse and ETL migrations (SQL translation) are parallelizable Devin work.",
+    "conflicts": []
+  },
+  {
+    "id": "cf878a82f6f93e8b",
+    "entity_id": "ford.com",
+    "field": "company.stack.languages",
+    "value": "Python (1345), Java (695), MATLAB (369), React (346), Angular (230), C++ (150), Node.js (149), C (148), Microsoft C# (130), Microsoft PowerShell (77)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "Python (1345), Java (695), MATLAB (369), React (346), Angular (230), C++ (150), Node.js (149), C (148), Microsoft C# (130), Microsoft PowerShell (77)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Languages and frameworks: count = job posts confirming use (Sumble). The codebases Devin would work in.",
+    "conflicts": []
+  },
+  {
+    "id": "9021c0032ea832f0",
+    "entity_id": "ford.com",
+    "field": "company.stack.legacy",
+    "value": "Informatica (52), Mainframe (51), IBM DB2 (33), SAS (28), Teradata (26), COBOL (23), VB.NET (20)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "Informatica (52), Mainframe (51), IBM DB2 (33), SAS (28), Teradata (26), COBOL (23), VB.NET (20)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Legacy and mainframe: count = job posts confirming use (Sumble). Migration work (COBOL, mainframe, SAS, old frameworks) is Devin's strongest proof point: parallel sessions, human review per PR.",
+    "conflicts": []
+  },
+  {
+    "id": "15f76bf2210a2e05",
+    "entity_id": "ford.com",
+    "field": "company.stack.quality",
+    "value": "SonarQube (146), JFrog (28), Cycode (20), FOSSA (17), Checkmarx (12), FindBugs (11), Palo Alto Networks Prisma Cloud (6), 42Crunch (5), Burp Suite (5), Artifactory (3)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "SonarQube (146), JFrog (28), Cycode (20), FOSSA (17), Checkmarx (12), FindBugs (11), Palo Alto Networks Prisma Cloud (6), 42Crunch (5), Burp Suite (5), Artifactory (3)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Code quality and security: count = job posts confirming use (Sumble). Scanner findings and test gaps are a ready backlog for Devin (remediation PRs, test generation).",
+    "conflicts": []
+  },
+  {
+    "id": "6ba3e9849c163d44",
+    "entity_id": "ford.com",
+    "field": "company.stack.scm",
+    "value": "GitHub (714), GitLab (70), Azure DevOps (21), Perforce (14), GitHub Enterprise (7), Bitbucket (2)",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "GitHub (714), GitLab (70), Azure DevOps (21), Perforce (14), GitHub Enterprise (7), Bitbucket (2)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Source control: count = job posts confirming use (Sumble). Devin opens PRs natively in GitHub, GitLab, Bitbucket and Azure DevOps; Perforce, SVN and TFS need a mirror.",
+    "conflicts": []
+  },
+  {
+    "id": "bf9cac82ff28be11",
+    "entity_id": "ford.com",
+    "field": "company.sumble.footprint",
+    "value": {
+      "job_posts": 36585,
+      "teams": 10244,
+      "people": 101511,
+      "employees": 101511
+    },
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.organizations",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "{\"job_posts\": 36585, \"teams\": 10244, \"people\": 101511, \"employees\": 101511}",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Sumble totals including subsidiaries (job posts all-time, teams, tracked people).",
+    "conflicts": []
+  },
+  {
+    "id": "626dd1bf3020b29f",
+    "entity_id": "ford.com",
+    "field": "company.summary",
+    "value": "Ford Motor Company is a public motor vehicle manufacturer headquartered in Dearborn, Michigan, United States, founded in 1903 and listed on the NYSE under the ticker F. It manufactures motor vehicles, including connected and electric vehicles, and is pursuing autonomous vehicle and advanced materials development. It sells to both businesses and consumers through four segments: Ford Blue (gas and hybrid Ford and Lincoln vehicles), Ford Model e (electric vehicles, including EREVs, and digital services), Ford Pro (commercial, government, and rental customers buying vans, trucks, and fleet services), and Ford Credit (financing and leasing for dealers and consumers). Sales run through independently owned dealerships and distributors across the United States, Canada, Europe, China, Mexico, and other markets. Total headcount was 187,181 as of 2026-09-11, and it looks like the latest 10-K reported 169,000 employees. It looks like revenue was about $187.3 billion for fiscal 2025, up from about $185.0 billion in 2024, while net income swung to a loss of about $8.2 billion from a profit of about $5.9 billion the prior year. It looks like LinkedIn-derived headcount grew 17.4% over six months and 28.8% over twelve months to 2026-09-11. It looks like Q2 2026 earnings commentary emphasized the Ford+ strategy, growth in software and physical services, quality and cost work, Ford Energy battery storage targeting 20 GWh of annual capacity by late next year, and capital discipline.\n\nIt looks like Ford had about 33,587 people in engineering functions as of 2026-09-11. Technology leadership includes Mano Mannoochahr (Chief AI and Data Officer), Anaf Durrani (CTO, Ford Pro Service Distribution), Suresh Kandula (CTO, Integrated Services), Rajib Ahmed (Functional CTO, Retail and Pro Services Technology), Srinivas Nudurupati (Chief Product Officer), and Dave Albracht (Chief Product Officer, Sales and Marketing Technology). Engineering languages include C, C++, Python, Java, MATLAB, and Linux, and it looks like the wider stack includes SAP, Jenkins, Terraform, and Azure. The public Ford GitHub organisation has 6 repositories, with the most recent push on 2026-10-06. Ford is bringing vehicle electronics development in-house and consolidating infotainment, ADAS, audio, and networking onto a single in-house high-performance compute module, and its powertrain engineers feed racing test failures back into production design. As of 2026-10-09, Ford had added 565 engineering postings since 2026-08-10, concentrated in Dearborn, Allen Park, and Chennai, with recent examples including a Full Stack Engineer in Palo Alto. On 2026-10-02, Ford reported Q3 U.S. sales down 6.6% and said F-150 disruption was contained within guidance, while holding off Hyundai for the No. 3 U.S. sales spot by fewer than 1,200 vehicles.",
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "web:fromtheroad.ford.com",
+        "tier": 1,
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/how-ford-builds-ultra-durable-v8-engines",
+        "quote": "\"This requires us to look at failure differently. We now celebrate internal test failures,\" said Charles Poon, Ford vice president of Vehicle Hardware and Software Engineering, and the Powertrain Engineering team.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "web:corporate.ford.com",
+        "tier": 1,
+        "url": "https://corporate.ford.com/",
+        "quote": "Ford Motor Company | Official Ford Corporate Site",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "sec.xbrl",
+        "tier": 1,
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+        "quote": "SEC entity name: Ford Motor Co",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "sec.submissions",
+        "tier": 1,
+        "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+        "quote": "business address: Dearborn, MI",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "sec.tickers",
+        "tier": 1,
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "quote": "SEC ticker file: FORD MOTOR CO (F)",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "github.org",
+        "tier": 1,
+        "url": "https://github.com/Ford",
+        "quote": "primary languages over 6 public repos: {'C': 1, 'C++': 1}",
+        "observed_at": "2026-10-06T10:00:31Z",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "sec.10-K",
+        "tier": 1,
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+        "quote": "Substantially all of our vehicles, parts, and accessories are sold through distributors and dealers (collectively, \u201cdealerships\u201d), the substantial majority of which are independently owned.",
+        "observed_at": "2026-02-11",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "year_founded = 1903",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "crustdata.job_search",
+        "tier": 2,
+        "url": "https://www.indeed.com/viewjob?jk=dfbf5011e801e14a",
+        "quote": "Full Stack Engineer, Back-end/Edge Development; Ford Racing Chassis Engineer; Quality Process Engineer- VRT Lead",
+        "observed_at": "2026-10-09",
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      },
+      {
+        "source": "web:finance.yahoo.com",
+        "tier": 3,
+        "url": "https://finance.yahoo.com/quote/F/earnings/F-Q2-2026-earnings_call-657358.html?fr=sycsrp_catchall",
+        "quote": "The most important part of the quarter is the growing evidence that our strategy is working.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-10T22:13:49+00:00",
+        "extractor": "llm:company.summary:v1"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.6,
+    "rationale": "Written by the model from these facts only: f78ebb57d6eddece (company.legal_name), b14f3f2fbbbcf386 (company.hq), 1274f76919382703 (company.founded), f3ffbea8a2419fbf (company.is_public), ad4e6575f9ad72a8 (company.ticker), fed05e4256d3dc4f (company.description), 685bf82bb5a04221 (company.sells_to), cbe6ab8118e11dd3 (company.business_model), ddc0e204e7a95f67 (company.headcount.total), 06de78b26023d13a (company.headcount.sec_reported), 6fe1c97e3ac91c2d (company.revenue), 5ad9c966bfeefe6d (company.revenue.prior_year), 7db30ea0ed78c68f (company.net_income), 0fecbbf4f075161a (company.net_income.prior_year), 597be95c10ab400a (company.headcount.growth_6m), 2df0fe07781e6f0d (company.headcount.growth_12m), 5c067cb048590a7f (company.earnings_themes), d04d8eec168e5828 (company.headcount.engineering), 2651a0ec826ab4b5 (company.engineering_leaders), e423710f25f614b2 (company.tech.languages), 5f3584bcb4ee144b (company.tech.stack), 798ac660e00b7822 (company.github), 98cbd03fb7cb2e88 (company.engineering_culture), aa878d60ff53ba80 (company.open_engineering_roles_60d), c95bfd751d012149 (company.engineering_locations), c7a60e57d88eae61 (company.open_engineering_roles_60d.examples), 838be4b320209b01 (company.news_180d). Confidence = min of the facts used (0.6).",
+    "conflicts": []
+  },
+  {
+    "id": "6f64edd6e5866dd4",
+    "entity_id": "ford.com",
+    "field": "company.teams.engineering",
+    "value": [
+      {
+        "name": "Electric Vehicles, Digital and Design (EVDD) team",
+        "url": "https://sumble.com/l/team/vDEjWXH3SU",
+        "jobs": 120,
+        "path": [],
+        "technologies": [
+          "Python",
+          "CAN",
+          "Jira",
+          "LIN",
+          "MATLAB",
+          "Ethernet",
+          "Matlab/Simulink",
+          "CATIA"
+        ]
+      },
+      {
+        "name": "Enterprise Technology",
+        "url": "https://sumble.com/l/team/5cB7MxYalT",
+        "jobs": 69,
+        "path": [],
+        "technologies": [
+          "GCP",
+          "Python",
+          "Java",
+          "Azure",
+          "Jenkins",
+          "JavaScript",
+          "AWS",
+          "React"
+        ]
+      },
+      {
+        "name": "Product Development",
+        "url": "https://sumble.com/l/team/pofhdiiWRq",
+        "jobs": 61,
+        "path": [],
+        "technologies": [
+          "CATIA",
+          "Microsoft Office",
+          "CAD",
+          "MATLAB",
+          "Teamcenter",
+          "Microsoft Excel",
+          "Python",
+          "WERS"
+        ]
+      },
+      {
+        "name": "Global Data Insight & Analytics team",
+        "url": "https://sumble.com/l/team/lyWBTpnJwQ",
+        "jobs": 25,
+        "path": [],
+        "technologies": [
+          "GCP",
+          "Python",
+          "SQL",
+          "GCP BigQuery",
+          "Java",
+          "Hadoop",
+          "Spark",
+          "Terraform"
+        ]
+      },
+      {
+        "name": "Ford Customer Service Division",
+        "url": "https://sumble.com/l/team/saLrmIlt5c",
+        "jobs": 21,
+        "path": [],
+        "technologies": [
+          "GCP",
+          "SQL",
+          "Microsoft Excel",
+          "Java",
+          "AWS",
+          "Python",
+          "GCP BigQuery",
+          "Spring Boot"
+        ]
+      }
+    ],
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.teams",
+        "tier": 2,
+        "url": "https://sumble.com/l/team/vDEjWXH3SU",
+        "quote": "Electric Vehicles, Digital and Design (EVDD) team (120 posts); Enterprise Technology (69 posts); Product Development (61 posts); Global Data Insight & Analytics team (25 posts); Ford Customer Service Division (21 posts)",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Engineering teams Sumble extracted from job posts in the last 12 months, by job count.",
+    "conflicts": []
+  },
+  {
+    "id": "e423710f25f614b2",
+    "entity_id": "ford.com",
+    "field": "company.tech.languages",
+    "value": [
+      "C",
+      "C++",
+      "Python",
+      "Java",
+      "MATLAB",
+      "Linux",
+      "JavaScript",
+      "Go",
+      "TypeScript",
+      "HTML",
+      "Kotlin",
+      "CSS",
+      "C#",
+      "GNU Bash",
+      "PowerShell"
+    ],
+    "unit": null,
+    "as_of": "2026-10-06T10:00:31Z",
+    "evidence": [
+      {
+        "source": "github.org",
+        "tier": 1,
+        "url": "https://github.com/Ford",
+        "quote": "primary languages over 6 public repos: {'C': 1, 'C++': 1}",
+        "observed_at": "2026-10-06T10:00:31Z",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      },
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "technographics languages (job postings): Python, Java, MATLAB, Linux, C, JavaScript, Go, TypeScript, HTML, Kotlin, C++, CSS, C#, GNU Bash, PowerShell",
+        "observed_at": "2026-10-05",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "agree",
+    "confidence": 1.0,
+    "rationale": "2 independent source(s) agree; best tier 1; newest evidence 4 days old. GitHub: ['C', 'C++']; technographics: ['Python', 'Java', 'MATLAB', 'Linux', 'C', 'JavaScript', 'Go', 'TypeScript', 'HTML', 'Kotlin', 'C++', 'CSS', 'C#', 'GNU Bash', 'PowerShell']. Same merged list attributed to both sources.",
+    "conflicts": []
+  },
+  {
+    "id": "5f3584bcb4ee144b",
+    "entity_id": "ford.com",
+    "field": "company.tech.stack",
+    "value": [
+      "Python",
+      "Java",
+      "SAP",
+      "Jenkins",
+      "Terraform",
+      "Azure",
+      "Google Cloud",
+      "Microsoft Excel",
+      "Microsoft Word",
+      "Microsoft Powerpoint",
+      "CI/CD",
+      "Kubernetes",
+      "Atlassian Jira",
+      "Microsoft 365",
+      "MATLAB",
+      "SQL",
+      "Microsoft Outlook",
+      "DevOps",
+      "Docker",
+      "Ethernet",
+      "CAD",
+      "Salesforce",
+      "git",
+      "Microsoft Power BI",
+      "PostgreSQL"
+    ],
+    "unit": null,
+    "as_of": "2026-10-05",
+    "evidence": [
+      {
+        "source": "crustdata.company_enrich",
+        "tier": 2,
+        "url": "https://www.linkedin.com/company/ford-motor-company",
+        "quote": "Python, Java, SAP, Jenkins, Terraform, Azure, Google Cloud, Microsoft Excel, Microsoft Word, Microsoft Powerpoint, CI/CD, Kubernetes, Atlassian Jira, Microsoft 365, MATLAB, SQL, Microsoft Outlook, DevOps, Docker, Ethernet, CAD, Salesforce, git, Microsoft Power BI, PostgreSQL",
+        "observed_at": "2026-10-05",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.796,
+    "rationale": "1 independent source(s) agree; best tier 2; newest evidence 5 days old. 1446 technologies detected, mostly from job postings; updated 2026-10-05.",
+    "conflicts": []
+  },
+  {
+    "id": "549a45eea14c56e2",
+    "entity_id": "ford.com",
+    "field": "company.tech_stack",
+    "value": {
+      "source": "sumble",
+      "org": {
+        "name": "Ford Motor Company",
+        "slug": "ford-motor",
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "employees": 101511,
+        "job_posts": 36585,
+        "teams": 10244,
+        "people": 101511
+      },
+      "highlights": [
+        "Source control Devin plugs into: GitHub (714 job posts), GitLab (70 job posts), Azure DevOps (21 job posts).",
+        "Also on Perforce: plan a mirror for those repos.",
+        "AI coding tools already named in job posts: GitHub Copilot (67), Cursor (19), Claude Code (13). Displacement or expansion angle.",
+        "Existing Devin/Windsurf footprint: Windsurf (5 job posts).",
+        "Legacy estate to migrate: Informatica (52), Mainframe (51), IBM DB2 (33), SAS (28).",
+        "CI Devin's PRs would run through: Jenkins, GitHub Actions, CloudBuild.",
+        "4 recent job posts name Devin-relevant tools (CICS, COBOL, Claude Code, Cursor, GitHub Copilot)."
+      ],
+      "groups": [
+        {
+          "key": "scm",
+          "label": "Source control",
+          "note": "Devin opens PRs natively in GitHub, GitLab, Bitbucket and Azure DevOps; Perforce, SVN and TFS need a mirror.",
+          "items": [
+            {
+              "name": "GitHub",
+              "slug": "github",
+              "jobs": 714,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": true
+            },
+            {
+              "name": "GitLab",
+              "slug": "gitlab",
+              "jobs": 70,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/cWfAvKgXWuesx/jobs",
+              "devin_relevant": true,
+              "integrates": true
+            },
+            {
+              "name": "Azure DevOps",
+              "slug": null,
+              "jobs": 21,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": true
+            },
+            {
+              "name": "Perforce",
+              "slug": "perforce",
+              "jobs": 14,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/cWfAvKgXWu8r3/jobs",
+              "devin_relevant": true,
+              "integrates": false
+            },
+            {
+              "name": "GitHub Enterprise",
+              "slug": "github-enterprise",
+              "jobs": 7,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/PzIhUsgrYXgDE/jobs",
+              "devin_relevant": true,
+              "integrates": true
+            },
+            {
+              "name": "Bitbucket",
+              "slug": null,
+              "jobs": 2,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": true
+            }
+          ]
+        },
+        {
+          "key": "ci_cd",
+          "label": "CI/CD",
+          "note": "Devin runs the existing pipeline on every PR it opens; no new CI to adopt.",
+          "items": [
+            {
+              "name": "Jenkins",
+              "slug": "jenkins",
+              "jobs": 307,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "GitHub Actions",
+              "slug": null,
+              "jobs": 65,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "CloudBuild",
+              "slug": null,
+              "jobs": 11,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Concourse",
+              "slug": null,
+              "jobs": 3,
+              "people": null,
+              "category": "CI/CD",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "ai_coding",
+          "label": "AI coding tools",
+          "note": "Already paying for AI coding: position Devin as the agent that finishes tickets end to end, alongside or instead of IDE assistants.",
+          "items": [
+            {
+              "name": "GitHub Copilot",
+              "slug": "github-copilot",
+              "jobs": 67,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/zda354uxxBhrY/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Cursor",
+              "slug": "cursor",
+              "jobs": 19,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/vOoEdykmtknbN/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Claude Code",
+              "slug": "claude-code",
+              "jobs": 13,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/nNVz7ozbH4O9b/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Windsurf",
+              "slug": "windsurf",
+              "jobs": 5,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/l5WSgz6Cf8lXu/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "legacy",
+          "label": "Legacy and mainframe",
+          "note": "Migration work (COBOL, mainframe, SAS, old frameworks) is Devin's strongest proof point: parallel sessions, human review per PR.",
+          "items": [
+            {
+              "name": "Informatica",
+              "slug": "informatica",
+              "jobs": 52,
+              "people": null,
+              "category": "iPaaS",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Mainframe",
+              "slug": "mainframe",
+              "jobs": 51,
+              "people": null,
+              "category": "job post mentions",
+              "url": "https://sumble.com/l/org/vOoEdykmtkI3K/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "IBM DB2",
+              "slug": null,
+              "jobs": 33,
+              "people": null,
+              "category": "Database Technologies",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "SAS",
+              "slug": null,
+              "jobs": 28,
+              "people": null,
+              "category": "Commercial Data Science",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Teradata",
+              "slug": null,
+              "jobs": 26,
+              "people": null,
+              "category": "OLAP",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "COBOL",
+              "slug": null,
+              "jobs": 23,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/ykdUHQ38ANf0x/jobs",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "VB.NET",
+              "slug": null,
+              "jobs": 20,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "languages",
+          "label": "Languages and frameworks",
+          "note": "The codebases Devin would work in.",
+          "items": [
+            {
+              "name": "Python",
+              "slug": "python",
+              "jobs": 1345,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Java",
+              "slug": "java",
+              "jobs": 695,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "MATLAB",
+              "slug": null,
+              "jobs": 369,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "React",
+              "slug": "react",
+              "jobs": 346,
+              "people": null,
+              "category": "Javascript Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Angular",
+              "slug": "angular",
+              "jobs": 230,
+              "people": null,
+              "category": "Javascript Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "C++",
+              "slug": null,
+              "jobs": 150,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Node.js",
+              "slug": null,
+              "jobs": 149,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "C",
+              "slug": null,
+              "jobs": 148,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Microsoft C#",
+              "slug": null,
+              "jobs": 130,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Microsoft PowerShell",
+              "slug": null,
+              "jobs": 77,
+              "people": null,
+              "category": "Programming Languages and Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "cloud",
+          "label": "Cloud and infrastructure",
+          "note": "Infrastructure-as-code and cloud migrations are repo work Devin can take.",
+          "items": [
+            {
+              "name": "GCP",
+              "slug": "gcp",
+              "jobs": 1813,
+              "people": null,
+              "category": "Cloud Vendor",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Terraform",
+              "slug": "terraform",
+              "jobs": 669,
+              "people": null,
+              "category": "Infrastructure as Code Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Azure",
+              "slug": null,
+              "jobs": 107,
+              "people": null,
+              "category": "Cloud Vendor",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "AWS",
+              "slug": null,
+              "jobs": 79,
+              "people": null,
+              "category": "Cloud Vendor",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Ansible",
+              "slug": null,
+              "jobs": 50,
+              "people": null,
+              "category": "Infrastructure as Code Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Oracle Cloud",
+              "slug": null,
+              "jobs": 11,
+              "people": null,
+              "category": "Cloud Vendor",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Chef",
+              "slug": null,
+              "jobs": 8,
+              "people": null,
+              "category": "Infrastructure as Code Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "IBM Cloud",
+              "slug": null,
+              "jobs": 5,
+              "people": null,
+              "category": "Cloud Vendor",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Azure Automation",
+              "slug": null,
+              "jobs": 2,
+              "people": null,
+              "category": "Infrastructure as Code Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "quality",
+          "label": "Code quality and security",
+          "note": "Scanner findings and test gaps are a ready backlog for Devin (remediation PRs, test generation).",
+          "items": [
+            {
+              "name": "SonarQube",
+              "slug": "sonarqube",
+              "jobs": 146,
+              "people": null,
+              "category": "Static Application Security Testing (SAST)",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "JFrog",
+              "slug": null,
+              "jobs": 28,
+              "people": null,
+              "category": "Static Application Security Testing (SAST)",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Cycode",
+              "slug": null,
+              "jobs": 20,
+              "people": null,
+              "category": "Static Application Security Testing (SAST)",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "FOSSA",
+              "slug": null,
+              "jobs": 17,
+              "people": null,
+              "category": "Security and Vulnerability Management",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Checkmarx",
+              "slug": null,
+              "jobs": 12,
+              "people": null,
+              "category": "Static Application Security Testing (SAST)",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "FindBugs",
+              "slug": null,
+              "jobs": 11,
+              "people": null,
+              "category": "Security and Vulnerability Management",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Palo Alto Networks Prisma Cloud",
+              "slug": null,
+              "jobs": 6,
+              "people": null,
+              "category": "Security and Vulnerability Management",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "42Crunch",
+              "slug": null,
+              "jobs": 5,
+              "people": null,
+              "category": "Security and Vulnerability Management",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Burp Suite",
+              "slug": null,
+              "jobs": 5,
+              "people": null,
+              "category": "Security and Vulnerability Management",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Artifactory",
+              "slug": null,
+              "jobs": 3,
+              "people": null,
+              "category": "Static Application Security Testing (SAST)",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "ai_platform",
+          "label": "AI and ML platforms",
+          "note": "An internal LLM platform means AI governance exists; bring the security and deployment story early.",
+          "items": [
+            {
+              "name": "GCP Vertex AI",
+              "slug": null,
+              "jobs": 179,
+              "people": null,
+              "category": "Commercial Data Science",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "HuggingFace",
+              "slug": null,
+              "jobs": 52,
+              "people": null,
+              "category": "Machine Learning Platforms and Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "LangChain",
+              "slug": "langchain",
+              "jobs": 45,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "PyTorch",
+              "slug": "pytorch",
+              "jobs": 36,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "TensorFlow",
+              "slug": "tensorflow",
+              "jobs": 29,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "scikit-learn",
+              "slug": "scikit-learn",
+              "jobs": 20,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Kubeflow",
+              "slug": null,
+              "jobs": 20,
+              "people": null,
+              "category": "MLOps",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Ray",
+              "slug": null,
+              "jobs": 9,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "XGBoost",
+              "slug": null,
+              "jobs": 3,
+              "people": null,
+              "category": "Machine Learning Frameworks",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "AWS Bedrock",
+              "slug": null,
+              "jobs": 2,
+              "people": null,
+              "category": "Machine Learning Platforms and Tools",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        },
+        {
+          "key": "data",
+          "label": "Data platform",
+          "note": "Warehouse and ETL migrations (SQL translation) are parallelizable Devin work.",
+          "items": [
+            {
+              "name": "GCP BigQuery",
+              "slug": "gcp-bigquery",
+              "jobs": 719,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "GCP Dataflow",
+              "slug": "gcp-dataflow",
+              "jobs": 205,
+              "people": null,
+              "category": "Stream Processing",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": true,
+              "integrates": null
+            },
+            {
+              "name": "Apache Beam",
+              "slug": null,
+              "jobs": 30,
+              "people": null,
+              "category": "Stream Processing",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Snowflake",
+              "slug": null,
+              "jobs": 13,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Databricks",
+              "slug": null,
+              "jobs": 11,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "ClickHouse",
+              "slug": null,
+              "jobs": 3,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Flink",
+              "slug": null,
+              "jobs": 3,
+              "people": null,
+              "category": "Stream Processing",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Microsoft Fabric",
+              "slug": null,
+              "jobs": 2,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "Spark Streaming",
+              "slug": null,
+              "jobs": 2,
+              "people": null,
+              "category": "Stream Processing",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            },
+            {
+              "name": "AWS Redshift",
+              "slug": null,
+              "jobs": 1,
+              "people": null,
+              "category": "Cloud Data Warehouse",
+              "url": "https://sumble.com/l/org/4hOuea15YN8",
+              "devin_relevant": false,
+              "integrates": null
+            }
+          ]
+        }
+      ],
+      "other_functions": {
+        "Product & Design": [
+          "Jira",
+          "Figma",
+          "Adobe Creative Cloud",
+          "Microsoft Visio",
+          "Optimizely"
+        ],
+        "Information Technology": [
+          "Microsoft Excel",
+          "Microsoft PowerPoint",
+          "Microsoft Power Automate",
+          "Informatica",
+          "Microsoft Teams",
+          "Maximo"
+        ],
+        "Sales": [
+          "Salesforce",
+          "ZoomInfo",
+          "Salesloft"
+        ],
+        "Marketing": [
+          "Adobe Experience Manager",
+          "Salesforce Marketing Cloud",
+          "Adobe Analytics",
+          "Google Analytics",
+          "Google Ads",
+          "Directus"
+        ],
+        "Finance": [
+          "SAP",
+          "SAP Ariba",
+          "FIS",
+          "Anaplan",
+          "SAP SAC",
+          "HFM"
+        ],
+        "HR": [
+          "Visier",
+          "Oracle HCM",
+          "Workforce Software",
+          "Greenhouse",
+          "Degreed",
+          "SAP Litmos"
+        ],
+        "Support": [
+          "Salesforce Service Cloud",
+          "Medallia",
+          "Qualtrics",
+          "NICE CXone",
+          "Genesys"
+        ],
+        "Legal": [
+          "DocuSign",
+          "Relativity",
+          "EnCase",
+          "LexisNexis",
+          "Practical Law"
+        ]
+      },
+      "teams": [
+        {
+          "name": "Electric Vehicles, Digital and Design (EVDD) team",
+          "url": "https://sumble.com/l/team/vDEjWXH3SU",
+          "jobs": 120,
+          "path": [],
+          "technologies": [
+            "Python",
+            "CAN",
+            "Jira",
+            "LIN",
+            "MATLAB",
+            "Ethernet",
+            "Matlab/Simulink",
+            "CATIA"
+          ]
+        },
+        {
+          "name": "Enterprise Technology",
+          "url": "https://sumble.com/l/team/5cB7MxYalT",
+          "jobs": 69,
+          "path": [],
+          "technologies": [
+            "GCP",
+            "Python",
+            "Java",
+            "Azure",
+            "Jenkins",
+            "JavaScript",
+            "AWS",
+            "React"
+          ]
+        },
+        {
+          "name": "Product Development",
+          "url": "https://sumble.com/l/team/pofhdiiWRq",
+          "jobs": 61,
+          "path": [],
+          "technologies": [
+            "CATIA",
+            "Microsoft Office",
+            "CAD",
+            "MATLAB",
+            "Teamcenter",
+            "Microsoft Excel",
+            "Python",
+            "WERS"
+          ]
+        },
+        {
+          "name": "Global Data Insight & Analytics team",
+          "url": "https://sumble.com/l/team/lyWBTpnJwQ",
+          "jobs": 25,
+          "path": [],
+          "technologies": [
+            "GCP",
+            "Python",
+            "SQL",
+            "GCP BigQuery",
+            "Java",
+            "Hadoop",
+            "Spark",
+            "Terraform"
+          ]
+        },
+        {
+          "name": "Ford Customer Service Division",
+          "url": "https://sumble.com/l/team/saLrmIlt5c",
+          "jobs": 21,
+          "path": [],
+          "technologies": [
+            "GCP",
+            "SQL",
+            "Microsoft Excel",
+            "Java",
+            "AWS",
+            "Python",
+            "GCP BigQuery",
+            "Spring Boot"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "ai engineer",
+          "url": "https://sumble.com/l/job/igjThbx0BA17",
+          "posted": "2026-10-09",
+          "location": null,
+          "technologies": [
+            "Autogen",
+            "Claude Code",
+            "CrewAI",
+            "Deepagents",
+            "Docker",
+            "FastAPI",
+            "GCP Vertex AI",
+            "GitHub Copilot",
+            "Google ADK",
+            "Google Gemini",
+            "LangChain",
+            "LangGraph",
+            "LangSmith",
+            "Next.js",
+            "OpenTelemetry",
+            "Phoenix",
+            "Python",
+            "React",
+            "TypeScript",
+            "Cursor"
+          ],
+          "matched": [
+            "Claude Code",
+            "GitHub Copilot",
+            "Cursor"
+          ],
+          "teams": []
+        },
+        {
+          "title": "automation & data analyst",
+          "url": "https://sumble.com/l/job/MDIzmI3GNYQ3",
+          "posted": "2026-10-07",
+          "location": null,
+          "technologies": [
+            "Azure",
+            "Azure Functions",
+            "CSV",
+            "GitHub",
+            "GitHub Copilot",
+            "Google Colab",
+            "JSON",
+            "Jupyter",
+            "Logic Apps",
+            "Microsoft 365",
+            "Microsoft Copilot",
+            "Microsoft Excel",
+            "Microsoft Power Apps",
+            "Microsoft Power Automate",
+            "Microsoft Power BI",
+            "Microsoft Power Platform",
+            "Microsoft SharePoint Online",
+            "Microsoft VBA",
+            "OpenAI ChatGPT",
+            "Python"
+          ],
+          "matched": [
+            "GitHub Copilot"
+          ],
+          "teams": [
+            "Digital Transformation team"
+          ]
+        },
+        {
+          "title": "Director, Cloud & AI Infrastructure Operations",
+          "url": "https://sumble.com/l/job/Zo1FDQiNhuga",
+          "posted": "2026-10-03",
+          "location": null,
+          "technologies": [
+            "AI Runtime",
+            "AI agents",
+            "API Security",
+            "Anthropic Claude",
+            "DAST",
+            "Feature Store",
+            "GCP",
+            "Google Gemini",
+            "IaC",
+            "Kubernetes",
+            "LLMs",
+            "MCP",
+            "OpenShift",
+            "RAG",
+            "SAST",
+            "SCA",
+            "Vertex AI Search",
+            "Cursor"
+          ],
+          "matched": [
+            "Cursor"
+          ],
+          "teams": [
+            "Cloud & AI Infrastructure Operations"
+          ]
+        },
+        {
+          "title": "Software and AI Engineer",
+          "url": "https://sumble.com/l/job/xPjFWItctFDK",
+          "posted": "2026-10-03",
+          "location": null,
+          "technologies": [
+            "AWS Neptune",
+            "CICS",
+            "COBOL",
+            "Docker",
+            "GCP",
+            "GCP BigQuery",
+            "GCP Cloud Run",
+            "GCP Vertex AI",
+            "Google ADK",
+            "IBM DB2",
+            "Java",
+            "Kafka",
+            "Kotlin",
+            "Kubernetes",
+            "Neo4j",
+            "PostgreSQL",
+            "Pub/Sub",
+            "Python",
+            "REST OpenAPI",
+            "Splunk"
+          ],
+          "matched": [
+            "CICS",
+            "COBOL",
+            "IBM DB2"
+          ],
+          "teams": [
+            "Pinnacle Loan Originations platform"
+          ]
+        }
+      ],
+      "people": [
+        {
+          "name": "Parshuram Limaye",
+          "title": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+          "linkedin_url": "https://www.linkedin.com/in/plimayenetworkinfrastructure",
+          "sumble_url": "https://sumble.com/l/person/G56GA8T5BtW5Ex6IB",
+          "contact_id": null
+        },
+        {
+          "name": "Uma Arjunan",
+          "title": "SVP & Global Head of Engineering - Foundational Platforms",
+          "linkedin_url": "https://www.linkedin.com/in/uarjunan",
+          "sumble_url": "https://sumble.com/l/person/7Hgy7LSZUAJ05JqZYb",
+          "contact_id": null
+        }
+      ],
+      "signals": [],
+      "skipped": {
+        "org_signals": "no signals returned (Sumble signals need a paid plan with signal configs)",
+        "brief": "off by default (50 credits; ARA_SUMBLE_BRIEF=1); HTTP 403 on this key"
+      },
+      "credits_used": 155.0,
+      "retrieved_at": "2026-10-10T19:45:27+00:00"
+    },
+    "unit": null,
+    "as_of": "2026-10-10",
+    "evidence": [
+      {
+        "source": "sumble.techs",
+        "tier": 2,
+        "url": "https://sumble.com/l/org/4hOuea15YN8",
+        "quote": "Source control Devin plugs into: GitHub (714 job posts), GitLab (70 job posts), Azure DevOps (21 job posts).; Also on Perforce: plan a mirror for those repos.; AI coding tools already named in job posts: GitHub Copilot (67), Cursor (19), Claude Code (13). Displacement or expansion angle.; Existing Devin/Windsurf footprint: Windsurf (5 job posts).; Legacy estate to migrate: Informatica (52), Mainfr",
+        "observed_at": "2026-10-10",
+        "retrieved_at": "2026-10-10T19:45:27+00:00",
+        "extractor": "ara.researchers.sumble"
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.8,
+    "rationale": "Sumble confirmed-used stack (job_post_used_count) plus job-post mention counts for coding agents, SCM and legacy.",
+    "conflicts": []
+  },
+  {
+    "id": "ad4e6575f9ad72a8",
+    "entity_id": "ford.com",
+    "field": "company.ticker",
+    "value": "F",
+    "unit": "NYSE",
+    "as_of": "2026-10-10T22:13:35+00:00",
+    "evidence": [
+      {
+        "source": "sec.tickers",
+        "tier": 1,
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "quote": "FORD MOTOR CO (F), CIK 0000037996",
+        "observed_at": "2026-10-10T22:13:35+00:00",
+        "retrieved_at": "2026-10-10T22:13:35+00:00",
+        "extractor": null
+      }
+    ],
+    "agreement": "single",
+    "confidence": 0.95,
+    "rationale": "1 independent source(s) agree; best tier 1; newest evidence 0 days old.",
+    "conflicts": []
+  }
+]

@@ -1,0 +1,431 @@
+{
+  "slug": "exa",
+  "name": "Exa",
+  "domain": "exa.ai",
+  "industry": "AI search",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 13602612,
+  "conversion_date": "2026-05-27",
+  "window_start": "2025-05-27",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "3f7ab12d13722ef4",
+      "slug": "exa",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-05-25",
+      "title": "Headcount 86 -> 167 (+94.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 94.2
+      }
+    },
+    {
+      "id": "dfda1a874b11563d",
+      "slug": "exa",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Information Technology headcount 3 -> 7 (+133.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 133.3
+      }
+    },
+    {
+      "id": "3a9fc169efe4ce76",
+      "slug": "exa",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Engineering headcount 21 -> 28 (+33.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Engineering",
+        "pct": 33.3
+      }
+    },
+    {
+      "id": "e5bf3199c032ff6c",
+      "slug": "exa",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-05-20",
+      "title": "Funding: series_c (357000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 7,
+      "meta": {}
+    },
+    {
+      "id": "a72d37e08389f8c3",
+      "slug": "exa",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Li Fan: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/fanli0704",
+      "tier": 2,
+      "days_before_conversion": 56,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "4f7ef83aa549d1e4",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-11-21",
+      "title": "Job post: Technical Recruiter",
+      "quote": "This isn\u2019t a standard recruiting job\u2014you\u2019ll be recruiting in the age of AI, using in-house agentic systems built on top of our own search engine to supercharge the process.",
+      "url": "https://www.linkedin.com/jobs/view/4338311874",
+      "tier": 1,
+      "days_before_conversion": 187,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "339bdd41920a2bed",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2026-02-11",
+      "title": "Job post: GTM Recruiter",
+      "quote": "This isn\u2019t a standard recruiting job\u2014you\u2019ll be recruiting in the age of AI, using in-house agentic systems built on top of our own search engine to supercharge the process.",
+      "url": "https://www.linkedin.com/jobs/view/4371265869",
+      "tier": 1,
+      "days_before_conversion": 105,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "63314e6ec44c5434",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2026-05-20",
+      "title": "Job post: Digital Growth Lead",
+      "quote": "AI-native.",
+      "url": "https://www.linkedin.com/jobs/view/4417370670",
+      "tier": 1,
+      "days_before_conversion": 7,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "410f048941852d7d",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-10",
+      "title": "company page post by Exa ()",
+      "quote": "Excited to partner with\u00a0Cartesia, Anthropic, and Notion\u00a0for a 2-day in-person hackathon at Notion HQ, SF, building\u00a0voice-first AI agents\u00a0that combine real-time audio, reasoning, memory, and action.",
+      "url": "https://www.linkedin.com/posts/exa-ai_excited-to-partner-withcartesia-anthropic-activity-7421655084805296128--lRk",
+      "tier": 1,
+      "days_before_conversion": 106,
+      "meta": {
+        "reactions": 70
+      }
+    },
+    {
+      "id": "7ec7bc52a09eff88",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-11",
+      "title": "employee post by Will Bryk (Co-Founder and CEO)",
+      "quote": "Exa's search is designed for agentic products that require the highest quality over code, companies, people, papers, etc.",
+      "url": "https://www.linkedin.com/posts/william-bryk_excited-to-partner-with-google-to-offer-exa-activity-7454971225354719232-pdT3",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 631
+      }
+    },
+    {
+      "id": "704a412f4d1a38dc",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-09",
+      "title": "employee post by Chris Perpignani (Head of Enterprise Growth)",
+      "quote": "Nearly seven years later, we reunite again \u2014 this time to help bring perfect search to market for AI agents.",
+      "url": "https://www.linkedin.com/posts/cperp_after-75-years-last-week-marked-my-final-activity-7424536948507197440-1Bov",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "reactions": 400
+      }
+    },
+    {
+      "id": "ba467d4247694c52",
+      "slug": "exa",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Shyam Kumar (product)",
+      "quote": "We provide a world-class developer experience that helps companies substantially increase engineering velocity while meaningfully collapsing DevOps cost+complexity.",
+      "url": "https://www.linkedin.com/posts/shyamkumar439_after-an-incredible-journey-with-superset-activity-7271880268653731840-OOeS",
+      "tier": 1,
+      "days_before_conversion": 287,
+      "meta": {
+        "reactions": 305
+      }
+    },
+    {
+      "id": "7b1e7c362c9e4d44",
+      "slug": "exa",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-03-30",
+      "title": "An Nvidia-Backed AI Search Startup Is Hiring 'Rebellious' Engineers - Business Insider",
+      "quote": "Exa has only a handful of staff in Asia-Pacific, and plans to hire up to 10 engineers across backend, infrastructure, and product roles in the coming months. In an exclusive interview with",
+      "url": "https://www.businessinsider.com/exa-nvidia-ai-search-startup-singapore-expansion-hiring-rebellious-engineers-2026-3",
+      "tier": 3,
+      "days_before_conversion": 58,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "5e6fa4563580eec1",
+      "slug": "exa",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-03-31",
+      "title": "Exa AI Expands To Singapore, Hiring \u2018Rebellious\u2019 Engineers For AI Search",
+      "quote": "Skip to main content Skip to footer\n\n# Exa AI Expands to Singapore, Hiring \u2018Rebellious\u2019 Engineers for AI Search\n\n## [Vasundhra Tewari](https://ascendants.in/author/Vasundhra)\n\n| March 31 | [Business Stories](https://ascendants.in/business-stories/)\n\nExa AI, Exa AI Singapore, Nvidia-backed Exa AI, AI",
+      "url": "https://ascendants.in/business-stories/exa-ai-singapore-expansion-ai-search-hiring/",
+      "tier": 3,
+      "days_before_conversion": 57,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "d4aabe941ad08fe6",
+      "slug": "exa",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Legacy modernization",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2ecbe002d9bcddd5",
+      "slug": "exa",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Software development lifecycle automation",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "3e777da5935dfd46",
+      "slug": "exa",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Security vulnerability remediation",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fb0ad75c4d4d526d",
+      "slug": "exa",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Systems integrator project delivery",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Li Fan",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/fanli0704"
+    },
+    {
+      "name": "Jeff Pinner",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-08-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/jeff-pinner"
+    },
+    {
+      "name": "Piru Chheang",
+      "title": "Head of IT",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/piru-chheang-38644732"
+    },
+    {
+      "name": "Liam Hinzman",
+      "title": "Head of Product R&D",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/liam-hinzman"
+    },
+    {
+      "name": "Will Bryk",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/will-bryk-963953362"
+    },
+    {
+      "name": "Marcus Holm",
+      "title": "Chief Revenue Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-06-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/marcus-holm-49019ab"
+    },
+    {
+      "name": "Karan Singh",
+      "title": "VP, Revenue Operations",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-05-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/karan-singh-29269015"
+    },
+    {
+      "name": "Richard Marr",
+      "title": "VP APJ",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/richardcartermarr"
+    },
+    {
+      "name": "Seshadri s",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/seshadri-s-b397a0333"
+    },
+    {
+      "name": "Jason Garoutte",
+      "title": "VP Marketing",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.09,
+      "url": "https://www.linkedin.com/in/garoutte"
+    },
+    {
+      "name": "Tanner Heaphy",
+      "title": "Vice President of Global Sales",
+      "seniority": "Vice President",
+      "sub_department": "Sales & Marketing Leadership",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/tannerheaphy"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Legacy modernization",
+      "Software development lifecycle automation",
+      "Security vulnerability remediation",
+      "Systems integrator project delivery"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Mercedes-Benz cut an eight-month legacy modernization project down to eight days",
+      "Ita\u00fa fixes 70% of security vulnerabilities automatically with Devin",
+      "Systems integrators Infosys and Cognizant have embedded Devin to ship projects faster"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/series-d"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. The 'purchase' rests on a Cognition Series D post that names Exa; the use cases [d4aabe941ad08fe6][2ecbe002d9bcddd5][3e777da5935dfd46][fb0ad75c4d4d526d] are Cognition's generic outcomes, not Exa-specific. The plausible story is a capacity squeeze. Total headcount nearly doubled [3f7ab12d13722ef4], engineering grew 21 to 28 [3a9fc169efe4ce76], and Exa planned APAC engineering hires [7b1e7c362c9e4d44]. That growth came with new capital [e5bf3199c032ff6c] and a new Director of Engineering [a72d37e08389f8c3]. Exa's culture already runs on in-house agents [4f7ef83aa549d1e4], and its CEO frames its product around agentic code search [7ec7bc52a09eff88], so an AI engineer fits. There are no quotes, pains or champion. Exa may also be a partner rather than a buyer.",
+    "top_signal_event_ids": [
+      "3f7ab12d13722ef4",
+      "3a9fc169efe4ce76",
+      "a72d37e08389f8c3",
+      "e5bf3199c032ff6c",
+      "4f7ef83aa549d1e4",
+      "7ec7bc52a09eff88",
+      "7b1e7c362c9e4d44"
+    ],
+    "buying_center_pattern": "There is no documented champion, signer or blocker; the case study lists no titles. Of the current buying center, the Director of Engineering (started about 8 weeks before conversion) is the only engineering leader in seat in time to plausibly champion it. The Co-Founder/CEO is the likely signer at this size and is publicly agent-focused. Several mapped roles started after the conversion date, so they cannot have driven the deal: CTO (Aug 2026), Head of IT (Jul 2026), CRO (Jun 2026), VP APJ and VP Marketing. Their presence is relevant for expansion, not for explaining the initial buy. No blocker is evident.",
+    "approach_order": [
+      "Director of Engineering",
+      "Co-Founder/CEO",
+      "Chief Technology Officer (expansion)",
+      "Head of IT"
+    ],
+    "lookalike_hint": "Look for a venture-backed AI-infrastructure or AI-search startup with three traits: (1) fresh large funding, (2) headcount roughly doubling, with engineering up 30%+ and international engineering hubs opening, and (3) a newly hired Director of Engineering. Also look for founders and job posts that tout in-house agentic tooling and AI-native culture. Treat these as weak, inferred signals: this account has no first-party testimony to validate them."
+  },
+  "credits": 6.65,
+  "errors": []
+}

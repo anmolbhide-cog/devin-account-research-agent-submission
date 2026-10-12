@@ -1,0 +1,827 @@
+{
+  "slug": "att",
+  "name": "AT&T",
+  "domain": "att.com",
+  "industry": "telecommunications",
+  "industry_crustdata": "Telecommunications",
+  "employee_range": "10001+",
+  "company_id": 681950,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "76ce74032e9fcf1e",
+      "slug": "att",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 172585 -> 193565 (+12.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 12.2
+      }
+    },
+    {
+      "id": "9bf4b4bac207fe69",
+      "slug": "att",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 26919 -> 27533 (+2.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.3
+      }
+    },
+    {
+      "id": "ffc487249443dcd8",
+      "slug": "att",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 30173 -> 30518 (+1.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 1.1
+      }
+    },
+    {
+      "id": "9730b82c244447ef",
+      "slug": "att",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-09-19",
+      "title": "Funding: post_ipo_debt (5044500000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 255,
+      "meta": {}
+    },
+    {
+      "id": "513d84dc21518e04",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Ramesh Prabagaran: VP of R&D & Innovation",
+      "quote": "VP of R&D & Innovation",
+      "url": "https://www.linkedin.com/in/ramsba",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "6ba4ec1e1121a4d4",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Prakash Ramachandran: Director of Technology",
+      "quote": "Director of Technology",
+      "url": "https://www.linkedin.com/in/prakashram",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "a9d3655146d09032",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Tomas Vorobjov: Associate Director of Technology",
+      "quote": "Associate Director of Technology",
+      "url": "https://www.linkedin.com/in/tomasvorobjov",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "23a8eeb68f4d8581",
+      "slug": "att",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "AJ DiLeo: Associate Director II - AI Engineering",
+      "quote": "Associate Director II - AI Engineering",
+      "url": "https://www.linkedin.com/in/ajdileo",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "57644cbac8473afa",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Suresh Susarla: Director of Engineering MarTech",
+      "quote": "Director of Engineering MarTech",
+      "url": "https://www.linkedin.com/in/sureshsusarla",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "97059de6e19ecb81",
+      "slug": "att",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "John D Brady: Associate Director - Cybersecurity (Security Control Insights & Metrics)",
+      "quote": "Associate Director - Cybersecurity (Security Control Insights & Metrics)",
+      "url": "https://www.linkedin.com/in/johndanielbrady",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "0aacaf63ba90dba4",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Jay Ortiz: Director, Broadband and Converged Retention",
+      "quote": "Director, Broadband and Converged Retention",
+      "url": "https://www.linkedin.com/in/jayortizconexion",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "5022cdc1ba948a82",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Samer Kawash: Director Product Technology",
+      "quote": "Director Product Technology",
+      "url": "https://www.linkedin.com/in/samer-kawash-a2a1b3155",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Product Management Technical"
+      }
+    },
+    {
+      "id": "28cea83d7ac80fa6",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Eric Luongo: Associate Director-Technology II",
+      "quote": "Associate Director-Technology II",
+      "url": "https://www.linkedin.com/in/eric-luongo",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "16cf858b03905f24",
+      "slug": "att",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Dustin Weathers: Associate Director of Cybersecurity Platforms",
+      "quote": "Associate Director of Cybersecurity Platforms",
+      "url": "https://www.linkedin.com/in/dustinweathers",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "b0ed8d3974a1f0dc",
+      "slug": "att",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Phillip Campos: Associate Director - Cybersecurity",
+      "quote": "Associate Director - Cybersecurity",
+      "url": "https://www.linkedin.com/in/phillip-campos-6b9a3964",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "66f49b92bedf0671",
+      "slug": "att",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Mark Neiswinger: AVP Cybersecurity, IAM",
+      "quote": "AVP Cybersecurity, IAM",
+      "url": "https://www.linkedin.com/in/mark-neiswinger-2908b84",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "4acb2678366569de",
+      "slug": "att",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Angela Regopoulos: Director of Cybersecurity, Identity & Access Management",
+      "quote": "Director of Cybersecurity, Identity & Access Management",
+      "url": "https://www.linkedin.com/in/angelaregopoulos",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "ebacaf29eb567e48",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Mark Wilkens II: Director - Member Technical Staff",
+      "quote": "Director - Member Technical Staff",
+      "url": "https://www.linkedin.com/in/markwilkensii",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "e0078d41ca8d12ad",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Rinat Zilberstein: VP-GLOBAL SOFTWARE & PRODUCT DELIVERY, AT&T Israel GM",
+      "quote": "VP-GLOBAL SOFTWARE & PRODUCT DELIVERY, AT&T Israel GM",
+      "url": "https://www.linkedin.com/in/rinat-zilberstein",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "cbe33c5188fc74bd",
+      "slug": "att",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Paramaguru Thangavelu: Associate Director Data/AI Engineering",
+      "quote": "Associate Director Data/AI Engineering",
+      "url": "https://www.linkedin.com/in/paramaguru-thangavelu-9bb89a4",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "5cb10d154eb71cd3",
+      "slug": "att",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "John Waters: Director -  Technology, AT&T Consumer AI Transformation",
+      "quote": "Director -  Technology, AT&T Consumer AI Transformation",
+      "url": "https://www.linkedin.com/in/johnh2os",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "43d8476eda351e84",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Keith Korte: SVP Network & Field Operations",
+      "quote": "SVP Network & Field Operations",
+      "url": "https://www.linkedin.com/in/keith-korte-988458223",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "0e2c42ceb0b408da",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Sandra Nguyen: Director - Technology & Sales Transformation",
+      "quote": "Director - Technology & Sales Transformation",
+      "url": "https://www.linkedin.com/in/sandra-nguyen-21259921",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e96b60dde5644cd0",
+      "slug": "att",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "BHUVAN MODI: Associate Director- Member of Technical Staff",
+      "quote": "Associate Director- Member of Technical Staff",
+      "url": "https://www.linkedin.com/in/bhuvan-modi-phd",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "ed9a67feed696d2e",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-02",
+      "title": "company page post by AT&T ()",
+      "quote": "Assistant Vice President Louie Lewis emphasizes how these centers serve as hubs of innovation, embracing tools like Generative AI, while also supporting local communities and investing in their teams.",
+      "url": "https://www.linkedin.com/posts/att_redefining-call-center-careers-at-att-activity-7393666592485732352-vl2v",
+      "tier": 1,
+      "days_before_conversion": 181,
+      "meta": {
+        "reactions": 92
+      }
+    },
+    {
+      "id": "7eb48c194485903e",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-11",
+      "title": "company page post by AT&T ()",
+      "quote": "The 2025 introduction of a digital receptionist, powered by Agentic AI",
+      "url": "https://www.linkedin.com/posts/att_att150-lifeatatt-activity-7439717189747834880-BwWM",
+      "tier": 1,
+      "days_before_conversion": 51,
+      "meta": {
+        "reactions": 16
+      }
+    },
+    {
+      "id": "e1739248b1255459",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-02",
+      "title": "employee post by Danza Huey, MBA (Principal \u2013 Digital Customer Growth & Corporate Strategy)",
+      "quote": "To support this growth, I get to work with cutting-edge MarTech solutions from partners like Oracle, Adobe, and Microsoft, moving our customer tools beyond simple automation and into the realm of agentic AI and machine learning.",
+      "url": "https://www.linkedin.com/posts/danzahuey_ive-joined-att-as-lead-digital-customer-activity-7430667394848641024-zKCs",
+      "tier": 1,
+      "days_before_conversion": 91,
+      "meta": {
+        "reactions": 722
+      }
+    },
+    {
+      "id": "1e4c2e5f830a6b99",
+      "slug": "att",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Nandini Gadekar (Sr Specialist Member of Technical Staff - Radio Access Network)",
+      "quote": "The chatbot revolutionized how users accessed test plan insights, reducing manual database searches and enhancing overall efficiency.",
+      "url": "https://www.linkedin.com/posts/activity-7232800727243362304-7L88",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "reactions": 704
+      }
+    },
+    {
+      "id": "389ed997fa591c1c",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-03",
+      "title": "employee post by Lupita Sanchez Cornejo, MPA (Regional Assistant Vice President, External & Legislative Affairs- Southern California)",
+      "quote": "It\u2019s been incredible to have a front view seat at our major technology deployment and network modernization.",
+      "url": "https://www.linkedin.com/posts/lupita-sanchez-cornejo-mpa-b8681285_lifeatatt-firstgen-immigranthustle-activity-7440734207611662336-5S7r",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 703
+      }
+    },
+    {
+      "id": "8611c092e723863c",
+      "slug": "att",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Charmaine Williams (Director Technology Generative AI)",
+      "quote": "\u2022\tEmpowering our frontline employees with AI-driven tools for improved efficiency and decision-making",
+      "url": "https://www.linkedin.com/posts/charmainewilliams_generativeai-customerexperience-aiinnovation-activity-7287838368648896512-BMe1",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 683
+      }
+    },
+    {
+      "id": "a7a89d4dd14da4c7",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Jeremy Legg (Chief Technology Officer)",
+      "quote": "Our move to toward virtualization and replacing traditional hardware with software-based systems and building in edge computing have supported emerging technologies that we enjoy today, from IoT and autonomous vehicles to AR/VR applications and generative AI.",
+      "url": "https://www.linkedin.com/posts/jeremylegg_our-team-has-been-changing-the-game-since-ugcPost-7324051064775729152-rS9G",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 680
+      }
+    },
+    {
+      "id": "66688000dd91e6c9",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-31",
+      "title": "employee post by Susan Johnson (Senior Executive Vice President - Transformation & Supply Chain)",
+      "quote": "I\u2019m excited to share a big milestone in AT&T\u2019s network modernization journey!",
+      "url": "https://www.linkedin.com/posts/susanjohnsonatt_im-excited-to-share-a-big-milestone-in-at-activity-7406801642592825344-8bZe",
+      "tier": 1,
+      "days_before_conversion": 152,
+      "meta": {
+        "reactions": 640
+      }
+    },
+    {
+      "id": "4b8a8cfde4393aef",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Mark Austin (Vice President, Data Science)",
+      "quote": "When GenAI hits the scale of Ask AT&T, having >4B tokens a day, >136M API calls/month, for 70+ GenAI solutions in production, one needs to consider open source language models as part of their solution.",
+      "url": "https://www.linkedin.com/posts/markaustin5_llama-meta-artificialintelligence-ugcPost-7323213754844749824-4R1C",
+      "tier": 1,
+      "days_before_conversion": 309,
+      "meta": {
+        "reactions": 499
+      }
+    },
+    {
+      "id": "bd86c6388ad21f2c",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Santosh Bijur (CEO AT&T Communication Services India, VP India Development Center)",
+      "quote": "With over 3,500 employees in India\u2014including nearly 2,000 at the IDC\u2014 our teams in Hyderabad, Bengaluru, and Chennai are revolutionizing technology in areas like GenAI, AI/ML, and 5G, reshaping possibilities every day.",
+      "url": "https://www.linkedin.com/posts/santoshbijur_atts-strategy-for-talent-retention-innovation-activity-7267409325302669312-nOmB",
+      "tier": 1,
+      "days_before_conversion": 305,
+      "meta": {
+        "reactions": 457
+      }
+    },
+    {
+      "id": "e218b80a5e051304",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-20",
+      "title": "employee post by Mark Austin (Vice President, Data Science)",
+      "quote": "In addition to our teams\u2019 recent advancements on the GenAI Spider 2.0 leaderboard that Andy Markus shared previously [1] (and in right hand side of chart below), our team has been collaborating with the GSMA & companies on one of the Open-Telco LLM 2.0 leaderboards: \u201cTeleLogs\u201d[2].",
+      "url": "https://www.linkedin.com/posts/markaustin5_%F0%9D%97%94%F0%9D%97%A7%F0%9D%97%A7-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%BD%F0%9D%98%80-%F0%9D%97%9A%F0%9D%97%A6%F0%9D%97%A0%F0%9D%97%94-%F0%9D%97%A2%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%BB-%F0%9D%97%A7%F0%9D%97%B2%F0%9D%97%B9-activity-7386632459687428096-sfh8",
+      "tier": 1,
+      "days_before_conversion": 193,
+      "meta": {
+        "reactions": 441
+      }
+    },
+    {
+      "id": "7aecd952dfe058c3",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-02",
+      "title": "employee post by Arun Karna (Managing Director & CEO)",
+      "quote": "As the chair of CII Delhi Panel on Technology, I was honoured to deliver the opening remarks at the 6th CII Delhi Technology Summit 2025 hosted by the Confederation of Indian Industry  on the theme \u201cAgentic AI, IoT & Sovereign Compute: India\u2019s Quantum-Ready Frontier.\u201d",
+      "url": "https://www.linkedin.com/posts/arun-karna-28b0766_ai-iot-quantumcomputing-activity-7401199326158315520-dVAl",
+      "tier": 1,
+      "days_before_conversion": 150,
+      "meta": {
+        "reactions": 431
+      }
+    },
+    {
+      "id": "9304ad888a1ad988",
+      "slug": "att",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-10-22",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000163/t-3q2025exhibit991.htm",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "ffb45aee1850df74",
+      "slug": "att",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-07-23",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000076/t-2qx2025exhibit991.htm",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "ac721b973c3770c7",
+      "slug": "att",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-10-31",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000171/t-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "d2bc4500c6d65d79",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-09",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 112,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "6b480fca3d73fb35",
+      "slug": "att",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-07-24",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000080/t-20250630.htm",
+      "tier": 1,
+      "days_before_conversion": 312,
+      "meta": {
+        "form": "10-Q"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Praveen Vemulapalli",
+      "title": "Director Technology | CDO Data & Gen AI Architecture & Strategic Platforms",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-11-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/praveenebi"
+    },
+    {
+      "name": "Dustin Weathers",
+      "title": "Associate Director of Cybersecurity Platforms",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-09-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/dustinweathers"
+    },
+    {
+      "name": "Mark Neiswinger",
+      "title": "AVP Cybersecurity, IAM",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-10-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/mark-neiswinger-2908b84"
+    },
+    {
+      "name": "Angela Regopoulos",
+      "title": "Director of Cybersecurity, Identity & Access Management",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-04-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/angelaregopoulos"
+    },
+    {
+      "name": "AJ DiLeo",
+      "title": "Associate Director II - AI Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/ajdileo"
+    },
+    {
+      "name": "Kristina Milovanovic Khan",
+      "title": "Head of Enterprise AI Transformation",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2023-09-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/kristinakhan"
+    },
+    {
+      "name": "Sumeet Prasad",
+      "title": "Director, Cyber Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-07-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/sumeetprasad"
+    },
+    {
+      "name": "John D Brady",
+      "title": "Associate Director - Cybersecurity (Security Control Insights & Metrics)",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-04-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/johndanielbrady"
+    },
+    {
+      "name": "Phillip Campos",
+      "title": "Associate Director - Cybersecurity",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-07-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/phillip-campos-6b9a3964"
+    },
+    {
+      "name": "Krishnakumar Ponnath",
+      "title": "Principal Architect- Office of CTO - Cloud/O-RAN",
+      "seniority": "CXO",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-09-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/krishnaponnath"
+    },
+    {
+      "name": "Suresh Susarla",
+      "title": "Director of Engineering MarTech",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/sureshsusarla"
+    },
+    {
+      "name": "Michael Thomas",
+      "title": "Business Information Security Officer (BISO) - CIO and Tech Optimization & Realization Alignment",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-08-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mthomas"
+    },
+    {
+      "name": "Arunava Chatterjee",
+      "title": "Executive Director of Ghost Black Operations & CEO & CTO",
+      "seniority": "CXO",
+      "sub_department": "Military & Defense Operations",
+      "start_date": "2019-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/arunava-chatterjee-2a4680167"
+    },
+    {
+      "name": "Roy Grimsley",
+      "title": "Associate Director - Technology Product Management",
+      "seniority": "Director",
+      "sub_department": "Product Management Technical",
+      "start_date": "2021-11-01",
+      "role": "adjacent",
+      "fit": 0.56,
+      "url": "https://www.linkedin.com/in/roygrimsley"
+    },
+    {
+      "name": "Jeff Shafer",
+      "title": "AVP, Product Management & Development - Cloud Connectivity",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-08-01",
+      "role": "adjacent",
+      "fit": 0.56,
+      "url": "https://www.linkedin.com/in/jjshafer"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. There is no case study, no named champion, and only an approximate logo-page date. The plausible story: AT&T already ran GenAI at production scale, with >4B tokens/day and 70+ solutions [4b8a8cfde4393aef]. Its filings tie AI to software development [6b480fca3d73fb35][d2bc4500c6d65d79] alongside repeated modernization language [ffb45aee1850df74][9304ad888a1ad988]. Engineering and IT headcount stayed nearly flat (+2.3%/+1.1%) [9bf4b4bac207fe69][ffc487249443dcd8], which suggests pressure to get more output per engineer. AI engineering leadership hires [23a8eeb68f4d8581][cbe33c5188fc74bd] and a VP Global Software Delivery [e0078d41ca8d12ad] likely created owners for the tool. Most posts concern network or customer AI, not coding agents, so the causal link is inferred rather than demonstrated.",
+    "top_signal_event_ids": [
+      "4b8a8cfde4393aef",
+      "d2bc4500c6d65d79",
+      "6b480fca3d73fb35",
+      "9bf4b4bac207fe69",
+      "23a8eeb68f4d8581",
+      "e0078d41ca8d12ad",
+      "cbe33c5188fc74bd"
+    ],
+    "buying_center_pattern": "Likely champions are the Associate Director II - AI Engineering and the Head of Enterprise AI Transformation. Likely economic buyers are the Director Technology / CDO Data & Gen AI Architecture & Strategic Platforms and the Principal Architect, Office of CTO. A VP Global Software & Product Delivery is a plausible sponsor. Potential blockers form a large, growing cybersecurity/IAM bench: AVP Cybersecurity IAM, Director Cybersecurity IAM, and several Associate Directors of Cybersecurity. Their gatekeeping of agent access to repos and credentials is inferred. None of these roles is confirmed by the data as actually championing, signing, or blocking.",
+    "approach_order": [
+      "Head of Enterprise AI Transformation / AI Engineering Associate Director (champion)",
+      "VP Global Software & Product Delivery (delivery sponsor)",
+      "Cybersecurity IAM AVP/Director (pre-empt security review)",
+      "CDO Data & Gen AI Architecture / Office of CTO architect (economic buyer)"
+    ],
+    "lookalike_hint": "A large telco would show several signals before buying. Expect GenAI already in production at scale, with public token or API volume claims. Expect 10-K/10-Q language linking AI to software development, plus modernization programs. Watch for flat engineering/IT headcount despite growth ambitions and new AI engineering director hires. Expect heavy IAM/cybersecurity hiring that will shape agent access controls."
+  },
+  "credits": 0.0,
+  "errors": []
+}

@@ -1,0 +1,78 @@
+# One banned word or phrase per line. Matching is case-insensitive on word boundaries.
+# "AI" is allowed only inside product names (e.g. "AI Productivity Guarantee"); as a buzzword opener it is banned via the "ai-powered"/"ai-driven" forms below.
+# Sources: this spec; GTM OS lib/discipline/drafts.ts BANNED_PHRASES + VOICE_RULES; whiteglove-email copy-formulas.md ("never spam-pattern words").
+platform
+streamline
+streamlined
+automate
+leverage
+seamless
+seamlessly
+game-changing
+game changing
+cutting-edge
+cutting edge
+revolutionize
+revolutionary
+supercharge
+unlock
+synergy
+synergies
+best-in-class
+best in class
+world-class
+world class
+robust
+empower
+empowering
+delve
+hope this finds you well
+hope you're doing well
+hope you are doing well
+hope all is well
+i wanted to reach out
+quick question
+touching base
+touch base
+circle back
+circling back
+just following up
+following up on my
+at your earliest convenience
+don't hesitate
+do not hesitate
+as you may know
+i understand that you
+per my last
+revert back
+in today's
+fast-paced
+fast paced
+state of the art
+state-of-the-art
+thank you for your time and consideration
+i appreciate you taking the time
+furthermore
+moreover
+to that end
+in conclusion
+utilize
+holistic
+bespoke
+elevate
+i came across
+i noticed
+ai-powered
+ai-driven
+ai-enabled
+next-generation
+next generation
+transformative
+disruptive
+innovative
+paradigm
+ecosystem
+scalable
+mission-critical
+turnkey
+end-to-end

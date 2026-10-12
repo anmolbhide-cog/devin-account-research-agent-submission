@@ -1,0 +1,6112 @@
+{
+  "n_customers": 64,
+  "classes": [
+    {
+      "cls": "ai_native_mandate",
+      "customers": 55,
+      "share": 0.86,
+      "median_lead_days": 172
+    },
+    {
+      "cls": "stated_use_case",
+      "customers": 44,
+      "share": 0.69,
+      "median_lead_days": 0
+    },
+    {
+      "cls": "new_leader_champion_role",
+      "customers": 38,
+      "share": 0.59,
+      "median_lead_days": 191
+    },
+    {
+      "cls": "eng_headcount_flat",
+      "customers": 37,
+      "share": 0.58,
+      "median_lead_days": 120
+    },
+    {
+      "cls": "eng_headcount_acceleration",
+      "customers": 35,
+      "share": 0.55,
+      "median_lead_days": 61
+    },
+    {
+      "cls": "customer_why_quote",
+      "customers": 35,
+      "share": 0.55,
+      "median_lead_days": 0
+    },
+    {
+      "cls": "new_cto_cio",
+      "customers": 31,
+      "share": 0.48,
+      "median_lead_days": 151
+    },
+    {
+      "cls": "applied_ai_team",
+      "customers": 31,
+      "share": 0.48,
+      "median_lead_days": 147
+    },
+    {
+      "cls": "headcount_acceleration",
+      "customers": 30,
+      "share": 0.47,
+      "median_lead_days": 2
+    },
+    {
+      "cls": "headcount_flat",
+      "customers": 30,
+      "share": 0.47,
+      "median_lead_days": 3
+    },
+    {
+      "cls": "devin_mention",
+      "customers": 30,
+      "share": 0.47,
+      "median_lead_days": 180
+    },
+    {
+      "cls": "new_blocker_role",
+      "customers": 28,
+      "share": 0.44,
+      "median_lead_days": 182
+    },
+    {
+      "cls": "oncall_toil",
+      "customers": 25,
+      "share": 0.39,
+      "median_lead_days": 332
+    },
+    {
+      "cls": "modernization_program",
+      "customers": 23,
+      "share": 0.36,
+      "median_lead_days": 309
+    },
+    {
+      "cls": "data_platform_migration",
+      "customers": 23,
+      "share": 0.36,
+      "median_lead_days": 334
+    },
+    {
+      "cls": "efficiency_pressure",
+      "customers": 22,
+      "share": 0.34,
+      "median_lead_days": 206
+    },
+    {
+      "cls": "repo_estate_multi_scm",
+      "customers": 21,
+      "share": 0.33,
+      "median_lead_days": 323
+    },
+    {
+      "cls": "earnings_tech_forward",
+      "customers": 20,
+      "share": 0.31,
+      "median_lead_days": 148
+    },
+    {
+      "cls": "devex_platform_org",
+      "customers": 19,
+      "share": 0.3,
+      "median_lead_days": 206
+    },
+    {
+      "cls": "funding_event",
+      "customers": 13,
+      "share": 0.2,
+      "median_lead_days": 175
+    },
+    {
+      "cls": "test_quality_push",
+      "customers": 12,
+      "share": 0.19,
+      "median_lead_days": 361
+    },
+    {
+      "cls": "outsourcing_spend",
+      "customers": 7,
+      "share": 0.11,
+      "median_lead_days": 229
+    },
+    {
+      "cls": "existing_devin_footprint",
+      "customers": 6,
+      "share": 0.09,
+      "median_lead_days": 133
+    },
+    {
+      "cls": "eng_headcount_cut",
+      "customers": 5,
+      "share": 0.08,
+      "median_lead_days": 30
+    },
+    {
+      "cls": "security_backlog",
+      "customers": 5,
+      "share": 0.08,
+      "median_lead_days": 321
+    },
+    {
+      "cls": "hiring_freeze_or_cut",
+      "customers": 4,
+      "share": 0.06,
+      "median_lead_days": 5
+    },
+    {
+      "cls": "ai_tooling_in_jobs",
+      "customers": 4,
+      "share": 0.06,
+      "median_lead_days": 340
+    },
+    {
+      "cls": "regulatory_code_change",
+      "customers": 4,
+      "share": 0.06,
+      "median_lead_days": 346
+    },
+    {
+      "cls": "version_upgrade_wave",
+      "customers": 2,
+      "share": 0.03,
+      "median_lead_days": 361
+    }
+  ],
+  "by_industry": {
+    "IT services": {
+      "headcount_acceleration": 2,
+      "eng_headcount_acceleration": 3,
+      "new_cto_cio": 4,
+      "new_blocker_role": 3,
+      "applied_ai_team": 3,
+      "new_leader_champion_role": 3,
+      "devex_platform_org": 3,
+      "modernization_program": 4,
+      "oncall_toil": 1,
+      "repo_estate_multi_scm": 4,
+      "efficiency_pressure": 1,
+      "ai_native_mandate": 4,
+      "customer_why_quote": 4,
+      "stated_use_case": 4,
+      "headcount_flat": 2,
+      "eng_headcount_flat": 2,
+      "funding_event": 1,
+      "test_quality_push": 2,
+      "data_platform_migration": 2,
+      "security_backlog": 1,
+      "outsourcing_spend": 1,
+      "devin_mention": 2,
+      "regulatory_code_change": 1
+    },
+    "data infrastructure": {
+      "headcount_flat": 1,
+      "eng_headcount_cut": 1,
+      "eng_headcount_acceleration": 1,
+      "new_cto_cio": 1,
+      "data_platform_migration": 1,
+      "oncall_toil": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "fintech": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 2,
+      "eng_headcount_cut": 1,
+      "oncall_toil": 3,
+      "devin_mention": 2,
+      "customer_why_quote": 4,
+      "stated_use_case": 5,
+      "headcount_acceleration": 4,
+      "test_quality_push": 1,
+      "data_platform_migration": 4,
+      "earnings_tech_forward": 2,
+      "security_backlog": 1,
+      "applied_ai_team": 3,
+      "eng_headcount_acceleration": 3,
+      "new_blocker_role": 2,
+      "new_leader_champion_role": 2,
+      "modernization_program": 1,
+      "ai_native_mandate": 3,
+      "outsourcing_spend": 1,
+      "repo_estate_multi_scm": 1
+    },
+    "telecommunications": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "new_blocker_role": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "modernization_program": 1
+    },
+    "stock exchange": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "new_leader_champion_role": 1,
+      "oncall_toil": 1,
+      "modernization_program": 1,
+      "ai_native_mandate": 1,
+      "stated_use_case": 1
+    },
+    "retail": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 2,
+      "customer_why_quote": 1,
+      "stated_use_case": 1,
+      "headcount_flat": 1,
+      "funding_event": 1,
+      "devex_platform_org": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "new_blocker_role": 1,
+      "ai_native_mandate": 1,
+      "modernization_program": 1,
+      "earnings_tech_forward": 1,
+      "efficiency_pressure": 1
+    },
+    "networking": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "applied_ai_team": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "devex_platform_org": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "earnings_tech_forward": 1
+    },
+    "compliance SaaS": {
+      "hiring_freeze_or_cut": 1,
+      "eng_headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "banking": {
+      "headcount_flat": 4,
+      "eng_headcount_flat": 4,
+      "devex_platform_org": 3,
+      "applied_ai_team": 4,
+      "new_cto_cio": 3,
+      "new_leader_champion_role": 2,
+      "new_blocker_role": 3,
+      "ai_native_mandate": 4,
+      "efficiency_pressure": 3,
+      "modernization_program": 4,
+      "devin_mention": 3,
+      "earnings_tech_forward": 2,
+      "funding_event": 1,
+      "oncall_toil": 2,
+      "customer_why_quote": 1,
+      "stated_use_case": 1,
+      "outsourcing_spend": 1,
+      "repo_estate_multi_scm": 2,
+      "eng_headcount_acceleration": 1,
+      "data_platform_migration": 1,
+      "regulatory_code_change": 1,
+      "version_upgrade_wave": 1,
+      "security_backlog": 1
+    },
+    "internet infrastructure": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "new_leader_champion_role": 1,
+      "devex_platform_org": 1,
+      "new_cto_cio": 1,
+      "new_blocker_role": 1,
+      "oncall_toil": 1,
+      "outsourcing_spend": 1,
+      "ai_native_mandate": 1,
+      "modernization_program": 1,
+      "stated_use_case": 1
+    },
+    "enterprise software": {
+      "hiring_freeze_or_cut": 1,
+      "eng_headcount_cut": 1,
+      "new_cto_cio": 2,
+      "devex_platform_org": 2,
+      "new_blocker_role": 2,
+      "test_quality_push": 2,
+      "data_platform_migration": 2,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 2,
+      "efficiency_pressure": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1,
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "oncall_toil": 1,
+      "devin_mention": 1,
+      "outsourcing_spend": 1,
+      "modernization_program": 1
+    },
+    "legal services": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "ai_tooling_in_jobs": 1,
+      "ai_native_mandate": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "web3": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "new_leader_champion_role": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "existing_devin_footprint": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "health tech": {
+      "hiring_freeze_or_cut": 1,
+      "eng_headcount_acceleration": 2,
+      "eng_headcount_cut": 1,
+      "ai_native_mandate": 2,
+      "headcount_acceleration": 1,
+      "applied_ai_team": 1,
+      "new_leader_champion_role": 1,
+      "test_quality_push": 1,
+      "repo_estate_multi_scm": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "hardware": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "applied_ai_team": 1,
+      "new_cto_cio": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "modernization_program": 1,
+      "oncall_toil": 1,
+      "test_quality_push": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "earnings_tech_forward": 1,
+      "stated_use_case": 1
+    },
+    "internet services": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "applied_ai_team": 1,
+      "efficiency_pressure": 1,
+      "devin_mention": 1
+    },
+    "payments": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "new_blocker_role": 1,
+      "ai_native_mandate": 1,
+      "modernization_program": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "consumer hardware": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "data_platform_migration": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "health insurance": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "new_leader_champion_role": 1,
+      "devex_platform_org": 1,
+      "new_blocker_role": 1,
+      "applied_ai_team": 1,
+      "oncall_toil": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1,
+      "modernization_program": 1
+    },
+    "AI search": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1,
+      "stated_use_case": 1
+    },
+    "financial data": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "repo_estate_multi_scm": 1,
+      "test_quality_push": 1,
+      "existing_devin_footprint": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "earnings_tech_forward": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "legal tech": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 2,
+      "funding_event": 1,
+      "ai_native_mandate": 2,
+      "devin_mention": 2,
+      "customer_why_quote": 2,
+      "stated_use_case": 2,
+      "headcount_flat": 1,
+      "applied_ai_team": 1,
+      "new_leader_champion_role": 1,
+      "ai_tooling_in_jobs": 1,
+      "test_quality_push": 1,
+      "repo_estate_multi_scm": 1,
+      "existing_devin_footprint": 1,
+      "oncall_toil": 1
+    },
+    "fintech infrastructure": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "new_leader_champion_role": 1,
+      "devex_platform_org": 1,
+      "new_blocker_role": 1,
+      "applied_ai_team": 1,
+      "oncall_toil": 1,
+      "modernization_program": 1,
+      "ai_native_mandate": 1,
+      "security_backlog": 1,
+      "devin_mention": 1,
+      "earnings_tech_forward": 1,
+      "existing_devin_footprint": 1,
+      "efficiency_pressure": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "media": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "applied_ai_team": 1,
+      "new_blocker_role": 1,
+      "new_leader_champion_role": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1
+    },
+    "aerospace": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "funding_event": 1,
+      "new_cto_cio": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "test_quality_push": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "modernization_program": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "investment banking": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "devex_platform_org": 1,
+      "new_leader_champion_role": 1,
+      "new_cto_cio": 1,
+      "new_blocker_role": 1,
+      "oncall_toil": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1,
+      "security_backlog": 1,
+      "efficiency_pressure": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "commerce": {
+      "headcount_acceleration": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "car rental": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "applied_ai_team": 1,
+      "modernization_program": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1
+    },
+    "insurance": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "new_leader_champion_role": 1,
+      "regulatory_code_change": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "food delivery": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "data_platform_migration": 1,
+      "repo_estate_multi_scm": 1,
+      "oncall_toil": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "earnings_tech_forward": 1,
+      "stated_use_case": 1
+    },
+    "consumer internet": {
+      "headcount_acceleration": 1,
+      "eng_headcount_cut": 1,
+      "eng_headcount_flat": 1,
+      "data_platform_migration": 1,
+      "devex_platform_org": 1,
+      "oncall_toil": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "identity software": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "data_platform_migration": 1,
+      "oncall_toil": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1
+    },
+    "e-commerce": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 2,
+      "new_leader_champion_role": 2,
+      "applied_ai_team": 1,
+      "data_platform_migration": 2,
+      "oncall_toil": 2,
+      "ai_native_mandate": 2,
+      "headcount_flat": 1,
+      "funding_event": 1,
+      "devex_platform_org": 1,
+      "devin_mention": 1,
+      "modernization_program": 1,
+      "efficiency_pressure": 1
+    },
+    "automotive": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_leader_champion_role": 1,
+      "new_cto_cio": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "earnings_tech_forward": 1,
+      "stated_use_case": 1
+    },
+    "securities": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "devex_platform_org": 1,
+      "new_blocker_role": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "new_cto_cio": 1,
+      "repo_estate_multi_scm": 1,
+      "oncall_toil": 1,
+      "data_platform_migration": 1,
+      "regulatory_code_change": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "devin_mention": 1,
+      "existing_devin_footprint": 1
+    },
+    "AI infrastructure": {
+      "headcount_acceleration": 2,
+      "eng_headcount_acceleration": 2,
+      "ai_native_mandate": 2,
+      "efficiency_pressure": 1,
+      "devin_mention": 2,
+      "customer_why_quote": 1,
+      "stated_use_case": 2,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "oncall_toil": 1,
+      "earnings_tech_forward": 1
+    },
+    "databases": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "applied_ai_team": 1,
+      "new_cto_cio": 1,
+      "devex_platform_org": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1,
+      "oncall_toil": 1,
+      "modernization_program": 1,
+      "outsourcing_spend": 1
+    },
+    "consumer goods": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "funding_event": 1,
+      "new_cto_cio": 1,
+      "new_blocker_role": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1,
+      "efficiency_pressure": 1
+    },
+    "semiconductors": {
+      "headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "funding_event": 1,
+      "new_leader_champion_role": 1,
+      "devex_platform_org": 1,
+      "applied_ai_team": 1,
+      "new_blocker_role": 1,
+      "new_cto_cio": 1,
+      "oncall_toil": 1,
+      "ai_tooling_in_jobs": 1,
+      "test_quality_push": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1,
+      "efficiency_pressure": 1,
+      "stated_use_case": 1
+    },
+    "logistics": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "earnings_tech_forward": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "web3 marketplace": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "new_cto_cio": 1,
+      "ai_native_mandate": 1
+    },
+    "data software": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "new_leader_champion_role": 1,
+      "applied_ai_team": 1,
+      "new_cto_cio": 1,
+      "oncall_toil": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_tooling_in_jobs": 1,
+      "existing_devin_footprint": 1,
+      "ai_native_mandate": 1,
+      "efficiency_pressure": 1,
+      "outsourcing_spend": 1,
+      "earnings_tech_forward": 1
+    },
+    "ticketing": {
+      "headcount_acceleration": 1,
+      "earnings_tech_forward": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "grocery e-commerce": {
+      "headcount_acceleration": 1,
+      "eng_headcount_acceleration": 1,
+      "new_leader_champion_role": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "automotive software": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "new_blocker_role": 1,
+      "new_cto_cio": 1,
+      "applied_ai_team": 1,
+      "new_leader_champion_role": 1,
+      "version_upgrade_wave": 1,
+      "repo_estate_multi_scm": 1,
+      "data_platform_migration": 1,
+      "ai_native_mandate": 1,
+      "devin_mention": 1,
+      "efficiency_pressure": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "beverages": {
+      "headcount_flat": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "software": {
+      "hiring_freeze_or_cut": 1,
+      "eng_headcount_flat": 1,
+      "applied_ai_team": 1,
+      "new_cto_cio": 1,
+      "ai_native_mandate": 1,
+      "modernization_program": 1,
+      "devin_mention": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    },
+    "professional services": {
+      "headcount_flat": 1,
+      "eng_headcount_acceleration": 1,
+      "eng_headcount_flat": 1,
+      "new_cto_cio": 1,
+      "applied_ai_team": 1,
+      "new_leader_champion_role": 1,
+      "new_blocker_role": 1,
+      "test_quality_push": 1,
+      "repo_estate_multi_scm": 1,
+      "ai_native_mandate": 1,
+      "customer_why_quote": 1,
+      "stated_use_case": 1
+    }
+  },
+  "edges": [
+    {
+      "customer": "ahead",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ahead",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 151,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ahead",
+      "cls": "new_cto_cio",
+      "days_before": 31,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/aladingohar"
+    },
+    {
+      "customer": "ahead",
+      "cls": "new_blocker_role",
+      "days_before": 0,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/schurpakovich"
+    },
+    {
+      "customer": "ahead",
+      "cls": "applied_ai_team",
+      "days_before": 121,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/michelle-kahan"
+    },
+    {
+      "customer": "ahead",
+      "cls": "new_leader_champion_role",
+      "days_before": 274,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/landonerikstewart"
+    },
+    {
+      "customer": "ahead",
+      "cls": "devex_platform_org",
+      "days_before": 90,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/brian-vermillion-6315589"
+    },
+    {
+      "customer": "ahead",
+      "cls": "modernization_program",
+      "days_before": 352,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4208415120"
+    },
+    {
+      "customer": "ahead",
+      "cls": "oncall_toil",
+      "days_before": 345,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4212817724"
+    },
+    {
+      "customer": "ahead",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 313,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4233591239"
+    },
+    {
+      "customer": "ahead",
+      "cls": "efficiency_pressure",
+      "days_before": 206,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ahead_2_ahead-leadership-alert-were-excited-activity-7358123388860538880-L3NV"
+    },
+    {
+      "customer": "ahead",
+      "cls": "ai_native_mandate",
+      "days_before": 19,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ahead_2_aheadintelligentops-servicenowelite-activity-7434277662208126976-Ki7U"
+    },
+    {
+      "customer": "ahead",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ahead"
+    },
+    {
+      "customer": "ahead",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ahead"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "airbyte",
+      "cls": "eng_headcount_cut",
+      "days_before": 30,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "airbyte",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 30,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "airbyte",
+      "cls": "new_cto_cio",
+      "days_before": 30,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/davin-chia"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "data_platform_migration",
+      "days_before": 220,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4217622070"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "oncall_toil",
+      "days_before": 220,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4217622070"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "ai_native_mandate",
+      "days_before": 99,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/airbytehq_were-hiring-current-open-roles-in-developer-activity-7346976359664992256-n1s9"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "efficiency_pressure",
+      "days_before": 121,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/micheltricot_airbyte-activity-7226549748684460033-VULW"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "devin_mention",
+      "days_before": 119,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/tanmay-sarkar_plot-twist-of-the-year-cognition-just-acquired-activity-7350594879153991680-zl2B"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/airbyte"
+    },
+    {
+      "customer": "airbyte",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/airbyte"
+    },
+    {
+      "customer": "angellist",
+      "cls": "headcount_flat",
+      "days_before": 4,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "angellist",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "angellist",
+      "cls": "eng_headcount_cut",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "angellist",
+      "cls": "oncall_toil",
+      "days_before": 80,
+      "source": "jobs",
+      "url": "https://jobs.lever.co/angellist/78bbf4c8-6f54-4fac-b12a-c86d934a510e"
+    },
+    {
+      "customer": "angellist",
+      "cls": "devin_mention",
+      "days_before": -315,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/josephrothrock_joseph-r-had-been-at-angellist-for-two-months-activity-7461131308245622784-4CY-"
+    },
+    {
+      "customer": "angellist",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/angellist"
+    },
+    {
+      "customer": "angellist",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/angellist"
+    },
+    {
+      "customer": "att",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "att",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "att",
+      "cls": "funding_event",
+      "days_before": 255,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "att",
+      "cls": "new_leader_champion_role",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ramsba"
+    },
+    {
+      "customer": "att",
+      "cls": "applied_ai_team",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ajdileo"
+    },
+    {
+      "customer": "att",
+      "cls": "new_blocker_role",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/johndanielbrady"
+    },
+    {
+      "customer": "att",
+      "cls": "ai_native_mandate",
+      "days_before": 181,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/att_redefining-call-center-careers-at-att-activity-7393666592485732352-vl2v"
+    },
+    {
+      "customer": "att",
+      "cls": "efficiency_pressure",
+      "days_before": 302,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/activity-7232800727243362304-7L88"
+    },
+    {
+      "customer": "att",
+      "cls": "modernization_program",
+      "days_before": 222,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000163/t-3q2025exhibit991.htm"
+    },
+    {
+      "customer": "b3",
+      "cls": "headcount_flat",
+      "days_before": 11,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "b3",
+      "cls": "eng_headcount_flat",
+      "days_before": 52,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "b3",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 52,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "b3",
+      "cls": "new_leader_champion_role",
+      "days_before": 174,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/camila-paulucio-28556260"
+    },
+    {
+      "customer": "b3",
+      "cls": "oncall_toil",
+      "days_before": 228,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4369929452"
+    },
+    {
+      "customer": "b3",
+      "cls": "modernization_program",
+      "days_before": 190,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/felipe-lima-de-souza-7a6564b7_hoje-compartilho-uma-conquista-muito-especial-activity-7435499129419751424-iLIv"
+    },
+    {
+      "customer": "b3",
+      "cls": "ai_native_mandate",
+      "days_before": 320,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/luizasangalli_o-linkedin-virou-um-cemit%C3%A9rio-de-novo-activity-7380921674428276736-lKdb"
+    },
+    {
+      "customer": "b3",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/"
+    },
+    {
+      "customer": "belluna",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "belluna",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "belluna",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html"
+    },
+    {
+      "customer": "belluna",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html"
+    },
+    {
+      "customer": "bilt",
+      "cls": "headcount_acceleration",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "bilt",
+      "cls": "test_quality_push",
+      "days_before": 276,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/qa-automation-engineer-at-bilt-rewards-3809255032"
+    },
+    {
+      "customer": "bilt",
+      "cls": "data_platform_migration",
+      "days_before": 247,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/security-engineer-at-bilt-rewards-3876828871"
+    },
+    {
+      "customer": "bilt",
+      "cls": "oncall_toil",
+      "days_before": 247,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/security-engineer-at-bilt-rewards-3876828871"
+    },
+    {
+      "customer": "bilt",
+      "cls": "earnings_tech_forward",
+      "days_before": 244,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/back-end-engineer-at-bilt-rewards-3778196063"
+    },
+    {
+      "customer": "bilt",
+      "cls": "security_backlog",
+      "days_before": 107,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/devops-engineer-at-bilt-rewards-3999631252"
+    },
+    {
+      "customer": "bilt",
+      "cls": "applied_ai_team",
+      "days_before": 6,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4082686091"
+    },
+    {
+      "customer": "bilt",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/bilt"
+    },
+    {
+      "customer": "bilt",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/bilt"
+    },
+    {
+      "customer": "cisco",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cisco",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cisco",
+      "cls": "new_cto_cio",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/thomas-graf-73104547"
+    },
+    {
+      "customer": "cisco",
+      "cls": "applied_ai_team",
+      "days_before": 212,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/weijiel"
+    },
+    {
+      "customer": "cisco",
+      "cls": "new_leader_champion_role",
+      "days_before": 273,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/phalnanda"
+    },
+    {
+      "customer": "cisco",
+      "cls": "new_blocker_role",
+      "days_before": 243,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/dishaagarwal"
+    },
+    {
+      "customer": "cisco",
+      "cls": "devex_platform_org",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kslundberg"
+    },
+    {
+      "customer": "cisco",
+      "cls": "ai_native_mandate",
+      "days_before": 46,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/cisco_cisconetworking-ai-nvidia-ugcPost-7445531795267330048-A9af"
+    },
+    {
+      "customer": "cisco",
+      "cls": "efficiency_pressure",
+      "days_before": 294,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/cisco_ciscoleap-ciscosaudi-leap25-ugcPost-7294729350917046272-8bqI"
+    },
+    {
+      "customer": "cisco",
+      "cls": "earnings_tech_forward",
+      "days_before": 265,
+      "source": "news",
+      "url": "https://blogs.cisco.com/learning/ai-training-for-network-engineers"
+    },
+    {
+      "customer": "citation",
+      "cls": "hiring_freeze_or_cut",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "citation",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 61,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "citation",
+      "cls": "eng_headcount_flat",
+      "days_before": 61,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "citation",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/thecitationgroup"
+    },
+    {
+      "customer": "citation",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/thecitationgroup"
+    },
+    {
+      "customer": "citi",
+      "cls": "headcount_flat",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "citi",
+      "cls": "eng_headcount_flat",
+      "days_before": 26,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "citi",
+      "cls": "devex_platform_org",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii"
+    },
+    {
+      "customer": "citi",
+      "cls": "applied_ai_team",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nkhlgpt"
+    },
+    {
+      "customer": "citi",
+      "cls": "new_cto_cio",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/091258"
+    },
+    {
+      "customer": "citi",
+      "cls": "new_leader_champion_role",
+      "days_before": 26,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/daniel-walker-b022776"
+    },
+    {
+      "customer": "citi",
+      "cls": "new_blocker_role",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/emanuel-hulbin"
+    },
+    {
+      "customer": "citi",
+      "cls": "ai_native_mandate",
+      "days_before": 363,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/citi_why-citi-is-rolling-out-generative-ai-to-activity-7170780113746259971-ytWI"
+    },
+    {
+      "customer": "citi",
+      "cls": "efficiency_pressure",
+      "days_before": 323,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/citi_at-the-citi-digital-money-symposium-2024-activity-7219264621579227137-eSNW"
+    },
+    {
+      "customer": "citi",
+      "cls": "modernization_program",
+      "days_before": 313,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/citi_as-part-of-a-multi-year-modernization-effort-activity-7138153886845952001-uIaC"
+    },
+    {
+      "customer": "citi",
+      "cls": "devin_mention",
+      "days_before": 353,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/dimas-moreno-garrido_worlds-first-agi-software-engineer-just-shocked-activity-7175966711492308992-MgYh"
+    },
+    {
+      "customer": "citi",
+      "cls": "earnings_tech_forward",
+      "days_before": 192,
+      "source": "news",
+      "url": "https://www.ciodive.com/news/citi-bank-modernization-generative-ai-coding-assistant/737624"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 116,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "new_leader_champion_role",
+      "days_before": 55,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/paul-m-gunter"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "devex_platform_org",
+      "days_before": 330,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/fpicoli"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "new_cto_cio",
+      "days_before": 361,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/dknecht"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "new_blocker_role",
+      "days_before": 86,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/rishabh-pandey-234bb1322"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "oncall_toil",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4165422223"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "outsourcing_spend",
+      "days_before": 363,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4166295898"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "ai_native_mandate",
+      "days_before": 352,
+      "source": "jobs",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/6660802?gh_jid=6660802"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "modernization_program",
+      "days_before": 195,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/cloudflare_cloudflareconnect-ugcPost-7318252178689695744-oZbZ"
+    },
+    {
+      "customer": "cloudflare",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/ai-software-engineer-devin-rolled-out-for-government-use"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "headcount_flat",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cognizant",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 88,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cognizant",
+      "cls": "eng_headcount_flat",
+      "days_before": 88,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "cognizant",
+      "cls": "funding_event",
+      "days_before": 326,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "cognizant",
+      "cls": "applied_ai_team",
+      "days_before": 272,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kris-szukiec"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "devex_platform_org",
+      "days_before": 27,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jasonmckinney"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "new_cto_cio",
+      "days_before": 149,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/yannlegouic"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "new_leader_champion_role",
+      "days_before": 272,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/suhailmukadam"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "new_blocker_role",
+      "days_before": 119,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/aurenmalik"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "modernization_program",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4136984639"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "test_quality_push",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4137168772"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "data_platform_migration",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4137219591"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "security_backlog",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4137220222"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4137220222"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "ai_native_mandate",
+      "days_before": 167,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/cognizant_we-were-thrilled-to-present-tonights-time100-ugcPost-7241664439446384640-3UHn"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "outsourcing_spend",
+      "days_before": 48,
+      "source": "news",
+      "url": "https://news.microsoft.com/source/asia/2025/12/11/cognizant-infosys-tcs-and-wipro-emerge-as-frontier-firms-with-microsoft-deploying-copilot-and-agentic-ai-across-the-enterprise/"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations"
+    },
+    {
+      "customer": "cognizant",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations"
+    },
+    {
+      "customer": "comarch",
+      "cls": "hiring_freeze_or_cut",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "comarch",
+      "cls": "eng_headcount_cut",
+      "days_before": 120,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "comarch",
+      "cls": "new_cto_cio",
+      "days_before": 120,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/bolikowski"
+    },
+    {
+      "customer": "comarch",
+      "cls": "devex_platform_org",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/luksab"
+    },
+    {
+      "customer": "comarch",
+      "cls": "new_blocker_role",
+      "days_before": 243,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/maja-gawrysiuk-98524243"
+    },
+    {
+      "customer": "comarch",
+      "cls": "test_quality_push",
+      "days_before": 361,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4173778797"
+    },
+    {
+      "customer": "comarch",
+      "cls": "data_platform_migration",
+      "days_before": 345,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4190271124"
+    },
+    {
+      "customer": "comarch",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 318,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4212162886"
+    },
+    {
+      "customer": "comarch",
+      "cls": "ai_native_mandate",
+      "days_before": 207,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/comarch_comarch-telecomreview-ai-activity-7344259803981983745-witA"
+    },
+    {
+      "customer": "comarch",
+      "cls": "efficiency_pressure",
+      "days_before": 209,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/comarch_generative-ai-improving-efficiency-and-customer-activity-7283476678406721536-xOPV"
+    },
+    {
+      "customer": "comarch",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/comarch"
+    },
+    {
+      "customer": "comarch",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/comarch"
+    },
+    {
+      "customer": "crosby",
+      "cls": "headcount_acceleration",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "crosby",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 61,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "crosby",
+      "cls": "ai_tooling_in_jobs",
+      "days_before": 202,
+      "source": "jobs",
+      "url": "https://jobs.ashbyhq.com/crosby/e5e089e9-7074-4fd8-99aa-fbb067d0b6cd"
+    },
+    {
+      "customer": "crosby",
+      "cls": "ai_native_mandate",
+      "days_before": 202,
+      "source": "jobs",
+      "url": "https://jobs.ashbyhq.com/crosby/e5e089e9-7074-4fd8-99aa-fbb067d0b6cd"
+    },
+    {
+      "customer": "crosby",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/crosby"
+    },
+    {
+      "customer": "crosby",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/crosby"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "headcount_acceleration",
+      "days_before": 1,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "crossmint",
+      "cls": "eng_headcount_flat",
+      "days_before": 13,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "crossmint",
+      "cls": "new_leader_champion_role",
+      "days_before": 288,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/austin-feight"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "ai_native_mandate",
+      "days_before": 163,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/crossmint-io_were-excited-to-announce-the-acquisition-activity-7222265567095750658-5Fdr"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "devin_mention",
+      "days_before": -203,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/crossmint-io_authorizing-ai-agents-ugcPost-7325598058467966979-_-4a"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "existing_devin_footprint",
+      "days_before": 0,
+      "source": "news",
+      "url": "https://cognition.com/blog/crossmint-devin"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/crossmint-devin"
+    },
+    {
+      "customer": "crossmint",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/crossmint-devin"
+    },
+    {
+      "customer": "curaihealth",
+      "cls": "hiring_freeze_or_cut",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "curaihealth",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 91,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "curaihealth",
+      "cls": "eng_headcount_cut",
+      "days_before": 91,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "curaihealth",
+      "cls": "ai_native_mandate",
+      "days_before": 172,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/curai_generative-ai-is-poised-to-transform-member-activity-7292181643878944768-KE-f"
+    },
+    {
+      "customer": "dell",
+      "cls": "headcount_flat",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "dell",
+      "cls": "eng_headcount_flat",
+      "days_before": 207,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "dell",
+      "cls": "applied_ai_team",
+      "days_before": 177,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nirbuschi"
+    },
+    {
+      "customer": "dell",
+      "cls": "new_cto_cio",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ajmissaghi"
+    },
+    {
+      "customer": "dell",
+      "cls": "new_leader_champion_role",
+      "days_before": 299,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/lucassalter"
+    },
+    {
+      "customer": "dell",
+      "cls": "new_blocker_role",
+      "days_before": 87,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/caroline-miller-4ab0681"
+    },
+    {
+      "customer": "dell",
+      "cls": "modernization_program",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4238205926"
+    },
+    {
+      "customer": "dell",
+      "cls": "oncall_toil",
+      "days_before": 363,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4239888681"
+    },
+    {
+      "customer": "dell",
+      "cls": "test_quality_push",
+      "days_before": 362,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4240625729"
+    },
+    {
+      "customer": "dell",
+      "cls": "data_platform_migration",
+      "days_before": 362,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4240626534"
+    },
+    {
+      "customer": "dell",
+      "cls": "ai_native_mandate",
+      "days_before": 304,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/delltechnologies_dell-ai-factory-transforms-data-centers-ugcPost-7251961149565399041-P7uZ"
+    },
+    {
+      "customer": "dell",
+      "cls": "efficiency_pressure",
+      "days_before": 289,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/johnroese_dell-technologies-blueprint-for-us-ai-global-ugcPost-7305038412791631872-5CbX"
+    },
+    {
+      "customer": "dell",
+      "cls": "earnings_tech_forward",
+      "days_before": 47,
+      "source": "news",
+      "url": "https://www.dell.com/en-us/blog/the-reality-of-enterprise-ai-engineering"
+    },
+    {
+      "customer": "dell",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/series-d"
+    },
+    {
+      "customer": "dena",
+      "cls": "headcount_flat",
+      "days_before": 1,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "dena",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "dena",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "dena",
+      "cls": "new_cto_cio",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kotaroito"
+    },
+    {
+      "customer": "dena",
+      "cls": "applied_ai_team",
+      "days_before": 91,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/seiichiro-sumiyoshi-0a2711a0"
+    },
+    {
+      "customer": "dena",
+      "cls": "efficiency_pressure",
+      "days_before": 296,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ramaadaikalavan_genai-ugcPost-7190714916469669888--QJA"
+    },
+    {
+      "customer": "dena",
+      "cls": "devin_mention",
+      "days_before": -104,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/dena_dena-%E7%9A%84-devin-enterprise-%E5%B0%8E%E5%85%A5-8%E3%81%A4%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AD%E3%83%BC%E3%83%81-activity-7374632805403717633-KZyJ"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ebanx",
+      "cls": "eng_headcount_flat",
+      "days_before": 233,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ebanx",
+      "cls": "new_cto_cio",
+      "days_before": 82,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kalecserp"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "new_blocker_role",
+      "days_before": 143,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/rafaelteixeiracwb"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "ai_native_mandate",
+      "days_before": 278,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ebanx_ebanx-paymentssummit2025-payments-ugcPost-7374622728470994944-f2L2"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "modernization_program",
+      "days_before": 309,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/wizaj_second-half-of-the-year-often-feels-like-activity-7368905477163872258-dUCJ"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "devin_mention",
+      "days_before": 0,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/joaodelvalle_this-is-scott-wu-founder-of-cognition-the-activity-7483973580112777217-TA6o"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ebanx"
+    },
+    {
+      "customer": "ebanx",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ebanx"
+    },
+    {
+      "customer": "eightsleep",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "eightsleep",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "eightsleep",
+      "cls": "data_platform_migration",
+      "days_before": 296,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4072603479"
+    },
+    {
+      "customer": "eightsleep",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/eight-sleep"
+    },
+    {
+      "customer": "eightsleep",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/eight-sleep"
+    },
+    {
+      "customer": "elevance",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "elevance",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "elevance",
+      "cls": "new_cto_cio",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/lakshmi-eleswarpu-a117325"
+    },
+    {
+      "customer": "elevance",
+      "cls": "new_leader_champion_role",
+      "days_before": 212,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/bijitharavindakshan"
+    },
+    {
+      "customer": "elevance",
+      "cls": "devex_platform_org",
+      "days_before": 212,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kalkhambhammettu"
+    },
+    {
+      "customer": "elevance",
+      "cls": "new_blocker_role",
+      "days_before": 243,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jeffreywrightcissp"
+    },
+    {
+      "customer": "elevance",
+      "cls": "applied_ai_team",
+      "days_before": 120,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/prasanna-nithyanandam"
+    },
+    {
+      "customer": "elevance",
+      "cls": "oncall_toil",
+      "days_before": 361,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4244946393"
+    },
+    {
+      "customer": "elevance",
+      "cls": "ai_native_mandate",
+      "days_before": 301,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/sumanth-meenan-_internship-summer2025-hiring-activity-7282603907044806656-tTfA"
+    },
+    {
+      "customer": "elevance",
+      "cls": "earnings_tech_forward",
+      "days_before": 228,
+      "source": "news",
+      "url": "https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/ai-solutions-in-healthcare"
+    },
+    {
+      "customer": "elevance",
+      "cls": "modernization_program",
+      "days_before": 40,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000043/elv-20260331.htm"
+    },
+    {
+      "customer": "endava",
+      "cls": "headcount_flat",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "endava",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 14,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "endava",
+      "cls": "new_cto_cio",
+      "days_before": 318,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/joedunleavy"
+    },
+    {
+      "customer": "endava",
+      "cls": "devex_platform_org",
+      "days_before": 106,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jessie-hochhalter"
+    },
+    {
+      "customer": "endava",
+      "cls": "applied_ai_team",
+      "days_before": 14,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ralucadolhascu"
+    },
+    {
+      "customer": "endava",
+      "cls": "test_quality_push",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4075370904"
+    },
+    {
+      "customer": "endava",
+      "cls": "data_platform_migration",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4076004661"
+    },
+    {
+      "customer": "endava",
+      "cls": "modernization_program",
+      "days_before": 362,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4077153654"
+    },
+    {
+      "customer": "endava",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 353,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4083888449"
+    },
+    {
+      "customer": "endava",
+      "cls": "ai_native_mandate",
+      "days_before": 94,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/endava_last-week-high-above-london-at-the-gherkin-ugcPost-7346200743437041687-L-kS"
+    },
+    {
+      "customer": "endava",
+      "cls": "devin_mention",
+      "days_before": -113,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/chris-metz-au_governed-agentic-engineering-at-scale-endava-activity-7430015844228710400-U3hf"
+    },
+    {
+      "customer": "endava",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/endava"
+    },
+    {
+      "customer": "endava",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/endava"
+    },
+    {
+      "customer": "evinova",
+      "cls": "headcount_acceleration",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "evinova",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 92,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "evinova",
+      "cls": "applied_ai_team",
+      "days_before": 153,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sasha-manohar"
+    },
+    {
+      "customer": "evinova",
+      "cls": "new_leader_champion_role",
+      "days_before": 184,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/safiyah-i"
+    },
+    {
+      "customer": "evinova",
+      "cls": "ai_native_mandate",
+      "days_before": 320,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4188416225"
+    },
+    {
+      "customer": "evinova",
+      "cls": "test_quality_push",
+      "days_before": 212,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4260915412"
+    },
+    {
+      "customer": "evinova",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 212,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4260915412"
+    },
+    {
+      "customer": "evinova",
+      "cls": "devin_mention",
+      "days_before": 180,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/stefanmanastirliu_prodottidigitali-activity-7288131811308658688-VdPJ"
+    },
+    {
+      "customer": "evinova",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/evinova"
+    },
+    {
+      "customer": "evinova",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/evinova"
+    },
+    {
+      "customer": "exa",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "exa",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 177,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "exa",
+      "cls": "funding_event",
+      "days_before": 7,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "exa",
+      "cls": "new_leader_champion_role",
+      "days_before": 56,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/fanli0704"
+    },
+    {
+      "customer": "exa",
+      "cls": "ai_native_mandate",
+      "days_before": 187,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4338311874"
+    },
+    {
+      "customer": "exa",
+      "cls": "earnings_tech_forward",
+      "days_before": 58,
+      "source": "news",
+      "url": "https://www.businessinsider.com/exa-nvidia-ai-search-startup-singapore-expansion-hiring-rebellious-engineers-2026-3"
+    },
+    {
+      "customer": "exa",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/series-d"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "headcount_acceleration",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "eng_headcount_flat",
+      "days_before": 31,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 31,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "funding_event",
+      "days_before": 304,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "new_leader_champion_role",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/annarobbi"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 202,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4250272326"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "test_quality_push",
+      "days_before": 143,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4283155308"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "existing_devin_footprint",
+      "days_before": 133,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4289237243"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "ai_native_mandate",
+      "days_before": 144,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/fefundinfo_fefundinfo-franklintempleton-generativeai-activity-7351248937548242946-P2e5"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "devin_mention",
+      "days_before": -44,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/fefundinfo_innovation-partnership-technologydevelopment-activity-7420470780855001088-zF9k"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "earnings_tech_forward",
+      "days_before": 303,
+      "source": "news",
+      "url": "https://www.fefundinfo.com/insights/major-fe-fundinfo-integration-set-to-slash-costs-and-transform-platform-switching-for-financial-advisers"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/fefundinfo"
+    },
+    {
+      "customer": "fefundinfo",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/fefundinfo"
+    },
+    {
+      "customer": "finch",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "finch",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "finch",
+      "cls": "funding_event",
+      "days_before": 107,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "finch",
+      "cls": "ai_native_mandate",
+      "days_before": 57,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ansel-parikh_the-start-of-a-new-finch-fiscal-year-means-activity-7295187829205123072-AnsY"
+    },
+    {
+      "customer": "finch",
+      "cls": "devin_mention",
+      "days_before": -222,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/bennettnorthcutt_i-shipped-my-pants-cognition-reached-out-activity-7458160791720976384-oUHE"
+    },
+    {
+      "customer": "finch",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/finch"
+    },
+    {
+      "customer": "finch",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/finch"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "headcount_flat",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fiserv",
+      "cls": "eng_headcount_flat",
+      "days_before": 208,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fiserv",
+      "cls": "new_cto_cio",
+      "days_before": 27,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nagnur"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "new_leader_champion_role",
+      "days_before": 300,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sajeevsnair"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "devex_platform_org",
+      "days_before": 147,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/michaelwynston"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "new_blocker_role",
+      "days_before": 147,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/bzielenski"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "applied_ai_team",
+      "days_before": 147,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ambrishverma"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "oncall_toil",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4239585874"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "modernization_program",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4237621267"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "ai_native_mandate",
+      "days_before": 0,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/fiserv_today-fiserv-launched-agentos-the-operating-activity-7460647960956137472-r0zp"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "security_backlog",
+      "days_before": 300,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/nagnur_when-we-embarked-upon-our-ambitious-technology-activity-7296550894546898944-BecJ"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "devin_mention",
+      "days_before": 282,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/activity-7351123837666656258-ORj6"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "earnings_tech_forward",
+      "days_before": 363,
+      "source": "news",
+      "url": "https://www.fiserv.com/en/insights/articles-and-blogs/modernization-as-a-catalyst.html"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "existing_devin_footprint",
+      "days_before": 0,
+      "source": "news",
+      "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-and-cognition-partner-modernize-banking-technology-and"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "efficiency_pressure",
+      "days_before": 32,
+      "source": "news",
+      "url": "https://layoff.today/company/fiserv-solutions"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html"
+    },
+    {
+      "customer": "fiserv",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html"
+    },
+    {
+      "customer": "fox",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fox",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "fox",
+      "cls": "new_cto_cio",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/deanperrine"
+    },
+    {
+      "customer": "fox",
+      "cls": "applied_ai_team",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/frederick-lam-432bb332"
+    },
+    {
+      "customer": "fox",
+      "cls": "new_blocker_role",
+      "days_before": 182,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jason-van-t-hof-329971bb"
+    },
+    {
+      "customer": "fox",
+      "cls": "new_leader_champion_role",
+      "days_before": 335,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/david-robertson-467a6010"
+    },
+    {
+      "customer": "fox",
+      "cls": "ai_native_mandate",
+      "days_before": 302,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/francoisveronatnewfund_time-to-rethink-your-us-expansion-strategy-activity-7322604859059302401-neFk"
+    },
+    {
+      "customer": "fox",
+      "cls": "efficiency_pressure",
+      "days_before": 300,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/laurateclemariam_ai-sftechweek-hsbcs-activity-7250215027960344576-mz4d"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "headcount_flat",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 92,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "funding_event",
+      "days_before": 194,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "new_cto_cio",
+      "days_before": 245,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/davidcspangler"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "new_leader_champion_role",
+      "days_before": 153,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/shyamala-grover"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "new_blocker_role",
+      "days_before": 337,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nathaniel-gale-44310b237"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "test_quality_push",
+      "days_before": 327,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4182108712"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "ai_native_mandate",
+      "days_before": 174,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/geaerospace_at-ge-aerospace-every-employee-has-a-powerful-activity-7244072043086778369-dpN1"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "efficiency_pressure",
+      "days_before": 113,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/geaerospace_geaerospaceinapac-mroap-futureofflight-ugcPost-7379489765680881664-xdRQ"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "modernization_program",
+      "days_before": 178,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ugcPost-7281828282281435137-tQL5"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "devin_mention",
+      "days_before": -121,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/susana-pola-077988b1_did-you-know-ge-aerospace-is-investing-in-activity-7465850979184197632-JwR7"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/geaerospace"
+    },
+    {
+      "customer": "geaerospace",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/geaerospace"
+    },
+    {
+      "customer": "goldman",
+      "cls": "headcount_acceleration",
+      "days_before": 4,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "goldman",
+      "cls": "eng_headcount_flat",
+      "days_before": 10,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "goldman",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 10,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "goldman",
+      "cls": "devex_platform_org",
+      "days_before": 222,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/rajneesh-singh-9993a38"
+    },
+    {
+      "customer": "goldman",
+      "cls": "new_leader_champion_role",
+      "days_before": 191,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sumit-rastogi-07ba4b19"
+    },
+    {
+      "customer": "goldman",
+      "cls": "new_cto_cio",
+      "days_before": 40,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sourabhbodkhe"
+    },
+    {
+      "customer": "goldman",
+      "cls": "new_blocker_role",
+      "days_before": 40,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/kunjan-shah-53b9166"
+    },
+    {
+      "customer": "goldman",
+      "cls": "oncall_toil",
+      "days_before": 332,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/3998809217"
+    },
+    {
+      "customer": "goldman",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 323,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/experienced-software-engineer-equity-derivatives-engineering-global-banking-markets-at-goldman-sachs-4006004607"
+    },
+    {
+      "customer": "goldman",
+      "cls": "ai_native_mandate",
+      "days_before": 331,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/goldman-sachs_a-new-generation-of-ai-tools-and-models-is-activity-7145439383431626752-_2Ve"
+    },
+    {
+      "customer": "goldman",
+      "cls": "security_backlog",
+      "days_before": 321,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/pemckay_generative-ai-continues-to-be-a-challenge-activity-7160731296762114049-cBPp"
+    },
+    {
+      "customer": "goldman",
+      "cls": "efficiency_pressure",
+      "days_before": 333,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/marcoargenti_ai-ugcPost-7129975631877976064-igve"
+    },
+    {
+      "customer": "goldman",
+      "cls": "devin_mention",
+      "days_before": 339,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/wubeshet_machinelearning-studyjams-gdsc-activity-7175221059615375360-wbdQ"
+    },
+    {
+      "customer": "goldman",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin"
+    },
+    {
+      "customer": "goldman",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.ibm.com/think/news/goldman-sachs-first-ai-employee-devin"
+    },
+    {
+      "customer": "gumroad",
+      "cls": "headcount_acceleration",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "gumroad",
+      "cls": "ai_native_mandate",
+      "days_before": 112,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/md-nayemur-rahman-61781724b_im-happy-to-share-that-ive-obtained-a-new-activity-7171375466770096128-oSEb"
+    },
+    {
+      "customer": "gumroad",
+      "cls": "devin_mention",
+      "days_before": -249,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/gumroad_devin-is-the-top-code-contributor-at-e-commerce-activity-7326310870790086657-2O_W"
+    },
+    {
+      "customer": "gumroad",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/gumroad"
+    },
+    {
+      "customer": "gumroad",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/gumroad"
+    },
+    {
+      "customer": "hertz",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "hertz",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "hertz",
+      "cls": "new_leader_champion_role",
+      "days_before": 182,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/paresh-mehta-171b07"
+    },
+    {
+      "customer": "hertz",
+      "cls": "new_blocker_role",
+      "days_before": 31,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jasonturkovich"
+    },
+    {
+      "customer": "hertz",
+      "cls": "applied_ai_team",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/c-emma-njoku-mba"
+    },
+    {
+      "customer": "hertz",
+      "cls": "modernization_program",
+      "days_before": 360,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4245988405"
+    },
+    {
+      "customer": "hertz",
+      "cls": "data_platform_migration",
+      "days_before": 360,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4245988405"
+    },
+    {
+      "customer": "hertz",
+      "cls": "ai_native_mandate",
+      "days_before": 261,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/heramblonkar_hertz-databrickslearning-genai-activity-7303059315223908354-CvrE"
+    },
+    {
+      "customer": "hertz",
+      "cls": "earnings_tech_forward",
+      "days_before": 138,
+      "source": "news",
+      "url": "https://www.processexcellencenetwork.com/automation/news/hertz-drives-process-automation-ai-innovation-with-microsoft-power-platform"
+    },
+    {
+      "customer": "hippo",
+      "cls": "headcount_flat",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "hippo",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 120,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "hippo",
+      "cls": "eng_headcount_flat",
+      "days_before": 120,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "hippo",
+      "cls": "new_leader_champion_role",
+      "days_before": 59,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/eli-zilbershtein"
+    },
+    {
+      "customer": "hippo",
+      "cls": "regulatory_code_change",
+      "days_before": 223,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4270515972"
+    },
+    {
+      "customer": "hippo",
+      "cls": "data_platform_migration",
+      "days_before": 199,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4285239688"
+    },
+    {
+      "customer": "hippo",
+      "cls": "ai_native_mandate",
+      "days_before": 109,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/hippo-insurance_heres-how-insurers-are-using-gen-ai-really-activity-7389417356839796736-SbUP"
+    },
+    {
+      "customer": "hippo",
+      "cls": "devin_mention",
+      "days_before": -122,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/richard-l-mccathron-514a4a4_hippo-deploys-devin-cognitions-ai-software-activity-7475948299838193664-6uGq"
+    },
+    {
+      "customer": "hippo",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/hippo"
+    },
+    {
+      "customer": "hippo",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/hippo"
+    },
+    {
+      "customer": "ifood",
+      "cls": "headcount_acceleration",
+      "days_before": 15,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ifood",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 52,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ifood",
+      "cls": "new_leader_champion_role",
+      "days_before": 325,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jpvmm"
+    },
+    {
+      "customer": "ifood",
+      "cls": "applied_ai_team",
+      "days_before": 295,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ricardoooliveiraa"
+    },
+    {
+      "customer": "ifood",
+      "cls": "data_platform_migration",
+      "days_before": 363,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4305621752"
+    },
+    {
+      "customer": "ifood",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 334,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4318737491"
+    },
+    {
+      "customer": "ifood",
+      "cls": "oncall_toil",
+      "days_before": 329,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4332491032"
+    },
+    {
+      "customer": "ifood",
+      "cls": "ai_native_mandate",
+      "days_before": 222,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ifood-_30-talentos-1-miss%C3%A3o-continuar-escalando-ugcPost-7427022542999281664-GdYl"
+    },
+    {
+      "customer": "ifood",
+      "cls": "devin_mention",
+      "days_before": 204,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/igorfreitascruz_appenddevin-foundations-badge-cognition-activity-7429973030652743680-55ZH"
+    },
+    {
+      "customer": "ifood",
+      "cls": "earnings_tech_forward",
+      "days_before": 148,
+      "source": "news",
+      "url": "https://tech.ifood.com.br/en/back-end/auto-approval-how-ifood-accelerated-code-review-by-33-with-automated-risk-assessment/"
+    },
+    {
+      "customer": "ifood",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/"
+    },
+    {
+      "customer": "infosys",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "infosys",
+      "cls": "eng_headcount_flat",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "infosys",
+      "cls": "new_leader_champion_role",
+      "days_before": 187,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/rajat-kant-tiwari-1557a74"
+    },
+    {
+      "customer": "infosys",
+      "cls": "new_blocker_role",
+      "days_before": 187,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mohammedavaiz"
+    },
+    {
+      "customer": "infosys",
+      "cls": "new_cto_cio",
+      "days_before": 218,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/atulyakrishna"
+    },
+    {
+      "customer": "infosys",
+      "cls": "regulatory_code_change",
+      "days_before": 346,
+      "source": "jobs",
+      "url": "https://in.linkedin.com/jobs/view/payment-consultant-at-infosys-3982722860"
+    },
+    {
+      "customer": "infosys",
+      "cls": "ai_native_mandate",
+      "days_before": 320,
+      "source": "jobs",
+      "url": "https://uk.linkedin.com/jobs/view/data-strategist-at-infosys-3988601911"
+    },
+    {
+      "customer": "infosys",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 319,
+      "source": "jobs",
+      "url": "https://in.linkedin.com/jobs/view/software-architect-node-react-js-at-infosys-4005023858"
+    },
+    {
+      "customer": "infosys",
+      "cls": "modernization_program",
+      "days_before": 336,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/infosys_infosyschina-navigateyournext-forwardwithinfosys-ugcPost-7170659431368577024-NYa1"
+    },
+    {
+      "customer": "infosys",
+      "cls": "devin_mention",
+      "days_before": 340,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/aman-kumar-gupta-86591518b_we-are-an-applied-ai-lab-focused-on-reasoning-activity-7173960369902669824-PE1S"
+    },
+    {
+      "customer": "infosys",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html"
+    },
+    {
+      "customer": "infosys",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html"
+    },
+    {
+      "customer": "itau",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "itau",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "itau",
+      "cls": "funding_event",
+      "days_before": 186,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "itau",
+      "cls": "applied_ai_team",
+      "days_before": 0,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/rcsousa1"
+    },
+    {
+      "customer": "itau",
+      "cls": "new_cto_cio",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/marcio-abdulla"
+    },
+    {
+      "customer": "itau",
+      "cls": "devex_platform_org",
+      "days_before": 335,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/thiagooliveira"
+    },
+    {
+      "customer": "itau",
+      "cls": "modernization_program",
+      "days_before": 340,
+      "source": "jobs",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-pol%C3%ADticas-de-cr%C3%A9dito-sr-%F0%9F%A7%A1%F0%9F%9A%80-at-ita%C3%BA-unibanco-4034549453"
+    },
+    {
+      "customer": "itau",
+      "cls": "oncall_toil",
+      "days_before": 325,
+      "source": "jobs",
+      "url": "https://br.linkedin.com/jobs/view/pessoa-engenheira-de-software-back-end-sr-tech-lead-h%C3%ADbrido-em-s%C3%A3o-paulo-at-ita%C3%BA-unibanco-4045539898"
+    },
+    {
+      "customer": "itau",
+      "cls": "ai_native_mandate",
+      "days_before": 20,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/itau_febrabantech2025-ugcPost-7338683864040595456-_I2A"
+    },
+    {
+      "customer": "itau",
+      "cls": "efficiency_pressure",
+      "days_before": 18,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/brunoss_jvm-performance-and-cost-differences-java-activity-7339689619958947840-NtH_"
+    },
+    {
+      "customer": "itau",
+      "cls": "devin_mention",
+      "days_before": 37,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/tabatadelbrollo_a-intelig%C3%AAncia-artificial-no-desenvolvimento-activity-7300246240611430400--q3i"
+    },
+    {
+      "customer": "itau",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/itau"
+    },
+    {
+      "customer": "itau",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/itau"
+    },
+    {
+      "customer": "linktree",
+      "cls": "headcount_acceleration",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "linktree",
+      "cls": "eng_headcount_cut",
+      "days_before": 12,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "linktree",
+      "cls": "eng_headcount_flat",
+      "days_before": 12,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "linktree",
+      "cls": "data_platform_migration",
+      "days_before": 298,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/staff-backend-engineer-commerce-at-linktree-3905772800"
+    },
+    {
+      "customer": "linktree",
+      "cls": "devex_platform_org",
+      "days_before": 223,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/platform-engineering-manager-at-linktree-3967904065"
+    },
+    {
+      "customer": "linktree",
+      "cls": "oncall_toil",
+      "days_before": 217,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/chief-information-security-officer-at-linktree-3973050399"
+    },
+    {
+      "customer": "linktree",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/linktree"
+    },
+    {
+      "customer": "linktree",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/linktree"
+    },
+    {
+      "customer": "litera",
+      "cls": "headcount_flat",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "litera",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "litera",
+      "cls": "applied_ai_team",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/wblock"
+    },
+    {
+      "customer": "litera",
+      "cls": "new_leader_champion_role",
+      "days_before": 273,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nikhil-deshpande-13ba777"
+    },
+    {
+      "customer": "litera",
+      "cls": "ai_tooling_in_jobs",
+      "days_before": 303,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4112691823"
+    },
+    {
+      "customer": "litera",
+      "cls": "test_quality_push",
+      "days_before": 303,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4112691823"
+    },
+    {
+      "customer": "litera",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 303,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4113037909"
+    },
+    {
+      "customer": "litera",
+      "cls": "ai_native_mandate",
+      "days_before": 249,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4164115868"
+    },
+    {
+      "customer": "litera",
+      "cls": "existing_devin_footprint",
+      "days_before": 240,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4175733621"
+    },
+    {
+      "customer": "litera",
+      "cls": "oncall_toil",
+      "days_before": 198,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4209166310"
+    },
+    {
+      "customer": "litera",
+      "cls": "devin_mention",
+      "days_before": 54,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/cynthiagumbert_customers-litera-activity-7366184180965068801-BZ_T"
+    },
+    {
+      "customer": "litera",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/litera"
+    },
+    {
+      "customer": "litera",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/litera"
+    },
+    {
+      "customer": "lowes",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "lowes",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "lowes",
+      "cls": "funding_event",
+      "days_before": 244,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "lowes",
+      "cls": "devex_platform_org",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/shyam-kumar-palani"
+    },
+    {
+      "customer": "lowes",
+      "cls": "new_leader_champion_role",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/willsaake"
+    },
+    {
+      "customer": "lowes",
+      "cls": "applied_ai_team",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/nicholas-rabiipour-219b0267"
+    },
+    {
+      "customer": "lowes",
+      "cls": "new_blocker_role",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/elopeztello"
+    },
+    {
+      "customer": "lowes",
+      "cls": "ai_native_mandate",
+      "days_before": 111,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/lowe%27s-home-improvement_nrf2026-meridius-builtbyretailersforretailers-activity-7416475337208823808-YLWk"
+    },
+    {
+      "customer": "lowes",
+      "cls": "modernization_program",
+      "days_before": 47,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/rick-adams-b439212b_ai-futureofwork-upskilling-activity-7440351825309896705-kGn2"
+    },
+    {
+      "customer": "lowes",
+      "cls": "earnings_tech_forward",
+      "days_before": 37,
+      "source": "news",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ai-write-code-cant-climb-173116291.html"
+    },
+    {
+      "customer": "lowes",
+      "cls": "efficiency_pressure",
+      "days_before": 108,
+      "source": "news",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/02/13/lowes-layoffs-jobs-technology-retail.html"
+    },
+    {
+      "customer": "lumos",
+      "cls": "headcount_acceleration",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "lumos",
+      "cls": "eng_headcount_flat",
+      "days_before": 91,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "lumos",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 91,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "lumos",
+      "cls": "data_platform_migration",
+      "days_before": 255,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4231986969"
+    },
+    {
+      "customer": "lumos",
+      "cls": "oncall_toil",
+      "days_before": 213,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4259924387"
+    },
+    {
+      "customer": "lumos",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 94,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4319552854"
+    },
+    {
+      "customer": "lumos",
+      "cls": "ai_native_mandate",
+      "days_before": 48,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/lumosidentity_the-end-of-rubber-stamping-introducing-agentic-activity-7404203640032473088-dt7Q"
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 7,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "new_leader_champion_role",
+      "days_before": -205,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/arakakigaston"
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "applied_ai_team",
+      "days_before": 191,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/agustin-acal-63090446"
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "data_platform_migration",
+      "days_before": 216,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4141683232"
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "oncall_toil",
+      "days_before": 167,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4190893443"
+    },
+    {
+      "customer": "mercadolibre",
+      "cls": "ai_native_mandate",
+      "days_before": 25,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/mercadolibre_furyconf-orgullomeli-estoesmeli-ugcPost-7257846054228779009--Ldd"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mercedes",
+      "cls": "eng_headcount_flat",
+      "days_before": 177,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mercedes",
+      "cls": "new_leader_champion_role",
+      "days_before": 26,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/eva-greiner-3716b6291"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "new_cto_cio",
+      "days_before": 26,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/oliver-schmill"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 305,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4254861401"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "ai_native_mandate",
+      "days_before": 104,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_intelligence-redefined-the-new-all-electric-ugcPost-7407751563936702464-MXDc"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "devin_mention",
+      "days_before": -18,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_software-is-at-the-heart-of-our-entire-value-ugcPost-7454424100241825792-ELJI"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "earnings_tech_forward",
+      "days_before": 4,
+      "source": "news",
+      "url": "https://www.automotiveworld.com/news/mercedes-benz-taps-liquid-ai-for-on-device-in-car-ai"
+    },
+    {
+      "customer": "mercedes",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/mercedes-benz-cognition"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "headcount_flat",
+      "days_before": 1,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mizuho",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 87,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mizuho",
+      "cls": "devex_platform_org",
+      "days_before": 301,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/shawn-qureshi"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "new_blocker_role",
+      "days_before": 26,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/guada-vergel-de-dios"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "new_leader_champion_role",
+      "days_before": 57,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sarah-campbell-61029a6"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "applied_ai_team",
+      "days_before": 148,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/davidaufox"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "new_cto_cio",
+      "days_before": 301,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ken-utsunomiya-a054055"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 301,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4198411034"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "oncall_toil",
+      "days_before": 301,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4198411034"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "data_platform_migration",
+      "days_before": 288,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4208461855"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "regulatory_code_change",
+      "days_before": 258,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4229827554"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "ai_native_mandate",
+      "days_before": 89,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/mizuho_sibos2025-ugcPost-7382988391304413184-qBXj"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "efficiency_pressure",
+      "days_before": 167,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/ebharucha_ai-artificialintelligence-innovation-ugcPost-7254110763802361856-vZxY"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "devin_mention",
+      "days_before": 177,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/ramrathi26jbims_learnings-day3-100daychallenge-activity-7349679925416603648-gYlO"
+    },
+    {
+      "customer": "mizuho",
+      "cls": "existing_devin_footprint",
+      "days_before": 0,
+      "source": "news",
+      "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin"
+    },
+    {
+      "customer": "modal",
+      "cls": "headcount_acceleration",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "modal",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 14,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "modal",
+      "cls": "ai_native_mandate",
+      "days_before": 32,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/modal-labs_just-a-regular-thursday-powering-ai-at-metas-activity-7377007592436322304-MxcU"
+    },
+    {
+      "customer": "modal",
+      "cls": "efficiency_pressure",
+      "days_before": 101,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/rebeckastorm_dataengineering-codeefficiency-activity-7230171421958635520-PZxi"
+    },
+    {
+      "customer": "modal",
+      "cls": "devin_mention",
+      "days_before": -263,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/modal-labs_co-founder-and-ceo-of-cognition-scott-wu-ugcPost-7490424641862221824--v-r"
+    },
+    {
+      "customer": "modal",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/modal"
+    },
+    {
+      "customer": "modal",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/modal"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mongodb",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "mongodb",
+      "cls": "new_leader_champion_role",
+      "days_before": 212,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/chandransuchoudhury"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "new_blocker_role",
+      "days_before": 273,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/vpoghosyan"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "applied_ai_team",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/yuan-lin-b4bb10a"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "new_cto_cio",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/deepa-gopinath-a4685015"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "devex_platform_org",
+      "days_before": 273,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sgelardi"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4242869153"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "ai_native_mandate",
+      "days_before": 363,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4243880223"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "oncall_toil",
+      "days_before": 361,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4245518462"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "modernization_program",
+      "days_before": 242,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/mongodbinc_introducing-the-mongodb-application-modernization-ugcPost-7373709799638802432-DLs8"
+    },
+    {
+      "customer": "mongodb",
+      "cls": "outsourcing_spend",
+      "days_before": 229,
+      "source": "news",
+      "url": "https://www.infosys.com/about/alliances/mongodb.html"
+    },
+    {
+      "customer": "natura",
+      "cls": "headcount_flat",
+      "days_before": 20,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "natura",
+      "cls": "eng_headcount_flat",
+      "days_before": 52,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "natura",
+      "cls": "funding_event",
+      "days_before": 175,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "natura",
+      "cls": "new_cto_cio",
+      "days_before": 233,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/gabriel-nishimoto-38b19929"
+    },
+    {
+      "customer": "natura",
+      "cls": "new_blocker_role",
+      "days_before": 233,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ticiano-benetti-74ab2"
+    },
+    {
+      "customer": "natura",
+      "cls": "data_platform_migration",
+      "days_before": 344,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4311457081"
+    },
+    {
+      "customer": "natura",
+      "cls": "ai_native_mandate",
+      "days_before": 315,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/lariarabe_ia-dataintelligence-retail-activity-7386414576373743616-RqhA"
+    },
+    {
+      "customer": "natura",
+      "cls": "earnings_tech_forward",
+      "days_before": 76,
+      "source": "news",
+      "url": "https://www.softwareag.com/en/blog/mainframe-optimization/natural-for-ajax-application-modernization"
+    },
+    {
+      "customer": "natura",
+      "cls": "efficiency_pressure",
+      "days_before": 21,
+      "source": "news",
+      "url": "https://valorinternational.globo.com/business/news/2026/09/01/natura-announces-change-in-leadership-as-part-of-restructuring.ghtml"
+    },
+    {
+      "customer": "nubank",
+      "cls": "headcount_acceleration",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "nubank",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "nubank",
+      "cls": "applied_ai_team",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/aman-gupta1"
+    },
+    {
+      "customer": "nubank",
+      "cls": "new_blocker_role",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/caio-banti-b004538"
+    },
+    {
+      "customer": "nubank",
+      "cls": "new_leader_champion_role",
+      "days_before": 120,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/brunosimioni"
+    },
+    {
+      "customer": "nubank",
+      "cls": "data_platform_migration",
+      "days_before": 11,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4234726773"
+    },
+    {
+      "customer": "nubank",
+      "cls": "modernization_program",
+      "days_before": 309,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/nubank_base-da-linguagem-cobol-voc%C3%AA-sabem-quem-activity-7183818511964651520-0v2Y"
+    },
+    {
+      "customer": "nubank",
+      "cls": "ai_native_mandate",
+      "days_before": 303,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/rodrigo-oliveira-4483a1126_csc-gbs-lideranaexa-activity-7198246078238879744-PMJH"
+    },
+    {
+      "customer": "nubank",
+      "cls": "earnings_tech_forward",
+      "days_before": 104,
+      "source": "news",
+      "url": "https://building.nubank.com/enhancing-engineering-workflows-with-ai-a-real-world-experience"
+    },
+    {
+      "customer": "nubank",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/nubank/"
+    },
+    {
+      "customer": "nubank",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/nubank/"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "nvidia",
+      "cls": "eng_headcount_flat",
+      "days_before": 281,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "nvidia",
+      "cls": "funding_event",
+      "days_before": 85,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "nvidia",
+      "cls": "new_leader_champion_role",
+      "days_before": 250,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/tashfeensuleman"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "devex_platform_org",
+      "days_before": 191,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mbinde"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "applied_ai_team",
+      "days_before": 99,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/snir-havdala"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "new_blocker_role",
+      "days_before": 311,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/julien-s-0945019"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "new_cto_cio",
+      "days_before": 130,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/usha-rengaraju-b570b7a2"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "oncall_toil",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4298186605"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "ai_tooling_in_jobs",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4298199203"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "test_quality_push",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4298188539"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4298188539"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "ai_native_mandate",
+      "days_before": 86,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-sap-are-making-specialized-ai-activity-7460388397564702721-qwcp"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "earnings_tech_forward",
+      "days_before": 19,
+      "source": "news",
+      "url": "https://nvidianews.nvidia.com/news/latest?pStoreID=bizclubgold%252525252525252525252525252525252525252525252525252F1000%252525252525252525252525252525252525252525252527%25252525252525252525252525252525252525252525255B0%25252525252525252525252525252525252525252525255D&page=157"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "efficiency_pressure",
+      "days_before": 105,
+      "source": "news",
+      "url": "https://www.thestreet.com/employment/nvidias-ceo-has-a-blunt-message-on-ai-and-layoffs-in-2026-jensen-huang-layoffs-employments-jobs"
+    },
+    {
+      "customer": "nvidia",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/series-e"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "headcount_flat",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "eng_headcount_flat",
+      "days_before": 179,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "new_blocker_role",
+      "days_before": 240,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/khairudin-pie-48533a5"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "applied_ai_team",
+      "days_before": 363,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/clairegongntu"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "new_leader_champion_role",
+      "days_before": 271,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mayda-lim-b81a466"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "devex_platform_org",
+      "days_before": 28,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/wuyang-cao-5b01569"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "modernization_program",
+      "days_before": 359,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4223433866"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "outsourcing_spend",
+      "days_before": 359,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4223914562"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "oncall_toil",
+      "days_before": 358,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4224516901"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "ai_native_mandate",
+      "days_before": 356,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4226316000"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 356,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4226316000"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "earnings_tech_forward",
+      "days_before": 174,
+      "source": "news",
+      "url": "https://www.theedgesingapore.com/sff/singapore-fintech-festival-2025/ocbc-engineers-bank-future-ai-and-quantum"
+    },
+    {
+      "customer": "ocbcbank",
+      "cls": "efficiency_pressure",
+      "days_before": 6,
+      "source": "news",
+      "url": "https://www.businesstimes.com.sg/companies-markets/dbs-ocbc-uob-shed-nearly-3000-jobs-2025-amid-restructuring-productivity-push"
+    },
+    {
+      "customer": "odyssey",
+      "cls": "headcount_flat",
+      "days_before": 19,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "odyssey",
+      "cls": "eng_headcount_flat",
+      "days_before": 326,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "odyssey",
+      "cls": "data_platform_migration",
+      "days_before": 138,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4411388063"
+    },
+    {
+      "customer": "odyssey",
+      "cls": "ai_native_mandate",
+      "days_before": 105,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/odyssey-logistics-technology_employee-spotlight-josh-thomas-activity-7468320722764038144-I5iq"
+    },
+    {
+      "customer": "odyssey",
+      "cls": "earnings_tech_forward",
+      "days_before": 208,
+      "source": "news",
+      "url": "https://www.odysseylogistics.com/our-technology"
+    },
+    {
+      "customer": "odyssey",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving"
+    },
+    {
+      "customer": "odyssey",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "openrouter",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 207,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "openrouter",
+      "cls": "funding_event",
+      "days_before": 1,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "openrouter",
+      "cls": "new_leader_champion_role",
+      "days_before": 56,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/chris-smith-leads"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "ai_native_mandate",
+      "days_before": 34,
+      "source": "jobs",
+      "url": "https://jobs.ashbyhq.com/openrouter/47c2bcd2-f71c-47a6-831f-a4130d607a7b"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "oncall_toil",
+      "days_before": 34,
+      "source": "jobs",
+      "url": "https://jobs.ashbyhq.com/openrouter/47c2bcd2-f71c-47a6-831f-a4130d607a7b"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "devin_mention",
+      "days_before": 117,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/katy-hammond-%F0%9F%92%9A-04698660_we-made-a-playbook-on-devin-to-prepare-our-activity-7417048984793407488-u_EQ"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "earnings_tech_forward",
+      "days_before": 36,
+      "source": "news",
+      "url": "https://www.datadoghq.com/state-of-ai-engineering/"
+    },
+    {
+      "customer": "openrouter",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://cognition.com/blog/series-d"
+    },
+    {
+      "customer": "opensea",
+      "cls": "headcount_flat",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "opensea",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 61,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "opensea",
+      "cls": "new_cto_cio",
+      "days_before": 244,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/chrismaddern"
+    },
+    {
+      "customer": "opensea",
+      "cls": "ai_native_mandate",
+      "days_before": 110,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/opensea-io_in-conversation-with-hantao-yuan-opensea-activity-7375989766615572480-au2r"
+    },
+    {
+      "customer": "palantir",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "palantir",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "palantir",
+      "cls": "new_leader_champion_role",
+      "days_before": 273,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/wajihuddinomar"
+    },
+    {
+      "customer": "palantir",
+      "cls": "applied_ai_team",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jackcbdobson"
+    },
+    {
+      "customer": "palantir",
+      "cls": "new_cto_cio",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mia-croona-adams-022284b1"
+    },
+    {
+      "customer": "palantir",
+      "cls": "oncall_toil",
+      "days_before": 342,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4255280336"
+    },
+    {
+      "customer": "palantir",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 340,
+      "source": "jobs",
+      "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+    },
+    {
+      "customer": "palantir",
+      "cls": "ai_tooling_in_jobs",
+      "days_before": 340,
+      "source": "jobs",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a"
+    },
+    {
+      "customer": "palantir",
+      "cls": "existing_devin_footprint",
+      "days_before": 340,
+      "source": "jobs",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a"
+    },
+    {
+      "customer": "palantir",
+      "cls": "ai_native_mandate",
+      "days_before": 49,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_sebastian-steinhaeuser-chief-operating-officer-ugcPost-7438275737926885376-vBGb"
+    },
+    {
+      "customer": "palantir",
+      "cls": "efficiency_pressure",
+      "days_before": 305,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/theo-varvadoukas_genaisummit-ai-palantir-activity-7262760228952145921-N1lP"
+    },
+    {
+      "customer": "palantir",
+      "cls": "outsourcing_spend",
+      "days_before": 167,
+      "source": "news",
+      "url": "https://newsroom.accenture.com/news/2025/accenture-and-palantir-expand-global-strategic-partnership-to-drive-ai-reinvention"
+    },
+    {
+      "customer": "palantir",
+      "cls": "earnings_tech_forward",
+      "days_before": 27,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm"
+    },
+    {
+      "customer": "pia",
+      "cls": "headcount_acceleration",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "pia",
+      "cls": "earnings_tech_forward",
+      "days_before": 264,
+      "source": "news",
+      "url": "https://www.crn.com/news/channel-news/2024/channel-chief-tim-coach-out-at-pia"
+    },
+    {
+      "customer": "pia",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html"
+    },
+    {
+      "customer": "pia",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html"
+    },
+    {
+      "customer": "ramp",
+      "cls": "headcount_acceleration",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ramp",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ramp",
+      "cls": "applied_ai_team",
+      "days_before": 355,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-product-designer-applied-ai-at-ramp-3923217102"
+    },
+    {
+      "customer": "ramp",
+      "cls": "data_platform_migration",
+      "days_before": 287,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-ramp-3976015170"
+    },
+    {
+      "customer": "ramp",
+      "cls": "outsourcing_spend",
+      "days_before": 281,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-business-systems-engineer-salesforce-at-ramp-3961365394"
+    },
+    {
+      "customer": "ramp",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 281,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-business-systems-engineer-salesforce-at-ramp-3961365394"
+    },
+    {
+      "customer": "ramp",
+      "cls": "ai_native_mandate",
+      "days_before": 273,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa"
+    },
+    {
+      "customer": "ramp",
+      "cls": "devin_mention",
+      "days_before": 271,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/eglyman_a-subtly-profound-line-from-jiro-dreams-of-activity-7174484035501522944-IQJV"
+    },
+    {
+      "customer": "ramp",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ramp/"
+    },
+    {
+      "customer": "ramp",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ramp/"
+    },
+    {
+      "customer": "ripple",
+      "cls": "headcount_acceleration",
+      "days_before": 2,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ripple",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ripple",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "ripple",
+      "cls": "new_blocker_role",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/david-vignola-b50386"
+    },
+    {
+      "customer": "ripple",
+      "cls": "new_leader_champion_role",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/srobyr"
+    },
+    {
+      "customer": "ripple",
+      "cls": "data_platform_migration",
+      "days_before": 357,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-software-engineering-at-ripple-4010584169"
+    },
+    {
+      "customer": "ripple",
+      "cls": "oncall_toil",
+      "days_before": 357,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-staff-technical-program-manager-at-ripple-4028865313"
+    },
+    {
+      "customer": "ripple",
+      "cls": "ai_native_mandate",
+      "days_before": 16,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/manav-ukani_hackathon-innovation-ai-activity-7258085383421222912-uvhi"
+    },
+    {
+      "customer": "ripple",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/ripple"
+    },
+    {
+      "customer": "rohlik",
+      "cls": "headcount_acceleration",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "rohlik",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 92,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "rohlik",
+      "cls": "new_leader_champion_role",
+      "days_before": 215,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/jankarel"
+    },
+    {
+      "customer": "rohlik",
+      "cls": "ai_native_mandate",
+      "days_before": 182,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/rohlikgroup_techmeetup-ai-engineering-activity-7333420481544372224-3EjU"
+    },
+    {
+      "customer": "rohlik",
+      "cls": "devin_mention",
+      "days_before": 145,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/michael-olsavsky_rohlikgroup-softwareengineering-rohlik-activity-7366867953310474242-Odb1"
+    },
+    {
+      "customer": "rohlik",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/rohlikgroup"
+    },
+    {
+      "customer": "rohlik",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/rohlikgroup"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "headcount_flat",
+      "days_before": 6,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "rvtech",
+      "cls": "eng_headcount_flat",
+      "days_before": 120,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "rvtech",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 120,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "rvtech",
+      "cls": "new_blocker_role",
+      "days_before": 59,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/freitas-felipe"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "new_cto_cio",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/gerard-dwyer-5819832"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "applied_ai_team",
+      "days_before": 59,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/james-philbin-3a816114"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "new_leader_champion_role",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/khaled-bahei-eldin-30601447"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "version_upgrade_wave",
+      "days_before": 361,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4173339003"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 355,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4181668723"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "data_platform_migration",
+      "days_before": 353,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4179954942"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "ai_native_mandate",
+      "days_before": 44,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/activity-7416479169540329472-i_54"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "devin_mention",
+      "days_before": -132,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/teodora-popovic_senior-cloud-engineer-data-platforms-in-activity-7470788508077441024-ruQD"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "efficiency_pressure",
+      "days_before": 299,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000026/rivn-20250331.htm"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/rvtech"
+    },
+    {
+      "customer": "rvtech",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/rvtech"
+    },
+    {
+      "customer": "santander",
+      "cls": "headcount_flat",
+      "days_before": 5,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "santander",
+      "cls": "eng_headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "santander",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "santander",
+      "cls": "applied_ai_team",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/hectorrodes"
+    },
+    {
+      "customer": "santander",
+      "cls": "new_cto_cio",
+      "days_before": 184,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ignacio-bernal-8b33683"
+    },
+    {
+      "customer": "santander",
+      "cls": "new_blocker_role",
+      "days_before": 365,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/stephan-meili-21593061"
+    },
+    {
+      "customer": "santander",
+      "cls": "modernization_program",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://es.linkedin.com/jobs/view/especialista-validaci%C3%B3n-interna-riesgo-de-cr%C3%A9dito-at-santander-4028859458"
+    },
+    {
+      "customer": "santander",
+      "cls": "data_platform_migration",
+      "days_before": 360,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4069157050"
+    },
+    {
+      "customer": "santander",
+      "cls": "regulatory_code_change",
+      "days_before": 354,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4074799831"
+    },
+    {
+      "customer": "santander",
+      "cls": "version_upgrade_wave",
+      "days_before": 345,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4082001314"
+    },
+    {
+      "customer": "santander",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 345,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4082001314"
+    },
+    {
+      "customer": "santander",
+      "cls": "security_backlog",
+      "days_before": 339,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4084138392"
+    },
+    {
+      "customer": "santander",
+      "cls": "ai_native_mandate",
+      "days_before": 98,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/banco-santander_futurewit24-womenintech-betechwithsantander-ugcPost-7242829457625886720-Uk3Y"
+    },
+    {
+      "customer": "santander",
+      "cls": "devin_mention",
+      "days_before": 46,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/ignacio-bernal-8b33683_congratulations-to-the-cognition-team-particularly-activity-7371055825353785344-3TiA"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "headcount_acceleration",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "servicenow",
+      "cls": "eng_headcount_flat",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "servicenow",
+      "cls": "funding_event",
+      "days_before": 45,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "servicenow",
+      "cls": "new_blocker_role",
+      "days_before": 92,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/tarunthakur"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "new_leader_champion_role",
+      "days_before": 335,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/bryon"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "new_cto_cio",
+      "days_before": 0,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mike-bimonte-a6b865"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "applied_ai_team",
+      "days_before": 0,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/wei-huang-64aa171"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "devex_platform_org",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/matthew-iacoviello-b46627"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "test_quality_push",
+      "days_before": 365,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4241791013"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "data_platform_migration",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4242818175"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "oncall_toil",
+      "days_before": 364,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4243024693"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "ai_native_mandate",
+      "days_before": 294,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/servicenow_a-new-standard-of-agentic-ai-is-coming-we-activity-7304852322084405248-jKv3"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "devin_mention",
+      "days_before": 305,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/nirga_everybody-is-talking-about-manus-ai-agent-ugcPost-7307394073760264193-Bi2L"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "outsourcing_spend",
+      "days_before": 26,
+      "source": "news",
+      "url": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-and-Accenture-launch-forward-deployed-engineering-program-to-scale-agentic-AI-across-the-enterprise/default.aspx"
+    },
+    {
+      "customer": "servicenow",
+      "cls": "modernization_program",
+      "days_before": 215,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000305/erq3fy25.htm"
+    },
+    {
+      "customer": "suntoryholdings",
+      "cls": "headcount_flat",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "suntoryholdings",
+      "cls": "eng_headcount_flat",
+      "days_before": 257,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "suntoryholdings",
+      "cls": "new_cto_cio",
+      "days_before": 106,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/takumi-jogo-15563456"
+    },
+    {
+      "customer": "suntoryholdings",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html"
+    },
+    {
+      "customer": "suntoryholdings",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html"
+    },
+    {
+      "customer": "visma",
+      "cls": "hiring_freeze_or_cut",
+      "days_before": 3,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "visma",
+      "cls": "eng_headcount_flat",
+      "days_before": 28,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "visma",
+      "cls": "applied_ai_team",
+      "days_before": 28,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/anneli-vitikainen"
+    },
+    {
+      "customer": "visma",
+      "cls": "new_cto_cio",
+      "days_before": 89,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/janne-poikulainen"
+    },
+    {
+      "customer": "visma",
+      "cls": "ai_native_mandate",
+      "days_before": 300,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/visma_ai-vismaai-makeprogresshappen-ugcPost-7165709110527700992-xBod"
+    },
+    {
+      "customer": "visma",
+      "cls": "modernization_program",
+      "days_before": 290,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/iacobalin_smiling-thats-how-we-concluded-a-3-days-activity-7171150432852021248-c1oO"
+    },
+    {
+      "customer": "visma",
+      "cls": "devin_mention",
+      "days_before": -64,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/alexanderlystad_on-monday-i-spoke-at-microsoft-build-about-activity-7330823428796502016-kiaX"
+    },
+    {
+      "customer": "visma",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure"
+    },
+    {
+      "customer": "visma",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "headcount_flat",
+      "days_before": 0,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "wayfair",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 212,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "wayfair",
+      "cls": "funding_event",
+      "days_before": 19,
+      "source": "funding",
+      "url": null
+    },
+    {
+      "customer": "wayfair",
+      "cls": "new_leader_champion_role",
+      "days_before": 151,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/gaurav-behl"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "oncall_toil",
+      "days_before": 340,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4256396872"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "data_platform_migration",
+      "days_before": 334,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4259181148"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "devex_platform_org",
+      "days_before": 206,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4321167168"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "ai_native_mandate",
+      "days_before": 110,
+      "source": "posts",
+      "url": "https://www.linkedin.com/posts/wayfair_nrf2026-wayfairatwork-activity-7420129420998500352-SR8s"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "devin_mention",
+      "days_before": 278,
+      "source": "devin_mention",
+      "url": "https://www.linkedin.com/posts/sriram-maganti-4b8786193_standout-techcareers-softwareengineering-activity-7349464093545664512-CzE8"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "modernization_program",
+      "days_before": 14,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000119312526229012/d122682dex41.htm"
+    },
+    {
+      "customer": "wayfair",
+      "cls": "efficiency_pressure",
+      "days_before": 102,
+      "source": "filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000027/w-20251231.htm"
+    },
+    {
+      "customer": "wpp",
+      "cls": "headcount_flat",
+      "days_before": 4,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "wpp",
+      "cls": "eng_headcount_acceleration",
+      "days_before": 181,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "wpp",
+      "cls": "eng_headcount_flat",
+      "days_before": 181,
+      "source": "headcount",
+      "url": null
+    },
+    {
+      "customer": "wpp",
+      "cls": "new_cto_cio",
+      "days_before": 61,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/ajbastian"
+    },
+    {
+      "customer": "wpp",
+      "cls": "applied_ai_team",
+      "days_before": 30,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/sheetal-thaker"
+    },
+    {
+      "customer": "wpp",
+      "cls": "new_leader_champion_role",
+      "days_before": 0,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/mike-weiss-a2259327"
+    },
+    {
+      "customer": "wpp",
+      "cls": "new_blocker_role",
+      "days_before": 304,
+      "source": "hires",
+      "url": "https://www.linkedin.com/in/adrian-jackson-8063b88"
+    },
+    {
+      "customer": "wpp",
+      "cls": "test_quality_push",
+      "days_before": 356,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4225408466"
+    },
+    {
+      "customer": "wpp",
+      "cls": "repo_estate_multi_scm",
+      "days_before": 356,
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/4225408466"
+    },
+    {
+      "customer": "wpp",
+      "cls": "ai_native_mandate",
+      "days_before": 338,
+      "source": "jobs",
+      "url": "https://job-boards.greenhouse.io/wpp/jobs/7717464002"
+    },
+    {
+      "customer": "wpp",
+      "cls": "customer_why_quote",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions"
+    },
+    {
+      "customer": "wpp",
+      "cls": "stated_use_case",
+      "days_before": 0,
+      "source": "case_study",
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions"
+    }
+  ],
+  "customers": [
+    {
+      "slug": "ahead",
+      "name": "AHEAD",
+      "industry": "IT services",
+      "conversion": "2026-04-01",
+      "events": 66,
+      "credits": 4.0,
+      "top": [
+        "151c50573ae36a2c",
+        "e495c4cff6ec0eff",
+        "23472e1aba1975a2"
+      ]
+    },
+    {
+      "slug": "airbyte",
+      "name": "Airbyte",
+      "industry": "data infrastructure",
+      "conversion": "2025-12-01",
+      "events": 39,
+      "credits": 1.5,
+      "top": [
+        "31ce7bcdd441a85f",
+        "6c84b66cffe1f586",
+        "3c0b36f4e2cff9e1"
+      ]
+    },
+    {
+      "slug": "angellist",
+      "name": "AngelList",
+      "industry": "fintech",
+      "conversion": "2025-08-01",
+      "events": 10,
+      "credits": 1.0,
+      "top": [
+        "21b1da6e39e76d0c",
+        "af09c7e86255a24f",
+        "692d909f348dd441"
+      ]
+    },
+    {
+      "slug": "att",
+      "name": "AT&T",
+      "industry": "telecommunications",
+      "conversion": "2026-06-01",
+      "events": 41,
+      "credits": 0.0,
+      "top": [
+        "4b8a8cfde4393aef",
+        "d2bc4500c6d65d79",
+        "6b480fca3d73fb35"
+      ]
+    },
+    {
+      "slug": "b3",
+      "name": "B3",
+      "industry": "stock exchange",
+      "conversion": "2026-09-22",
+      "events": 11,
+      "credits": 1.5,
+      "top": [
+        "68f735bc486fadea",
+        "583bcbcfe766d6b0",
+        "5a4d3d494a5aec7a"
+      ]
+    },
+    {
+      "slug": "belluna",
+      "name": "Belluna",
+      "industry": "retail",
+      "conversion": "2025-10-01",
+      "events": 8,
+      "credits": 2.0,
+      "top": [
+        "2bc36d0697e4839d",
+        "70a1460bcaac5947",
+        "0e11efb1c3c81501"
+      ]
+    },
+    {
+      "slug": "bilt",
+      "name": "Bilt",
+      "industry": "fintech",
+      "conversion": "2024-12-01",
+      "events": 27,
+      "credits": 0.0,
+      "top": [
+        "5af80fec1eb9caaf",
+        "710d14643a3f809b",
+        "b79a92c75bb9ff2f"
+      ]
+    },
+    {
+      "slug": "cisco",
+      "name": "Cisco",
+      "industry": "networking",
+      "conversion": "2026-06-01",
+      "events": 55,
+      "credits": 0.0,
+      "top": [
+        "f72c79871a691d09",
+        "239ee5cb6ff62370",
+        "5564cc12347e23f6"
+      ]
+    },
+    {
+      "slug": "citation",
+      "name": "The Citation Group",
+      "industry": "compliance SaaS",
+      "conversion": "2026-01-01",
+      "events": 13,
+      "credits": 0.0,
+      "top": [
+        "b90faee59796dc7c",
+        "5725862616714ce1",
+        "be941622d8864cad"
+      ]
+    },
+    {
+      "slug": "citi",
+      "name": "Citi",
+      "industry": "banking",
+      "conversion": "2025-07-27",
+      "events": 43,
+      "credits": 18.3,
+      "top": [
+        "69422182e0e35c9d",
+        "6186b2c335d2b9b2",
+        "d3bce55e8c5d9c87"
+      ]
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "industry": "internet infrastructure",
+      "conversion": "2026-02-25",
+      "events": 35,
+      "credits": 10.86,
+      "top": [
+        "09b713cd8f1f58f2",
+        "a3632bd2fbb40bf9",
+        "e4e58c55b76aa0f7"
+      ]
+    },
+    {
+      "slug": "cognizant",
+      "name": "Cognizant",
+      "industry": "IT services",
+      "conversion": "2026-01-28",
+      "events": 65,
+      "credits": 17.25,
+      "top": [
+        "1fb170a2956c7b16",
+        "8716983f2027b421",
+        "cae9db938e12bfd0"
+      ]
+    },
+    {
+      "slug": "comarch",
+      "name": "Comarch",
+      "industry": "enterprise software",
+      "conversion": "2026-03-01",
+      "events": 41,
+      "credits": 0.0,
+      "top": [
+        "81085941166abd22",
+        "dc8a69d7861a80c7",
+        "5f785e33a3948c4c"
+      ]
+    },
+    {
+      "slug": "crosby",
+      "name": "Crosby",
+      "industry": "legal services",
+      "conversion": "2026-01-01",
+      "events": 24,
+      "credits": 4.92,
+      "top": [
+        "91917b35adab5e10",
+        "7163223552b5aebb",
+        "47616f2027dd244c"
+      ]
+    },
+    {
+      "slug": "crossmint",
+      "name": "Crossmint",
+      "industry": "web3",
+      "conversion": "2025-01-14",
+      "events": 13,
+      "credits": 4.6,
+      "top": [
+        "4fc9ec61c560dafa",
+        "f5903fa3b817d429",
+        "815c9e43bde2aa94"
+      ]
+    },
+    {
+      "slug": "curaihealth",
+      "name": "Curai Health",
+      "industry": "health tech",
+      "conversion": "2026-01-31",
+      "events": 6,
+      "credits": 5.72,
+      "top": [
+        "590b7cf9679cd6af",
+        "0c77e831a622f7b0",
+        "f2cc36a5fefc51f6"
+      ]
+    },
+    {
+      "slug": "dell",
+      "name": "Dell",
+      "industry": "hardware",
+      "conversion": "2026-05-27",
+      "events": 67,
+      "credits": 4.0,
+      "top": [
+        "7afcbcc2e109a239",
+        "f0c8840206ff5cbf",
+        "bf5c8374135a6640"
+      ]
+    },
+    {
+      "slug": "dena",
+      "name": "DeNA",
+      "industry": "internet services",
+      "conversion": "2025-07-01",
+      "events": 10,
+      "credits": 5.89,
+      "top": [
+        "18c9384e5c7b7f4b",
+        "c9d208b658a45cb5",
+        "75282dcce4733826"
+      ]
+    },
+    {
+      "slug": "ebanx",
+      "name": "EBANX",
+      "industry": "payments",
+      "conversion": "2026-07-22",
+      "events": 30,
+      "credits": 10.48,
+      "top": [
+        "9ce2e35fce89b7ec",
+        "a881356cd0adb63d",
+        "253be527362c10fc"
+      ]
+    },
+    {
+      "slug": "eightsleep",
+      "name": "Eight Sleep",
+      "industry": "consumer hardware",
+      "conversion": "2025-09-01",
+      "events": 7,
+      "credits": 0.0,
+      "top": [
+        "c7234088e13101ad",
+        "816e595e775e7f5a",
+        "cdb6ca6bfab7ff52"
+      ]
+    },
+    {
+      "slug": "elevance",
+      "name": "Elevance Health",
+      "industry": "health insurance",
+      "conversion": "2026-06-01",
+      "events": 39,
+      "credits": 0.0,
+      "top": [
+        "9bf34506a30b9d77",
+        "1894f7b4cd6ae02d",
+        "5863d7903fbd9c3e"
+      ]
+    },
+    {
+      "slug": "endava",
+      "name": "Endava",
+      "industry": "IT services",
+      "conversion": "2025-11-15",
+      "events": 49,
+      "credits": 18.25,
+      "top": [
+        "4b778d1c77288595",
+        "a82cca8dafe8a369",
+        "26bf10aa92cec95e"
+      ]
+    },
+    {
+      "slug": "evinova",
+      "name": "Evinova (AstraZeneca)",
+      "industry": "health tech",
+      "conversion": "2026-02-01",
+      "events": 31,
+      "credits": 1.0,
+      "top": [
+        "cd408e10694cd2b7",
+        "a4a8d32b9bf1e452",
+        "72fe3acd3ab32776"
+      ]
+    },
+    {
+      "slug": "exa",
+      "name": "Exa",
+      "industry": "AI search",
+      "conversion": "2026-05-27",
+      "events": 18,
+      "credits": 6.65,
+      "top": [
+        "3f7ab12d13722ef4",
+        "3a9fc169efe4ce76",
+        "a72d37e08389f8c3"
+      ]
+    },
+    {
+      "slug": "fefundinfo",
+      "name": "FE fundinfo",
+      "industry": "financial data",
+      "conversion": "2026-01-01",
+      "events": 36,
+      "credits": 0.0,
+      "top": [
+        "78cfc5fa15df4687",
+        "ce8833630ff35855",
+        "4b5d47569793033c"
+      ]
+    },
+    {
+      "slug": "finch",
+      "name": "Finch Legal",
+      "industry": "legal tech",
+      "conversion": "2025-10-01",
+      "events": 17,
+      "credits": 0.0,
+      "top": [
+        "b5b1f3a76c39becb",
+        "78e7c51d167b5f00",
+        "1f1d4efa8db4af04"
+      ]
+    },
+    {
+      "slug": "fiserv",
+      "name": "Fiserv",
+      "industry": "fintech infrastructure",
+      "conversion": "2026-05-28",
+      "events": 67,
+      "credits": 17.25,
+      "top": [
+        "b9841af6c4aa45b3",
+        "97b5e7e14102d13f",
+        "7cb1eb158ba5d401"
+      ]
+    },
+    {
+      "slug": "fox",
+      "name": "Fox",
+      "industry": "media",
+      "conversion": "2026-06-01",
+      "events": 22,
+      "credits": 14.69,
+      "top": [
+        "94d5b6d7d37aa0e2",
+        "61a48e8b8a55d9cb",
+        "b4cdd08a0309af2e"
+      ]
+    },
+    {
+      "slug": "geaerospace",
+      "name": "GE Aerospace",
+      "industry": "aerospace",
+      "conversion": "2026-02-01",
+      "events": 50,
+      "credits": 0.0,
+      "top": [
+        "7619d0e7ec61a3f4",
+        "bb8799bc03b7dcf2",
+        "d000cb07f0cbfc58"
+      ]
+    },
+    {
+      "slug": "goldman",
+      "name": "Goldman Sachs",
+      "industry": "investment banking",
+      "conversion": "2025-07-11",
+      "events": 53,
+      "credits": 15.8,
+      "top": [
+        "676af92b75990046",
+        "3847daee682ff6bb",
+        "39e38b144ca69b5c"
+      ]
+    },
+    {
+      "slug": "gumroad",
+      "name": "Gumroad",
+      "industry": "commerce",
+      "conversion": "2024-12-01",
+      "events": 19,
+      "credits": 1.0,
+      "top": [
+        "2166d906017aa580",
+        "c7d080e134b14ffc",
+        "664f9aaec5c5f00a"
+      ]
+    },
+    {
+      "slug": "hertz",
+      "name": "Hertz",
+      "industry": "car rental",
+      "conversion": "2026-06-01",
+      "events": 22,
+      "credits": 0.0,
+      "top": [
+        "e6a2e2460d40b08e",
+        "5ff0eb41416bd8fb",
+        "d84974df308cd53b"
+      ]
+    },
+    {
+      "slug": "hippo",
+      "name": "Hippo",
+      "industry": "insurance",
+      "conversion": "2026-03-01",
+      "events": 19,
+      "credits": 0.0,
+      "top": [
+        "febc763dab94686a",
+        "4e6b43bcc6226065",
+        "6df3b16ae76b2ed7"
+      ]
+    },
+    {
+      "slug": "ifood",
+      "name": "iFood",
+      "industry": "food delivery",
+      "conversion": "2026-09-22",
+      "events": 30,
+      "credits": 9.01,
+      "top": [
+        "f6e70b563b369bfe",
+        "672e6383379e2d17",
+        "c56b0384bc8831d0"
+      ]
+    },
+    {
+      "slug": "infosys",
+      "name": "Infosys",
+      "industry": "IT services",
+      "conversion": "2025-07-07",
+      "events": 39,
+      "credits": 16.71,
+      "top": [
+        "5debe41f08c24705",
+        "cf0ed830c918c49b",
+        "c375229f50c38416"
+      ]
+    },
+    {
+      "slug": "itau",
+      "name": "Itau Unibanco",
+      "industry": "banking",
+      "conversion": "2025-09-01",
+      "events": 48,
+      "credits": 4.0,
+      "top": [
+        "ae61855e175481fb",
+        "38839f904315f5c5",
+        "d7fd0145e2d100f8"
+      ]
+    },
+    {
+      "slug": "linktree",
+      "name": "Linktree",
+      "industry": "consumer internet",
+      "conversion": "2025-02-13",
+      "events": 15,
+      "credits": 4.54,
+      "top": [
+        "d858451c12340bf8",
+        "81ff365ed6a27c7b",
+        "28deb6abcc479108"
+      ]
+    },
+    {
+      "slug": "litera",
+      "name": "Litera",
+      "industry": "legal tech",
+      "conversion": "2025-11-01",
+      "events": 49,
+      "credits": 0.0,
+      "top": [
+        "8a3ddd40c52504de",
+        "c4e03e7f4dfaa854",
+        "d2d92adcb4c63e55"
+      ]
+    },
+    {
+      "slug": "lowes",
+      "name": "Lowe's",
+      "industry": "retail",
+      "conversion": "2026-06-01",
+      "events": 26,
+      "credits": 4.0,
+      "top": [
+        "29ab4711b5f2b8c3",
+        "c164132bbc6bed40",
+        "254bbb4b742647d6"
+      ]
+    },
+    {
+      "slug": "lumos",
+      "name": "Lumos",
+      "industry": "identity software",
+      "conversion": "2026-01-31",
+      "events": 13,
+      "credits": 7.16,
+      "top": [
+        "557a860b80359ec3",
+        "1dae238a87316860",
+        "b4fdd20e07cbef59"
+      ]
+    },
+    {
+      "slug": "mercadolibre",
+      "name": "Mercado Libre",
+      "industry": "e-commerce",
+      "conversion": "2025-09-08",
+      "events": 25,
+      "credits": 9.1,
+      "top": [
+        "46dd6308361d02ca",
+        "b352f6debfe5e1e3",
+        "b174353a976a69d3"
+      ]
+    },
+    {
+      "slug": "mercedes",
+      "name": "Mercedes-Benz",
+      "industry": "automotive",
+      "conversion": "2026-04-27",
+      "events": 32,
+      "credits": 0.0,
+      "top": [
+        "0ae180cbff529057",
+        "6442bc48e4824b30",
+        "ca6b8464474a84ba"
+      ]
+    },
+    {
+      "slug": "mizuho",
+      "name": "Mizuho Securities",
+      "industry": "securities",
+      "conversion": "2026-01-27",
+      "events": 47,
+      "credits": 19.25,
+      "top": [
+        "9d0a0900c82361b6",
+        "80ce17f7d235741b",
+        "88d43295f703314b"
+      ]
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "industry": "AI infrastructure",
+      "conversion": "2025-11-15",
+      "events": 24,
+      "credits": 11.15,
+      "top": [
+        "c9f8545b2ecd31d1",
+        "f478697b9a570ad2",
+        "0a467dda816ba1e0"
+      ]
+    },
+    {
+      "slug": "mongodb",
+      "name": "MongoDB",
+      "industry": "databases",
+      "conversion": "2026-06-01",
+      "events": 50,
+      "credits": 0.0,
+      "top": [
+        "1a965d1144453517",
+        "f6233eb060f29df6",
+        "c4d7702241dcec62"
+      ]
+    },
+    {
+      "slug": "natura",
+      "name": "Natura",
+      "industry": "consumer goods",
+      "conversion": "2026-09-22",
+      "events": 23,
+      "credits": 0.0,
+      "top": [
+        "08e401467b5df65c",
+        "05bfd2df49749726",
+        "c81fc0ce52f7219e"
+      ]
+    },
+    {
+      "slug": "nubank",
+      "name": "Nubank",
+      "industry": "fintech",
+      "conversion": "2025-06-01",
+      "events": 23,
+      "credits": 0.0,
+      "top": [
+        "24749a683ff91a56",
+        "5599043a1b318e30",
+        "e92e480decaaf5f8"
+      ]
+    },
+    {
+      "slug": "nvidia",
+      "name": "Nvidia",
+      "industry": "semiconductors",
+      "conversion": "2026-09-08",
+      "events": 82,
+      "credits": 0.0,
+      "top": [
+        "41c05a26a6e8e970",
+        "94ad177996b58a6d",
+        "ae50a9d9633b9bea"
+      ]
+    },
+    {
+      "slug": "ocbcbank",
+      "name": "OCBC Bank",
+      "industry": "banking",
+      "conversion": "2026-04-29",
+      "events": 28,
+      "credits": 9.85,
+      "top": [
+        "3f7c1009ddeff24b",
+        "c433b68843b35dd8",
+        "f07879cef28ebee0"
+      ]
+    },
+    {
+      "slug": "odyssey",
+      "name": "Odyssey Logistics",
+      "industry": "logistics",
+      "conversion": "2026-09-23",
+      "events": 17,
+      "credits": 0.5,
+      "top": [
+        "59e45031a4dfa64c",
+        "0043da42914bc490",
+        "932da65a8c59d3c1"
+      ]
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "industry": "AI infrastructure",
+      "conversion": "2026-05-27",
+      "events": 19,
+      "credits": 7.95,
+      "top": [
+        "de306620290d5fb3",
+        "ad39c729a6e29b1b",
+        "c1b7c0015c4c9caf"
+      ]
+    },
+    {
+      "slug": "opensea",
+      "name": "OpenSea",
+      "industry": "web3 marketplace",
+      "conversion": "2026-01-31",
+      "events": 7,
+      "credits": 3.74,
+      "top": [
+        "e508ab025b86eab7",
+        "d5b1d6b3e2bb7ef3",
+        "d6283087ef9b9247"
+      ]
+    },
+    {
+      "slug": "palantir",
+      "name": "Palantir",
+      "industry": "data software",
+      "conversion": "2026-06-01",
+      "events": 42,
+      "credits": 2.5,
+      "top": [
+        "d412107efb8ddfdd",
+        "728d562d923d6b9b",
+        "7d2f225d1d2c51fc"
+      ]
+    },
+    {
+      "slug": "pia",
+      "name": "Pia",
+      "industry": "ticketing",
+      "conversion": "2025-03-01",
+      "events": 9,
+      "credits": 3.71,
+      "top": [
+        "150a38e2cc4eecfd",
+        "b8cd7eb7f6fed7f3",
+        "70976d1e825288a4"
+      ]
+    },
+    {
+      "slug": "ramp",
+      "name": "Ramp",
+      "industry": "fintech",
+      "conversion": "2025-05-01",
+      "events": 21,
+      "credits": 0.0,
+      "top": [
+        "decad20fd05b647b",
+        "0ccf38fc62f15c15",
+        "2321fd31ef8058f9"
+      ]
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple",
+      "industry": "fintech",
+      "conversion": "2025-10-01",
+      "events": 24,
+      "credits": 0.0,
+      "top": [
+        "e30a5f285bc19045",
+        "fce5ec3326e03908",
+        "a57000f9331486c8"
+      ]
+    },
+    {
+      "slug": "rohlik",
+      "name": "Rohlik Group",
+      "industry": "grocery e-commerce",
+      "conversion": "2026-02-01",
+      "events": 28,
+      "credits": 3.5,
+      "top": [
+        "372ba066888433b4",
+        "0f8101c89b9dd54b",
+        "520bdf3407167f39"
+      ]
+    },
+    {
+      "slug": "rvtech",
+      "name": "RV Tech (Rivian and VW Group Technologies)",
+      "industry": "automotive software",
+      "conversion": "2026-03-01",
+      "events": 39,
+      "credits": 4.0,
+      "top": [
+        "67b913740952e319",
+        "9e5bf62d76ea7c63",
+        "54326c344ba4763b"
+      ]
+    },
+    {
+      "slug": "santander",
+      "name": "Santander",
+      "industry": "banking",
+      "conversion": "2025-11-01",
+      "events": 52,
+      "credits": 4.0,
+      "top": [
+        "f7740c4b6f297ae2",
+        "05d6ab12e98b1178",
+        "76545de710e46b3b"
+      ]
+    },
+    {
+      "slug": "servicenow",
+      "name": "ServiceNow",
+      "industry": "enterprise software",
+      "conversion": "2026-06-01",
+      "events": 69,
+      "credits": 4.0,
+      "top": [
+        "e9ec43509c2e6a0e",
+        "0217d09c7cd449a3",
+        "41b85e6fe4fac893"
+      ]
+    },
+    {
+      "slug": "suntoryholdings",
+      "name": "Suntory Holdings",
+      "industry": "beverages",
+      "conversion": "2026-07-16",
+      "events": 10,
+      "credits": 2.69,
+      "top": [
+        "6cde6f29b8ed5a85",
+        "1cae037b924c3380",
+        "b594c432c191ed80"
+      ]
+    },
+    {
+      "slug": "visma",
+      "name": "Visma",
+      "industry": "software",
+      "conversion": "2025-05-29",
+      "events": 17,
+      "credits": 10.19,
+      "top": [
+        "267afa13a3bcb573",
+        "762dbdebf172d896",
+        "f1ee6f9f01a4fde5"
+      ]
+    },
+    {
+      "slug": "wayfair",
+      "name": "Wayfair",
+      "industry": "e-commerce",
+      "conversion": "2026-06-01",
+      "events": 39,
+      "credits": 3.5,
+      "top": [
+        "8e55e7da93c1a8af",
+        "342a7b3037a9df22",
+        "0b0366c69979c53f"
+      ]
+    },
+    {
+      "slug": "wpp",
+      "name": "WPP Enterprise Solutions",
+      "industry": "professional services",
+      "conversion": "2026-05-01",
+      "events": 47,
+      "credits": 0.0,
+      "top": [
+        "322fecaa87b77cf3",
+        "59ad46bd329c8f9d",
+        "9b7974b63ba20114"
+      ]
+    }
+  ]
+}

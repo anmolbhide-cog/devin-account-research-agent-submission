@@ -1,0 +1,34 @@
+{
+ "rep_id": "jordan",
+ "linkedin_url": "",
+ "crustdata_person_id": null,
+ "name": "Jordan Example",
+ "headline": "Background not built yet",
+ "current_title": "Sales, Cognition (placeholder)",
+ "company": "Cognition",
+ "location": null,
+ "photo_url": null,
+ "pronoun": null,
+ "about": null,
+ "summary_llm": "Placeholder background for Jordan Example. Paste a LinkedIn URL on the onboarding page with the live API running and Cog will build the real one from Crustdata (about 11 credits).",
+ "schools": [],
+ "jobs": [],
+ "skills": [],
+ "languages": [],
+ "honors": [],
+ "years_of_experience": null,
+ "twitter_url": null,
+ "github_url": null,
+ "posting_themes": [
+  "placeholder"
+ ],
+ "recent_posts": [],
+ "connections": null,
+ "followers": null,
+ "connected_sources": [
+  "placeholder"
+ ],
+ "credits_spent": 0.0,
+ "placeholder": true,
+ "built_at": "2026-10-11T22:28:19+00:00"
+}

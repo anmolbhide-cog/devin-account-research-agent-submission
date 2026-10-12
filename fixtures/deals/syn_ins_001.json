@@ -1,0 +1,28 @@
+{
+  "deal_id": "SYN-INS-001",
+  "company": "Brightwater Mutual (fictional)",
+  "industry_group": "insurance",
+  "closed_at": "2026-02-27",
+  "champion_title": "VP Engineering Platforms and Developer Experience",
+  "economic_buyer_title": "Chief Information Officer",
+  "blocker_titles": [
+    "Head of Model Risk",
+    "Chief Information Security Officer",
+    "Director, Procurement"
+  ],
+  "first_meeting_role": "VP Engineering Platforms and Developer Experience",
+  "meeting_sequence": [
+    "VP Engineering Platforms and Developer Experience",
+    "Chief Information Officer",
+    "Head of Model Risk",
+    "Chief Information Security Officer",
+    "Director, Procurement"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "outsourcing_spend",
+    "devex_platform_org"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

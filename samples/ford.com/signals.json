@@ -1,0 +1,746 @@
+[
+  {
+    "id": "d54a71962d8eefff",
+    "account_domain": "ford.com",
+    "cls": "modernization_program",
+    "claim": "Modernization program: Job post 'Software Engineering Manager' mentions mainframe. Named program COSMOS 'replaces six legacy mainframe applications with a cloud-native solution built on Java and GCP'\u2014specific, current migration.",
+    "quote": "Job ID 71777 Category Enterprise Technology Location India Work Type Hybrid As a Software Engineering Manager within Indirect Purchasing IT, you will lead the design, development, and deployment of COSMOS, a modern global inventory management platform that replaces six legacy mainframe applications with a cloud-native solution built on Java and GCP.",
+    "url": "https://in.indeed.com/viewjob?jk=05570818674eb432",
+    "published_at": "2026-09-30",
+    "contact_id": null,
+    "devin_use_case": "Devin translates mainframe inventory logic into Java/GCP services and generates parity tests for COSMOS.",
+    "proof_point": "itau",
+    "strength": 5,
+    "confidence": 0.943,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://in.indeed.com/viewjob?jk=05570818674eb432",
+        "quote": "Job ID 71777 Category Enterprise Technology Location India Work Type Hybrid As a Software Engineering Manager within Indirect Purchasing IT, you will lead the design, development, and deployment of COSMOS, a modern global inventory management platform that replaces six legacy mainframe applications with a cloud-native solution built on Java and GCP.",
+        "observed_at": "2026-09-30",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:modernization_program:mainframe"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "modernization_program",
+      "seen_in": 17,
+      "of": 46,
+      "lift": 0.78,
+      "median_lead_days": 309,
+      "label": "not predictive",
+      "examples": [
+        {
+          "customer": "Dell",
+          "event_date": "2025-05-27",
+          "days_before_buy": 365,
+          "title": "Job post: Principal Software Engineer (Testing Framework  | Python)",
+          "url": "https://www.linkedin.com/jobs/view/4238205926",
+          "quote": "Knowledge of storage and networking standards (SCSI, SAS, NVMe, NVMe-oF, RDMA, RoCE)."
+        },
+        {
+          "customer": "GE Aerospace",
+          "event_date": "2025-08-13",
+          "days_before_buy": 172,
+          "title": "employee post by Jess Salzbrun (Chief Information Officer, Defense & Systems)",
+          "url": "https://www.linkedin.com/posts/jsalzbrun_geaerospace-hiring-activity-7323367611218505728-XlER",
+          "quote": "The ideal candidate has strong Defense industry experience, familiarity with secure infrastructure modernization programs, and is a customer-driven, culture-first leader."
+        },
+        {
+          "customer": "Itau Unibanco",
+          "event_date": "2025-08-04",
+          "days_before_buy": 28,
+          "title": "employee post by Bruno Passianotto (Principal Software Engineer)",
+          "url": "https://www.linkedin.com/posts/bruno-passianotto-17694360_itauunibanco-ituber-mainframe-activity-7337596097898409984-rj9F",
+          "quote": "Por fim agradecer e me despedir do time do GRBE e da Comunidade  Plataforma Mainframe e Solu\u00e7\u00f5es de Integra\u00e7\u00e3o, onde foi minha casa nesses \u00faltimos 11 anos, sentirei saudades!"
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 4.715
+  },
+  {
+    "id": "5c9df3f1e04dc81a",
+    "account_domain": "ford.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Parshuram Limaye is SVP - Global Head of Cloud Transformation, SRE and Developer Experience (started 2023-09-01). \"SVP - Global Head of Cloud Transformation, SRE and Developer Experience\" is a named DevEx leader who also owns cloud migration.",
+    "quote": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+    "url": "https://www.linkedin.com/in/parshuramlimaye",
+    "published_at": "2023-09-01",
+    "contact_id": "15154851",
+    "devin_use_case": "Use Devin for cloud migration PRs and SRE incident triage under the DevEx leader.",
+    "proof_point": "fefundinfo",
+    "strength": 4,
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "source": "crustdata.person_search",
+        "tier": 2,
+        "url": "https://www.linkedin.com/in/parshuramlimaye",
+        "quote": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+        "observed_at": "2026-10-08",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Developer Experience"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-06-01",
+          "days_before_buy": 99,
+          "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+          "url": "https://www.linkedin.com/in/arunpgupta",
+          "quote": "Director, Open Source Ecosystem and Developer Platform"
+        },
+        {
+          "customer": "Elevance Health",
+          "event_date": "2025-10-01",
+          "days_before_buy": 243,
+          "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+          "url": "https://www.linkedin.com/in/caleb-chandrabose",
+          "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 3.632
+  },
+  {
+    "id": "539a4befcf450ba5",
+    "account_domain": "ford.com",
+    "cls": "modernization_program",
+    "claim": "Modernization program: Job post 'Principal AI Architect' mentions mainframe. Role guides 'modernization of legacy, mainframe, on-premises' systems to support 'AI-assisted and agentic change safely'\u2014explicit agentic modernization intent.",
+    "quote": "The role guides cloud-native architecture and the modernization of legacy, mainframe, on-premises, SaaS, and cloud systems so they can support AI-assisted and agentic change safely.",
+    "url": "https://www.indeed.com/viewjob?jk=88e6c38248b39ab6",
+    "published_at": "2026-10-06",
+    "contact_id": null,
+    "devin_use_case": "Devin executes agentic legacy/mainframe modernization work under the architect's guardrails.",
+    "proof_point": "itau",
+    "strength": 3,
+    "confidence": 0.949,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.indeed.com/viewjob?jk=88e6c38248b39ab6",
+        "quote": "The role guides cloud-native architecture and the modernization of legacy, mainframe, on-premises, SaaS, and cloud systems so they can support AI-assisted and agentic change safely.",
+        "observed_at": "2026-10-06",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:modernization_program:mainframe"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "modernization_program",
+      "seen_in": 17,
+      "of": 46,
+      "lift": 0.78,
+      "median_lead_days": 309,
+      "label": "not predictive",
+      "examples": [
+        {
+          "customer": "Dell",
+          "event_date": "2025-05-27",
+          "days_before_buy": 365,
+          "title": "Job post: Principal Software Engineer (Testing Framework  | Python)",
+          "url": "https://www.linkedin.com/jobs/view/4238205926",
+          "quote": "Knowledge of storage and networking standards (SCSI, SAS, NVMe, NVMe-oF, RDMA, RoCE)."
+        },
+        {
+          "customer": "GE Aerospace",
+          "event_date": "2025-08-13",
+          "days_before_buy": 172,
+          "title": "employee post by Jess Salzbrun (Chief Information Officer, Defense & Systems)",
+          "url": "https://www.linkedin.com/posts/jsalzbrun_geaerospace-hiring-activity-7323367611218505728-XlER",
+          "quote": "The ideal candidate has strong Defense industry experience, familiarity with secure infrastructure modernization programs, and is a customer-driven, culture-first leader."
+        },
+        {
+          "customer": "Itau Unibanco",
+          "event_date": "2025-08-04",
+          "days_before_buy": 28,
+          "title": "employee post by Bruno Passianotto (Principal Software Engineer)",
+          "url": "https://www.linkedin.com/posts/bruno-passianotto-17694360_itauunibanco-ituber-mainframe-activity-7337596097898409984-rj9F",
+          "quote": "Por fim agradecer e me despedir do time do GRBE e da Comunidade  Plataforma Mainframe e Solu\u00e7\u00f5es de Integra\u00e7\u00e3o, onde foi minha casa nesses \u00faltimos 11 anos, sentirei saudades!"
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 2.847
+  },
+  {
+    "id": "880df725a901e239",
+    "account_domain": "ford.com",
+    "cls": "ai_tooling_in_jobs",
+    "claim": "AI coding tools required in jobs: Job post 'Platform Engineering Engineer 3' mentions Cursor. Platform engineering post expects 'AI coding assistants (Claude Code, Copilot, Cursor) integrated into IaC/pipeline workflows'.",
+    "quote": "Toolchain fluency expected: working knowledge of AI coding assistants (Claude Code, Copilot, Cursor) integrated into IaC/pipeline workflows; increasingly listed as a preferred/required skill in senior postings *Required Technical Skills:* * Java/JVM (required for tuning depth), Python/Go/Bash for automation * Cloud: AWS/GCP/Azure (one at expert level); Docker/Kubernetes (CKA-level often expected) * Observability: Prometheus/Grafana, ELK/OpenSearch, Datadog, OpenTelemetry/Jaeger/Zipkin * Networking: DNS, LB, TCP/IP,",
+    "url": "https://in.indeed.com/viewjob?jk=b12d78338f47c571",
+    "published_at": "2026-10-05",
+    "contact_id": null,
+    "devin_use_case": "Devin runs autonomous IaC and pipeline changes, opening PRs for platform engineering teams.",
+    "proof_point": null,
+    "strength": 3,
+    "confidence": 0.948,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://in.indeed.com/viewjob?jk=b12d78338f47c571",
+        "quote": "Toolchain fluency expected: working knowledge of AI coding assistants (Claude Code, Copilot, Cursor) integrated into IaC/pipeline workflows; increasingly listed as a preferred/required skill in senior postings *Required Technical Skills:* * Java/JVM (required for tuning depth), Python/Go/Bash for automation * Cloud: AWS/GCP/Azure (one at expert level); Docker/Kubernetes (CKA-level often expected) * Observability: Prometheus/Grafana, ELK/OpenSearch, Datadog, OpenTelemetry/Jaeger/Zipkin * Networking: DNS, LB, TCP/IP,",
+        "observed_at": "2026-10-05",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:ai_tooling_in_jobs:Cursor"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_tooling_in_jobs",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 321,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2025-09-09",
+          "days_before_buy": 364,
+          "title": "Job post: Senior HPC Support Engineer, InfiniBand - NVLink",
+          "url": "https://www.linkedin.com/jobs/view/4298199203",
+          "quote": "TechnologiesAble to debug networking protocols using tools such as TCPDUMP and Wireshark or similar packet generation and analysis toolsBash/Python scripting abilitiesStrong organizational skills and able to prioritize/multi-task easily with limited supervisionIntegrating AI tools (Cursor, Gemini, ChatGPT, Copilot, Glean, etc.) into your daily workflow.Four-year degree from an accredited University, College, or equivalent experience in Computer Science, or Electrical or Computer Engineering"
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        },
+        {
+          "customer": "Crosby",
+          "event_date": "2025-10-02",
+          "days_before_buy": 91,
+          "title": "Job post: Strategic Project Lead",
+          "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+          "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 2.844
+  },
+  {
+    "id": "096da3d7eb8c60c4",
+    "account_domain": "ford.com",
+    "cls": "ai_native_mandate",
+    "claim": "AI-native engineering mandate: Job post 'Software Engineer (III) - Core Engineer III' mentions AI-native. Core software engineer job requires experience \"w/ AI-native coding tool (Copilot/Cursor/Claude Code)\", showing coding-agent adoption in engineering hiring.",
+    "quote": "w/ AI-native coding tool (Copilot/Cursor/Claude Code) * Working know.",
+    "url": "https://in.indeed.com/viewjob?jk=fe4f29eed5aaa604",
+    "published_at": "2026-10-01",
+    "contact_id": null,
+    "devin_use_case": "Position Devin as the autonomous agent layer beyond Copilot/Cursor for Ford's core engineering teams.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.944,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://in.indeed.com/viewjob?jk=fe4f29eed5aaa604",
+        "quote": "w/ AI-native coding tool (Copilot/Cursor/Claude Code) * Working know.",
+        "observed_at": "2026-10-01",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:ai_native_mandate:AI-native"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_native_mandate",
+      "seen_in": 41,
+      "of": 46,
+      "lift": 1.4,
+      "median_lead_days": 102,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Natura",
+          "event_date": "2026-07-12",
+          "days_before_buy": 72,
+          "title": "employee post by Alexandre Lima (Digital Product Lead)",
+          "url": "https://www.linkedin.com/posts/alexandrelimaa_forumecommercebrasil-ecommerce-ia-activity-7480214045539749888-tIq3",
+          "quote": "Junto com o Ian Borges, da metaKosmos e o Anselmo Sousa da Lojas Marisa vamos conversar sobre o State of Immersive & Agentic Commerce 2026, explorando como IA, realidade aumentada, 3D, XR, CGI e experi\u00eancias phygital est\u00e3o transformando a forma como pessoas e marcas se relacionam no e-commerce."
+        },
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-09-04",
+          "days_before_buy": 4,
+          "title": "company page post by NVIDIA ()",
+          "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-crowdstrike-advance-agentic-cyber-ugcPost-7500673714343145474-ByQD",
+          "quote": "NVIDIA and CrowdStrike are advancing agentic cyber defense with SafeMind, a new family of security models and harnesses built on NVIDIA Nemotron."
+        },
+        {
+          "customer": "Dell",
+          "event_date": "2025-12-18",
+          "days_before_buy": 160,
+          "title": "company page post by Dell Technologies ()",
+          "url": "https://www.linkedin.com/posts/delltechnologies_zoho-is-shaping-the-future-of-business-with-ugcPost-7402608679486660608-6BHU",
+          "quote": "Discover how @Zoho accelerates enterprise and agentic AI adoption with cutting-edge technology."
+        }
+      ]
+    },
+    "deal_weight": 1.2,
+    "rank_score": 3.3984
+  },
+  {
+    "id": "c11a548afd2bcd85",
+    "account_domain": "ford.com",
+    "cls": "existing_devin_footprint",
+    "claim": "Existing Devin footprint: Job post 'Senior AI Software Engineer' mentions Windsurf. Senior AI Software Engineer post names Windsurf alongside Copilot, Cursor, Claude Code as development tools; possible Devin-family footprint.",
+    "quote": "Utilize AI-assisted development tools such as GitHub Copilot, Cursor, Claude Code, Windsurf, or similar solutions to improve development productivity while maintaining code quality and accountability.",
+    "url": "https://in.indeed.com/viewjob?jk=93cdbe4c15e833cc",
+    "published_at": "2026-09-29",
+    "contact_id": null,
+    "devin_use_case": "Expand from Windsurf/AI-assisted IDE usage to autonomous Devin sessions for engineering teams.",
+    "proof_point": null,
+    "strength": 3,
+    "confidence": 0.942,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://in.indeed.com/viewjob?jk=93cdbe4c15e833cc",
+        "quote": "Utilize AI-assisted development tools such as GitHub Copilot, Cursor, Claude Code, Windsurf, or similar solutions to improve development productivity while maintaining code quality and accountability.",
+        "observed_at": "2026-09-29",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:existing_devin_footprint:Windsurf"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "existing_devin_footprint",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 186,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-27",
+          "days_before_buy": 0,
+          "title": "Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019",
+          "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin",
+          "quote": "[artificial intelligence](https://www.fintechobserver.com/tag/artificial-intelligence/)\n\n# Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019\n\n[Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)\n\n#### [Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)"
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        },
+        {
+          "customer": "FE fundinfo",
+          "event_date": "2025-08-21",
+          "days_before_buy": 133,
+          "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+          "url": "https://www.linkedin.com/jobs/view/4289237243",
+          "quote": "You must have prior experience working extensively with AI tools such as Devin, Replit, and Co-pilot."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 2.826
+  },
+  {
+    "id": "0e09d0c5cbb64cf2",
+    "account_domain": "ford.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Employee post: Ghassan Khreis (Global Director CoreOS & Industrial Software Platforms) posted about Platform Engineering. Global Director CoreOS & Industrial Software Platforms hiring 'Director, Core Runtime & Platform Engineering' \u2014 named platform org with leader.",
+    "quote": "I'm excited to share that my team is hiring a\u00a0Director, Core Runtime & Platform Engineering\u00a0to join us at Ford \u2014 and I'd love your help finding the right person (or maybe that's you!).",
+    "url": "https://www.linkedin.com/posts/guskhreis_hiring-ford-platformengineering-ugcPost-7500926996500328448-kOIO",
+    "published_at": "2026-09-04",
+    "contact_id": null,
+    "devin_use_case": "Engage platform engineering leadership on Devin for migrations and upgrades across platform repos.",
+    "proof_point": "fefundinfo",
+    "strength": 3,
+    "confidence": 0.916,
+    "evidence": [
+      {
+        "source": "crustdata.social_post_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/posts/guskhreis_hiring-ford-platformengineering-ugcPost-7500926996500328448-kOIO",
+        "quote": "I'm excited to share that my team is hiring a\u00a0Director, Core Runtime & Platform Engineering\u00a0to join us at Ford \u2014 and I'd love your help finding the right person (or maybe that's you!).",
+        "observed_at": "2026-09-04",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Platform Engineering"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-06-01",
+          "days_before_buy": 99,
+          "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+          "url": "https://www.linkedin.com/in/arunpgupta",
+          "quote": "Director, Open Source Ecosystem and Developer Platform"
+        },
+        {
+          "customer": "Elevance Health",
+          "event_date": "2025-10-01",
+          "days_before_buy": 243,
+          "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+          "url": "https://www.linkedin.com/in/caleb-chandrabose",
+          "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 3.119
+  },
+  {
+    "id": "197f9a8df179e0f3",
+    "account_domain": "ford.com",
+    "cls": "ai_native_mandate",
+    "claim": "AI-native engineering mandate: Employee post: Abhijit Bansal (Director of Software Engineering \u2014 Product Development Engineering & Advance EV) posted about coding agents. Director of Software Engineering describes 'the harness I run my coding agents through' and admits 'where it still falls short'.",
+    "quote": "Put up a new page on the site \u2014 a walkthrough of the harness I run my coding agents through: how work gets routed, what the guardrails check, and an honest score of where it still falls short.",
+    "url": "https://www.linkedin.com/posts/abhijit-bansal_the-harness-abhijit-bansal-foundry-activity-7483014026868846592-MxW4",
+    "published_at": "2026-08-06",
+    "contact_id": null,
+    "devin_use_case": "Pitch Devin as a production-grade coding agent with built-in guardrails, an alternative to the director's homegrown harness.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.885,
+    "evidence": [
+      {
+        "source": "crustdata.social_post_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/posts/abhijit-bansal_the-harness-abhijit-bansal-foundry-activity-7483014026868846592-MxW4",
+        "quote": "Put up a new page on the site \u2014 a walkthrough of the harness I run my coding agents through: how work gets routed, what the guardrails check, and an honest score of where it still falls short.",
+        "observed_at": "2026-08-06",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:ai_native_mandate:coding agents"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_native_mandate",
+      "seen_in": 41,
+      "of": 46,
+      "lift": 1.4,
+      "median_lead_days": 102,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Natura",
+          "event_date": "2026-07-12",
+          "days_before_buy": 72,
+          "title": "employee post by Alexandre Lima (Digital Product Lead)",
+          "url": "https://www.linkedin.com/posts/alexandrelimaa_forumecommercebrasil-ecommerce-ia-activity-7480214045539749888-tIq3",
+          "quote": "Junto com o Ian Borges, da metaKosmos e o Anselmo Sousa da Lojas Marisa vamos conversar sobre o State of Immersive & Agentic Commerce 2026, explorando como IA, realidade aumentada, 3D, XR, CGI e experi\u00eancias phygital est\u00e3o transformando a forma como pessoas e marcas se relacionam no e-commerce."
+        },
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-09-04",
+          "days_before_buy": 4,
+          "title": "company page post by NVIDIA ()",
+          "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-crowdstrike-advance-agentic-cyber-ugcPost-7500673714343145474-ByQD",
+          "quote": "NVIDIA and CrowdStrike are advancing agentic cyber defense with SafeMind, a new family of security models and harnesses built on NVIDIA Nemotron."
+        },
+        {
+          "customer": "Dell",
+          "event_date": "2025-12-18",
+          "days_before_buy": 160,
+          "title": "company page post by Dell Technologies ()",
+          "url": "https://www.linkedin.com/posts/delltechnologies_zoho-is-shaping-the-future-of-business-with-ugcPost-7402608679486660608-6BHU",
+          "quote": "Discover how @Zoho accelerates enterprise and agentic AI adoption with cutting-edge technology."
+        }
+      ]
+    },
+    "deal_weight": 1.2,
+    "rank_score": 3.186
+  },
+  {
+    "id": "db46a19b328d6a74",
+    "account_domain": "ford.com",
+    "cls": "applied_ai_team",
+    "claim": "Applied AI team inside engineering: Employee post: Robert Thomas (Lead Technical Sourcer) posted about AI Engineering. Recruiter references 'Ford's AI Engineering Team in Dearborn, MI', a named AI engineering function that is hiring.",
+    "quote": "You can do all of this and more on Ford's AI Engineering Team in Dearborn, MI.",
+    "url": "https://www.linkedin.com/posts/rthomas982003_weareford-hiring-fordcareers-activity-7482480629390073856-_4_3",
+    "published_at": "2026-08-06",
+    "contact_id": null,
+    "devin_use_case": "Pitch Devin to Ford's AI Engineering Team as an autonomous agent for internal coding workloads.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.885,
+    "evidence": [
+      {
+        "source": "crustdata.social_post_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/posts/rthomas982003_weareford-hiring-fordcareers-activity-7482480629390073856-_4_3",
+        "quote": "You can do all of this and more on Ford's AI Engineering Team in Dearborn, MI.",
+        "observed_at": "2026-08-06",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:applied_ai_team:AI Engineering"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "applied_ai_team",
+      "seen_in": 25,
+      "of": 46,
+      "lift": 1.21,
+      "median_lead_days": 73,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-03-01",
+          "days_before_buy": 191,
+          "title": "Varun NotiBala: Director, Enterprise AI & Digital Transformations",
+          "url": "https://www.linkedin.com/in/varun-notibala",
+          "quote": "Director, Enterprise AI & Digital Transformations"
+        },
+        {
+          "customer": "Dell",
+          "event_date": "2026-03-01",
+          "days_before_buy": 87,
+          "title": "Tibor F.: Head of AI Networking & Telecom Engineering",
+          "url": "https://www.linkedin.com/in/tiborfabryasztalos",
+          "quote": "Head of AI Networking & Telecom Engineering"
+        },
+        {
+          "customer": "RV Tech (Rivian and VW Group Technologies)",
+          "event_date": "2026-01-01",
+          "days_before_buy": 59,
+          "title": "James Philbin: SVP, Autonomy & AI",
+          "url": "https://www.linkedin.com/in/james-philbin-3a816114",
+          "quote": "SVP, Autonomy & AI"
+        }
+      ]
+    },
+    "deal_weight": 1.105,
+    "rank_score": 2.9338
+  },
+  {
+    "id": "1ebf847126ac5e9a",
+    "account_domain": "ford.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Martyn Wiltshire is VP Cloud Platform Engineering Operations (started 2023-05-01). \"VP Cloud Platform Engineering Operations\" names a platform engineering leader, though the role leans toward operations.",
+    "quote": "VP Cloud Platform Engineering Operations",
+    "url": "https://www.linkedin.com/in/martynwiltshire",
+    "published_at": "2023-05-01",
+    "contact_id": "3579806",
+    "devin_use_case": "Use Devin to automate cloud platform migrations and infrastructure code changes.",
+    "proof_point": "fefundinfo",
+    "strength": 3,
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "source": "crustdata.person_search",
+        "tier": 2,
+        "url": "https://www.linkedin.com/in/martynwiltshire",
+        "quote": "VP Cloud Platform Engineering Operations",
+        "observed_at": "2026-10-08",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Platform Engineering"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-06-01",
+          "days_before_buy": 99,
+          "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+          "url": "https://www.linkedin.com/in/arunpgupta",
+          "quote": "Director, Open Source Ecosystem and Developer Platform"
+        },
+        {
+          "customer": "Elevance Health",
+          "event_date": "2025-10-01",
+          "days_before_buy": 243,
+          "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+          "url": "https://www.linkedin.com/in/caleb-chandrabose",
+          "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 2.724
+  },
+  {
+    "id": "7fcb4c2bd1ed3b45",
+    "account_domain": "ford.com",
+    "cls": "oncall_toil",
+    "claim": "On-call toil: Employee post: Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience) posted about toil. SVP of Cloud Transformation, SRE and DevEx says Ford is in the 'era of agentic AI' to handle 'toil' slowing teams.",
+    "quote": "We\u2019ve\u00a0moved past the era of \"AI experiments\" and into the era of agentic AI\u2014tools designed to handle the \"toil\" that often slows our talented teams down.",
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq",
+    "published_at": "2026-05-09",
+    "contact_id": "15154851",
+    "devin_use_case": "Pitch Devin to the SRE/DevEx org for automating engineering toil and incident triage.",
+    "proof_point": "modal",
+    "strength": 3,
+    "confidence": 0.793,
+    "evidence": [
+      {
+        "source": "crustdata.social_post_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq",
+        "quote": "We\u2019ve\u00a0moved past the era of \"AI experiments\" and into the era of agentic AI\u2014tools designed to handle the \"toil\" that often slows our talented teams down.",
+        "observed_at": "2026-05-09",
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:oncall_toil:toil"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "oncall_toil",
+      "seen_in": 16,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 341,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2025-09-09",
+          "days_before_buy": 364,
+          "title": "Job post: System Software Engineer, Content and Delivery",
+          "url": "https://www.linkedin.com/jobs/view/4298186605",
+          "quote": "with Production experience with NVIDIA NIM as a strong plus.Experience in applying SRE principles to automate, enhance reliability, and improve performance in managed software development environments.Familiarity with Python applications and libraries such as Pytorch and Pandas, common error behaviors in GPU compute environments, and how they manifest in common frameworks as well as experience with services commonly used in DLI"
+        },
+        {
+          "customer": "Dell",
+          "event_date": "2025-05-29",
+          "days_before_buy": 363,
+          "title": "Job post: Cybersecurity Incident Response Analyst L3",
+          "url": "https://www.linkedin.com/jobs/view/4239888681",
+          "quote": "Cybersecurity Incident Response Analyst L3"
+        },
+        {
+          "customer": "Wayfair",
+          "event_date": "2025-10-14",
+          "days_before_buy": 230,
+          "title": "employee post by Sangam Sharma (Lead - Early careers and Campus - India)",
+          "url": "https://www.linkedin.com/posts/sangam-talent_techtalk-bits-bphc-ugcPost-7380898693421596672-Kier",
+          "quote": "#Techtalk #BITS #BPHC #Campushiring #Campusrecruitment #Universityrelations #2026placements #Internship #SDE #Devops #SRE #Java #Python #hiring #India #Innovation #AI #GenAI #Wayfair #WayfairIndia #Culture #Impact #Growth #Development #Hyderabad #Bengaluru"
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 2.379
+  },
+  {
+    "id": "a494fbc11c227fdc",
+    "account_domain": "ford.com",
+    "cls": "earnings_tech_forward",
+    "claim": "Earnings call technology-forward statement: Earnings call transcript mentions 'software-defined'. Earnings call cites \"leveraging software-defined vehicles\" and competing against \"fast-moving Chinese OEMs\", implying software velocity pressure. It is generic and undated.",
+    "quote": "Strategic focus is on cost, quality, and leveraging software-defined vehicles, while partnerships and innovation are key to competing globally, especially against fast-moving Chinese OEMs.",
+    "url": "https://stockanalysis.com/stocks/f/transcripts",
+    "published_at": null,
+    "contact_id": null,
+    "devin_use_case": "Speed up Ford's software-defined vehicle engineering by offloading test generation, refactors, and migrations to Devin.",
+    "proof_point": null,
+    "strength": 2,
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "source": "transcript:stockanalysis.com",
+        "tier": 1,
+        "url": "https://stockanalysis.com/stocks/f/transcripts",
+        "quote": "Strategic focus is on cost, quality, and leveraging software-defined vehicles, while partnerships and innovation are key to competing globally, especially against fast-moving Chinese OEMs.",
+        "observed_at": null,
+        "retrieved_at": "2026-10-08T22:20:35+00:00",
+        "extractor": "ara.researchers.signals:earnings_tech_forward:software-defined"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "earnings_tech_forward",
+      "seen_in": 15,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 167,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2026-08-20",
+          "days_before_buy": 19,
+          "title": "Latest News | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/latest?pStoreID=bizclubgold%252525252525252525252525252525252525252525252525252F1000%252525252525252525252525252525252525252525252527%25252525252525252525252525252525252525252525255B0%25252525252525252525252525252525252525252525255D&page=157",
+          "quote": "It underpins cloud computing, financial services, manufacturing, telecommunications, government and internet services by making technology accessible and observable to communities of ...\n\n[Read Blog](https://blogs.nvidia.com/blog/open-secure-ai-alliance/)\n\nJuly 26, 2026\n\n### [NVIDIA Harnesses Vera C"
+        },
+        {
+          "customer": "Dell",
+          "event_date": "2026-04-10",
+          "days_before_buy": 47,
+          "title": "The Reality of Enterprise AI Engineering | Dell",
+          "url": "https://www.dell.com/en-us/blog/the-reality-of-enterprise-ai-engineering",
+          "quote": "+ Workloads\n        \n        - Back\n        - Workloads\n        - View All Workloads\n        - Data Management\n        - Edge Solutions\n        - Kubernetes & Containers\n        - Multicloud Solutions\n        - Security Solutions\n        - Virtual Desktop Infrastructure\n    + Industry\n    + Dell APE"
+        },
+        {
+          "customer": "Mercedes-Benz",
+          "event_date": "2026-04-23",
+          "days_before_buy": 4,
+          "title": "Mercedes-Benz taps Liquid AI for on-device in-car AI | Automotive World",
+          "url": "https://www.automotiveworld.com/news/mercedes-benz-taps-liquid-ai-for-on-device-in-car-ai",
+          "quote": "[Home](https://www.automotiveworld.com/) \u203a [News](https://www.automotiveworld.com/news/) \u203a Mercedes-Benz taps Liquid AI for on-device in-car AI\n\n# Mercedes-Benz taps Liquid AI for on-device in-car AI\n\nMercedes-Benz is scaling on-device generative AI in North America through a multi-year partnership "
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 1.9
+  }
+]

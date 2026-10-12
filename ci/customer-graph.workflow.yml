@@ -1,0 +1,108 @@
+# A signed contract becomes a one-line edit to context/customers.yaml (by hand, or by the CRM webhook in ara/api.py).
+# This workflow turns that edit into a reviewed pull request: dossier for the new customer, aggregate graph,
+# re-learned industry archetypes, refreshed signal hierarchy. A person merges the PR; the merged context is what the
+# next `ara research <domain>` run uses. Nothing is committed to main by the bot.
+name: customer-graph
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - context/customers.yaml
+  workflow_dispatch:
+    inputs:
+      force:
+        description: rebuild every dossier, not only new customers (spends credits)
+        type: boolean
+        default: false
+      backtest:
+        description: rerun the signal backtest to refresh HIERARCHY.md (spends credits)
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: customer-graph
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CRUSTDATA_API_KEY: ${{ secrets.CRUSTDATA_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PARALLEL_API_KEY: ${{ secrets.PARALLEL_API_KEY }}
+      ARA_CREDIT_BUDGET: "150"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install
+        run: |
+          uv venv .venv --python 3.12
+          uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Restore API cache (replays are free)
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ara-cache-${{ github.run_id }}
+          restore-keys: |
+            ara-cache-
+
+      - name: Build dossiers for new customers
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            .venv/bin/ara customers graph --all --force -v
+          else
+            .venv/bin/ara customers graph --new-only -v
+          fi
+
+      - name: Re-learn industry archetypes (and hierarchy)
+        run: |
+          if [ "${{ inputs.backtest }}" != "false" ]; then
+            .venv/bin/ara customers archetypes --backtest -v
+          else
+            .venv/bin/ara customers archetypes -v
+          fi
+
+      - name: Summarise
+        run: |
+          {
+            echo "## Archetypes"
+            cat context/archetypes/README.md
+            echo
+            echo "## Customer graph"
+            head -40 context/signals/customers/CUSTOMER_GRAPH.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open pull request with the regenerated context
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/customer-graph
+          delete-branch: true
+          commit-message: "context: regenerate customer dossiers, archetypes and hierarchy"
+          title: "Customer graph: new closed-won customer(s) -> dossier, archetypes, hierarchy"
+          body: |
+            Automated by `.github/workflows/customer-graph.yml` after a change to `context/customers.yaml`.
+
+            Review before merging: the dossier(s) under `context/signals/customers/`, the archetype tables in
+            `context/archetypes/README.md` (seed vs evidence is labelled per row), and `context/signals/HIERARCHY.md`.
+            Merging changes what the next `ara research <domain>` run does for lookalike accounts; nothing is sent anywhere.
+          labels: context, customer-graph
+          add-paths: |
+            context/signals/customers/
+            context/signals/customers/CUSTOMER_GRAPH.md
+            context/archetypes/
+            context/signals/HIERARCHY.md
+            context/signals/weights.yaml

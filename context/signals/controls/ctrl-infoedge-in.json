@@ -1,0 +1,173 @@
+{
+  "slug": "ctrl-infoedge-in",
+  "name": "Info Edge India Ltd",
+  "domain": "infoedge.in",
+  "is_customer": false,
+  "paired_with": "ripple",
+  "industry": "Technology, Information and Internet",
+  "industry_crustdata": "Technology, Information and Internet",
+  "employee_range": "1001-5000",
+  "company_id": 2196,
+  "conversion_date": "2025-10-01",
+  "window_start": "2024-10-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "d56b6fa5bcc4a1a7",
+      "slug": "ctrl-infoedge-in",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-09-29",
+      "title": "Headcount 5470 -> 5763 (+5.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 5.4
+      }
+    },
+    {
+      "id": "e6a97c282df0f5ca",
+      "slug": "ctrl-infoedge-in",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Information Technology headcount 246 -> 285 (+15.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 15.9
+      }
+    },
+    {
+      "id": "d3776c5652b6edfb",
+      "slug": "ctrl-infoedge-in",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Engineering headcount 796 -> 886 (+11.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 11.3
+      }
+    },
+    {
+      "id": "1d11ec5ab9b89fde",
+      "slug": "ctrl-infoedge-in",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Dipti Sharma: Executive Vice President - Naukri AI HR Solutions",
+      "quote": "Executive Vice President - Naukri AI HR Solutions",
+      "url": "https://www.linkedin.com/in/dipti-sharma-9477919",
+      "tier": 2,
+      "days_before_conversion": 122,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "6df73a5a01a4bb65",
+      "slug": "ctrl-infoedge-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Vinod Sharma: Vice President Techops and Network Security",
+      "quote": "Vice President Techops and Network Security",
+      "url": "https://www.linkedin.com/in/vinod-sharma-39454b21",
+      "tier": 2,
+      "days_before_conversion": 183,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "81f8ff9e51bef12f",
+      "slug": "ctrl-infoedge-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "company page post by Info Edge India Ltd ()",
+      "quote": "#AIEdge\u00a0#InfoEdge #Naukri #GenAI\u00a0#AIinSales\u00a0#FutureOfSales",
+      "url": "https://www.linkedin.com/posts/info-edge-india-ltd_aiedge-infoedge-naukri-activity-7348236906247135232-jNtO",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 637
+      }
+    },
+    {
+      "id": "a367e0e94ab04c10",
+      "slug": "ctrl-infoedge-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-10",
+      "title": "company page post by Info Edge India Ltd ()",
+      "quote": "#AIEdge\u00a0#AIinSales\u00a0#GenAI\u00a0#SalesTransformation\u00a0#Naukri #InfoEdge",
+      "url": "https://www.linkedin.com/posts/info-edge-india-ltd_aiedge-aiinsales-genai-ugcPost-7353678164981637122-050v",
+      "tier": 1,
+      "days_before_conversion": 21,
+      "meta": {
+        "reactions": 635
+      }
+    },
+    {
+      "id": "6b3b9f7a1dd62b4f",
+      "slug": "ctrl-infoedge-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "company page post by Info Edge India Ltd ()",
+      "quote": "Over 40 participants across various functions rolled up their sleeves, explored agentic AI, and left inspired to reimagine how they work.",
+      "url": "https://www.linkedin.com/posts/info-edge-india-ltd_infoedge-aiverse-byoa-activity-7350817412356722688-AxFO",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 575
+      }
+    },
+    {
+      "id": "290457cdd568e188",
+      "slug": "ctrl-infoedge-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-28",
+      "title": "employee post by Dake Rajkumar (Senior Software Engineer)",
+      "quote": "\u2705 Dive deep into real-world applications of GenAI",
+      "url": "https://www.linkedin.com/posts/dake-rajkumar-102670244_generativeai-techinternship-aiinnovation-activity-7345764250948116482-AJbf",
+      "tier": 1,
+      "days_before_conversion": 34,
+      "meta": {
+        "reactions": 143
+      }
+    },
+    {
+      "id": "a490d194d392be35",
+      "slug": "ctrl-infoedge-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Snehal Kumar (Executive Vice President of Product)",
+      "quote": "No one should have any excuse of not using GenAI now (except for Vodafone/Jio folks, your excuses will be counted as genuine \ud83d\ude02)",
+      "url": "https://www.linkedin.com/posts/snehalkumar2013_got-1yr-perplexity-pro-subscription-for-free-activity-7351438735546241024-vytE",
+      "tier": 1,
+      "days_before_conversion": 61,
+      "meta": {
+        "reactions": 80
+      }
+    }
+  ],
+  "credits": 5.74,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

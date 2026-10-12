@@ -1,0 +1,36 @@
+group: government_and_defense
+description: Public sector and defense. Program or mission software leaders champion; the CIO/CTO signs; security accreditation
+  and contracting gate.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 0
+n_synthetic_deals: 0
+weighted_sources: 0.0
+confidence: low
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples: []
+synthetic_examples: []
+champion: []
+economic_buyer: []
+blocker: []
+sub_departments: []
+approach_order:
+- platform / DevEx / SRE leader
+- CTO / CIO / Chief Software Officer
+- CISO / security / third-party risk
+- procurement / sourcing
+approach_order_basis: default
+approach_order_method: no source gave an approach order
+approach_order_detail: []
+approach_order_default:
+- platform / DevEx / SRE leader
+- CTO / CIO / Chief Software Officer
+- CISO / security / third-party risk
+- procurement / sourcing
+lead_signals: []
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

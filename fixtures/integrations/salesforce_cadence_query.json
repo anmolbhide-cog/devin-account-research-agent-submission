@@ -1,0 +1,30 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "ActionCadenceTracker"
+      },
+      "Id": "0Zvxx000000001",
+      "ActionCadenceId": "0ZYxx00000000Q4",
+      "ActionCadence": {
+        "attributes": {
+          "type": "ActionCadence"
+        },
+        "Name": "Q4 DevEx Leaders"
+      },
+      "TargetId": "003Hs00000Limaye1",
+      "State": "Running",
+      "OwnerId": "005Hs0000Sam",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "sam.patel@cognition.com"
+      },
+      "CreatedDate": "2026-10-02T09:00:00.000+0000",
+      "LastModifiedDate": "2026-10-06T09:00:00.000+0000"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "pains": [
+    {
+      "text": "Java 8 to 17 upgrade across roughly 120 services with a hard deadline: container base images drop Java 8 at end of Q1 and InfoSec flagged the EOL runtime in the last audit.",
+      "use_case": "dependency_upgrade",
+      "utterance_ids": [
+        "fathom:918273645#u004",
+        "fathom:918273645#u006"
+      ]
+    },
+    {
+      "text": "Pilot by a six-person tiger team took about a week and a half per service due to poorly understood test suites and dependency conflicts; at that rate they miss the date.",
+      "use_case": "dependency_upgrade",
+      "utterance_ids": [
+        "fathom:918273645#u009"
+      ]
+    },
+    {
+      "text": "About a third of services have test suites failing on main before changes, and triaging real failures ate days during the pilot.",
+      "use_case": "test_coverage",
+      "utterance_ids": [
+        "fathom:918273645#u027"
+      ]
+    },
+    {
+      "text": "The upgrade touches teams that do not report to Kishore, which complicates coordination.",
+      "use_case": "dependency_upgrade",
+      "utterance_ids": [
+        "fathom:918273645#u007",
+        "fathom:918273645#u008"
+      ]
+    }
+  ],
+  "objections": [
+    {
+      "category": "prior_tool",
+      "text": "A prior AI code assistant rollout showed no measurable gain in cycle time or PR volume per developer after six months despite high adoption.",
+      "utterance_ids": [
+        "fathom:918273645#u011",
+        "fathom:918273645#u013"
+      ]
+    },
+    {
+      "category": "security",
+      "text": "Strict rules about code leaving the network; need confirmation that a VPC deployment supports their AWS org with private subnets and no public egress.",
+      "utterance_ids": [
+        "fathom:918273645#u017",
+        "fathom:918273645#u019"
+      ]
+    },
+    {
+      "category": "security",
+      "text": "Legal and AI governance will ask whether Devin trains on their code.",
+      "utterance_ids": [
+        "fathom:918273645#u021"
+      ]
+    },
+    {
+      "category": "procurement",
+      "text": "Anything with AI routes through Hadi's AI transformation program and governance, and nothing moves without AppSec sign-off from Vivek.",
+      "utterance_ids": [
+        "fathom:918273645#u023",
+        "fathom:918273645#u034"
+      ]
+    }
+  ],
+  "commitments": [
+    {
+      "who": "Jordan Lee",
+      "what": "Send a scoped estimate for the Java 8 to 17 upgrade, including a pilot outline.",
+      "due": "Friday the ninth (end of next week)",
+      "utterance_ids": [
+        "fathom:918273645#u031",
+        "fathom:918273645#u032",
+        "fathom:918273645#u039",
+        "fathom:918273645#u040"
+      ]
+    },
+    {
+      "who": "Jordan Lee",
+      "what": "Send a security packet with architecture doc, written confirmation on VPC support for private subnets with no public egress, and data handling/training policy with contract language, written for an AppSec reader.",
+      "due": "End of next week",
+      "utterance_ids": [
+        "fathom:918273645#u018",
+        "fathom:918273645#u020",
+        "fathom:918273645#u022",
+        "fathom:918273645#u035",
+        "fathom:918273645#u040"
+      ]
+    },
+    {
+      "who": "Kishore Sayee",
+      "what": "Send the service inventory of the 120 services with sensitive data stripped.",
+      "due": "Monday",
+      "utterance_ids": [
+        "fathom:918273645#u033",
+        "fathom:918273645#u040"
+      ]
+    },
+    {
+      "who": "Parshuram Limaye",
+      "what": "Introduce Vivek (AppSec lead) if the VPC and training answers hold up.",
+      "due": null,
+      "utterance_ids": [
+        "fathom:918273645#u034",
+        "fathom:918273645#u040"
+      ]
+    },
+    {
+      "who": "Jordan Lee",
+      "what": "Send a written recap tonight.",
+      "due": "Tonight",
+      "utterance_ids": [
+        "fathom:918273645#u041"
+      ]
+    },
+    {
+      "who": "Jordan Lee",
+      "what": "Ensure the pilot includes a multi-service change.",
+      "due": null,
+      "utterance_ids": [
+        "fathom:918273645#u037"
+      ]
+    }
+  ],
+  "asks": [
+    {
+      "text": "Scoped estimate for the whole Java upgrade: services per week, cost, and what the team has to do.",
+      "by_whom": "Kishore Sayee",
+      "artifact": "scoped estimate",
+      "utterance_ids": [
+        "fathom:918273645#u029"
+      ]
+    },
+    {
+      "text": "Confirm VPC deployment supports AWS org with private subnets and no public egress.",
+      "by_whom": "Kishore Sayee",
+      "artifact": "architecture doc",
+      "utterance_ids": [
+        "fathom:918273645#u019"
+      ]
+    },
+    {
+      "text": "Does Devin train on our code?",
+      "by_whom": "Parshuram Limaye",
+      "artifact": "data handling and training policy",
+      "utterance_ids": [
+        "fathom:918273645#u021"
+      ]
+    },
+    {
+      "text": "What a pilot looks like: duration, number of services, staffing from Cognition.",
+      "by_whom": "Kishore Sayee",
+      "artifact": "pilot outline",
+      "utterance_ids": [
+        "fathom:918273645#u038"
+      ]
+    },
+    {
+      "text": "List of the 120 services with build tool and rough size.",
+      "by_whom": "Jordan Lee",
+      "artifact": "service inventory",
+      "utterance_ids": [
+        "fathom:918273645#u032"
+      ]
+    }
+  ],
+  "people_mentioned": [
+    {
+      "name": "Parshuram Limaye",
+      "role_hint": "Developer experience rolls up to him",
+      "on_call": true,
+      "utterance_ids": [
+        "fathom:918273645#u001"
+      ]
+    },
+    {
+      "name": "Kishore Sayee",
+      "role_hint": "Runs platform engineering day to day",
+      "on_call": true,
+      "utterance_ids": [
+        "fathom:918273645#u001"
+      ]
+    },
+    {
+      "name": "Hadi Saab",
+      "role_hint": "Joined last month to run enterprise AI transformation",
+      "on_call": false,
+      "utterance_ids": [
+        "fathom:918273645#u023"
+      ]
+    },
+    {
+      "name": "Vivek",
+      "role_hint": "Leads AppSec; sign-off required",
+      "on_call": false,
+      "utterance_ids": [
+        "fathom:918273645#u034"
+      ]
+    }
+  ],
+  "competitors_tools": [
+    {
+      "name": "GitHub Copilot agent mode",
+      "sentiment": "negative",
+      "utterance_ids": [
+        "fathom:918273645#u036"
+      ]
+    },
+    {
+      "name": "Unnamed AI code assistant (prior rollout)",
+      "sentiment": "negative",
+      "utterance_ids": [
+        "fathom:918273645#u011",
+        "fathom:918273645#u013"
+      ]
+    },
+    {
+      "name": "Fathom",
+      "sentiment": "neutral",
+      "utterance_ids": [
+        "fathom:918273645#u003"
+      ]
+    },
+    {
+      "name": "AWS",
+      "sentiment": "neutral",
+      "utterance_ids": [
+        "fathom:918273645#u019"
+      ]
+    }
+  ],
+  "numbers_stated": [
+    {
+      "value": "120",
+      "about": "Services in the Java 8 to 17 upgrade",
+      "utterance_ids": [
+        "fathom:918273645#u004"
+      ]
+    },
+    {
+      "value": "four years",
+      "about": "Some services untouched",
+      "utterance_ids": [
+        "fathom:918273645#u004"
+      ]
+    },
+    {
+      "value": "2,400",
+      "about": "Developers across enterprise software",
+      "utterance_ids": [
+        "fathom:918273645#u007"
+      ]
+    },
+    {
+      "value": "6",
+      "about": "Tiger team size",
+      "utterance_ids": [
+        "fathom:918273645#u009"
+      ]
+    },
+    {
+      "value": "8",
+      "about": "Services in summer pilot",
+      "utterance_ids": [
+        "fathom:918273645#u009"
+      ]
+    },
+    {
+      "value": "1.5 weeks",
+      "about": "Time per service in pilot",
+      "utterance_ids": [
+        "fathom:918273645#u009"
+      ]
+    },
+    {
+      "value": "2 days vs 10",
+      "about": "Target time per service",
+      "utterance_ids": [
+        "fathom:918273645#u015"
+      ]
+    },
+    {
+      "value": "one third",
+      "about": "Services with test suites failing on main",
+      "utterance_ids": [
+        "fathom:918273645#u027"
+      ]
+    },
+    {
+      "value": "six months",
+      "about": "Measurement period for prior AI assistant",
+      "utterance_ids": [
+        "fathom:918273645#u013"
+      ]
+    },
+    {
+      "value": "3-4 weeks, 5-10 services",
+      "about": "Typical pilot scope",
+      "utterance_ids": [
+        "fathom:918273645#u039"
+      ]
+    },
+    {
+      "value": "end of Q1",
+      "about": "Base images drop Java 8",
+      "utterance_ids": [
+        "fathom:918273645#u006"
+      ]
+    }
+  ],
+  "sentiment": {
+    "label": "warm",
+    "utterance_ids": [
+      "fathom:918273645#u011",
+      "fathom:918273645#u015",
+      "fathom:918273645#u019",
+      "fathom:918273645#u025",
+      "fathom:918273645#u034",
+      "fathom:918273645#u040"
+    ]
+  },
+  "summary": "Ford platform engineering faces a Java 8 to 17 upgrade across about 120 services with an end of Q1 deadline. A prior AI assistant showed no gains, so Parshuram wants real output. Security concerns center on VPC deployment and training on code. Jordan will send a scoped estimate and security packet by Friday the ninth; Kishore sends inventory Monday.",
+  "meddpicc": {
+    "metrics": {
+      "value": "Services migrated per week; target about two days per service instead of ten. Prior tool measured on cycle time and PR volume per developer.",
+      "confidence": 0.7,
+      "utterance_ids": [
+        "fathom:918273645#u013",
+        "fathom:918273645#u014",
+        "fathom:918273645#u015"
+      ]
+    },
+    "economic_buyer": {
+      "value": null,
+      "confidence": 0.0,
+      "utterance_ids": []
+    },
+    "decision_criteria": {
+      "value": "Real output on their services, code staying in their network (VPC, no public egress), no training on their code, multi-repo capability.",
+      "confidence": 0.6,
+      "utterance_ids": [
+        "fathom:918273645#u011",
+        "fathom:918273645#u017",
+        "fathom:918273645#u019",
+        "fathom:918273645#u021",
+        "fathom:918273645#u036",
+        "fathom:918273645#u038"
+      ]
+    },
+    "decision_process": {
+      "value": "Kishore evaluates real output via pilot; Parshuram brings results to Hadi's AI transformation program and governance; AppSec (Vivek) sign-off required.",
+      "confidence": 0.6,
+      "utterance_ids": [
+        "fathom:918273645#u023",
+        "fathom:918273645#u025",
+        "fathom:918273645#u034"
+      ]
+    },
+    "paper_process": {
+      "value": null,
+      "confidence": 0.0,
+      "utterance_ids": []
+    },
+    "identified_pain": {
+      "value": "Java 8 to 17 upgrade across ~120 services with end of Q1 deadline; current pace of about 1.5 weeks per service misses the date.",
+      "confidence": 0.9,
+      "utterance_ids": [
+        "fathom:918273645#u004",
+        "fathom:918273645#u006",
+        "fathom:918273645#u009"
+      ]
+    },
+    "champion": {
+      "value": null,
+      "confidence": 0.0,
+      "utterance_ids": []
+    },
+    "competition": {
+      "value": "GitHub Copilot agent mode evaluated; fine for small changes but did not handle multi-repo work. A prior AI code assistant showed no gain.",
+      "confidence": 0.8,
+      "utterance_ids": [
+        "fathom:918273645#u011",
+        "fathom:918273645#u036"
+      ]
+    }
+  },
+  "_validation": {
+    "dropped": [],
+    "unknown_ids": [],
+    "checked_at": "2026-10-08T21:50:56+00:00",
+    "prompt_version": "extract_call/v1"
+  },
+  "_meta": {
+    "model": "claude-opus-5-5",
+    "prompt_version": "extract_call/v1",
+    "extracted_at": "2026-10-08T21:50:56+00:00",
+    "usd": 0.0699,
+    "n_utterances": 43
+  },
+  "_facts": [
+    "5887c18deb4ca0eb",
+    "5ee05165bbbf52e4",
+    "b14e6e2fc40a31ed",
+    "f3a496892ea55346",
+    "4f96c1c6490de687",
+    "ccab2d31f35f0d7e",
+    "14d22c69f9715038",
+    "c76138394a8e78eb",
+    "f2ec37bb4f0dd2a6",
+    "00a349b91aac78e3",
+    "39f9994689379fde"
+  ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "e920ed5447d4ffb0",
+  "text": "Hi Priya,\n\nSaw the Spring Boot 2 to 3 note in your platform team's changelog last week. That is the kind of upgrade that eats a quarter if one person owns it. We ran the same thing for a payments team and it took them days, not months.\n\nWant me to put a scoped estimate together for your three biggest repos?\n\n- Anmol"
+ },
+ {
+  "id": "105bcccccc35c11f",
+  "text": "Hi Marcus,\n\nYour post about the checkout service sitting at 40% coverage was honest and useful. Most teams I talk to are in the same spot and don't say it out loud. Test generation is the first thing we point an agent at because it's boring and it's measurable.\n\nI can run it against one public repo of yours and send the diff. Worth a look?\n\n- Anmol"
+ },
+ {
+  "id": "a80848fce5ea3735",
+  "text": "Hi Dana,\n\nQuick one. You mentioned a 900-finding SonarQube backlog on the podcast. That number doesn't go down on its own, and nobody gets promoted for closing it. We've had a bank clear 70% of theirs without a human touching the easy ones.\n\nCan I send you a one-pager on how they did it?\n\n- Anmol"
+ },
+ {
+  "id": "55b5a0138f833198",
+  "text": "Hi Tom,\n\nHere's the wiki I promised. It covers the auth flow, the retry logic and the three places the docs disagree with the code. Took about twenty minutes to generate.\n\nIf it's useful I'll do the same for the CLI repo. Does that help the onboarding problem you described?\n\n- Anmol"
+ },
+ {
+  "id": "efa324176f75ec9d",
+  "text": "Hi Elena,\n\nI read the migration post your team put out. 200 services on Java 8 is a lot of coffee. The honest version is that an agent does the mechanical 80% and your engineers review, which is the part they actually like.\n\nI'd like to show you the numbers from a fintech that did 800 PRs this way. Is that interesting?\n\n- Anmol"
+ },
+ {
+  "id": "6e4655390160e863",
+  "text": "Hi Sam,\n\nYour talk on alert fatigue hit home. Half the pages your team gets are the same three failures, which means half the triage is repeatable. We've seen an infra team cut alert noise in half by letting an agent do the first pass.\n\nWant to see the runbook they used?\n\n- Anmol"
+ },
+ {
+  "id": "7ec2cbe9e60d8263",
+  "text": "Hi Jordan,\n\nThe job post for an Angular lead says 16 to 18 upgrade in the first paragraph. That's a hire you'd make for one project. Before that req closes it might be worth seeing what an agent clears first.\n\nI'll send a short estimate if you tell me which repo is the ugly one. Fair?\n\n- Anmol"
+ },
+ {
+  "id": "b5762b6c092362bb",
+  "text": "Hi Ravi,\n\nYou said the hardest part of the mainframe program is nobody knows what the 200k lines actually do. Same story at an automaker we worked with. They got a full analysis in eight days instead of eight months, before writing any new code.\n\nShould I send over how that analysis looked?\n\n- Anmol"
+ },
+ {
+  "id": "20a79f685046ab95",
+  "text": "Hi Chloe,\n\nLoved the dbt migration write-up, especially the bit about the 14k dashboards nobody owns. That's exactly the shape of work that runs well in parallel. One team did it 5x faster with twenty agents at once.\n\nI can sketch what that looks like for your warehouse. Want it?\n\n- Anmol"
+ },
+ {
+  "id": "250b389fa329dd3e",
+  "text": "Hi Priya,\n\nNo rush on the estimate. I did a dry run on your largest public repo and it's smaller than I thought. Two days of agent time, maybe three.\n\nStill want the write-up?\n\n- Anmol"
+ },
+ {
+  "id": "ad39fd0b7c68c744",
+  "text": "Hi Omar,\n\n150 stale flags is the number you dropped on the panel. That's a week of nobody's favourite work. A fintech we work with cleared theirs in a month and shipped the PRs through normal review.\n\nI can send the list of what's safe to delete in your open-source repo. Useful?\n\n- Anmol"
+ },
+ {
+  "id": "b4f501d2e1421e83",
+  "text": "Hi Nia,\n\nSaw your comment about PRs waiting three days for a first review. That's the bottleneck nobody budgets for. An agent doing first-pass review doesn't replace the senior reviewer, it gets them a cleaner diff.\n\nI can run it on one of your public PRs today. Which one hurts most?\n\n- Anmol"
+ }
+]

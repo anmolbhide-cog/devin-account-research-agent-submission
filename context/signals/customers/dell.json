@@ -1,0 +1,1236 @@
+{
+  "slug": "dell",
+  "name": "Dell",
+  "domain": "dell.com",
+  "industry": "hardware",
+  "industry_crustdata": "Computer Hardware Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 1239024,
+  "conversion_date": "2026-05-27",
+  "window_start": "2025-05-27",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "e8a8190c37b97aab",
+      "slug": "dell",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-05-25",
+      "title": "Headcount 126155 -> 129340 (+2.5%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 2.5
+      }
+    },
+    {
+      "id": "f0c8840206ff5cbf",
+      "slug": "dell",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 27000 -> 27170 (+0.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.6
+      }
+    },
+    {
+      "id": "bf5c8374135a6640",
+      "slug": "dell",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 20568 -> 20435 (-0.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -0.6
+      }
+    },
+    {
+      "id": "0b648d9576147f23",
+      "slug": "dell",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Nir Buschi: Director of Strategic AI Partnerships",
+      "quote": "Director of Strategic AI Partnerships",
+      "url": "https://www.linkedin.com/in/nirbuschi",
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "6705fca981ebcd6e",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "AJ Missaghi: Chief Technology Officer - Dell Global Alliances (APJC)",
+      "quote": "Chief Technology Officer - Dell Global Alliances (APJC)",
+      "url": "https://www.linkedin.com/in/ajmissaghi",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "ca532e66a2aea01f",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Pankaj Pande: Chief Technology Officer Ambassador & Senior Distinguished Engineer",
+      "quote": "Chief Technology Officer Ambassador & Senior Distinguished Engineer",
+      "url": "https://www.linkedin.com/in/pankaj-pande",
+      "tier": 2,
+      "days_before_conversion": 146,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d66e34e95be178f6",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Deepak Waghmare: APJC CTO & Head of Regional CTOs",
+      "quote": "APJC CTO & Head of Regional CTOs",
+      "url": "https://www.linkedin.com/in/waghmaredb",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "aca42425771c4235",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Sugumar Umapathy: CTO - India Presales",
+      "quote": "CTO - India Presales",
+      "url": "https://www.linkedin.com/in/sugumar-umapathy",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "50c45d7a27830c94",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Siham OUARDI: Regional Systems Engineer & CTO Ambassador EMEA",
+      "quote": "Regional Systems Engineer & CTO Ambassador EMEA",
+      "url": "https://www.linkedin.com/in/siham-ouardi-b30942a0",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "8b984628f15b80da",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Fan Lin: CTO",
+      "quote": "CTO",
+      "url": "https://www.linkedin.com/in/fan-lin-3585853b",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "4bf8d32a11ef600e",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Lucas Salter: Senior Director, Infrastructure Solutions Group, South Asia & Emerging Markets",
+      "quote": "Senior Director, Infrastructure Solutions Group, South Asia & Emerging Markets",
+      "url": "https://www.linkedin.com/in/lucassalter",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "c82b924d28b78497",
+      "slug": "dell",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Nam Guan NG: General Manager & Head, Global Smart Cities and APJ AI Innovation Hub",
+      "quote": "General Manager & Head, Global Smart Cities and APJ AI Innovation Hub",
+      "url": "https://www.linkedin.com/in/namguan",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "99b6989637fdc9a0",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Will Hudson: VP, Services IT, Contact Centers & Executive Lead for Brazil IT",
+      "quote": "VP, Services IT, Contact Centers & Executive Lead for Brazil IT",
+      "url": "https://www.linkedin.com/in/wbhudson",
+      "tier": 2,
+      "days_before_conversion": 115,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3c94ea0cfe813c9d",
+      "slug": "dell",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Tibor F.: Head of AI Networking & Telecom Engineering",
+      "quote": "Head of AI Networking & Telecom Engineering",
+      "url": "https://www.linkedin.com/in/tiborfabryasztalos",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "31d3fc7cd4aee1ca",
+      "slug": "dell",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Caroline Miller: Director, Cybersecurity",
+      "quote": "Director, Cybersecurity",
+      "url": "https://www.linkedin.com/in/caroline-miller-4ab0681",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "4fa9e961294a787b",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Lilyan Fernandes: Director of IT",
+      "quote": "Director of IT",
+      "url": "https://www.linkedin.com/in/lilyanfernandes",
+      "tier": 2,
+      "days_before_conversion": 360,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "106453f785851182",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "David Haskett: Director of Engineering | ISG Serviceability software and Solution Sizing software",
+      "quote": "Director of Engineering | ISG Serviceability software and Solution Sizing software",
+      "url": "https://www.linkedin.com/in/davidhaskettireland",
+      "tier": 2,
+      "days_before_conversion": 330,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "ae6c21ee1ab82267",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Rizwan Ali: Senior Distinguished Engineer - Dell CTO",
+      "quote": "Senior Distinguished Engineer - Dell CTO",
+      "url": "https://www.linkedin.com/in/rizwanzali",
+      "tier": 2,
+      "days_before_conversion": 146,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Mechanical & Electrical Engineering"
+      }
+    },
+    {
+      "id": "75d7424f0ed18772",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Sagar Kewalramani: AI Platform Engineering Lead & Executive Advisor , Dell CTO Organization",
+      "quote": "AI Platform Engineering Lead & Executive Advisor , Dell CTO Organization",
+      "url": "https://www.linkedin.com/in/sagarkewalramani",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "8b05ce2a7e0d126d",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Koby Molcho: Distinguished Engineer & Chief Architect | AI Data Platforms",
+      "quote": "Distinguished Engineer & Chief Architect | AI Data Platforms",
+      "url": "https://www.linkedin.com/in/koby-molcho-029b7822",
+      "tier": 2,
+      "days_before_conversion": 146,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "98a7452df22a980b",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Steve H Lawton: Director IT Network Infrastructure",
+      "quote": "Director IT Network Infrastructure",
+      "url": "https://www.linkedin.com/in/steve-h-lawton",
+      "tier": 2,
+      "days_before_conversion": 56,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "21457be49a369cf8",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "John-Paul Glick: Vice President, End User IT",
+      "quote": "Vice President, End User IT",
+      "url": "https://www.linkedin.com/in/john-paul-glick-9988a111",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "e9cc4a05b7c46a3a",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Alyson Freeman: Director, Data Center Sustainability",
+      "quote": "Director, Data Center Sustainability",
+      "url": "https://www.linkedin.com/in/alysonfreeman",
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "e66754b134dbd0fa",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Mansour Yusuf: Federal Field CTO - Cloud/AI/Edge",
+      "quote": "Federal Field CTO - Cloud/AI/Edge",
+      "url": "https://www.linkedin.com/in/mansouryusuf",
+      "tier": 2,
+      "days_before_conversion": 238,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "c9c2e38a7b824a2b",
+      "slug": "dell",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Allen Clingerman: Chief Technical Strategist & Partner AI Officer, Global Channel",
+      "quote": "Chief Technical Strategist & Partner AI Officer, Global Channel",
+      "url": "https://www.linkedin.com/in/clingerman",
+      "tier": 2,
+      "days_before_conversion": 360,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "37712fd6e4676c6f",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Justin Vogt: Field CTO, Dell Trusted Workspace & Ransomware Resilience",
+      "quote": "Field CTO, Dell Trusted Workspace & Ransomware Resilience",
+      "url": "https://www.linkedin.com/in/justin-vogt-a873427b",
+      "tier": 2,
+      "days_before_conversion": 115,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d174930da0c21220",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Ben Sy: Distinguished Engineer, CTO",
+      "quote": "Distinguished Engineer, CTO",
+      "url": "https://www.linkedin.com/in/bensy",
+      "tier": 2,
+      "days_before_conversion": 146,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "dd30a1fd6a83072e",
+      "slug": "dell",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Muzhar Khokhar: Chief Architect - Dell Private Cloud / Senior Distinguished Engineer",
+      "quote": "Chief Architect - Dell Private Cloud / Senior Distinguished Engineer",
+      "url": "https://www.linkedin.com/in/kmuzhar",
+      "tier": 2,
+      "days_before_conversion": 115,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "5e9ee25fd213aac7",
+      "slug": "dell",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Kirk Frey: Vice President of Core Infrastructure",
+      "quote": "Vice President of Core Infrastructure",
+      "url": "https://www.linkedin.com/in/kirkfrey",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "de409a913472c819",
+      "slug": "dell",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-27",
+      "title": "Job post: Principal Software Engineer (Testing Framework  | Python)",
+      "quote": "Knowledge of storage and networking standards (SCSI, SAS, NVMe, NVMe-oF, RDMA, RoCE).",
+      "url": "https://www.linkedin.com/jobs/view/4238205926",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "621b48d010387b34",
+      "slug": "dell",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-29",
+      "title": "Job post: Cybersecurity Incident Response Analyst L3",
+      "quote": "Cybersecurity Incident Response Analyst L3",
+      "url": "https://www.linkedin.com/jobs/view/4239888681",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "6896901ba5067406",
+      "slug": "dell",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: Software Engineer 2",
+      "quote": "Good knowledge of programming languages; operating systems; firmware; BIOS; device drivers; databases; system, network, operating system, and application administration; embedded software/firmware; tools and utilities, as applicableGUI Automation using Selenium with Python & GUI Automation frameworkAbility to code/debug moderately sophisticated programs using design specifications Knowledge of software architectures and applications 2\u20135 years of related experience",
+      "url": "https://www.linkedin.com/jobs/view/4240625729",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "Selenium"
+      }
+    },
+    {
+      "id": "6bacf74cf9f36f17",
+      "slug": "dell",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: Senior Data Engineer",
+      "quote": "Experience with development of Enterprise Data Warehouse platforms like Teradata/GreenPlum.Experience with data orchestrators such as Airflow",
+      "url": "https://www.linkedin.com/jobs/view/4240626534",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "8af3f26c027167a5",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "New integrated rack.\u2705 New #AI servers.\u2705 New #storage.\u2705 New generative AI solutions.\u2705",
+      "url": "https://www.linkedin.com/posts/delltechnologies_dell-ai-factory-transforms-data-centers-ugcPost-7251961149565399041-P7uZ",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 860
+      }
+    },
+    {
+      "id": "5e1ee128d9038834",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "The Dell AI Factory with NVIDIA adds new #AI solutions and services that accelerate agentic AI adoption and simplify deployment.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_gtc25-ai-ugcPost-7307864840226676736-Qzmk",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 779
+      }
+    },
+    {
+      "id": "90ee007047eb0148",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Our generative AI journey started the same way it does for our customers.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_delltechworld-activity-7330643756683051009-Hnw_",
+      "tier": 1,
+      "days_before_conversion": 286,
+      "meta": {
+        "reactions": 733
+      }
+    },
+    {
+      "id": "8643dfd61b2ce0fc",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Jeff Clarke shared during #DellTechWorld our success with helping businesses get started and scale generative AI with the Dell AI Factory.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_delltechworld-day-2-keynote-ugcPost-7330646442623037441-C7BK",
+      "tier": 1,
+      "days_before_conversion": 286,
+      "meta": {
+        "reactions": 682
+      }
+    },
+    {
+      "id": "559768dcb355e81b",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-08",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Discover how @Zoho accelerates enterprise and agentic AI adoption with cutting-edge technology.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_zoho-is-shaping-the-future-of-business-with-ugcPost-7402609634479538176-YlBP",
+      "tier": 1,
+      "days_before_conversion": 170,
+      "meta": {
+        "reactions": 541
+      }
+    },
+    {
+      "id": "3ed82b98f173a349",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-23",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "From AI agents boosting productivity \ud83e\udd16 to sustainable PCs \u267b\ufe0f and even flying cars \ud83d\ude81, September was full of breakthroughs.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_from-ai-agents-boosting-productivity-to-ugcPost-7378865709298335744-on8_",
+      "tier": 1,
+      "days_before_conversion": 216,
+      "meta": {
+        "reactions": 473
+      }
+    },
+    {
+      "id": "bf9a7f05e301ee81",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-18",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Discover how @Zoho accelerates enterprise and agentic AI adoption with cutting-edge technology.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_zoho-is-shaping-the-future-of-business-with-ugcPost-7402608679486660608-6BHU",
+      "tier": 1,
+      "days_before_conversion": 160,
+      "meta": {
+        "reactions": 436
+      }
+    },
+    {
+      "id": "98f86671e00862f4",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "From Agentic AI, to the fusion with emerging tech, to skilling, you won't want to miss this YouTube episode.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_ai-insights-with-john-roese-ugcPost-7300196170486714368-I26R",
+      "tier": 1,
+      "days_before_conversion": 289,
+      "meta": {
+        "reactions": 402
+      }
+    },
+    {
+      "id": "8700ea3b07255e61",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-01",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "In this clip, President of our Infrastructure Solutions Group Arthur Lewis explores why modernization demands a mindset shift.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_modernizing-for-ai-turning-data-into-action-ugcPost-7407117382072225793-wjEQ",
+      "tier": 1,
+      "days_before_conversion": 146,
+      "meta": {
+        "reactions": 330
+      }
+    },
+    {
+      "id": "24c4e3ffbfdd151a",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Get started with Dell #GenAI Solutions!",
+      "url": "https://www.linkedin.com/posts/delltechnologies_genai-personalized-assistant-social-video-ugcPost-7229562514307510273-F1uJ",
+      "tier": 1,
+      "days_before_conversion": 289,
+      "meta": {
+        "reactions": 286
+      }
+    },
+    {
+      "id": "9964c64298c04a8d",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-30",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Gain first-hand insights into how we are accelerating the adoption of #GenAI and #AI across industries in India.",
+      "url": "https://www.linkedin.com/posts/delltechnologies_ai-delltechforum-genai-activity-7230098506852532224-5Ipu",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 284
+      }
+    },
+    {
+      "id": "15d2091d8fd0a2de",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "company page post by Dell Technologies ()",
+      "quote": "Watch how we\u2019re partnering with InstaDeep to revolutionize printed circuit board design using agentic AI!",
+      "url": "https://www.linkedin.com/posts/delltechnologies_watch-how-were-partnering-with-instadeep-ugcPost-7358255478268641280-_Zof",
+      "tier": 1,
+      "days_before_conversion": 267,
+      "meta": {
+        "reactions": 277
+      }
+    },
+    {
+      "id": "58214a894d8dc569",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Jeff Clarke (Chief Operating Officer and Vice Chairman)",
+      "quote": "Expanded AI services including agentic AI and AI orchestration platforms",
+      "url": "https://www.linkedin.com/posts/jeff-clarke-b592451b_gtc25-activity-7308544683704557568-oxT7",
+      "tier": 1,
+      "days_before_conversion": 286,
+      "meta": {
+        "reactions": 1703
+      }
+    },
+    {
+      "id": "4d394054dd2fea1d",
+      "slug": "dell",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by John Roese (Chief AI Officer)",
+      "quote": "\u25aa\ufe0f Innovate: Strengthen public-private collaboration to foster groundbreaking innovation, build a skilled AI workforce and unlock government efficiency through AI-driven modernization.",
+      "url": "https://www.linkedin.com/posts/johnroese_dell-technologies-blueprint-for-us-ai-global-ugcPost-7305038412791631872-5CbX",
+      "tier": 1,
+      "days_before_conversion": 289,
+      "meta": {
+        "reactions": 1470
+      }
+    },
+    {
+      "id": "d4b6ce853b97d573",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "employee post by Riya D'Souza (Service Delivery Engineer)",
+      "quote": "My project, Automation of Quality Assurance of Design Documents using Agentic AI, was the perfect mix of challenge and curiosity.",
+      "url": "https://www.linkedin.com/posts/riya-d-souza-2926bb247_delltechnologies-internship-careerdevelopment-activity-7373611640744960000-FNLX",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "reactions": 947
+      }
+    },
+    {
+      "id": "788b404fac352e8b",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-29",
+      "title": "employee post by Habib Mahakian (Vice President, CEEMETA Southern & Sub-Saharan Africa at Dell Technologies)",
+      "quote": "In fact McKinsey & Company estimates that the deployment of #GenAI across Africa could unlock between $61B-$103B in economic value, with AI already powering sectors like agriculture, healthcare, banking and more - underlining that now is the moment to scale up AI.",
+      "url": "https://www.linkedin.com/posts/habib-mahakian-a32211_southafrica-ai-digitaltransformation-ugcPost-7340744866307485696-4310",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "reactions": 902
+      }
+    },
+    {
+      "id": "fd397687ad20bb9f",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Kevin Terwilliger (VP Client Product Engagement, Commercial PCs)",
+      "quote": "Sam Burd just announced this at #DellTechWorld and shared how we are working with Northwestern Medicine to bring large Ai model edge inference for radiology diagnosis to rural areas to democratize access to great healthcare through GenAI!",
+      "url": "https://www.linkedin.com/posts/kevinterwilliger_delltechworld-activity-7330657768971952128-FPJe",
+      "tier": 1,
+      "days_before_conversion": 289,
+      "meta": {
+        "reactions": 691
+      }
+    },
+    {
+      "id": "b865fb155d811281",
+      "slug": "dell",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-08",
+      "title": "employee post by Prachi Kansal (Software Engineer - I)",
+      "quote": "I started with utilising Python to analyse data, drawing valuable insights on trends to increase the efficiency of sent emails being read.",
+      "url": "https://www.linkedin.com/posts/prachi-kansal_wrapping-up-an-incredible-journey-at-dell-activity-7230451310565765121-qO9A",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 643
+      }
+    },
+    {
+      "id": "ce03e54365ac595a",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "employee post by Adrian McDonald (President Dell Technologies EMEA)",
+      "quote": "the UK has been momentous, bringing with it several icons of the Agentic AI revolution, huge ambitions for the UK as an essential AI innovation hub, and mind - boggling scales of investment\u2026 \u00a3250bn of US investments into UK - based AI Infrastructure, including NVIDIA\u2019s \u00a311bn ( c.$15bn ) order and investment into NScale including the provision of 300k Blackwell",
+      "url": "https://www.linkedin.com/posts/adrian-mcdonald_secondstatevisitpresidenttrump-nvidiauk-aicelebration-ugcPost-7374545602686406657-F8jJ",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "reactions": 643
+      }
+    },
+    {
+      "id": "2bceb8c9e4048279",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Adrian McDonald (President Dell Technologies EMEA)",
+      "quote": "2025 will see a rapid acceleration in business transformation through the deployment of Generative AI & Multi-Cloud.",
+      "url": "https://www.linkedin.com/posts/adrian-mcdonald_fast-start-to-2025-thank-you-to-dell-tech-ugcPost-7283983937280831488-zuVL",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 622
+      }
+    },
+    {
+      "id": "0417c46b2ab3f388",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Afua Adu (Software Engineer in AI Operations and Telemetry)",
+      "quote": "\ud83e\udde0 Powered by: Generative AI, Google Cloud",
+      "url": "https://www.linkedin.com/posts/afuaaduece_winner-googlecloud-studentinnovation-ugcPost-7326952125056376832-TlgK",
+      "tier": 1,
+      "days_before_conversion": 286,
+      "meta": {
+        "reactions": 524
+      }
+    },
+    {
+      "id": "7afcbcc2e109a239",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2026-05-18",
+      "title": "Michael Dell, Jensen Huang: Boldest Statements From Dell Technologies World 2026",
+      "quote": "Dell said the time has come for businesses to \u201ccompletely rethink and reimagine\u201d workflows for the agentic AI era. \u201cThat is going to lead us to gains of 20 times and 30 times in terms of productivity improvement,\u201d he said. \u201cSo who gets there first will rapidly distance themselves from all the rest, ",
+      "url": "https://www.crn.com/news/ai/2026/michael-dell-jensen-huang-boldest-statements-from-dell-technologies-world-2026",
+      "tier": 3,
+      "days_before_conversion": 9,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "f1faeaffbce16525",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2026-05-18",
+      "title": "Dell Technologies Closes the Gap Between AI Ambition and AI Outcomes | Dell USA",
+      "quote": "Dell and NVIDIA address this with a simplified, integrated approach that can accelerate time-to-value by up to 84% \u00b3 and gives enterprises the confidence to scale.\n  \n  **Agentic AI at for every workload**\n  \n  As agentic AI workloads grow in complexity, cloud costs are becoming increasingly unpredi",
+      "url": "https://dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2026~05~dell-technologies-closes-the-gap-between-ai-ambition-and-ai-outcomes.htm",
+      "tier": 3,
+      "days_before_conversion": 9,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "f9425e040576e35c",
+      "slug": "dell",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-10",
+      "title": "The Reality of Enterprise AI Engineering | Dell",
+      "quote": "+ Workloads\n        \n        - Back\n        - Workloads\n        - View All Workloads\n        - Data Management\n        - Edge Solutions\n        - Kubernetes & Containers\n        - Multicloud Solutions\n        - Security Solutions\n        - Virtual Desktop Infrastructure\n    + Industry\n    + Dell APE",
+      "url": "https://www.dell.com/en-us/blog/the-reality-of-enterprise-ai-engineering",
+      "tier": 3,
+      "days_before_conversion": 47,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "fd98485bf708324f",
+      "slug": "dell",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-10-07",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
+      "tier": 1,
+      "days_before_conversion": 232,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "b24abe6e825b46a5",
+      "slug": "dell",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-06-10",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000063/dell-20250502.htm",
+      "tier": 1,
+      "days_before_conversion": 351,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "bbd2f5cc5043b7fa",
+      "slug": "dell",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-09-08",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000102/dell-20250801.htm",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "b98228ca49bf43e2",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-03-16",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "tier": 1,
+      "days_before_conversion": 72,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "ce266d9fb87fb328",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-12-09",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000127/dell-20251031.htm",
+      "tier": 1,
+      "days_before_conversion": 169,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "ba83b1165f77d887",
+      "slug": "dell",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-06-10",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000063/dell-20250502.htm",
+      "tier": 1,
+      "days_before_conversion": 351,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "669c2c6086d1b25f",
+      "slug": "dell",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2026-03-16",
+      "title": "10-K mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "tier": 1,
+      "days_before_conversion": 72,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "64c0cea0d9436f7d",
+      "slug": "dell",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Legacy modernization (Mercedes-Benz)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c12f4e5ba5ee7254",
+      "slug": "dell",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Automatic security vulnerability remediation (Ita\u00fa)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "87f6f830798e9da0",
+      "slug": "dell",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Software delivery by systems integrators (Infosys, Cognizant)",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "AJ Missaghi",
+      "title": "Chief Technology Officer - Dell Global Alliances (APJC)",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-08-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/ajmissaghi"
+    },
+    {
+      "name": "Luke Woydziak",
+      "title": "Senior Director of Software Engineering, CTO",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-02-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/lukewoydziak"
+    },
+    {
+      "name": "Bruno Maddaloni",
+      "title": "Senior Solutions Architect & AI Advisor",
+      "seniority": "Senior",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/bruno-maddaloni"
+    },
+    {
+      "name": "Hani Khalaf \u0647\u0627\u0646\u064a \u062e\u0644\u064a\u0641",
+      "title": "CTO / Business Development Lead - Data and AI Solutions META Region",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-04-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/hani-khalaf"
+    },
+    {
+      "name": "Aamir Saleem",
+      "title": "Field CTO : Cyber Resilience Solutions",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-02-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/aamir-saleem-6b51b36"
+    },
+    {
+      "name": "Rajesh Rajaraman",
+      "title": "Chief Technology Officer Storage",
+      "seniority": "CXO",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2023-05-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/rajesh-rajaraman-3a704ab"
+    },
+    {
+      "name": "Siham OUARDI",
+      "title": "Regional Systems Engineer & CTO Ambassador EMEA",
+      "seniority": "CXO",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-08-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/siham-ouardi-b30942a0"
+    },
+    {
+      "name": "Andrew Ingalls",
+      "title": "Sr. Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/andrew-ingalls-3845282"
+    },
+    {
+      "name": "Veenu Gupta",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-09-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/veenugupta"
+    },
+    {
+      "name": "Simon Contini",
+      "title": "Field CTO Global Owner IT & Cyber Resilience Consult Services",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2022-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/simoncontini"
+    },
+    {
+      "name": "Poul Kjeldgaard",
+      "title": "Field CTO - Nordics and Baltics",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-02-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/poulkjeldgaard"
+    },
+    {
+      "name": "Thomas Burns",
+      "title": "CTO, Media & Entertainment, Americas",
+      "seniority": "CXO",
+      "sub_department": "Media Strategy & Planning",
+      "start_date": "2015-07-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/tvburns"
+    },
+    {
+      "name": "Matt Fornito",
+      "title": "Field Chief AI Officer, DT Select",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-08-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/mattfornito"
+    },
+    {
+      "name": "Dawn Lewis",
+      "title": "Director, Engineering Project Management",
+      "seniority": "Director",
+      "sub_department": "Technical Project Management",
+      "start_date": "2019-11-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/dawn-lewis-527729"
+    },
+    {
+      "name": "Marcus Cooley",
+      "title": "Director of Engineering - Zero Trust Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-10-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/mlcooley"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Legacy modernization (Mercedes-Benz)",
+      "Automatic security vulnerability remediation (Ita\u00fa)",
+      "Software delivery by systems integrators (Infosys, Cognizant)"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Mercedes-Benz cut an eight-month legacy modernization project down to eight days",
+      "Ita\u00fa, Latin America's largest bank, fixes 70% of security vulnerabilities automatically with Devin",
+      "Systems integrators Infosys and Cognizant have embedded Devin into how they deliver work to ship projects faster than ever before"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/series-d"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and inferential. Dell appears only as a logo in Cognition's Series D post; the listed use cases belong to Mercedes-Benz, Ita\u00fa and Infosys/Cognizant, not Dell [64c0cea0d9436f7d][c12f4e5ba5ee7254]. The plausible story is top-down. The CEO publicly demanded agentic workflows with 20-30x productivity gains [7afcbcc2e109a239], and filings repeatedly pair AI with software development [ba83b1165f77d887][b98228ca49bf43e2]. Engineering headcount was flat [f0c8840206ff5cbf] and IT shrank [bf5c8374135a6640]. Legacy test, storage and data-warehouse work in job posts [de409a913472c819][6896901ba5067406][6bacf74cf9f36f17] fits Devin's modernization pitch. Dell may be an infrastructure partner rather than a buyer.",
+    "top_signal_event_ids": [
+      "7afcbcc2e109a239",
+      "f0c8840206ff5cbf",
+      "bf5c8374135a6640",
+      "b98228ca49bf43e2",
+      "ce266d9fb87fb328",
+      "6bacf74cf9f36f17",
+      "de409a913472c819",
+      "d4b6ce853b97d573",
+      "31d3fc7cd4aee1ca"
+    ],
+    "buying_center_pattern": "Unknown from the data. No champion or signer is named. Most of the 'new CTO' hires are field, presales or regional CTOs [aca42425771c4235][50c45d7a27830c94], which are customer-facing roles and not internal software budget owners, so they should be discounted. Of the current titles, the Senior Director of Software Engineering in the CTO org is the most plausible economic buyer. The Sr. Director of Engineering and Director of Engineering are the likeliest champions, alongside the AI Platform Engineering Lead in the Dell CTO Organization [75d7424f0ed18772]. The likely gate is security review, with the newly hired Director, Cybersecurity [31d3fc7cd4aee1ca] as a potential blocker. None of this is confirmed.",
+    "approach_order": [
+      "Director / Sr. Director of Engineering (product software, e.g. ISG serviceability or test frameworks)",
+      "AI Platform Engineering Lead in CTO organization (technical evaluator)",
+      "Senior Director of Software Engineering, CTO org (economic buyer)",
+      "Director, Cybersecurity (pre-empt security review)"
+    ],
+    "lookalike_hint": "A large hardware OEM whose CEO has made public agentic-AI productivity claims. It would show flat engineering and IT headcount despite revenue ambition. Watch for job posts revealing legacy surface area such as Python/Selenium test frameworks, firmware and storage-protocol tooling, and Teradata/Greenplum warehouses. Filings would tie AI to software development, and there may be internal agentic-AI pilots such as intern QA-automation projects. Be careful not to confuse vendors that sell AI infrastructure with buyers of AI coding agents."
+  },
+  "credits": 4.0,
+  "errors": []
+}

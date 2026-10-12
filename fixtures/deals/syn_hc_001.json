@@ -1,0 +1,29 @@
+{
+  "deal_id": "SYN-HC-001",
+  "company": "Aldermoor Health System (fictional)",
+  "industry_group": "healthcare_and_pharma",
+  "closed_at": "2026-03-18",
+  "champion_title": "VP Digital Platform Engineering",
+  "economic_buyer_title": "Chief Digital and Information Officer",
+  "blocker_titles": [
+    "Chief Privacy Officer",
+    "Chief Information Security Officer",
+    "Director, Compliance",
+    "Director, Supply Chain and Procurement"
+  ],
+  "first_meeting_role": "VP Digital Platform Engineering",
+  "meeting_sequence": [
+    "VP Digital Platform Engineering",
+    "Chief Digital and Information Officer",
+    "Chief Privacy Officer",
+    "Chief Information Security Officer",
+    "Director, Supply Chain and Procurement"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "data_platform_migration",
+    "security_backlog"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

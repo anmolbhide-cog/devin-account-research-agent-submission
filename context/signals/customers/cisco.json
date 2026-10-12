@@ -1,0 +1,1044 @@
+{
+  "slug": "cisco",
+  "name": "Cisco",
+  "domain": "cisco.com",
+  "industry": "networking",
+  "industry_crustdata": "Software Development",
+  "employee_range": "10001+",
+  "company_id": 1159125,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "32d43b268138c7b1",
+      "slug": "cisco",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 97908 -> 96258 (-1.7%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": -1.7
+      }
+    },
+    {
+      "id": "5564cc12347e23f6",
+      "slug": "cisco",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 32284 -> 32317 (+0.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.1
+      }
+    },
+    {
+      "id": "a869e925f59c0397",
+      "slug": "cisco",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 13496 -> 13492 (-0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -0.0
+      }
+    },
+    {
+      "id": "71db21230cb60ece",
+      "slug": "cisco",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Thomas Graf: Chief Technology Officer, Security",
+      "quote": "Chief Technology Officer, Security",
+      "url": "https://www.linkedin.com/in/thomas-graf-73104547",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "0af3693f8724d37c",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Weijie Lin: Senior Director, AI",
+      "quote": "Senior Director, AI",
+      "url": "https://www.linkedin.com/in/weijiel",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "6b0f9f00c18250fa",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Samir Parikh: VP, Product and Strategy, AI infrastructure",
+      "quote": "VP, Product and Strategy, AI infrastructure",
+      "url": "https://www.linkedin.com/in/samir-parikh-396341",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "8d53caafb3c807fd",
+      "slug": "cisco",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Phal Nanda: VP Engineering, Global Networking (Catalyst&Meraki) Escalations, Adoptions & Deployments",
+      "quote": "VP Engineering, Global Networking (Catalyst&Meraki) Escalations, Adoptions & Deployments",
+      "url": "https://www.linkedin.com/in/phalnanda",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "134c193d9fd0bfe1",
+      "slug": "cisco",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-07-01",
+      "title": "Masato Hotta: CTO - Cisco Japan",
+      "quote": "CTO - Cisco Japan",
+      "url": "https://www.linkedin.com/in/masato-kent-hotta",
+      "tier": 2,
+      "days_before_conversion": -30,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "43d7b303cdc1b496",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Gretchen Jackson-Sleeper: Senior Director, AI Orchestration & Capabilities Team",
+      "quote": "Senior Director, AI Orchestration & Capabilities Team",
+      "url": "https://www.linkedin.com/in/gsleeper",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "0f8bf1ace1cdd613",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Nitesh Bondale: AI Strategy Director",
+      "quote": "AI Strategy Director",
+      "url": "https://www.linkedin.com/in/niteshbondale",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "266d08f3789fa682",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Elisa Garcia Anzano: VP of AI Business Development",
+      "quote": "VP of AI Business Development",
+      "url": "https://www.linkedin.com/in/elisagarciaanzano",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "9b2a65fa33fafb27",
+      "slug": "cisco",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Disha Agarwal: Vice President, Security Engineering",
+      "quote": "Vice President, Security Engineering",
+      "url": "https://www.linkedin.com/in/dishaagarwal",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "216353e810555db1",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Surbhi Kaul: Vice President of Product Management, AI & CX",
+      "quote": "Vice President of Product Management, AI & CX",
+      "url": "https://www.linkedin.com/in/surbhikaul",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "a1ab02b34de89590",
+      "slug": "cisco",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-07-01",
+      "title": "Sandhya Rani Dodda: Senior AI Transformation EPPM Leader, Cisco Security (SBG)",
+      "quote": "Senior AI Transformation EPPM Leader, Cisco Security (SBG)",
+      "url": "https://www.linkedin.com/in/sandhya-rani-dodda",
+      "tier": 2,
+      "days_before_conversion": -30,
+      "meta": {
+        "seniority": "Senior",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "8c6715bb357f7e93",
+      "slug": "cisco",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "KB Ng: Test Operation Director",
+      "quote": "Test Operation Director",
+      "url": "https://www.linkedin.com/in/kb-ng-8b15b884",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "2881047619b9416e",
+      "slug": "cisco",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Kunal Mukerjee: CTO, Splunk (a Cisco company)",
+      "quote": "CTO, Splunk (a Cisco company)",
+      "url": "https://www.linkedin.com/in/kunal-mukerjee-1714b8",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "6cdc1de07a42cdcb",
+      "slug": "cisco",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Piero Picasso: Senior Leader (Deputy CISO) Network Product Engineering",
+      "quote": "Senior Leader (Deputy CISO) Network Product Engineering",
+      "url": "https://www.linkedin.com/in/piero-picasso",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "2aaaf3f2662655fa",
+      "slug": "cisco",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Stephen Watts: Sr. Director, Web Strategy",
+      "quote": "Sr. Director, Web Strategy",
+      "url": "https://www.linkedin.com/in/wattssw",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "17a0c0637175c7b8",
+      "slug": "cisco",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Sandeep Agarwal: Director, CTO - Security, India and South Asia",
+      "quote": "Director, CTO - Security, India and South Asia",
+      "url": "https://www.linkedin.com/in/sandeep-agarwal-9672956",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "438c35a797ae7782",
+      "slug": "cisco",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Rohan Prabhu: Sr. Director, Software Engineering",
+      "quote": "Sr. Director, Software Engineering",
+      "url": "https://www.linkedin.com/in/rohanprabhu",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "d252858ee9e9e808",
+      "slug": "cisco",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Karin Lundberg: VP, Platform & Identity Engineering",
+      "quote": "VP, Platform & Identity Engineering",
+      "url": "https://www.linkedin.com/in/kslundberg",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "fd598b48df5d4c74",
+      "slug": "cisco",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Prabhat Singh: Senior Vice President, Network Access and Security Engineering",
+      "quote": "Senior Vice President, Network Access and Security Engineering",
+      "url": "https://www.linkedin.com/in/prabhatkumarsingh",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "338b4fc18128f284",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Greg Sylvester II: Vice President, Enterprise AI Platforms and Infrastructure",
+      "quote": "Vice President, Enterprise AI Platforms and Infrastructure",
+      "url": "https://www.linkedin.com/in/gsylvester",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "288a79eeb29cb457",
+      "slug": "cisco",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Santhosh Settipalli: Principal Engineer (Director)",
+      "quote": "Principal Engineer (Director)",
+      "url": "https://www.linkedin.com/in/settipalli",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "80614837060dadcd",
+      "slug": "cisco",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Preet Kaur Kumar: Director, AI Product GTM & Adoption",
+      "quote": "Director, AI Product GTM & Adoption",
+      "url": "https://www.linkedin.com/in/preetk",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "f17666d97a23194e",
+      "slug": "cisco",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Yvonne Malmgren: Director of Information Security - Unified Incident Command",
+      "quote": "Director of Information Security - Unified Incident Command",
+      "url": "https://www.linkedin.com/in/yvonne-malmgren",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "5d6e6e3ba6416b4e",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-16",
+      "title": "company page post by Cisco ()",
+      "quote": "The agentic era is here, and your network needs to lead!",
+      "url": "https://www.linkedin.com/posts/cisco_cisconetworking-ai-nvidia-ugcPost-7445531795267330048-A9af",
+      "tier": 1,
+      "days_before_conversion": 46,
+      "meta": {
+        "reactions": 1691
+      }
+    },
+    {
+      "id": "7e5d3e70261ef4c5",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Cisco ()",
+      "quote": "From Agentic AI to Hybrid Work, to new purpose-built hardware to AI-powered data centers.",
+      "url": "https://www.linkedin.com/posts/cisco_ciscolive-ugcPost-7339277447181295617-961O",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 538
+      }
+    },
+    {
+      "id": "0bf275db312666fb",
+      "slug": "cisco",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Cisco ()",
+      "quote": "The collaboration supports NWC\u2019s mission of delivering quality services, while increasing effectiveness, efficiency, and sustainability.",
+      "url": "https://www.linkedin.com/posts/cisco_ciscoleap-ciscosaudi-leap25-ugcPost-7294729350917046272-8bqI",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 483
+      }
+    },
+    {
+      "id": "7397608fffdf9280",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-25",
+      "title": "company page post by Cisco ()",
+      "quote": "Jeetu Patel, Cisco President & CPO, joins CNBC-TV18's Shereen Bhan at the India AI Summit to discuss how agentic AI is augmenting human workflows, scaling problem-solving, and reshaping enterprise adoption.",
+      "url": "https://www.linkedin.com/posts/cisco_cnbc-tv18-global-ai-lense-ugcPost-7430486279571652608-kgQt",
+      "tier": 1,
+      "days_before_conversion": 96,
+      "meta": {
+        "reactions": 453
+      }
+    },
+    {
+      "id": "1ed706ff57a909dd",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-18",
+      "title": "company page post by Cisco ()",
+      "quote": "Gayathri Nagarajan shares how we're taking AI Ops for Firewall to the next level with agentic operations.",
+      "url": "https://www.linkedin.com/posts/cisco_the-future-of-firewall-operations-ai-clarity-ugcPost-7396532635742773248-tkfj",
+      "tier": 1,
+      "days_before_conversion": 165,
+      "meta": {
+        "reactions": 403
+      }
+    },
+    {
+      "id": "d05a489e67a8f32b",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-18",
+      "title": "company page post by Cisco ()",
+      "quote": "\u201cAgentic AI has the potential to unlock the value of AI for enterprises around the world.\u201d",
+      "url": "https://www.linkedin.com/posts/cisco_agentic-ai-has-the-potential-to-unlock-the-ugcPost-7369793493780570112-Hnxz",
+      "tier": 1,
+      "days_before_conversion": 256,
+      "meta": {
+        "reactions": 390
+      }
+    },
+    {
+      "id": "ce49691b7756ea2c",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-30",
+      "title": "company page post by Cisco ()",
+      "quote": "AI agents are moving from answers to actions.",
+      "url": "https://www.linkedin.com/posts/cisco_ai-agents-are-moving-from-answers-to-actions-ugcPost-7460677298145624064-zzsK",
+      "tier": 1,
+      "days_before_conversion": 2,
+      "meta": {
+        "reactions": 368
+      }
+    },
+    {
+      "id": "35ec4b6e3ba9d307",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-13",
+      "title": "company page post by Cisco ()",
+      "quote": "\ud83d\udfe2 Agentic AI + CX",
+      "url": "https://www.linkedin.com/posts/cisco_ciscolive-ugcPost-7338741323954364416-F8OH",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "reactions": 351
+      }
+    },
+    {
+      "id": "d0e20590e16f93c9",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Cisco ()",
+      "quote": "AI agents will outnumber employees 10 to 1.",
+      "url": "https://www.linkedin.com/posts/cisco_ai-agents-will-outnumber-employees-10-to-ugcPost-7357744118380302336-jjRH",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 326
+      }
+    },
+    {
+      "id": "950560133a14731e",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-07",
+      "title": "company page post by Cisco ()",
+      "quote": "From intelligent infrastructure to agentic AI\u2014Mumbai witnessed it all at.",
+      "url": "https://www.linkedin.com/posts/cisco_ciscoaisymposium-ciscoaisymposium-aiinenterprise-ugcPost-7356964610052083715-9y76",
+      "tier": 1,
+      "days_before_conversion": 267,
+      "meta": {
+        "reactions": 305
+      }
+    },
+    {
+      "id": "cabf0876b9f44e20",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Cisco ()",
+      "quote": "From robotics to AI agents, we\u2019re at the forefront of this transformation.",
+      "url": "https://www.linkedin.com/posts/cisco_the-future-of-ai-agi-superintelligence-ugcPost-7333174755379826688-maM9",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 300
+      }
+    },
+    {
+      "id": "4853388df670cc53",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-27",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "As every business thinks about the implications of AI and how agentic AI and physical AI impact their core, we felt like it\u2019s time to bring all the big thinkers who are shaping the industry on every dimension of AI.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_every-so-often-an-innovation-comes-about-activity-7417230860707446785-dGV_",
+      "tier": 1,
+      "days_before_conversion": 125,
+      "meta": {
+        "reactions": 16630
+      }
+    },
+    {
+      "id": "e8410fcb385800dc",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "This shift to an Agentic AI world will require a whole new set of assumptions on the infrastructure that is going to be needed to power it.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_this-week-we-had-what-is-arguably-the-most-ugcPost-7338791223240888322-RIlU",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 5386
+      }
+    },
+    {
+      "id": "0f6540334cb5b8bd",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-16",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "AI agents aren't deterministic.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_some-exciting-news-to-share-cisco-isannouncing-activity-7448097422997762048-B5e6",
+      "tier": 1,
+      "days_before_conversion": 46,
+      "meta": {
+        "reactions": 5034
+      }
+    },
+    {
+      "id": "df1925060a2c48ee",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "As we move into the Agentic era of AI, the need for digital infrastructure has never been more critical to the way that humanity gets shaped and lives are lived.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_as-we-move-into-the-agentic-era-of-ai-the-ugcPost-7328186627086770176-8dHd",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "reactions": 4780
+      }
+    },
+    {
+      "id": "1e8884c13c71e6fe",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-15",
+      "title": "employee post by Chuck Robbins (Chair and CEO)",
+      "quote": "On the agentic front we announced Cisco AI Canvas, a GenAI workspace for Networking, Security, & Developer Ops teams and Cisco AI Assistant for IT teams.",
+      "url": "https://www.linkedin.com/posts/chuck-robbins_another-great-cisco-live-is-in-the-books-ugcPost-7339059561577738242-M4bC",
+      "tier": 1,
+      "days_before_conversion": 321,
+      "meta": {
+        "reactions": 4516
+      }
+    },
+    {
+      "id": "77ea6cf5520695b9",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-01",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "For the first time, this is within reach with an Agentic SOC.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_we-are-squarely-in-the-second-phase-of-ai-activity-7444140542474645505-5rNI",
+      "tier": 1,
+      "days_before_conversion": 61,
+      "meta": {
+        "reactions": 4374
+      }
+    },
+    {
+      "id": "dde0e557907165b1",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-14",
+      "title": "employee post by Ben Dawson (President, Asia Pacific, Japan, and Greater China)",
+      "quote": "Most companies plan to deploy AI agents within a year, yet more than half admit their infrastructure isn\u2019t built for the scale and complexity AI now demands.",
+      "url": "https://www.linkedin.com/posts/ben-dawson_great-conversation-with-cna-as-we-launched-activity-7384184146610352128-po6y",
+      "tier": 1,
+      "days_before_conversion": 199,
+      "meta": {
+        "reactions": 4349
+      }
+    },
+    {
+      "id": "8ed0e83d063355b0",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-15",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "There are three broad categories of tasks that AI agents will take on:",
+      "url": "https://www.linkedin.com/posts/jeetupatel_the-era-of-agentic-ai-is-here-and-the-shift-ugcPost-7340136522257485824-R1n9",
+      "tier": 1,
+      "days_before_conversion": 321,
+      "meta": {
+        "reactions": 4032
+      }
+    },
+    {
+      "id": "1ee543817cd9b553",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "First is the introduction of a multi-agent fully orchestrated Agentic workflow in XDR.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_ai-is-the-hardest-challenge-the-security-activity-7322703848974753792-HFqb",
+      "tier": 1,
+      "days_before_conversion": 308,
+      "meta": {
+        "reactions": 3662
+      }
+    },
+    {
+      "id": "969f3fffb2349d96",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-16",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "Last but not the least I wanted to thank Swami Sivasubramanian from Amazon and Deepu Talla from NVIDIA who discussed the future of Agentic AI and Robotics.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_this-past-week-we-had-our-third-in-person-ugcPost-7380507920075014144-kZBC",
+      "tier": 1,
+      "days_before_conversion": 228,
+      "meta": {
+        "reactions": 3062
+      }
+    },
+    {
+      "id": "97798fce17edc404",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Jeetu Patel (President & Chief Product Officer)",
+      "quote": "This is the beginning of Agentic AI and this fundamental shift will require network upgrades with security infused into the network.",
+      "url": "https://www.linkedin.com/posts/jeetupatel_today-we-announced-our-q4-earnings-and-full-ugcPost-7361518944249135106-7IMe",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 3059
+      }
+    },
+    {
+      "id": "e4351f2080a971fb",
+      "slug": "cisco",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-09-09",
+      "title": "Cisco AI Training for Network Engineers",
+      "quote": "Search\n\nVoice Search is currently unavailable\n\nPowered by Google Web Speech API\n\nWe didn't hear that. Try again.\n\nWhen autocomplete results are available use up and down arrows to review and enter to select\n\n* [Downloads](https://software.cisco.com/download/navigator.html)\n* [Certifications](https:/",
+      "url": "https://blogs.cisco.com/learning/ai-training-for-network-engineers",
+      "tier": 3,
+      "days_before_conversion": 265,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "f72c79871a691d09",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2026-02-21",
+      "title": "Cisco to develop software using AI instead of human engineers",
+      "quote": "LOADING...\n\n# Cisco to develop software using AI instead of human engineers\n\n**Technology** Feb 21, 2026\n\nCisco is rolling out a new way to build software: engineers write what they want in plain specs, and AI tools do the coding.  \nCisco says it is shifting toward \"spec-driven development\" and aims",
+      "url": "https://www.newsbytesapp.com/news/science/cisco-to-develop-software-using-ai-instead-of-human-engineers/tldr",
+      "tier": 3,
+      "days_before_conversion": 100,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "239ee5cb6ff62370",
+      "slug": "cisco",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-05-13",
+      "title": "Cisco To Cut Nearly 4,000 Jobs In Restructuring Push Around AI, Security",
+      "quote": "# Cisco To Cut Nearly 4,000 Jobs In Restructuring Push Around AI, Security\n\n_The networking giant announced thousands of layoffs as part of a restructuring move aimed at helping shift resources to continue its investments in strategic areas as advanced AI, security, and quantum networking technology",
+      "url": "https://www.crn.com/news/networking/2026/cisco-to-cut-nearly-4-000-jobs-in-restructuring-push-around-ai-security",
+      "tier": 3,
+      "days_before_conversion": 19,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "20cc1b18a9995339",
+      "slug": "cisco",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-09-03",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/csco-20250726.htm",
+      "tier": 1,
+      "days_before_conversion": 271,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "f11237d822671d1c",
+      "slug": "cisco",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2025-09-03",
+      "title": "10-K mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/csco-20250726.htm",
+      "tier": 1,
+      "days_before_conversion": 271,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "46a347cab1958029",
+      "slug": "cisco",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2025-11-18",
+      "title": "10-Q mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000171/csco-20251025.htm",
+      "tier": 1,
+      "days_before_conversion": 195,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "a07bc88c533841a6",
+      "slug": "cisco",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2026-05-19",
+      "title": "10-Q mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000078/csco-20260425.htm",
+      "tier": 1,
+      "days_before_conversion": 13,
+      "meta": {
+        "form": "10-Q"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Tjerk Bijlsma",
+      "title": "Principal SE, Office of the CTO, Cisco EMEA",
+      "seniority": "CXO",
+      "sub_department": "Software Engineering",
+      "start_date": "2025-07-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/tjerkbijlsma"
+    },
+    {
+      "name": "Markus Pfaff",
+      "title": "CTO and Chief Architect Federal Government Germany",
+      "seniority": "CXO",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2020-07-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/markus-pfaff-7588353"
+    },
+    {
+      "name": "Disha Agarwal",
+      "title": "Vice President, Security Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-10-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/dishaagarwal"
+    },
+    {
+      "name": "Timothy Sherman",
+      "title": "VP/CTO Security Solutions Engineering",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-11-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/timothy-sherman-b679a15"
+    },
+    {
+      "name": "Matthew MacPherson",
+      "title": "CTO Wireless",
+      "seniority": "CXO",
+      "sub_department": "Network & Telecoms Engineering",
+      "start_date": "2018-02-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/macpherson7"
+    },
+    {
+      "name": "Mir Alami",
+      "title": "CTO Advisor - Wireless Technologies",
+      "seniority": "CXO",
+      "sub_department": "Network & Telecoms Engineering",
+      "start_date": "2017-10-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/mir-alami-8b759913"
+    },
+    {
+      "name": "Pradeep Kathail",
+      "title": "CTO, Enterprise Networking",
+      "seniority": "CXO",
+      "sub_department": "Network & Telecoms Engineering",
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/pkathail"
+    },
+    {
+      "name": "Josh MacKenzie",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/joshmackenzie"
+    },
+    {
+      "name": "Paddu Melanahalli",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-03-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/paddu-melanahalli-a8729910"
+    },
+    {
+      "name": "Mallari Kulkarni",
+      "title": "Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mallarikulkarni"
+    },
+    {
+      "name": "Sudharsana Krishnan Padmanabhan",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2011-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/pskrish75"
+    },
+    {
+      "name": "Wingo Cheong",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2016-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/wingo"
+    },
+    {
+      "name": "Suresh Subramaniam",
+      "title": "Director, Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/sureshksubramaniam"
+    },
+    {
+      "name": "Phillip Green",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/phillip-green-2660aa1b5"
+    },
+    {
+      "name": "Arjun Sambamoorthy",
+      "title": "VP, CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/arjun-sambamoorthy-b5861ab"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is circumstantial: no champion, no case study, and the conversion date is approximated from a logo page. The strongest signal is a report that Cisco is shifting to spec-driven development, where engineers write specs and AI tools write the code [f72c79871a691d09]. That came about 100 days before the proxy date. It sits on a sustained top-down agentic-AI mandate from the President & CPO [1ee543817cd9b553][4853388df670cc53] and the 10-K's joint mention of AI and software development [20cc1b18a9995339]. Cost pressure fits too: engineering headcount was flat at 32k [5564cc12347e23f6] and about 4,000 jobs were cut to fund AI [239ee5cb6ff62370]. New hires in AI platform and orchestration [338b4fc18128f284][43d7b303cdc1b496] suggest someone owned the agent tooling. Treat the causal link as inferred.",
+    "top_signal_event_ids": [
+      "f72c79871a691d09",
+      "239ee5cb6ff62370",
+      "5564cc12347e23f6",
+      "20cc1b18a9995339",
+      "4853388df670cc53",
+      "338b4fc18128f284",
+      "43d7b303cdc1b496",
+      "d252858ee9e9e808"
+    ],
+    "buying_center_pattern": "No named champion in the data. Likely champions are engineering directors (Director / Sr. Director of Engineering, Sr. Director Software Engineering [438c35a797ae7782]), executing a top-down mandate from the President & Chief Product Officer. Probable signers are business-unit CTOs (CTO Enterprise Networking, VP/CTO Security Solutions Engineering) or the new VP Enterprise AI Platforms and Infrastructure [338b4fc18128f284]. Likely blockers are the security engineering leadership hired in the window: VP Security Engineering [9b2a65fa33fafb27], Deputy CISO Network Product Engineering [6cdc1de07a42cdcb], and SVP Network Access and Security Engineering [fd598b48df5d4c74]. All role assignments are inferred from titles, not confirmed.",
+    "approach_order": [
+      "VP / Sr. Director AI Platforms & Orchestration",
+      "Sr. Director / Director of Software Engineering (champion)",
+      "VP Platform & Identity Engineering",
+      "Deputy CISO / VP Security Engineering (pre-clear blocker)",
+      "BU CTO (economic buyer)"
+    ],
+    "lookalike_hint": "A large networking or security vendor showing these patterns: executive posts on agentic AI that move from product messaging to internal engineering practice (spec-driven or AI-written code); flat engineering headcount alongside AI-framed restructuring or layoffs; new VP or Sr. Director hires for enterprise AI platforms or agent orchestration; and a cluster of new security-engineering leaders who will gate code-generating agents. Expect a 3\u20136 month lag from a public 'AI writes our code' statement to purchase."
+  },
+  "credits": 0.0,
+  "errors": []
+}

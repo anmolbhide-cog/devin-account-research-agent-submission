@@ -1,0 +1,112 @@
+[
+  {
+    "Id": "00THs00000Eng001",
+    "ContactId": "003Hs00000Limaye",
+    "Type": "Email",
+    "Direction": "out",
+    "Subject": "Java 8 services at Ford",
+    "Description": "Cold intro from the Q3 DevEx list: asked whether the Java 8 to 17 upgrade backlog sits with his team.",
+    "ActivityDate": "2026-09-24T16:35:00Z",
+    "Status": "Sent",
+    "Owner": {"Id": "005Hs00000SamPat", "Name": "Sam Patel", "Email": "sam.patel@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng002",
+    "ContactId": "003Hs00000Limaye",
+    "Type": "Email",
+    "Direction": "in",
+    "Subject": "Re: Java 8 services at Ford",
+    "Description": "Replied: interested, wants something concrete on the Java upgrade before a broader conversation; pulled in Platform Eng for a call.",
+    "ActivityDate": "2026-09-29T20:15:00Z",
+    "Status": "Received",
+    "Owner": {"Id": "005Hs00000SamPat", "Name": "Sam Patel", "Email": "sam.patel@cognition.com"}
+  },
+  {
+    "Id": "00UHs00000Mtg001",
+    "ContactId": "003Hs00000Limaye",
+    "Type": "Meeting",
+    "Direction": null,
+    "Subject": "Discovery: Platform Eng + Cognition",
+    "Description": "Discovery call with Platform Eng. Asked for a scoped estimate on the Java 8 to 17 upgrade and security answers before an AppSec intro.",
+    "ActivityDate": "2026-10-02T15:00:00Z",
+    "Status": "Completed",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng003",
+    "ContactId": "003Hs00000Limaye",
+    "Type": "Email",
+    "Direction": "out",
+    "Subject": "Q4 DevEx Leaders, step 2",
+    "Description": "Sequence step 2 (automated): case study link and a request for 20 minutes.",
+    "ActivityDate": "2026-10-06T14:02:00Z",
+    "Status": "Sent",
+    "Owner": {"Id": "005Hs00000SamPat", "Name": "Sam Patel", "Email": "sam.patel@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng010",
+    "ContactId": "003Hs00000Sayee1",
+    "Type": "Email",
+    "Direction": "out",
+    "Subject": "Platform backlog at Ford",
+    "Description": "Platform Eng Directors Aug, step 1: migration backlog angle.",
+    "ActivityDate": "2026-08-20T12:05:00Z",
+    "Status": "Sent",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Call10",
+    "ContactId": "003Hs00000Sayee1",
+    "Type": "Call",
+    "Direction": "out",
+    "Subject": "Call: no answer",
+    "Description": "No answer; left a voicemail referencing the email.",
+    "ActivityDate": "2026-08-25T14:30:00Z",
+    "Status": "No answer",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng011",
+    "ContactId": "003Hs00000Sayee1",
+    "Type": "Email",
+    "Direction": "out",
+    "Subject": "Re: Platform backlog at Ford",
+    "Description": "Platform Eng Directors Aug, final step: break-up email. No reply.",
+    "ActivityDate": "2026-08-29T15:45:00Z",
+    "Status": "Sent",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng020",
+    "ContactId": "003Hs00000Gumbs1",
+    "Type": "Email",
+    "Direction": "out",
+    "Subject": "AI governance and coding agents",
+    "Description": "Marketing nurture email.",
+    "ActivityDate": "2026-07-17T09:00:00Z",
+    "Status": "Sent",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Eng021",
+    "ContactId": "003Hs00000Gumbs1",
+    "Type": "Email",
+    "Direction": "in",
+    "Subject": "Re: AI governance and coding agents",
+    "Description": "Replied 'please remove me from this list'.",
+    "ActivityDate": "2026-07-18T11:20:00Z",
+    "Status": "Received",
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  },
+  {
+    "Id": "00THs00000Note30",
+    "ContactId": "003Hs00000Saab01",
+    "Type": "Note",
+    "Direction": null,
+    "Subject": "Research note",
+    "Description": "New in role (Sr Dir Enterprise AI Transformation, started Sep 2026). Not contacted yet; hold until the Platform Eng pilot scope is clear.",
+    "ActivityDate": "2026-10-01T09:35:00Z",
+    "Status": null,
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"}
+  }
+]

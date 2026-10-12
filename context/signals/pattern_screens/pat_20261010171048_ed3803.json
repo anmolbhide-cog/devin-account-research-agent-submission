@@ -1,0 +1,228 @@
+{
+ "id": "pat_20261010171048_ed3803",
+ "status": "done",
+ "params": {
+  "pattern_id": "then:headcount_growth+ai_native_mandate",
+  "universe": "fortune1000",
+  "limit": 25,
+  "domains": [],
+  "max_credits": 40.0,
+  "window_days": null,
+  "rep": "admin"
+ },
+ "pattern_name": "Fast headcount growth, then ai-first post within 90 days",
+ "pattern": {
+  "id": "then:headcount_growth+ai_native_mandate",
+  "name": "Fast headcount growth, then ai-first post within 90 days",
+  "plain": "Total or engineering headcount grew more than 8% over the window, and within 90 days employees or the company posted about going AI-first, AI-native or using coding agents.",
+  "features": [
+   "headcount_growth",
+   "ai_native_mandate"
+  ],
+  "ordered": true,
+  "window_days": 180,
+  "gap_days": 90,
+  "customers_with": 9,
+  "controls_with": 0,
+  "customers": 64,
+  "controls": 15,
+  "paired_customers_with": 3,
+  "paired_customers": 15,
+  "precision": 1.0,
+  "recall": 0.141,
+  "lift": 7.0,
+  "fisher_p": 0.1121,
+  "median_lead_days": 56,
+  "label": "promising",
+  "firm_only": {
+   "customers_with": 3,
+   "customers": 15,
+   "controls_with": 0,
+   "controls": 15,
+   "precision": 1.0
+  },
+  "customer_slugs": [
+   "ahead",
+   "evinova",
+   "exa",
+   "fefundinfo",
+   "hippo",
+   "mizuho",
+   "openrouter",
+   "rohlik",
+   "rvtech"
+  ],
+  "examples": [
+   {
+    "customer": "AHEAD",
+    "slug": "ahead",
+    "domain": "ahead.com",
+    "conversion_date": "2026-04-01",
+    "firm_date": true,
+    "lead_days": 143,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 811 -> 938 (+15.7%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-11-09",
+      "title": "employee post by David Dowsett (Senior Vice President, AI & Agentic Engineering)",
+      "url": "https://www.linkedin.com/posts/david-dowsett_ai-digitaltransformation-leadership-activity-7383637589620342784-BeoA",
+      "source": "posts"
+     }
+    ]
+   },
+   {
+    "customer": "RV Tech (Rivian and VW Group Technologies)",
+    "slug": "rvtech",
+    "domain": "rivian.com",
+    "conversion_date": "2026-03-01",
+    "firm_date": true,
+    "lead_days": 117,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 956 -> 1037 (+8.5%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-11-04",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000051/ex-991pressrelease3q25earn.htm",
+      "source": "filings"
+     }
+    ]
+   },
+   {
+    "customer": "Hippo",
+    "slug": "hippo",
+    "domain": "hippo.com",
+    "conversion_date": "2026-03-01",
+    "firm_date": true,
+    "lead_days": 109,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 29 -> 37 (+27.6%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-11-12",
+      "title": "company page post by Hippo Insurance ()",
+      "url": "https://www.linkedin.com/posts/hippo-insurance_heres-how-insurers-are-using-gen-ai-really-activity-7389417356839796736-SbUP",
+      "source": "posts"
+     }
+    ]
+   },
+   {
+    "customer": "Mizuho Securities",
+    "slug": "mizuho",
+    "domain": "mizuho-sc.com",
+    "conversion_date": "2026-01-27",
+    "firm_date": true,
+    "lead_days": 56,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 409 -> 456 (+11.5%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-12-02",
+      "title": "company page post by Mizuho ()",
+      "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7392198828579475457-JIj3",
+      "source": "posts"
+     }
+    ]
+   },
+   {
+    "customer": "Evinova (AstraZeneca)",
+    "slug": "evinova",
+    "domain": "evinova.com",
+    "conversion_date": "2026-02-01",
+    "firm_date": true,
+    "lead_days": 48,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 93 -> 132 (+41.9%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-12-15",
+      "title": "company page post by Evinova ()",
+      "url": "https://www.linkedin.com/posts/evinova_aiinpharma-clinicalinnovation-digitaltransformation-activity-7399042928977027072-xbGQ",
+      "source": "posts"
+     }
+    ]
+   },
+   {
+    "customer": "FE fundinfo",
+    "slug": "fefundinfo",
+    "domain": "fefundinfo.com",
+    "conversion_date": "2026-01-01",
+    "firm_date": true,
+    "lead_days": 25,
+    "events": [
+     {
+      "feature": "headcount_growth",
+      "label": "Fast headcount growth",
+      "date": "2025-12-01",
+      "title": "Information Technology headcount 381 -> 430 (+12.9%)",
+      "url": null,
+      "source": "headcount"
+     },
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-12-07",
+      "title": "employee post by Liam Healy (Chief Executive Officer)",
+      "url": "https://www.linkedin.com/posts/liammhealy_ai-assetmanagement-wealthmanagement-activity-7396544024763084801-l3Fy",
+      "source": "posts"
+     }
+    ]
+   }
+  ],
+  "rank": 1
+ },
+ "progress": {
+  "done": 25,
+  "total": 25
+ },
+ "window_start": "2026-04-13",
+ "window_end": "2026-10-10",
+ "companies": 25,
+ "credits_used": 12.0,
+ "started_at": "2026-10-10T21:10:48+00:00",
+ "finished_at": "2026-10-10T21:11:07+00:00",
+ "error": null,
+ "notes": [],
+ "results": []
+}

@@ -1,0 +1,85 @@
+# Santander (santander.com)
+
+Industry banking / Banking; size 10001+; conversion proxy 2025-11-01; window from 2024-11-01; first public Devin mention 2025-09-16; credits 4.0
+
+## Why they bought
+
+Thin, inferential evidence. The strongest fact is that the Chief AI Officer, hired May 2025 [05d6ab12e98b1178], publicly called Cognition/Devin a 'key partner' [f7740c4b6f297ae2], 46 days before the approximate logo date. That suggests the deal was already live. A top-down data & AI-first strategy [76545de710e46b3b] and a build-out of AI leadership (CDAIO/Head of AI Adoption [6c102e53892ce5e7], AI Lab [14d311853244c36d], Applied AI Director [922f390d5dc17386]) likely created the sponsor and the budget. Engineering grew +10.8% [0791b1018daa2642], so this was augmentation, not cost-cutting. The legacy Java/GitLab estate [62bd9217a69374c5] and the SAS-heavy risk code [3377a69c1ea1613a] are plausible use cases but are not confirmed. A heavy security/compliance hiring wave [b543adc8e3f3b3e6][b4c2db3e8d441306] implies a gated review.
+
+Buying center: Champion (inferred): the Chief Artificial Intelligence Officer, the only executive with a public Devin endorsement, likely backed by the Chief Data & AI Officer / Global Head of AI Adoption and the Applied AI Director. Signer: unknown. The data does not show who signed; a CTO or CIO (CTO Enterprise Markets Architecture, CIO Corporate Center) or the CAIO's own budget are candidates. Likely blockers/gatekeepers: CISO HQ, CISO Data & AI, Head of Cybersecurity Risk, Compliance & Assurance, and Head of Global CIO Tech Risk & Control. No evidence shows whether any of them actually blocked or slowed the deal.
+
+Approach order for a lookalike: Chief AI Officer / Chief Data & AI Officer -> Applied AI Director / Global Head of AI Transformation -> Principal AI Technologist / platform engineering lead (technical evaluator) -> CISO Data & AI and Head of Tech Risk & Control -> CTO / CIO (economic buyer)
+
+## Signal timeline (days before conversion)
+
+| Days before | Class | Source | Event | Quote | Link |
+| --- | --- | --- | --- | --- | --- |
+| 365 | new_cto_cio | hires | José Luis C.: CTO Enterprise Markets Architecture / Santander CIB | CTO Enterprise Markets Architecture / Santander CIB | [link](https://www.linkedin.com/in/joseluischaconbelinchon) |
+| 365 | new_blocker_role | hires | Stephan Meili: Managing Director - CRO of Santander Capital and Head of Market Risk US | Managing Director - CRO of Santander Capital and Head of Market Risk US | [link](https://www.linkedin.com/in/stephan-meili-21593061) |
+| 365 | new_blocker_role | hires | Rafael Zaldivar: CISO IT  specialist | CISO IT  specialist | [link](https://www.linkedin.com/in/rafael-zaldivar-30babb7b) |
+| 364 | modernization_program | jobs | Job post: Especialista Validación Interna - Riesgo de crédito | Conocimientos de programación en SAS, Python, R, VBA.. | [link](https://es.linkedin.com/jobs/view/especialista-validaci%C3%B3n-interna-riesgo-de-cr%C3%A9dito-at-santander-4028859458) |
+| 360 | data_platform_migration | jobs | Job post: Big Data Team Lead - Datalake (ODS) | Experience with Cloud ecosystems, AWS ecosystem (EMR, EC2, IAM, GLUE, ATHENA, S3, CloudFormation, LakeFormation, Redshif | [link](https://www.linkedin.com/jobs/view/4069157050) |
+| 358 | modernization_program | jobs | Job post: Model Risk Audit Analyst | Conocimiento en SQL, SAS y/o R (excluyente) | [link](https://www.linkedin.com/jobs/view/4072304966) |
+| 358 | modernization_program | jobs | Job post: Business Risk Audit Analyst - Riesgos Financieros | Se valorará especialmente el manejo de herramientas de gestión, uso de bases de datos, conocimiento de lenguajes de prog | [link](https://www.linkedin.com/jobs/view/4072309270) |
+| 354 | regulatory_code_change | jobs | Job post: TPRM-Resilience Risk Analyst | the actions plans defined by the 1LoD in order to meet the DORA requirementsSupport regulatory exercisesCoordinate TPRM  | [link](https://www.linkedin.com/jobs/view/4074799831) |
+| 351 | modernization_program | jobs | Job post: Manager - Responsable Unidad de Validación | Software estadístico (SAS, R, Python, etc.) | [link](https://www.linkedin.com/jobs/view/4077453238) |
+| 345 | version_upgrade_wave | jobs | Job post: Fullstack Developer | bardzo dobra znajomość technologii Java 17+, SpringBoot 3, Hibernateznajomość Angular, TypeScriptznajomość bazy danych P | [link](https://www.linkedin.com/jobs/view/4082001314) |
+| 345 | repo_estate_multi_scm | jobs | Job post: Fullstack Developer | bardzo dobra znajomość technologii Java 17+, SpringBoot 3, Hibernateznajomość Angular, TypeScriptznajomość bazy danych P | [link](https://www.linkedin.com/jobs/view/4082001314) |
+| 340 | data_platform_migration | jobs | Job post: SQL DEVELOPER - SANTANDER DIGITAL SERVICES (POLAND OR MADRID) | Support Data Integration Projects: Contribute to projects involving Snowflake, Azure, and Power BI by applying your expe | [link](https://www.linkedin.com/jobs/view/4085839180) |
+| 339 | security_backlog | jobs | Job post: Arquitecto/a Sr de Ciberseguridad | de Arquitectura de Sistemas (Excluyente)Versionado de Código fuente (Gitlab, Github) (Excluyente)Dictado de cursos/charl | [link](https://www.linkedin.com/jobs/view/4084138392) |
+| 339 | repo_estate_multi_scm | jobs | Job post: Arquitecto/a Sr de Ciberseguridad | Diseño y Modelado de Arquitectura de Sistemas (Excluyente)Versionado de Código fuente (Gitlab, Github) (Excluyente)Dicta | [link](https://www.linkedin.com/jobs/view/4084138392) |
+| 332 | repo_estate_multi_scm | jobs | Job post: Java Developer (UoP) | bardzo dobra znajomość technologii Java 8, 21+, SpringBoot 3, Hibernateznajomość EDA (Event Driven Architecture)znajomoś | [link](https://www.linkedin.com/jobs/view/4090320123) |
+| 304 | new_blocker_role | hires | Rafael Ruiz Sánchez: Head of Cybersecurity Risk, Compliance & Assurance in the CISO Team o | Head of Cybersecurity Risk, Compliance & Assurance in the CISO Team of Banco Santander HQ | [link](https://www.linkedin.com/in/rafaelruiz-itaudit) |
+| 304 | new_cto_cio | hires | Javier Manzano Rodriguez: CIO Corporate Center | CIO Corporate Center | [link](https://www.linkedin.com/in/javimzano) |
+| 273 | new_cto_cio | hires | Dámaso Cebrián: CTO | CTO | [link](https://www.linkedin.com/in/dámaso-cebrián-50195b1b7) |
+| 273 | applied_ai_team | hires | Jose Palacio: Chief Data & AI Officer (CDIAO) in WMI & Global Head of AI Adoption | Chief Data & AI Officer (CDIAO) in WMI & Global Head of AI Adoption | [link](https://www.linkedin.com/in/jose-palacio-a7404523) |
+| 273 | new_blocker_role | hires | Jonatan Rubio Mesa: Head of BISO & T&O Engagement (CISO HeadQuarters) | Head of BISO & T&O Engagement (CISO HeadQuarters) | [link](https://www.linkedin.com/in/jonatan-rubio-mesa-b6a020bb) |
+| 273 | new_blocker_role | hires | María Ángeles Caballero Velasco: CISO HQ | CISO HQ | [link](https://www.linkedin.com/in/angelescaballero) |
+| 245 | new_cto_cio | hires | Idoia Mateo Murillo: Head of Global CIO Tech Risk & Control | Head of Global CIO Tech Risk & Control | [link](https://www.linkedin.com/in/idoia-mateo-murillo-901b49) |
+| 184 | new_cto_cio | hires | Ignacio Bernal: Chief Artificial Intelligence Officer | Chief Artificial Intelligence Officer | [link](https://www.linkedin.com/in/ignacio-bernal-8b33683) |
+| 184 | new_blocker_role | hires | Tamara Johnson: Executive Director-Chief Compliance Officer/MLRO | Executive Director-Chief Compliance Officer/MLRO | [link](https://www.linkedin.com/in/tamara-johnson-a2a96971) |
+| 153 | applied_ai_team | hires | José Manuel De La Chica: Global Head of AI Lab / AI Research Leader for Data & AI | Global Head of AI Lab / AI Research Leader for Data & AI | [link](https://www.linkedin.com/in/delachica) |
+| 153 | applied_ai_team | hires | Silvia García Ledesma: Global Head of AI Special Projects -Group Vice President | Global Head of AI Special Projects -Group Vice President | [link](https://www.linkedin.com/in/silvia-garcía-ledesma-932b6961) |
+| 98 | ai_native_mandate | posts | company page post by Santander () | #WomeninTech #BeTechwithSantander #GenAI | [link](https://www.linkedin.com/posts/banco-santander_futurewit24-womenintech-betechwithsantander-ugcPost-7242829457625886720-Uk3Y) |
+| 95 | ai_native_mandate | posts | employee post by Robson Martinho (Global VP of Product / Conversational AI Agents / AI Use | #GenAI #ArtificialIntelligence #Santander | [link](https://www.linkedin.com/posts/robsonmartinho_generativeai-goprod-pitchmakeraaa-ugcPost-7242630199559737344-uQ13) |
+| 95 | ai_native_mandate | posts | employee post by José Manuel de la Chica (Global Head of AI Lab / AI Research Leader for D |  | [link](https://www.linkedin.com/posts/delachica_books-ai-future-activity-7345023766541824000-eBSi) |
+| 94 | ai_native_mandate | posts | employee post by Ana Paula Ferreira Araujo (Head Cartoes PJ) | Depois, tive o prazer de mediar, junto com a Carina Martins Nascimento, uma roda de conversa sobre GenAI com 3 referênci | [link](https://www.linkedin.com/posts/ana-paula-ferreira-araujo-01718637_essa-semana-tivemos-a-nossa-reuni%C3%A3o-trimestral-ugcPost-7240529798639304704-UkBo) |
+| 93 | ai_native_mandate | posts | employee post by Robson Martinho (Global VP of Product / Conversational AI Agents / AI Use | Falamos sobre #GenAI. | [link](https://www.linkedin.com/posts/robsonmartinho_genai-genai-zeroburocracia-activity-7349161608230637568-8QzT) |
+| 93 | ai_native_mandate | posts | employee post by Robson Martinho (Global VP of Product / Conversational AI Agents / AI Use | #lab033 #labx #inovation #agile #digitaltransformation #genAI | [link](https://www.linkedin.com/posts/robsonmartinho_artificialintelligence-credito-payments-activity-7234865420850126848-FKS8) |
+| 92 | applied_ai_team | hires | Benjamin Granados: Global Head of AI Community | Global Head of AI Community | [link](https://www.linkedin.com/in/benjagranados) |
+| 91 | ai_native_mandate | posts | employee post by Juan Jiménez Zaballos (Global Head of Digital Banking Public Policy - San | • AI and Web3 Integration: Exploration of the intersection between blockchain and artificial intelligence, including the | [link](https://www.linkedin.com/posts/juan-jim%C3%A9nez-zaballos-1a36a7a_its-a-wrap-paris-blockchain-week-held-activity-7316404244301983745-dgFo) |
+| 91 | ai_native_mandate | posts | employee post by Juan Jiménez Zaballos (Global Head of Digital Banking Public Policy - San | I had the opportunity to perform a fireside chat with Donald Gossen, CEO of Nevermined, start-up in the field of web3.0, | [link](https://www.linkedin.com/posts/juan-jim%C3%A9nez-zaballos-1a36a7a_des2025-santandergrowth-innovation-activity-7339238515689336832-FciZ) |
+| 88 | ai_native_mandate | posts | employee post by Antonio Herranz (Global Transformation Director / Data & AI) | Looking forward to engaging conversations around ERP modernization and the growing impact of artificial intelligence & a | [link](https://www.linkedin.com/posts/activity-7331204732910206976-EupT) |
+| 87 | ai_native_mandate | posts | employee post by Ruben Gonzalez Blanco (Principal AI Technologist  / Tech Lead  (Director) | We'll be diving into the transformation of DevEx through Internal Developer Portals and the pivotal role of AI and Platf | [link](https://www.linkedin.com/posts/rubengblanco_excited-to-join-the-esteemed-speaker-lineup-activity-7326633575502528512-Euof) |
+| 79 | ai_native_mandate | posts | employee post by Robson Martinho (Global VP of Product / Conversational AI Agents / AI Use | Buscamos um(a) PM técnico(a) para liderar soluções com AI Agents, copilotos com LLMs e autoatendimento inteligente, usan | [link](https://www.linkedin.com/posts/robsonmartinho_productmanager-ia-genai-activity-7317218141296599040-FqTD) |
+| 61 | applied_ai_team | hires | Hector Rodes: Applied AI Director | Applied AI Director | [link](https://www.linkedin.com/in/hectorrodes) |
+| 61 | new_blocker_role | hires | Javier Sanz Enjuto: Chief Information Security Officer Data & AI | Chief Information Security Officer Data & AI | [link](https://www.linkedin.com/in/javiersanzenjuto) |
+| 46 | ai_native_mandate | posts | employee post by José Manuel de la Chica (Global Head of AI Lab / AI Research Leader for D |  | [link](https://www.linkedin.com/posts/delachica_bot%C3%ADn-la-ia-ha-revolucionado-nuestros-procesos-activity-7302793899880685569-h3tw) |
+| 46 | devin_mention | devin_mention | Ignacio Bernal (Chief Artificial Intelligence Officer) mentions Devin | At Santander, we are proud to count Cognition and their platform Devin as one of our key partners. | [link](https://www.linkedin.com/posts/ignacio-bernal-8b33683_congratulations-to-the-cognition-team-particularly-activity-7371055825353785344-3TiA) |
+| 45 | ai_native_mandate | posts | company page post by Santander () | Our transformation is driven by a clear data & AI-first strategy, treating data as a core asset and AI as a critical cap | [link](https://www.linkedin.com/posts/banco-santander_santanders-data-ai-first-strategy-accelerates-activity-7360974736857645056-IrkQ) |
+| 44 | ai_native_mandate | posts | employee post by José Manuel de la Chica (Global Head of AI Lab / AI Research Leader for D | RLHF and agentic systems, where on-policy behavior depends on eliminating hidden randomness. | [link](https://www.linkedin.com/posts/delachica_ai-artificialintelligence-llm-activity-7372174849001107456-igq0) |
+| 31 | applied_ai_team | hires | Antonio Barranco Sanchez: VP AI Startup & Venture Ecosystem Lead - Santander Group | VP AI Startup & Venture Ecosystem Lead - Santander Group | [link](https://www.linkedin.com/in/antonio-barranco-sanchez-b267bb1) |
+| 31 | applied_ai_team | hires | Natalia Clavero Hernaiz: Global Head of AI Transformation | Global Head of AI Transformation | [link](https://www.linkedin.com/in/natalia-clavero-hernaiz-485a2382) |
+| 26 | devin_mention | devin_mention | Guille Nafría (Group Strategy & Business Development) mentions Devin | Cognition AI ha levantado USD 400 millones para su asistente de codificación (“Devin”), que escribe y depura código auto | [link](https://www.linkedin.com/posts/guillermo-nafria_titulares-de-la-semana-sobre-inteligencia-activity-7375455979712167936-tfqS) |
+| 5 | headcount_flat | headcount | Headcount 124744 -> 127550 (+2.2%) over the window |  |  |
+| 0 | eng_headcount_flat | headcount | Information Technology headcount 2369 -> 2528 (+6.7%) |  |  |
+| 0 | eng_headcount_acceleration | headcount | Engineering headcount 1344 -> 1489 (+10.8%) |  |  |
+| 0 | applied_ai_team | hires | Mannmohan Muthuraman: Global Head of Technology and Operations (AI) - Global DCB | Global Head of Technology and Operations (AI) - Global DCB | [link](https://www.linkedin.com/in/mannmohan-muthuraman-ai-enthusiast) |
+| -61 | applied_ai_team | hires | Juanjo Prieto: Global Data & AI Product Manager / AI Workplace & Task Automation | Global Data & AI Product Manager / AI Workplace & Task Automation | [link](https://www.linkedin.com/in/juanjo-prieto-torres-ai) |
+
+## Buying center today (persona fit)
+
+| Name | Title | Role | Fit | Since |
+| --- | --- | --- | --- | --- |
+| [José Luis C.](https://www.linkedin.com/in/joseluischaconbelinchon) | CTO Enterprise Markets Architecture | Santander CIB | economic_buyer | 1.0 | 2024-11-01 |
+| [Rafael Ruiz Sánchez](https://www.linkedin.com/in/rafaelruiz-itaudit) | Head of Cybersecurity Risk, Compliance & Assurance in the CISO Team of | blocker | 1.0 | 2025-01-01 |
+| [Antonio Ropero Rodrigo](https://www.linkedin.com/in/antonio-ropero-rodrigo-9941a8241) | CTO Solutions Architecture | economic_buyer | 1.0 | 2015-02-01 |
+| [Jacobo García Mosquera](https://www.linkedin.com/in/jgmosquer) | Cybersecurity & IT Risk Analyst at SCIB CISO Team | blocker | 1.0 | 2020-12-01 |
+| [Hector Rodes](https://www.linkedin.com/in/hectorrodes) | Applied AI Director | champion | 0.97 | 2025-09-01 |
+| [Ana Fernández-Montes Corrales](https://www.linkedin.com/in/anafdezmontes) | AI Engagement | AI Transformation | Data & AI Project Manager Director | champion | 0.97 | 2026-03-01 |
+| [Natalia Clavero Hernaiz](https://www.linkedin.com/in/natalia-clavero-hernaiz-485a2382) | Global Head of AI Transformation | champion | 0.97 | 2025-10-01 |
+| [Ruben Gonzalez Blanco](https://www.linkedin.com/in/rubengblanco) | Principal AI Technologist  / Tech Lead  (Director) - Knowledge Platfor | technical_evaluator | 0.94 | 2026-05-01 |
+| [David Cebrian Sierra](https://www.linkedin.com/in/david-cebrian-sierra-398b2820) | Global Head of Model & AI Governance for Data&AI | blocker | 0.93 | 2025-10-01 |
+| [Olu Ojo](https://www.linkedin.com/in/oluwatosin-ojo5) | Vice President, Cloud Security & Risk Management | blocker | 0.93 | 2025-05-01 |
+| [Jorge Rueda Benitez](https://www.linkedin.com/in/jorge-rueda-benitez-02783013) | Global CTO. Platform Governance | economic_buyer | 0.91 | 2023-05-01 |
+| [Alberto Recio Aisa](https://www.linkedin.com/in/alberto-recio-aisa-5a7a5917) | Global CTO - Technical Platform | economic_buyer | 0.91 | 2023-07-01 |

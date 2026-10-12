@@ -1,0 +1,140 @@
+{
+  "slug": "ctrl-iciciprulife-com",
+  "name": "ICICI Prudential Life Insurance Company Limited",
+  "domain": "iciciprulife.com",
+  "is_customer": false,
+  "paired_with": "ramp",
+  "industry": "Financial Services",
+  "industry_crustdata": "Insurance",
+  "employee_range": "1001-5000",
+  "company_id": 2043,
+  "conversion_date": "2025-05-01",
+  "window_start": "2024-05-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "adbe64abc302cc7a",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-04-28",
+      "title": "Headcount 28270 -> 30359 (+7.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 7.4
+      }
+    },
+    {
+      "id": "d9a7181865d7ab58",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Information Technology headcount 410 -> 428 (+4.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 4.4
+      }
+    },
+    {
+      "id": "e02485ed1638b688",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Engineering headcount 385 -> 397 (+3.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.1
+      }
+    },
+    {
+      "id": "ebd3bbf6f5bc26bf",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-01-15",
+      "title": "Funding: post_ipo_debt (516918893.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 106,
+      "meta": {}
+    },
+    {
+      "id": "9690fdb58871a7e4",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-05-01",
+      "title": "Tarun M.: Head Admin SC",
+      "quote": "Head Admin SC",
+      "url": "https://www.linkedin.com/in/tmadan",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "9bf9be3e8773a1b6",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-08-05",
+      "title": "employee post by Piyush Singh (Key Relationship Manager)",
+      "quote": "I had the privilege of working with the modernization team.",
+      "url": "https://www.linkedin.com/posts/piyush-singh-8659a1249_internshipexperience-kone-salesandmarketing-activity-7225800372609544192-rYwf",
+      "tier": 1,
+      "days_before_conversion": 269,
+      "meta": {
+        "reactions": 71
+      }
+    },
+    {
+      "id": "2e00b1fd864685f9",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-21",
+      "title": "employee post by Prashant Singh Sengar (key relationship manager)",
+      "quote": "insights on the generative AI weren\u2019t just eye opening; they felt like game changer,especially in the context of the ever-growing significance of artificial intelligence.The event hosted many wonderful discussions on various topics.",
+      "url": "https://www.linkedin.com/posts/prashant-singh-sengar-7b3b56298_natcon-istd-keynotespeaker-activity-7156950143269851137-JFJR",
+      "tier": 1,
+      "days_before_conversion": 253,
+      "meta": {
+        "reactions": 46
+      }
+    },
+    {
+      "id": "1cd694e8c6f5c8af",
+      "slug": "ctrl-iciciprulife-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-08",
+      "title": "employee post by NEHAL RATNAWAT (Manager II)",
+      "quote": "Just finished the learning path \u201cCareer Essentials in Generative AI by Microsoft and LinkedIn\u201d!",
+      "url": "https://www.linkedin.com/posts/nehal-ratnawat-608bb01b1_career-essentials-in-generative-ai-by-microsoft-activity-7192183082429353985-agUw",
+      "tier": 1,
+      "days_before_conversion": 266,
+      "meta": {
+        "reactions": 10
+      }
+    }
+  ],
+  "credits": 6.73,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

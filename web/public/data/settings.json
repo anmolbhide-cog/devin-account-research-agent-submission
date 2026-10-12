@@ -1,0 +1,137 @@
+{
+ "keys": [
+  {
+   "key": "HEYREACH_API_KEY",
+   "label": "HeyReach API key",
+   "group": "heyreach",
+   "secret": true,
+   "help": "HeyReach → Settings → Integrations → API. The only thing that can send a LinkedIn message from Cog.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "HEYREACH_CAMPAIGN_ID",
+   "label": "Campaign id",
+   "group": "heyreach",
+   "secret": false,
+   "help": "The HeyReach campaign Cog adds people to. Create and start it in HeyReach; Cog never starts campaigns.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "HEYREACH_LINKEDIN_ACCOUNT_ID",
+   "label": "LinkedIn sender account id",
+   "group": "heyreach",
+   "secret": false,
+   "help": "Optional: the connected LinkedIn account that sends. Defaults to the campaign's first sender.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "HEYREACH_WEBHOOK_SECRET",
+   "label": "Webhook secret",
+   "group": "heyreach",
+   "secret": true,
+   "help": "Any long random string; put the same value in the HeyReach webhook URL (?secret=...) so replies are trusted.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "ARA_SEND_LIVE",
+   "label": "Send for real",
+   "group": "heyreach",
+   "secret": false,
+   "help": "Off: every send is a dry run that stores the payload. On: people on the allowlist are actually queued.",
+   "kind": "switch",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "ARA_SEND_ALLOWLIST",
+   "label": "Allowlist",
+   "group": "heyreach",
+   "secret": false,
+   "help": "LinkedIn profile URLs that may receive a live send, one per line. Start with your own. * means everyone.",
+   "kind": "list",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "HUBSPOT_ACCESS_TOKEN",
+   "label": "HubSpot private app token",
+   "group": "hubspot",
+   "secret": true,
+   "help": "Read-only use: prior emails, calls, meetings, notes and sequences on each contact. Scopes in context/INTEGRATIONS.md.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "CRUSTDATA_API_KEY",
+   "label": "Crustdata API key",
+   "group": "data",
+   "secret": true,
+   "help": "People, companies, posts and engagement. Spend is capped per run by ARA_CREDIT_BUDGET.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "SUMBLE_API_KEY",
+   "label": "Sumble API key",
+   "group": "data",
+   "secret": true,
+   "help": "Tech stack, teams and job posts. Capped per run by ARA_SUMBLE_BUDGET.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "PARALLEL_API_KEY",
+   "label": "Parallel API key",
+   "group": "data",
+   "secret": true,
+   "help": "Web search and page reads for news and filings (falls back to Crustdata web search without it).",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "ANTHROPIC_API_KEY",
+   "label": "Anthropic API key",
+   "group": "models",
+   "secret": true,
+   "help": "Claude: extraction, judging, drafting and the Teach box.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  },
+  {
+   "key": "TOGETHER_API_KEY",
+   "label": "Together API key",
+   "group": "models",
+   "secret": true,
+   "help": "Your voice: open-weight rewrites and fine-tuning. Without it drafts are voiced by Claude Haiku.",
+   "kind": "text",
+   "set": false,
+   "masked": null,
+   "source": "unset"
+  }
+ ],
+ "path": "context/secrets.env"
+}

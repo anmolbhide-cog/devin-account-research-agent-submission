@@ -1,0 +1,360 @@
+{
+  "slug": "suntoryholdings",
+  "name": "Suntory Holdings",
+  "domain": "suntory.com",
+  "industry": "beverages",
+  "industry_crustdata": "Food and Beverage Services",
+  "employee_range": "10001+",
+  "company_id": 1166380,
+  "conversion_date": "2026-07-16",
+  "window_start": "2025-07-16",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "e48108cf86dc818b",
+      "slug": "suntoryholdings",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-07-13",
+      "title": "Headcount 10022 -> 10753 (+7.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 7.3
+      }
+    },
+    {
+      "id": "f5875d3d74ac2337",
+      "slug": "suntoryholdings",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 42 -> 44 (+4.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 257,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 4.8
+      }
+    },
+    {
+      "id": "69907bfcccbd436d",
+      "slug": "suntoryholdings",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 35 -> 36 (+2.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 257,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.9
+      }
+    },
+    {
+      "id": "1cae037b924c3380",
+      "slug": "suntoryholdings",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Takumi Jogo: Global CIO and Head of Digital & AI Technology",
+      "quote": "Global CIO and Head of Digital & AI Technology",
+      "url": "https://www.linkedin.com/in/takumi-jogo-15563456",
+      "tier": 2,
+      "days_before_conversion": 106,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "b594c432c191ed80",
+      "slug": "suntoryholdings",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Junji Miyawaki: Chief Digital Officer (CDO)",
+      "quote": "Chief Digital Officer (CDO)",
+      "url": "https://www.linkedin.com/in/junji-miyawaki-796b19a8",
+      "tier": 2,
+      "days_before_conversion": 196,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "6cde6f29b8ed5a85",
+      "slug": "suntoryholdings",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-07-16",
+      "title": "Customer on why they chose Devin",
+      "quote": "\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30e1\u30f3\u30d0\u30fc\u306e\u4e00\u54e1\u3068\u3057\u3066\u8a2d\u8a08\u5de5\u7a0b\u3092\u652f\u63f4\u3059\u308bDevin Desktop\u3068\u3001\u5b9f\u88c5\u5de5\u7a0b\u3092\u81ea\u5f8b\u7684\u306b\u9042\u884c\u3059\u308bDevin Cloud\u304c\u7dca\u5bc6\u306b\u9023\u643a\u3057\u3066\u3044\u308b\u3053\u3068\u3001\u305d\u308c\u3089\u304c\u540c\u4e00\u306e\u30e9\u30a4\u30bb\u30f3\u30b9\u3067\u5229\u7528\u3067\u304d\u308b\u3053\u3068\u306a\u3069\u304c\u5c0e\u5165\u306e\u6c7a\u3081\u624b\u3068\u306a\u308a\u307e\u3057\u305f\u3002",
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5025f3ac8a64b161",
+      "slug": "suntoryholdings",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-07-16",
+      "title": "Use case: AI\u99c6\u52d5\u958b\u767a\u306b\u3088\u308b\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u30fb\u904b\u7528\u30b5\u30a4\u30af\u30eb\u306e\u9ad8\u901f\u5316",
+      "quote": null,
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fd24e4791c4848de",
+      "slug": "suntoryholdings",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-07-16",
+      "title": "Use case: \u8a2d\u8a08\u5de5\u7a0b\u3092Devin Desktop\u3067\u652f\u63f4",
+      "quote": null,
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ce449b8cc6f73964",
+      "slug": "suntoryholdings",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-07-16",
+      "title": "Use case: \u5b9f\u88c5\u5de5\u7a0b\u3092Devin Cloud\u3067\u81ea\u5f8b\u7684\u306b\u9042\u884c",
+      "quote": null,
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "984cc2282495034d",
+      "slug": "suntoryholdings",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-07-16",
+      "title": "Use case: AI\u99c6\u52d5\u958b\u767a\u30d7\u30ed\u30bb\u30b9\u3068\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u306e\u6a19\u6e96\u5316",
+      "quote": null,
+      "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Rio Popeye Inaba",
+      "title": "Chief Digital Innovation Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rioinaba"
+    },
+    {
+      "name": "Takumi Jogo",
+      "title": "Global CIO and Head of Digital & AI Technology",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/takumi-jogo-15563456"
+    },
+    {
+      "name": "Junji Miyawaki",
+      "title": "Chief Digital Officer (CDO)",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/junji-miyawaki-796b19a8"
+    },
+    {
+      "name": "Yuhei Shinozaki",
+      "title": "COO, Global Digital Transformation & Ventures",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-03-01",
+      "role": "adjacent",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/yuhei-shinozaki-811725142"
+    },
+    {
+      "name": "Lusman Winarto Gunawan",
+      "title": "Head of Global IT Infrastructure",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2022-01-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/lusman"
+    },
+    {
+      "name": "Kazuaki Hayashi",
+      "title": "Head of Global IT Strategy, governance, and application Manager",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/kazuaki-hayashi-6402661b"
+    },
+    {
+      "name": "Makiko Ono",
+      "title": "Director and Senior Managing Executive Officer, Chief People & Culture Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/makiko-ono-22559b45"
+    },
+    {
+      "name": "Shotaro Kiyohara",
+      "title": "General Manager, Office of the President, Corporate Strategy Division",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/shotaro-kiyohara-44977112a"
+    },
+    {
+      "name": "Issei Odera",
+      "title": "Suntory Spirits - Executive Officer / Divsion COO, Business Strategy Division",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/issei-odera-b09a9223"
+    },
+    {
+      "name": "Piotr Teodorczyk",
+      "title": "CPO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2022-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/piotrteodorczyk"
+    },
+    {
+      "name": "Akiko Kirimoto",
+      "title": "Chief Creative Director / Senior General Manager",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "1998-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/akiko-kirimoto-504731299"
+    },
+    {
+      "name": "Tak Niinami",
+      "title": "Chairman and CEO",
+      "seniority": "CXO",
+      "sub_department": "Board Governance & Advisory",
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/tak-niinami-b01aa8157"
+    },
+    {
+      "name": "Jun Asaki",
+      "title": "Managing Executive Officer, Division COO, Sustainability Management Division",
+      "seniority": "CXO",
+      "sub_department": "Health, Safety & Environment",
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/jun-asaki-79aa2514"
+    },
+    {
+      "name": "Sue Gannon",
+      "title": "Vice President Of Global Development",
+      "seniority": "Vice President",
+      "sub_department": "Philanthropy & Fundraising",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/sue-gannon-23832419a"
+    },
+    {
+      "name": "MAKOTO FUJIMOTO",
+      "title": "Executive Officer, Chief Quality Officer",
+      "seniority": "CXO",
+      "sub_department": "Quality Assurance & Control",
+      "start_date": "2023-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/makoto-fujimoto-0b9454139"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "\u90e8\u9577, \u30c7\u30b8\u30bf\u30eb&AI\u30c6\u30af\u30ce\u30ed\u30b8\u30fc\u90e8, \u30c7\u30b8\u30bf\u30eb&AI\u672c\u90e8 (Digital & AI Technology Department, Digital & AI Division)"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "AI\u99c6\u52d5\u958b\u767a\u306b\u3088\u308b\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u30fb\u904b\u7528\u30b5\u30a4\u30af\u30eb\u306e\u9ad8\u901f\u5316",
+      "\u8a2d\u8a08\u5de5\u7a0b\u3092Devin Desktop\u3067\u652f\u63f4",
+      "\u5b9f\u88c5\u5de5\u7a0b\u3092Devin Cloud\u3067\u81ea\u5f8b\u7684\u306b\u9042\u884c",
+      "AI\u99c6\u52d5\u958b\u767a\u30d7\u30ed\u30bb\u30b9\u3068\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u306e\u6a19\u6e96\u5316"
+    ],
+    "pains_before": [
+      "\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u306e\u751f\u7523\u6027\u3068\u54c1\u8cea\u306e\u5411\u4e0a\u304c\u5fc5\u8981",
+      "\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u30fb\u904b\u7528\u30b5\u30a4\u30af\u30eb\u306e\u9ad8\u901f\u5316\u3068\u30b3\u30b9\u30c8\u524a\u6e1b\u304c\u5fc5\u8981",
+      "\u4e8b\u696d\u5909\u5316\u3078\u306e\u30b9\u30d4\u30fc\u30c7\u30a3\u306a\u5bfe\u5fdc\u304c\u5fc5\u8981"
+    ],
+    "outcomes": [
+      "2026\u5e746\u6708\u3088\u308a\u672c\u683c\u7684\u306b\u904b\u7528\u3092\u958b\u59cb",
+      "\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u3068\u30cf\u30f3\u30ba\u30aa\u30f3\u306b\u3088\u308b\u77e5\u8b58\u30fb\u30b9\u30ad\u30eb\u306e\u79fb\u8ee2",
+      "PoC\u306e\u4f34\u8d70\u652f\u63f4\u3068\u52b9\u679c\u306e\u5b9a\u91cf\u5316\u3092\u5b9f\u65bd",
+      "Cognition Platform\u306e\u5b9a\u7740\u3068\u6d78\u900f\u3092\u8a08\u753b\u4e2d"
+    ],
+    "why_quotes": [
+      "\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30e1\u30f3\u30d0\u30fc\u306e\u4e00\u54e1\u3068\u3057\u3066\u8a2d\u8a08\u5de5\u7a0b\u3092\u652f\u63f4\u3059\u308bDevin Desktop\u3068\u3001\u5b9f\u88c5\u5de5\u7a0b\u3092\u81ea\u5f8b\u7684\u306b\u9042\u884c\u3059\u308bDevin Cloud\u304c\u7dca\u5bc6\u306b\u9023\u643a\u3057\u3066\u3044\u308b\u3053\u3068\u3001\u305d\u308c\u3089\u304c\u540c\u4e00\u306e\u30e9\u30a4\u30bb\u30f3\u30b9\u3067\u5229\u7528\u3067\u304d\u308b\u3053\u3068\u306a\u3069\u304c\u5c0e\u5165\u306e\u6c7a\u3081\u624b\u3068\u306a\u308a\u307e\u3057\u305f\u3002"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "2026\u5e746\u6708\u3088\u308a\u672c\u683c\u7684\u306b\u904b\u7528\u3092\u958b\u59cb",
+    "url": "https://www.ulsconsulting.co.jp/news/press/2026-07-16.html"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and comes from a partner (ULS Consulting) press release, not an independent source. The stated deciding factor was that Devin Desktop (design-phase support) and Devin Cloud (autonomous implementation) work tightly together under a single license [6cde6f29b8ed5a85]. The use cases were faster dev/ops cycles and a standardized AI-driven process with context engineering [5025f3ac8a64b161][fd24e4791c4848de][ce449b8cc6f73964][984cc2282495034d]. Context: a new CDO joined in January 2026 [b594c432c191ed80] and a new Global CIO and Head of Digital & AI Technology in April 2026 [1cae037b924c3380], roughly three months before full operation began in June. Tracked engineering headcount stayed flat [69907bfcccbd436d][f5875d3d74ac2337], though coverage looks partial.",
+    "top_signal_event_ids": [
+      "6cde6f29b8ed5a85",
+      "1cae037b924c3380",
+      "b594c432c191ed80",
+      "984cc2282495034d",
+      "69907bfcccbd436d"
+    ],
+    "buying_center_pattern": "Champion: Department Head, Digital & AI Technology Department, Digital & AI Division (per case study). Signer: not disclosed; likely the newly appointed Global CIO and Head of Digital & AI Technology and/or the CDO, but this is inferred from timing, not stated. Blocker: none in data. An SI partner (ULS Consulting) ran PoC support, effect quantification and training, which suggests partner-led adoption.",
+    "approach_order": [
+      "Department Head, Digital & AI Technology (champion)",
+      "Global CIO and Head of Digital & AI Technology",
+      "Chief Digital Officer",
+      "Japanese SI/consulting partner running PoC and enablement",
+      "Head of Global IT Strategy, Governance & Applications"
+    ],
+    "lookalike_hint": "A large Japanese consumer-goods or beverage group might show a freshly appointed CIO or CDO with an explicit 'Digital & AI' mandate. It might also have a central Digital & AI division under pressure on dev productivity, quality, cost and speed, with flat internal engineering headcount. A third sign is reliance on a local SI partner willing to run a quantified PoC and hands-on training before a platform-wide rollout."
+  },
+  "credits": 2.69,
+  "errors": []
+}

@@ -1,0 +1,324 @@
+{
+ "latest": {
+  "domain": "intuit.com",
+  "name": "Intuit",
+  "window": "90d",
+  "window_start": "2026-07-12",
+  "window_end": "2026-10-10",
+  "checked_at": "2026-10-10T22:53:10+00:00",
+  "updates": [
+   {
+    "id": "u_5059dd866eaa",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Alex Balazs posted about coding agents",
+    "detail": "Alex Balazs (Chief Technology Officer) posted about coding agents.",
+    "date": "2026-08-25",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/alexgbalazs_beware-of-agentic-botnets-scalable-untargeted-activity-7496205985825312768-m5mB",
+     "quote": "That's the insight behind new research from Intuit's security team, together with partners at Tel Aviv University and the Technion - Israel Institute of Technology, about \"HalluSquatting\"—a new cyberattack technique that combines hallucination with domain squatting to trick AI coding agents into downloading and executing malware."
+    },
+    "people": [
+     {
+      "name": "Alex Balazs",
+      "title": "Chief Technology Officer",
+      "linkedin": "https://www.linkedin.com/in/alexgbalazs",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 100,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+20 seniority (CXO)",
+      "+8 engineering / AI / platform role",
+      "+5 recency (46 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 5 different employees posting"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_c69c1e869391",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Sherif Gayed posted about AI-native",
+    "detail": "Sherif Gayed (VP, Customer Experience) posted about AI-native.",
+    "date": "2026-08-29",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/sherif-gayed-b006735_celebratingintuitcustomers-intuit-intuitenterprisesuite-ugcPost-7498766493501878273-R7e3",
+     "quote": "And every franchisee runs on our AI-native ERP, the Intuit Enterprise Suite (IES), driving consistency, operational excellence, efficiency, and insights that enable robust decision-making."
+    },
+    "people": [
+     {
+      "name": "Sherif Gayed",
+      "title": "VP, Customer Experience",
+      "linkedin": "https://www.linkedin.com/in/sherif-gayed-b006735",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 89,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+12 seniority (Vice President)",
+      "+5 recency (42 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 5 different employees posting"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_509437b0d5c3",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Simon Williams posted about AI-native",
+    "detail": "Simon Williams (Vice President, Accountant Segment Leader and Partner Programs) posted about AI-native.",
+    "date": "2026-08-19",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/simondwilliams_this-august-we-rolled-out-a-new-wave-of-activity-7495584355881205760-IQfp",
+     "quote": "This August, we rolled out a new wave of AI-native experiences in Intuit Accountant Suite, shaped directly by feedback from accountants."
+    },
+    "people": [
+     {
+      "name": "Simon Williams",
+      "title": "Vice President, Accountant Segment Leader and Partner Programs",
+      "linkedin": "https://www.linkedin.com/in/simondwilliams",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 88,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+12 seniority (Vice President)",
+      "+4 recency (52 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 5 different employees posting"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_feaee8257f22",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Jana Hocker posted about AI-first",
+    "detail": "Jana Hocker (Director - Compliance, Licensed Offerings) posted about AI-first.",
+    "date": "2026-09-04",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/jana-hocker-5590891_senior-compliance-manager-activity-7499163478394392577-FjMw",
+     "quote": "If you've built or run a formal rule-monitoring program in fintech or with a card network, acquirer, issuer, or processor, and want to bring an AI-first mindset to modernizing compliance workflows, we'd love to talk."
+    },
+    "people": [
+     {
+      "name": "Jana Hocker",
+      "title": "Director - Compliance, Licensed Offerings",
+      "linkedin": "https://www.linkedin.com/in/jana-hocker-5590891",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 83,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+5 seniority (Director)",
+      "+6 recency (36 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 5 different employees posting"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_7b9c182eae13",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Gina Cafiero posted about AI-native",
+    "detail": "Gina Cafiero (Workforce & HCM Senior Account Executive) posted about AI-native.",
+    "date": "2026-08-12",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/gina-cafiero_workforcemanagement-payroll-intuit-activity-7493356910222512128-wrIB",
+     "quote": "We recently launched QuickBooks Workforce, an all-in-one, AI-native HCM system that brings hiring, onboarding, time tracking, benefits, and payroll into a single hub, built on the same engine that already pays 18 million U.S."
+    },
+    "people": [
+     {
+      "name": "Gina Cafiero",
+      "title": "Workforce & HCM Senior Account Executive",
+      "linkedin": "https://www.linkedin.com/in/gina-cafiero",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 75,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+3 recency (59 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 5 different employees posting"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_2b429e886503",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Head of Design Research | QuickBooks Platform: Danika Patrick",
+    "detail": "Danika Patrick started as Head of Design Research | QuickBooks Platform in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/justdanika",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Danika Patrick",
+      "title": "Head of Design Research | QuickBooks Platform",
+      "linkedin": "https://www.linkedin.com/in/justdanika",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 74,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+12 seniority (Vice President)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_81e9bea9db88",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Director of Engineering: Jing Wang",
+    "detail": "Jing Wang started as Director of Engineering in August 2026.",
+    "date": "2026-08-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/jingjw",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Jing Wang",
+      "title": "Director of Engineering",
+      "linkedin": "https://www.linkedin.com/in/jingjw",
+      "started_on": "2026-08-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 69,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+2 recency (70 days ago)",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": true
+   },
+   {
+    "id": "u_0c2acd1eae93",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Head of Accessibility: Sarah Margolis-Greenbaum",
+    "detail": "Sarah Margolis-Greenbaum started as Head of Accessibility in August 2026.",
+    "date": "2026-08-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/sarah-margolis-greenbaum-2b116a140",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Sarah Margolis-Greenbaum",
+      "title": "Head of Accessibility",
+      "linkedin": "https://www.linkedin.com/in/sarah-margolis-greenbaum-2b116a140",
+      "started_on": "2026-08-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 68,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+12 seniority (Vice President)",
+      "+2 recency (70 days ago)",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": true
+   }
+  ],
+  "suppressed": [
+   {
+    "title": "News: Intuit Layoffs 2026 - 3,000 Jobs Cut | layoffhedge",
+    "reason": "outside the 90-day window (dated 2026-05-20)",
+    "signal": "efficiency_pressure",
+    "date": "2026-05-20"
+   },
+   {
+    "title": "SEC 8-K filed 2026-05-20 mentions 'restructuring plan'",
+    "reason": "outside the 90-day window (dated 2026-05-20)",
+    "signal": "efficiency_pressure",
+    "date": "2026-05-20"
+   }
+  ],
+  "rules_version": "2026-10-10.1",
+  "credits_used": 21.86,
+  "notes": [
+   "credit cap reached before applied_ai_team",
+   "credit cap reached before efficiency_pressure",
+   "credit cap reached during job posts"
+  ]
+ },
+ "history": [
+  {
+   "checked_at": "2026-10-10T20:32:55+00:00",
+   "window": "30d",
+   "shown_ids": [
+    "u_05748702b38f",
+    "u_1e6ce2952900"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T22:53:10+00:00",
+   "window": "90d",
+   "shown_ids": [
+    "u_5059dd866eaa",
+    "u_c69c1e869391",
+    "u_509437b0d5c3",
+    "u_feaee8257f22",
+    "u_7b9c182eae13",
+    "u_2b429e886503",
+    "u_81e9bea9db88",
+    "u_0c2acd1eae93"
+   ]
+  }
+ ]
+}

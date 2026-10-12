@@ -1,0 +1,337 @@
+{
+  "slug": "finch",
+  "name": "Finch Legal",
+  "domain": "finchlegal.com",
+  "industry": "legal tech",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 6335993,
+  "conversion_date": "2025-10-01",
+  "window_start": "2024-10-01",
+  "devin_first_mention": "2026-05-11",
+  "events": [
+    {
+      "id": "1f1d4efa8db4af04",
+      "slug": "finch",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-29",
+      "title": "Headcount 9 -> 39 (+333.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 333.3
+      }
+    },
+    {
+      "id": "e2be5062e69f5088",
+      "slug": "finch",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Information Technology headcount 1 -> 2 (+100.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 100.0
+      }
+    },
+    {
+      "id": "78e7c51d167b5f00",
+      "slug": "finch",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Engineering headcount 1 -> 4 (+300.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 300.0
+      }
+    },
+    {
+      "id": "862a8ff8018319cc",
+      "slug": "finch",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-06-16",
+      "title": "Funding: series_a (23699985.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 107,
+      "meta": {}
+    },
+    {
+      "id": "627ead18c2c236cf",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Ansel Parikh (Co-Founder)",
+      "quote": "This year, we\u2019re diving deep into AI agents\u2014not just as a trend but as a game-changer for HR, payroll, retirement, and benefits.",
+      "url": "https://www.linkedin.com/posts/ansel-parikh_the-start-of-a-new-finch-fiscal-year-means-activity-7295187829205123072-AnsY",
+      "tier": 1,
+      "days_before_conversion": 57,
+      "meta": {
+        "reactions": 67
+      }
+    },
+    {
+      "id": "917e0d1faa637640",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Viraj Bindra (Co-Founder & CEO)",
+      "quote": "At Finch we work with PI firms to upgrade their prelit playbooks with AI agents.",
+      "url": "https://www.linkedin.com/posts/vrjbndr_ai-changing-the-landscape-of-the-legal-space-activity-7320869029156433920-Jm2j",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "reactions": 51
+      }
+    },
+    {
+      "id": "28ddb676669c7f29",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Viraj Bindra (Co-Founder & CEO)",
+      "quote": "Legal AI agents finally make that possible without additional headcount, hiring, and training.",
+      "url": "https://www.linkedin.com/posts/vrjbndr_finch-pre-litigation-automated-activity-7341117546193895425-7FzQ",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "reactions": 45
+      }
+    },
+    {
+      "id": "83d3f434ffa725e4",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-03",
+      "title": "employee post by Mo Abdulla (Strategy & Operations)",
+      "quote": "Our U.S based paralegals are armed with tools that let them send voice AI agents to open insurance claims.",
+      "url": "https://www.linkedin.com/posts/mohamedsabdulla_over-the-past-decade-there-has-been-a-rapid-activity-7365422123172958209-YQGy",
+      "tier": 1,
+      "days_before_conversion": 28,
+      "meta": {
+        "reactions": 19
+      }
+    },
+    {
+      "id": "50cca2abf3061b04",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-08",
+      "title": "employee post by Mo Abdulla (Strategy & Operations)",
+      "quote": "Innovation is moving at a blistering pace in the litigation technology space - but one area that\u2019s particularly interesting to me is the voice AI agents.",
+      "url": "https://www.linkedin.com/posts/mohamedsabdulla_innovation-is-moving-at-a-blistering-pace-activity-7348673701711634432-ykPu",
+      "tier": 1,
+      "days_before_conversion": 54,
+      "meta": {
+        "reactions": 11
+      }
+    },
+    {
+      "id": "c03d2203dc1917cc",
+      "slug": "finch",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-11",
+      "title": "employee post by Viraj Bindra (Co-Founder & CEO)",
+      "quote": "Finch combines elite paralegals with advanced AI agents to seamlessly and cost-effectively manage these admin tasks, allowing firms to focus fully on growth and client outcomes.",
+      "url": "https://www.linkedin.com/posts/vrjbndr_finch-launches-to-empower-growing-personal-activity-7318290455182389249-45yp",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "75641ec3605d3c99",
+      "slug": "finch",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-11",
+      "title": "Bennett Northcutt (Strategy and Operations) mentions Devin",
+      "quote": "Evidently, I\u2019m one of the top 200 most active Devin users in the world - Cognition\u2019s flagship software development tool.",
+      "url": "https://www.linkedin.com/posts/bennettnorthcutt_i-shipped-my-pants-cognition-reached-out-activity-7458160791720976384-oUHE",
+      "tier": 1,
+      "days_before_conversion": -222,
+      "meta": {}
+    },
+    {
+      "id": "b5b1f3a76c39becb",
+      "slug": "finch",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Biggest unlock with Devin is capacity to parallelize. You're no longer managing environments, figuring out why your branch might have drifted from main. Devin handles all of that for you. You can parallelize six different product features and work on each independently.",
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d612258989fa1e8a",
+      "slug": "finch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Triaging Slack requests and opening Linear tickets",
+      "quote": null,
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9e410af269dcdaef",
+      "slug": "finch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Investigating issues using production logs and errors",
+      "quote": null,
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0c7da20789ff97cf",
+      "slug": "finch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Testing changes in its own environment with a browser",
+      "quote": null,
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9588df22d56f7cc6",
+      "slug": "finch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Opening PRs for same-day review and merge",
+      "quote": null,
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "1154af871d05b0d4",
+      "slug": "finch",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Parallelizing multiple product features",
+      "quote": null,
+      "url": "https://devin.ai/customers/finch",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Ben Weems",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-07-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/benweems"
+    },
+    {
+      "name": "Blair Warner",
+      "title": "Interim CSO",
+      "seniority": "CXO",
+      "sub_department": "Corporate Legal Affairs",
+      "start_date": "2026-01-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/blair-warner-7b877937"
+    },
+    {
+      "name": "Viraj Bindra",
+      "title": "Co-Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/vrjbndr"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Software Engineer"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Triaging Slack requests and opening Linear tickets",
+      "Investigating issues using production logs and errors",
+      "Testing changes in its own environment with a browser",
+      "Opening PRs for same-day review and merge",
+      "Parallelizing multiple product features"
+    ],
+    "pains_before": [
+      "Twenty requests a day meant triaging most and addressing only three or four"
+    ],
+    "outcomes": [
+      "Merged around 3,000 PRs with Devin",
+      "Saved roughly 20 months of engineering time",
+      "PRs can be reviewed and merged the same day",
+      "Ability to parallelize six different product features"
+    ],
+    "why_quotes": [
+      "Biggest unlock with Devin is capacity to parallelize. You're no longer managing environments, figuring out why your branch might have drifted from main. Devin handles all of that for you. You can parallelize six different product features and work on each independently."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/finch"
+  },
+  "narrative": {
+    "why_they_bought": "Thin, mostly circumstantial evidence. A Series A [862a8ff8018319cc] preceded company headcount growth from 9 to 39 [1f1d4efa8db4af04], yet engineering grew only from 1 to 4 [78e7c51d167b5f00]. The case study's pain fits that gap: about 20 requests a day, with only 3 or 4 addressed. The CEO publicly framed agents as scaling 'without additional headcount' [28ddb676669c7f29], which suggests cultural readiness. The stated driver is parallelizing features and avoiding environment and branch-drift overhead [b5b1f3a76c39becb]. Caveats: the conversion date is the case study publish date, so real purchase timing is unknown. Event [627ead18c2c236cf] is about HR and payroll and likely belongs to a different 'Finch', so ignore it.",
+    "top_signal_event_ids": [
+      "b5b1f3a76c39becb",
+      "78e7c51d167b5f00",
+      "1f1d4efa8db4af04",
+      "28ddb676669c7f29",
+      "862a8ff8018319cc",
+      "d612258989fa1e8a"
+    ],
+    "buying_center_pattern": "Champion: Software Engineer, per the case study. Signer: not stated. The Chief Technology Officer, in role since 2024-07, is the likely economic buyer, and the Co-Founder & CEO is a possible approver given the company's size. Blocker: none evidenced at purchase. The Interim CSO (Corporate Legal Affairs) started in 2026-01, after conversion, so is relevant only for renewal or expansion. Post-sale, a Strategy and Operations staffer became a top-200 Devin user [75641ec3605d3c99], which shows adoption beyond engineering.",
+    "approach_order": [
+      "Software Engineer (hands-on champion)",
+      "Chief Technology Officer",
+      "Co-Founder & CEO",
+      "Strategy & Operations (expansion user)",
+      "Interim CSO / legal (security and compliance review)"
+    ],
+    "lookalike_hint": "An early-stage, AI-agent-native legal tech startup with these markers: a recent Series A, total headcount growing far faster than an engineering team of 1 to 4 people, and founders publicly preaching 'scale without headcount'. Expect an internal request backlog coming through Slack and Linear. Ops staff who want to ship small changes themselves are a further expansion signal."
+  },
+  "credits": 0.0,
+  "errors": []
+}

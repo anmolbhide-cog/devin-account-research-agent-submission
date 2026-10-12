@@ -1,0 +1,77 @@
+{
+ "latest": {
+  "domain": "crowncastle.com",
+  "name": "Crown Castle",
+  "window": "90d",
+  "window_start": "2026-07-12",
+  "window_end": "2026-10-10",
+  "checked_at": "2026-10-10T22:53:12+00:00",
+  "updates": [
+   {
+    "id": "u_87b71a70e2f6",
+    "signal": "devex_platform_org",
+    "label": "Platform or developer experience team",
+    "title": "Matthew James started as Director of Infrastructure & Cloud Services",
+    "detail": "Matthew James started as Director of Infrastructure & Cloud Services in July 2026, a platform / developer experience leader role.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/matthew-james-19ba787",
+     "quote": "Senior Technology Leader | Infrastructure & Cloud | Director-Level Platform Engineering | Optimization & Modernization"
+    },
+    "people": [
+     {
+      "name": "Matthew James",
+      "title": "Director of Infrastructure & Cloud Services",
+      "linkedin": "https://www.linkedin.com/in/matthew-james-19ba787",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 51,
+     "reasons": [
+      "base 38: Platform or developer experience team",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role"
+     ]
+    },
+    "new": true
+   }
+  ],
+  "suppressed": [
+   {
+    "title": "News: Crown Castle - News, Layoffs, Mergers and Acquisitions ...",
+    "reason": "relevance 35 is below the threshold 50",
+    "signal": "efficiency_pressure",
+    "date": "2026-09-30"
+   },
+   {
+    "title": "SEC 8-K filed 2026-04-22 mentions 'workforce reduction'",
+    "reason": "outside the 90-day window (dated 2026-04-22)",
+    "signal": "efficiency_pressure",
+    "date": "2026-04-22"
+   }
+  ],
+  "rules_version": "2026-10-10.1",
+  "credits_used": 21.86,
+  "notes": [
+   "credit cap reached before efficiency_pressure",
+   "credit cap reached during job posts"
+  ]
+ },
+ "history": [
+  {
+   "checked_at": "2026-10-10T20:32:55+00:00",
+   "window": "30d",
+   "shown_ids": []
+  },
+  {
+   "checked_at": "2026-10-10T22:53:12+00:00",
+   "window": "90d",
+   "shown_ids": [
+    "u_87b71a70e2f6"
+   ]
+  }
+ ]
+}

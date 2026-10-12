@@ -1,0 +1,1220 @@
+{
+ "domain": "bankofamerica.com",
+ "account": {
+  "name": "Bank of America",
+  "domain": "bankofamerica.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:16:06+00:00",
+ "summary": "Bank of America is hiring an Agentic Experience product lead inside DevEx and Go engineers to build code analysis and remediation agents, and leadership has cited agentic coding support on an earnings call. Start with Andrew Haroun for an intro to Miguel and Eugene, then Gazal and Yatin, with Arunava as the senior sponsor.",
+ "why_now": [
+  {
+   "id": "c3effaadce5bbcae",
+   "text": "Developer experience or platform org: Job post 'Senior Product Owner - Tech Delivery - Agentic Experience Product Lead' mentions Developer Experience. Names a 'Developer Experience (DevEx)' org providing platforms and tools to delivery teams across all lines of business; the role is an Agentic Experience Product",
+   "headline": "DevEx hiring an Agentic Experience Product Lead",
+   "so_what": "DevEx sets shared tools and standards for delivery teams across every line of business, now including agentic tooling.",
+   "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Senior-Product-Owner---Tech-Delivery---Agentic-Experience-Product-Lead_26020211-1",
+   "date": "2026-10-02",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "Developer Experience (DevEx) provides enterprise technical standards and common technical services, platforms, and tools that are leveraged by delivery teams across all lines of business.",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 15,
+    "of": 46,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Itau Unibanco",
+      "event_date": "2024-10-01",
+      "days_before_buy": 335,
+      "title": "Thiago Morais: Head of Tech Platforms | AIOPs, Cloud, Architecture, Resilience and Quality Engineering",
+      "url": "https://www.linkedin.com/in/thiagooliveira",
+      "quote": "Head of Tech Platforms | AIOPs, Cloud, Architecture, Resilience and Quality Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b605c99bb33e3db1",
+   "text": "AI-native engineering mandate: Earnings call transcript mentions 'agentic'. Earnings call cites 'agentic workflows and coding support', showing executive-level commitment to AI coding tools.",
+   "headline": "Earnings call cites agentic workflows and coding support",
+   "so_what": "AI coding support is an executive-level commitment, so engineering teams are expected to adopt it.",
+   "url": "https://ng.investing.com/news/transcripts/earnings-call-transcript-bank-of-america-tops-q2-2026-estimates-as-profit-jumps-93CH-2599138",
+   "date": null,
+   "cls": "ai_native_mandate",
+   "strength": 3,
+   "quote": "These range from productivity tools to more advanced agentic workflows and coding support.",
+   "deal_evidence": {
+    "cls": "ai_native_mandate",
+    "seen_in": 41,
+    "of": 46,
+    "lift": 1.4,
+    "median_lead_days": 102,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Santander",
+      "event_date": "2025-09-18",
+      "days_before_buy": 44,
+      "title": "employee post by José Manuel de la Chica (Global Head of AI Lab | AI Research Leader for Data & AI)",
+      "url": "https://www.linkedin.com/posts/delachica_ai-artificialintelligence-llm-activity-7372174849001107456-igq0",
+      "quote": "RLHF and agentic systems, where on-policy behavior depends on eliminating hidden randomness."
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2025-07-27",
+      "days_before_buy": 0,
+      "title": "employee post by Tim Ryan (Head of Technology and Business Enablement)",
+      "url": "https://www.linkedin.com/posts/timfryan_citi-is-rolling-out-agentic-ai-to-its-40000-activity-7350926672260415488-NMIf",
+      "quote": "Yesterday, we announced in American Banker, that our Citi developers are using Devin by Cognition; an Agentic AI tool designed to help developers code faster with more efficiency and consistency."
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-05-07",
+      "days_before_buy": 65,
+      "title": "AI Agents to Boost Productivity and Size of Software Market | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market",
+      "quote": "## Artificial Intelligence\n\n# AI Agents to Boost Productivity and Size of Software Market\n\nJul 3, 2025\n\nShare\n\nPhoto of people with computer screens in the background\n\nPhoto of people with computer screens in the background\n\nThe next milestone in the development of generative [artificial intelligenc"
+     }
+    ]
+   }
+  },
+  {
+   "id": "8496c136a2c8830c",
+   "text": "Applied AI team inside engineering: Job post 'Software Engineer, Golang, System Design, Kubernetes Platform Development & AI Automation' mentions AI Engineering. Role builds \"code analysis agents, remediation workflows, backlog generation... developer self-service agents\" with AI engineering teams, direct internal coding-agent investment.",
+   "headline": "Go engineer role building code analysis and remediation agents",
+   "so_what": "Engineers are building internal coding agents for remediation and developer self-service on Go and Kubernetes services.",
+   "url": "https://www.linkedin.com/jobs/view/4472105454",
+   "date": "2026-09-30",
+   "cls": "applied_ai_team",
+   "strength": 3,
+   "quote": "build intelligent automation capabilities such as code analysis agents, remediation workflows, backlog generation, operational assistants, or developer self-service agents.Troubleshoot complex production issues across Go services, Kubernetes workloads, APIs, networking, and distributed systems.Parti",
+   "deal_evidence": {
+    "cls": "applied_ai_team",
+    "seen_in": 25,
+    "of": 46,
+    "lift": 1.21,
+    "median_lead_days": 73,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Santander",
+      "event_date": "2025-10-01",
+      "days_before_buy": 31,
+      "title": "Natalia Clavero Hernaiz: Global Head of AI Transformation",
+      "url": "https://www.linkedin.com/in/natalia-clavero-hernaiz-485a2382",
+      "quote": "Global Head of AI Transformation"
+     },
+     {
+      "customer": "Itau Unibanco",
+      "event_date": "2024-11-01",
+      "days_before_buy": 304,
+      "title": "Claudio Aires: Head of Product & Data – Generative AI Platform",
+      "url": "https://www.linkedin.com/in/claudio-aires-794387114",
+      "quote": "Head of Product & Data – Generative AI Platform"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2025-06-01",
+      "days_before_buy": 56,
+      "title": "Ravi Joshi: Director | Head of Engineering and AI Transformation - Finance Technology",
+      "url": "https://www.linkedin.com/in/jravi",
+      "quote": "Director | Head of Engineering and AI Transformation - Finance Technology"
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "3580901",
+   "name": "Miguel Alvarado",
+   "title": "SVP Architecture & DevOps",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/alvaradoma",
+   "email": null,
+   "photo": "/faces/e05d57b1c32c68b9.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Andrew Haroun",
+    "via_title": "Co-Founder",
+    "via_company": "Bank of America",
+    "via_linkedin": "https://www.linkedin.com/in/andrewharoun/",
+    "relationship": "Andrew Haroun works at Bank of America as Co-Founder; you have been connected on LinkedIn since Jun 2024. Likely to know Miguel: Co-Founder there; 83 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Andrew for a short intro to Miguel Alvarado (SVP Architecture & DevOps); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Andrew for the intro first, then email Miguel if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agentic coding at DevEx",
+     "body": "Hi Miguel,\n\nBank of America has a Go engineering role open to build code analysis agents and remediation workflows, and DevEx is hiring an Agentic Experience product lead. That is a lot to build in house.\n\nI work at Cognition on Devin, an autonomous AI software engineer that takes on tickets like remediation and migrations and opens pull requests for review. Teams often run it next to their own agents rather than instead of them.\n\nWould it be useful to compare notes on where your architecture and DevOps teams are taking agentic coding?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Miguel, I work at Cognition on Devin, an autonomous AI software engineer. Saw DevEx is hiring an Agentic Experience product lead and Go engineers to build remediation agents. Curious how your architecture and DevOps group is approaching agentic coding. Open to connecting?"
+    },
+    "intro_request": {
+     "body": "Hi Andrew, would you be open to introducing me to Miguel Alvarado? I think Devin could be relevant as DevEx builds out agentic tooling. Here is a blurb you can forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that handles remediation and migration tickets.\nHe would like to compare notes on agentic coding at the bank.\n\nThanks either way,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "8444899",
+   "name": "Gazal Chawla",
+   "title": "Vice President — Platform Engineering",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/gazal-chawla",
+   "email": null,
+   "photo": "/faces/2a532bef6af040cb.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Andrew Haroun",
+    "via_title": "Co-Founder",
+    "via_company": "Bank of America",
+    "via_linkedin": "https://www.linkedin.com/in/andrewharoun/",
+    "relationship": "Andrew Haroun works at Bank of America as Co-Founder; you have been connected on LinkedIn since Jun 2024. Likely to know Gazal: Co-Founder there; 83 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Andrew for a short intro to Gazal Chawla (Vice President — Platform Engineering); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Andrew for the intro first, then email Gazal if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Remediation agents",
+     "body": "Hi Gazal,\n\nA Bank of America job post describes engineers building code analysis agents, remediation workflows and developer self-service agents on Go and Kubernetes services. Building that internally takes real engineering time.\n\nI work at Cognition on Devin, an autonomous AI software engineer that picks up remediation and upgrade tickets and opens pull requests your engineers review.\n\nIs remediation backlog one of the bigger drains on your engineering team right now?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Gazal, I work at Cognition on Devin, an autonomous AI software engineer. Saw your org is hiring Go engineers to build code analysis and remediation agents. Curious how much of that backlog your team carries today. Happy to connect."
+    },
+    "intro_request": {
+     "body": "Hi Andrew, could you introduce me to Gazal Chawla in Platform Engineering? Her area is building remediation agents, which is close to what Devin does. Blurb to forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that takes remediation tickets and opens pull requests.\nHe would like to hear how your team handles remediation backlog.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "3321369",
+   "name": "Eugene Sackman",
+   "title": "Senior Vice President ★ Sr. Architect ★ Platform Engineering",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/esackman",
+   "email": null,
+   "photo": "/faces/3a71898da13d9b21.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Andrew Haroun",
+    "via_title": "Co-Founder",
+    "via_company": "Bank of America",
+    "via_linkedin": "https://www.linkedin.com/in/andrewharoun/",
+    "relationship": "Andrew Haroun works at Bank of America as Co-Founder; you have been connected on LinkedIn since Jun 2024. Likely to know Eugene: Co-Founder there; 83 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Andrew for a short intro to Eugene Sackman (Senior Vice President ★ Sr. Architect ★ Platform Engineering); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Andrew for the intro first, then email Eugene if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Go remediation agents",
+     "body": "Hi Eugene,\n\nBank of America is hiring Go engineers to build code analysis agents and remediation workflows, and to help define engineering standards for Go services. As an architect you are likely shaping how those agents fit.\n\nI work at Cognition on Devin, an autonomous AI software engineer that works through remediation and migration tickets and opens pull requests for review.\n\nAre you building these agents fully in house, or open to running an outside agent alongside them?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Eugene, I work at Cognition on Devin, an autonomous AI software engineer. Saw the Go role for code analysis and remediation agents in your area. Curious whether you are building those fully in house. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Andrew, would you introduce me to Eugene Sackman? His team appears to be building code remediation agents in Go. Blurb to forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer for remediation and migration work.\nHe would like to compare approaches to coding agents with you.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "142506",
+   "name": "Arunava Chatterjee",
+   "title": "Executive Director of Ghost Black Operations & CEO & CTO",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/arunava-chatterjee-2a4680167",
+   "email": null,
+   "photo": "/faces/932356aca0622f52.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Andrew Haroun",
+    "via_title": "Co-Founder",
+    "via_company": "Bank of America",
+    "via_linkedin": "https://www.linkedin.com/in/andrewharoun/",
+    "relationship": "Andrew Haroun works at Bank of America as Co-Founder; you have been connected on LinkedIn since Jun 2024. Likely to know Arunava: Co-Founder there; 83 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Andrew for a short intro to Arunava Chatterjee (Executive Director of Ghost Black Operations & CEO & CTO); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Andrew for the intro first, then email Arunava if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agentic coding support",
+     "body": "Hi Arunava,\n\nOn a recent earnings call, Bank of America described work ranging from productivity tools to agentic workflows and coding support. DevEx is now hiring an Agentic Experience product lead, and Go engineers are building remediation agents.\n\nI work at Cognition on Devin, an autonomous AI software engineer that takes tickets end to end through to a reviewed pull request, with engineers approving every change.\n\nWho owns deciding which coding agents teams can use?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Arunava, I’m at Cognition building Devin, an autonomous AI software engineer. Your earnings call note on agentic coding support caught my eye. Would value connecting. Worth a look?"
+    },
+    "intro_request": {
+     "body": "Hi Andrew, would you be comfortable introducing me to Arunava Chatterjee? The bank has said publicly it is investing in agentic coding support. Blurb to forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that turns tickets into reviewed pull requests.\nHe would like a short conversation about agentic coding plans.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": "together:openai/gpt-oss-120b"
+   }
+  },
+  {
+   "contact_id": "957380",
+   "name": "Yatin Kanchan",
+   "title": "Vice President (Enterprise Architecture and Engineering)",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/yatin-kanchan",
+   "email": null,
+   "photo": "/faces/abb5d4f2d5eefbfd.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Andrew Haroun",
+    "via_title": "Co-Founder",
+    "via_company": "Bank of America",
+    "via_linkedin": "https://www.linkedin.com/in/andrewharoun/",
+    "relationship": "Andrew Haroun works at Bank of America as Co-Founder; you have been connected on LinkedIn since Jun 2024. Likely to know Yatin: Co-Founder there; 83 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Andrew for a short intro to Yatin Kanchan (Vice President (Enterprise Architecture and Engineering)); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Andrew for the intro first, then email Yatin if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Evaluating coding agents",
+     "body": "Hi Yatin,\n\nDevEx at Bank of America sets enterprise technical standards and shared tools for delivery teams, and it is hiring an Agentic Experience product lead. Coding agents will need an evaluation path through enterprise architecture.\n\nI work at Cognition on Devin, an autonomous AI software engineer that works in its own environment and opens pull requests engineers review.\n\nWhat would a coding agent need to show to pass your architecture review?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Yatin, I work at Cognition on Devin, an autonomous AI software engineer. With DevEx hiring for agentic experience, curious what enterprise architecture looks for when reviewing coding agents. Happy to connect."
+    },
+    "intro_request": {
+     "body": "Hi Andrew, could you introduce me to Yatin Kanchan in Enterprise Architecture? He seems close to how coding agents get reviewed. Blurb to forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that opens reviewed pull requests.\nHe would like to understand what your architecture review needs from coding agents.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Send Andrew the intro request for Miguel (SVP Architecture & DevOps)",
+   "target_contact_id": "3580901"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Send Andrew the intro request for Gazal (Vice President — Platform Engineering)",
+   "target_contact_id": "8444899"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Bank of America's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Send Andrew the intro request for Eugene (Senior Vice President ★ Sr. Architect ★ Platform Engineering)",
+   "target_contact_id": "3321369"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Send Andrew the intro request for Arunava (Executive Director of Ghost Black Operations & CEO & CTO)",
+   "target_contact_id": "142506"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "If Andrew has not replied, nudge once; if the intro stalls, email Miguel directly",
+   "target_contact_id": "3580901"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "If Andrew has not replied, nudge once; if the intro stalls, email Gazal directly",
+   "target_contact_id": "8444899"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Send Andrew the intro request for Yatin (Vice President (Enterprise Architecture and Engineering))",
+   "target_contact_id": "957380"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "If Andrew has not replied, nudge once; if the intro stalls, email Eugene directly",
+   "target_contact_id": "3321369"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "If Andrew has not replied, nudge once; if the intro stalls, email Arunava directly",
+   "target_contact_id": "142506"
+  }
+ ],
+ "stack": null,
+ "people": {
+  "3580901": {
+   "name": "Miguel Alvarado",
+   "title": "SVP Architecture & DevOps",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/alvaradoma",
+   "photo": "/faces/e05d57b1c32c68b9.jpg",
+   "kind": "target",
+   "contact_id": "3580901",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Miguel on LinkedIn yet; Miguel is SVP Architecture & DevOps at Bank of America.",
+   "why_relevant": "Miguel is SVP Architecture & DevOps at Bank of America, the champion this plan targets; the way in is through Andrew Haroun.",
+   "relations": [
+    {
+     "to": "142506",
+     "kind": "reports_to",
+     "text": "Reports to Arunava (inferred, 24%)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/andrewharoun",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Andrew Haroun, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Robert C. reaction on Miguel Alvarado's post: Now there are TWO remote NASA Positions open! Travel to Annapolis 3-4 times a year for PI Planning and US Citizenship required. Interested? Most that know me know I don't …",
+     "url": "https://www.linkedin.com/posts/ryan-bochenek-a8873b97_humpday-nowhiring-techjobs-activity-7503801485034565632-E9C_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+     "date": "2026-09-10",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "SVP Architecture & DevOps at Bank of America since 2026-01-01 | persona keyword: /site reliability|\\bsre\\b|\\bdevops\\b|reliability engineering/",
+     "url": "https://www.linkedin.com/in/alvaradoma",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP/SVP Cloud Platform, SRE and Developer Experience' /cloud (transformation|platform|engineering|infrastructure)|site reliability|\\bsre\\b|developer experience|\\bdevex\\b|\\bdevops\\b/ weight 0.42 (ev",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/andrewharoun": {
+   "name": "Andrew Haroun",
+   "title": "Co-Founder",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/andrewharoun/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e89d7c08b439d32d919e0aea2af25ef9fc745c7417306c1dd1940057e4b1c724.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2024-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2024; Andrew is Co-Founder at Bank of America.",
+   "why_relevant": "Andrew works at Bank of America as Co-Founder and can introduce you to Miguel, Gazal, Eugene, Arunava and Yatin.",
+   "relations": [
+    {
+     "to": "3580901",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Miguel (SVP Architecture & DevOps)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "8444899",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Gazal (Vice President, Platform Engineering)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "3321369",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Eugene (Senior Vice President ★ Sr. Architect ★ Platform Engineering)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "142506",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Arunava (Executive Director of Ghost Black Operations & CEO & CTO)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "957380",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Yatin (Vice President (Enterprise Architecture and Engineering))",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Co-Founder at Bank of America, connected 02 Jun 2024",
+     "url": "https://www.linkedin.com/in/andrewharoun/",
+     "date": "2024-06-02",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "8444899": {
+   "name": "Gazal Chawla",
+   "title": "Vice President — Platform Engineering",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/gazal-chawla",
+   "photo": "/faces/2a532bef6af040cb.jpg",
+   "kind": "target",
+   "contact_id": "8444899",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Gazal on LinkedIn yet; Gazal is Vice President, Platform Engineering at Bank of America.",
+   "why_relevant": "Gazal is Vice President, Platform Engineering at Bank of America, the champion this plan targets; the way in is through Andrew Haroun.",
+   "relations": [
+    {
+     "to": "in/andrewharoun",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Andrew Haroun, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Vice President, Platform Engineering at Bank of America since 2025-12-01 | persona keyword: /platform engineering|engineering platform|platforms? (and|&) (infrastructure|tools)|technology platforms/",
+     "url": "https://www.linkedin.com/in/gazal-chawla",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Head of Engineering Platforms' /engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms/ weight 0.26 (evidence+seed; 12 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "3321369": {
+   "name": "Eugene Sackman",
+   "title": "Senior Vice President ★ Sr. Architect ★ Platform Engineering",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/esackman",
+   "photo": "/faces/3a71898da13d9b21.jpg",
+   "kind": "target",
+   "contact_id": "3321369",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Eugene on LinkedIn yet; Eugene is Senior Vice President ★ Sr. Architect ★ Platform Engineering at Bank of America.",
+   "why_relevant": "Eugene is Senior Vice President ★ Sr. Architect ★ Platform Engineering at Bank of America, the champion this plan targets; the way in is through Andrew Haroun.",
+   "relations": [
+    {
+     "to": "in/andrewharoun",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Andrew Haroun, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Senior Vice President ★ Sr. Architect ★ Platform Engineering at Bank of America since 2026-02-01 | persona keyword: /platform engineering|engineering platform|platforms? (and|&) (infrastructure|tools)|technology platform",
+     "url": "https://www.linkedin.com/in/esackman",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Head of Engineering Platforms' /engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms/ weight 0.26 (evidence+seed; 12 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "142506": {
+   "name": "Arunava Chatterjee",
+   "title": "Executive Director of Ghost Black Operations & CEO & CTO",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/arunava-chatterjee-2a4680167",
+   "photo": "/faces/932356aca0622f52.jpg",
+   "kind": "target",
+   "contact_id": "142506",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Arunava on LinkedIn yet; Arunava is Executive Director of Ghost Black Operations & CEO & CTO at Bank of America.",
+   "why_relevant": "Arunava is Executive Director of Ghost Black Operations & CEO & CTO at Bank of America, the economic buyer this plan targets; the way in is through Andrew Haroun.",
+   "relations": [
+    {
+     "to": "3580901",
+     "kind": "reports_to",
+     "text": "Miguel reports to them (inferred, 24%)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/andrewharoun",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Andrew Haroun, who can introduce you",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/andrewfoong",
+     "kind": "former_colleague",
+     "text": "Both have worked at Amazon: Andrew",
+     "count": null,
+     "last_at": "2018-10"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Executive Director of Ghost Black Operations & CEO & CTO at Bank of America since 2019-06-01 | persona keyword: /chief technology officer|\\bcto\\b/",
+     "url": "https://www.linkedin.com/in/arunava-chatterjee-2a4680167",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "economic_buyer title pattern 'CTO' /chief technology officer|\\bcto\\b/ weight 1.00 (evidence+seed; 12 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "957380": {
+   "name": "Yatin Kanchan",
+   "title": "Vice President (Enterprise Architecture and Engineering)",
+   "company": "Bank of America",
+   "linkedin": "https://www.linkedin.com/in/yatin-kanchan",
+   "photo": "/faces/abb5d4f2d5eefbfd.jpg",
+   "kind": "target",
+   "contact_id": "957380",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Yatin on LinkedIn yet; Yatin is Vice President (Enterprise Architecture and Engineering) at Bank of America.",
+   "why_relevant": "Yatin is Vice President (Enterprise Architecture and Engineering) at Bank of America, the technical evaluator this plan targets; the way in is through Andrew Haroun.",
+   "relations": [
+    {
+     "to": "in/andrewharoun",
+     "kind": "works_with",
+     "text": "Works at Bank of America with Andrew Haroun, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Vice President (Enterprise Architecture and Engineering) at Bank of America since 2023-02-01 | persona keyword: /chief software architect|chief architect|enterprise architect|solutions? architect|software architect|princ",
+     "url": "https://www.linkedin.com/in/yatin-kanchan",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "I’m happy to share that I’ve obtained a new certification: Model Context Protocol: Advanced Topics from Anthropic!",
+     "url": "https://www.linkedin.com/posts/yatin-kanchan_im-happy-to-share-that-ive-obtained-a-new-activity-7441481794551492608-WWEy?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+     "date": "2026-04-13",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "/faces/57a30f4149eebe39.jpg",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Bank of America's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    },
+    {
+     "to": "142506",
+     "kind": "former_colleague",
+     "text": "Both have worked at Amazon: Arunava",
+     "count": null,
+     "last_at": "2018-10"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Arunava Chatterjee",
+   "key": "142506"
+  },
+  {
+   "text": "Miguel Alvarado",
+   "key": "3580901"
+  },
+  {
+   "text": "Eugene Sackman",
+   "key": "3321369"
+  },
+  {
+   "text": "Andrew Haroun",
+   "key": "in/andrewharoun"
+  },
+  {
+   "text": "Yatin Kanchan",
+   "key": "957380"
+  },
+  {
+   "text": "Gazal Chawla",
+   "key": "8444899"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Arunava",
+   "key": "142506"
+  },
+  {
+   "text": "Miguel",
+   "key": "3580901"
+  },
+  {
+   "text": "Eugene",
+   "key": "3321369"
+  },
+  {
+   "text": "Gazal",
+   "key": "8444899"
+  },
+  {
+   "text": "Yatin",
+   "key": "957380"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Andrew Haroun",
+     "title": "Co-Founder",
+     "linkedin": "https://www.linkedin.com/in/andrewharoun/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e89d7c08b439d32d919e0aea2af25ef9fc745c7417306c1dd1940057e4b1c724.jpg",
+     "connected_since": "2024-06",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.32,
+     "vouch_reason": "Co-Founder there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "S S",
+     "title": "Personal Banker",
+     "linkedin": "https://www.linkedin.com/in/shivam-simran/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/d329ed3cd14603809c9d6c64a026f1feb84acc2ddebeb53594eb6efbd0e0873f.jpg",
+     "connected_since": "2019-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.27,
+     "vouch_reason": "Personal Banker there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Akshat Parikh",
+     "title": "Investment Banking",
+     "linkedin": "https://www.linkedin.com/in/akshat-parikh-158286234/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/d46a3f3aaa580bdf6d5c17a5f7070a22f225dbe8d02e524cf3dfee91c3616476.jpg",
+     "connected_since": "2025-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.18,
+     "vouch_reason": "Investment Banking there; 1 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Kris Lee",
+     "title": "Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/krislee1113/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/dd5f23ceae03257932adf7115ccf0583368fe4fc4c6d3b3d1b4634c10670b66d.jpg",
+     "connected_since": "2023-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Investment Banking Summer Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Aditya Kwatra",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/adityakwatra/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bfbc27f27319337401ed55a3a31001bb86bb441706b593c8ba7f37707f656a48.jpg",
+     "connected_since": "2024-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Investment Banking Analyst there; 4 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Allene Yue",
+     "title": "Global Capital Markets Analyst",
+     "linkedin": "https://www.linkedin.com/in/allene-yue-b464491b0/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/0c3f20d0409fb4b0264f62b303173b1399edaab8ac4443c5b8b3051a7a117af4.jpg",
+     "connected_since": "2020-11",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Global Capital Markets Analyst there; 3 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ariya Savla",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/ariyasavla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/9dac8f6b81928e8ef108927a4d3e5c7bdd243683537feda808b8ac5baa0f8b00.jpg",
+     "connected_since": "2024-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Investment Banking Analyst there; 4 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Elena Shinkawa",
+     "title": "Incoming Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/elena-shinkawa/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e37f9ab3afa7f396824a2a634521ef74845986a8ac281495ef801377c1b10359.jpg",
+     "connected_since": "2024-11",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Incoming Summer Analyst there; 9 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jaden Ferrario",
+     "title": "Investment Banking",
+     "linkedin": "https://www.linkedin.com/in/jferrario/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/70ae7bd40ab2e60c45034303a6f7d6a642983e28361c319ffc965b88bb899c19.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2026-01",
+     "can_vouch": false,
+     "vouch_score": 0.3,
+     "vouch_reason": "Investment Banking there; 24 months; left 2026-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Monica Para",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/monicapara/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ba78eab1f9790faeb4573e1947970ca7a71b469d6f29f3c5396cf619848dcf55.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2024-10",
+     "can_vouch": false,
+     "vouch_score": 0.29,
+     "vouch_reason": "Software Engineer there; 15 months; left 2024-10; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Alyson Sasaki",
+     "title": "Finance Project Manager",
+     "linkedin": "https://www.linkedin.com/in/alyson-sasaki/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/69486fd9bb7e06a2eb932a47281bd801777017ebfd4eb060f36ff9bd2e2979e0.jpg",
+     "connected_since": "2025-04",
+     "former": true,
+     "left": "2026-05",
+     "can_vouch": false,
+     "vouch_score": 0.24,
+     "vouch_reason": "Finance Project Manager there; 2 months; left 2026-05; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ayushi Gupta",
+     "title": "Investment Banking",
+     "linkedin": "https://www.linkedin.com/in/ayushig97/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/c3d91f2739924fb4a4e555b765650bad19f20fb63bdbd09b9eb8c88927e65206.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2021-01",
+     "can_vouch": false,
+     "vouch_score": 0.12,
+     "vouch_reason": "Investment Banking there; 24 months; left 2021-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Marcos Rios",
+     "title": "Sales Manager",
+     "linkedin": "https://www.linkedin.com/in/marcos-rios-b9143419/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/34f58b268e87baed0f3a8e729921ab687a6e0343984f2a6c60b7406d7f948a50.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2010-09",
+     "can_vouch": false,
+     "vouch_score": 0.08,
+     "vouch_reason": "Sales Manager there; 31 months; left 2010-09; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Meghna Sudhakar",
+     "title": "Data Analyst",
+     "linkedin": "https://www.linkedin.com/in/meghna-sudhakar/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e86c64cf88f10b5c4f2a51d9c649143cb38ee1846c33d86b0c6579f0379f42dc.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Data Analyst there; 2 months; left 2023-08; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Yahia Bakour",
+     "title": "Global Technology Analyst",
+     "linkedin": "https://www.linkedin.com/in/yahia-bakour/",
+     "photo": null,
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2019-08",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Global Technology Analyst there; 2 months; left 2019-08; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "William O'Connell",
+     "title": "Sales Specialist (MBNA America)",
+     "linkedin": "https://www.linkedin.com/in/woconnell15/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e5e079df6180ece7aa5b80b6a79fef3f974fdde980d5449e987846237782a7f7.jpg",
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2004-04",
+     "can_vouch": false,
+     "vouch_score": 0.05,
+     "vouch_reason": "Sales Specialist (MBNA America) there; 15 months; left 2004-04; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Albert Liang",
+     "title": "Investment Banking Sophomore Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/albertliang88/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/dda92a085d8a8f7d2eb2f735e40d7cd222ff752c64dfd6e087cda2c403f2a174.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Investment Banking Sophomore Summer Analyst there; 2 months; left 2023-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ashley S. Liu",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/ashleysliu/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/27b4ce175c9c5b6ab57b0d7f333253b0e13057ac72cbe1f5bd33ac23f1468f65.jpg",
+     "connected_since": "2026-04",
+     "former": true,
+     "left": "2018-01",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Investment Banking Analyst there; 24 months; left 2018-01; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Jesus Cardenas Jr",
+     "title": "Specialist Clerk/Lead",
+     "linkedin": "https://www.linkedin.com/in/jesus-cardenas-jr-701799a1/",
+     "photo": null,
+     "connected_since": "2019-09",
+     "former": true,
+     "left": "2017-06",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Specialist Clerk/Lead there; 3 months; left 2017-06; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Sia Desale",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/siadesale/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f35d04a277c9ec008ee603343376e536e41fb0add48b1f8b73cb770c72704a6f.jpg",
+     "connected_since": "2024-11",
+     "former": true,
+     "left": "2022-08",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Summer Analyst there; 3 months; left 2022-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Casey Mapanao",
+     "title": "Intern",
+     "linkedin": "https://www.linkedin.com/in/casey-mapanao-4a44a9214/",
+     "photo": null,
+     "connected_since": "2024-10",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Charlie Seymour",
+     "title": "Private Wealth Management Intern | The RVR Group",
+     "linkedin": "https://www.linkedin.com/in/charliemseymour/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/402de58d6e70deded81851a8d067e043bfb541778ab681cf43a5cfad874e7e82.jpg",
+     "connected_since": "2025-05",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Private Wealth Management Intern | The RVR Group)",
+     "vouch_for": null
+    },
+    {
+     "name": "Gabriela Banaag",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/gabriela-yb/",
+     "photo": null,
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Harsh Panwar",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/hpanwar/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/3f2790c594865ed447c6b5cb9361af24e0b0bc03e8731609d606dd1f671afc3a.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Kaleb Gebresillasie",
+     "title": "Student Intern",
+     "linkedin": "https://www.linkedin.com/in/kaleb-gebresillasie-394153285/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1206a1d7e5b1d84b8e0ee5e110591888e1ba7c184f1a61fdfab4bf08d7a7aab6.jpg",
+     "connected_since": "2025-03",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Student Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Katherine Wei",
+     "title": "Student Leader",
+     "linkedin": "https://www.linkedin.com/in/k-wei/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/cab0068715be8bef440ab6d365d93824481d4935c1eca2993fe06e8da79895af.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2021-07",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Student Leader)",
+     "vouch_for": null
+    },
+    {
+     "name": "Kunal Khaware",
+     "title": "2022 Bank of America Summer Student Leaders® Program",
+     "linkedin": "https://www.linkedin.com/in/kunal-khaware/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/116ac3f70806bc4a6389cb567a31247124ef881d35cbb55d6f0e190a11daf552.jpg",
+     "connected_since": "2026-07",
+     "former": true,
+     "left": "2022-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (2022 Bank of America Summer Student Leaders® Program)",
+     "vouch_for": null
+    },
+    {
+     "name": "Nathan Foo",
+     "title": "Bank of America Student Leader",
+     "linkedin": "https://www.linkedin.com/in/nathanfoo/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/488c6ab4f49e59d81c6953e14642d1e4e049298e787d04711c1d1421ec021093.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2020-07",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Bank of America Student Leader)",
+     "vouch_for": null
+    },
+    {
+     "name": "Vyom Mishra",
+     "title": "Digital Marketing Intern",
+     "linkedin": "https://www.linkedin.com/in/vyom-m/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/5ccfca3e62b4517fd667e0125d45b27d330f514c127a8b28ef27c21ed043667a.jpg",
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Digital Marketing Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "Daniel Felix",
+     "title": "Commodities Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/daniel-felix-8721b3210/",
+     "photo": null,
+     "connected_since": "2025-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Commodities Summer Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Kris Lee",
+     "title": "Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/krislee1113/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/dd5f23ceae03257932adf7115ccf0583368fe4fc4c6d3b3d1b4634c10670b66d.jpg",
+     "connected_since": "2023-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Investment Banking Summer Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Shreya Patel",
+     "title": "GMC Analyst",
+     "linkedin": "https://www.linkedin.com/in/shreyapatel5/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/eb663e18ad44068f92b90b53a6d4975ffa81265b4c54b1d6babb4fd2dc0bda77.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "GMC Analyst there; 15 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ariya Savla",
+     "title": "Investment Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/ariyasavla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/9dac8f6b81928e8ef108927a4d3e5c7bdd243683537feda808b8ac5baa0f8b00.jpg",
+     "connected_since": "2023-06",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Investment Banking Analyst there; 4 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  }
+ ]
+}

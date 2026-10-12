@@ -1,0 +1,82 @@
+[
+  {
+    "matched_on": "https://www.linkedin.com/in/jordan-example",
+    "match_type": "professional_network_profile_url",
+    "match_status": "matched",
+    "matches": [
+      {
+        "confidence_score": 1,
+        "person_data": {
+          "crustdata_person_id": 9900001,
+          "basic_profile": {
+            "name": "Jordan Example",
+            "first_name": "Jordan",
+            "last_name": "Example",
+            "headline": "Enterprise AE @ Cognition | ex-Ford, ex-Datadog | Carnegie Mellon",
+            "current_title": "Enterprise Account Executive",
+            "summary": "Enterprise seller focused on engineering platforms. Spent four years inside Ford's software org before moving to vendor side at Datadog.",
+            "location": {"raw": "Detroit, Michigan, United States", "city": "Detroit", "state": "Michigan", "country": "United States"}
+          },
+          "professional_network": {
+            "profile_picture_url": "https://media.licdn.com/dms/image/v2/example/profile-displayphoto-shrink_400_400/jordan.jpg",
+            "name": "Jordan Example",
+            "headline": "Enterprise AE @ Cognition | ex-Ford, ex-Datadog | Carnegie Mellon",
+            "connections": 1870,
+            "followers": 2140
+          },
+          "skills": {"professional_network_skills": ["Enterprise Sales", "Developer Tools", "DevOps", "Cloud Migration", "Account Planning"]},
+          "social_handles": {
+            "professional_network_identifier": {"profile_url": "https://www.linkedin.com/in/jordan-example", "id": "jordan-example"}
+          },
+          "experience": {
+            "years_of_experience": 11,
+            "employment_details": {
+              "current": [
+                {
+                  "name": "Cognition",
+                  "title": "Enterprise Account Executive",
+                  "crustdata_company_id": 3480977,
+                  "company_website_domain": "cognition.ai",
+                  "start_date": "2025-03-01T00:00:00",
+                  "end_date": null,
+                  "seniority_level": "Senior",
+                  "function_category": "Sales"
+                }
+              ],
+              "past": [
+                {
+                  "name": "Datadog",
+                  "title": "Senior Account Executive",
+                  "crustdata_company_id": 1234567,
+                  "company_website_domain": "datadoghq.com",
+                  "start_date": "2021-06-01T00:00:00",
+                  "end_date": "2025-02-01T00:00:00"
+                },
+                {
+                  "name": "Ford Motor Company",
+                  "title": "Software Engineer, Cloud Platform",
+                  "crustdata_company_id": 681811,
+                  "company_website_domain": "ford.com",
+                  "start_date": "2017-07-01T00:00:00",
+                  "end_date": "2021-05-01T00:00:00"
+                }
+              ]
+            }
+          },
+          "education": {
+            "schools": [
+              {
+                "school": "Carnegie Mellon University",
+                "degree": "Bachelor of Science",
+                "field_of_study": "Computer Science",
+                "start_year": "2013",
+                "end_year": "2017",
+                "professional_network_id": "carnegie-mellon-university"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

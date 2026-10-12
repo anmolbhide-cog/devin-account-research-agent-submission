@@ -1,0 +1,132 @@
+[
+ {
+  "key": "new_leader_champion_role",
+  "label": "New engineering leader",
+  "plain": "A new VP, Director or C-level engineering leader started",
+  "strength": "weak",
+  "lift": 1.46,
+  "customers_seen": 9,
+  "customers_total": 14,
+  "lookalikes_seen": 6,
+  "lead_days": 123,
+  "windows": [
+   "7d",
+   "30d",
+   "90d",
+   "180d",
+   "365d"
+  ],
+  "credits_per_company": 0.049,
+  "credits_per_company_by_window": {
+   "7d": 0.0103,
+   "30d": 0.021,
+   "90d": 0.049,
+   "180d": 0.091,
+   "365d": 0.1774
+  }
+ },
+ {
+  "key": "ai_native_mandate",
+  "label": "AI-first mandate",
+  "plain": "Employees are posting about going AI-first, AI-native or using coding agents",
+  "strength": "weak",
+  "lift": 1.4,
+  "customers_seen": 10,
+  "customers_total": 14,
+  "lookalikes_seen": 7,
+  "lead_days": 102,
+  "windows": [
+   "7d",
+   "30d",
+   "90d",
+   "180d",
+   "365d"
+  ],
+  "credits_per_company": 0.093,
+  "credits_per_company_by_window": {
+   "7d": 0.0087,
+   "30d": 0.0352,
+   "90d": 0.093,
+   "180d": 0.1591,
+   "365d": 0.2534
+  }
+ },
+ {
+  "key": "devex_platform_org",
+  "label": "Platform or developer experience team",
+  "plain": "A leader runs developer experience, platform engineering or engineering productivity",
+  "strength": "weak",
+  "lift": 1.27,
+  "customers_seen": 9,
+  "customers_total": 14,
+  "lookalikes_seen": 7,
+  "lead_days": 213,
+  "windows": [
+   "7d",
+   "30d",
+   "90d",
+   "180d",
+   "365d"
+  ],
+  "credits_per_company": 0.002,
+  "credits_per_company_by_window": {
+   "7d": 0.0004,
+   "30d": 0.0009,
+   "90d": 0.002,
+   "180d": 0.0187,
+   "365d": 0.0223
+  }
+ },
+ {
+  "key": "applied_ai_team",
+  "label": "Applied AI team",
+  "plain": "A leader runs an applied AI, AI engineering or AI center of excellence team",
+  "strength": "weak",
+  "lift": 1.21,
+  "customers_seen": 11,
+  "customers_total": 14,
+  "lookalikes_seen": 9,
+  "lead_days": 73,
+  "windows": [
+   "7d",
+   "30d",
+   "90d",
+   "180d",
+   "365d"
+  ],
+  "credits_per_company": 0.0119,
+  "credits_per_company_by_window": {
+   "7d": 0.0025,
+   "30d": 0.005,
+   "90d": 0.0119,
+   "180d": 0.037,
+   "365d": 0.0579
+  }
+ },
+ {
+  "key": "efficiency_pressure",
+  "label": "Efficiency pressure",
+  "plain": "Total headcount fell more than 3% (hiring freeze or cuts)",
+  "strength": "hypothesis",
+  "lift": 3.0,
+  "customers_seen": 1,
+  "customers_total": 14,
+  "lookalikes_seen": 0,
+  "lead_days": null,
+  "windows": [
+   "7d",
+   "30d",
+   "90d",
+   "180d",
+   "365d"
+  ],
+  "credits_per_company": 0.03,
+  "credits_per_company_by_window": {
+   "7d": 0.11,
+   "30d": 0.11,
+   "90d": 0.03,
+   "180d": 0.03,
+   "365d": 0.03
+  }
+ }
+]

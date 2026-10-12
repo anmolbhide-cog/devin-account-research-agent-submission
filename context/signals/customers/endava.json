@@ -1,0 +1,954 @@
+{
+  "slug": "endava",
+  "name": "Endava",
+  "domain": "endava.com",
+  "industry": "IT services",
+  "industry_crustdata": "IT Services and IT Consulting",
+  "employee_range": "10001+",
+  "company_id": 780336,
+  "conversion_date": "2025-11-15",
+  "window_start": "2024-11-15",
+  "devin_first_mention": "2026-03-08",
+  "events": [
+    {
+      "id": "0df733c48c400db3",
+      "slug": "endava",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-10",
+      "title": "Headcount 9613 -> 9864 (+2.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 2.6
+      }
+    },
+    {
+      "id": "cc1fa95a9f321bae",
+      "slug": "endava",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 3894 -> 4727 (+21.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 14,
+      "meta": {
+        "function": "Engineering",
+        "pct": 21.4
+      }
+    },
+    {
+      "id": "85ea817379c89281",
+      "slug": "endava",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 956 -> 1357 (+41.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 14,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 41.9
+      }
+    },
+    {
+      "id": "9944cdc6f7667905",
+      "slug": "endava",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Joe Dunleavy: European CTO",
+      "quote": "European CTO",
+      "url": "https://www.linkedin.com/in/joedunleavy",
+      "tier": 2,
+      "days_before_conversion": 318,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "9fffbe446e326d10",
+      "slug": "endava",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Jessie Hochhalter: VP, Google Cloud Unit",
+      "quote": "VP, Google Cloud Unit",
+      "url": "https://www.linkedin.com/in/jessie-hochhalter",
+      "tier": 2,
+      "days_before_conversion": 106,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "3beb374a11767436",
+      "slug": "endava",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Chris Metz: Regional CTO | APAC",
+      "quote": "Regional CTO | APAC",
+      "url": "https://www.linkedin.com/in/chris-metz-au",
+      "tier": 2,
+      "days_before_conversion": 318,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "ac2e131566fe72a1",
+      "slug": "endava",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Raluca Dolhascu Macovei: SVP, AI Pod",
+      "quote": "SVP, AI Pod",
+      "url": "https://www.linkedin.com/in/ralucadolhascu",
+      "tier": 2,
+      "days_before_conversion": 14,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "7c9397e1618a81aa",
+      "slug": "endava",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Narendra Tumkur: CTO - MENA & India",
+      "quote": "CTO - MENA & India",
+      "url": "https://www.linkedin.com/in/nrnt",
+      "tier": 2,
+      "days_before_conversion": 75,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "335eaf7ed2092b2d",
+      "slug": "endava",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-11-15",
+      "title": "Job post: .NET Senior Automation Tester",
+      "quote": "As a Senior Test Automation Engineer at Endava, you will be in charge of building, developing, and implementing automated tests to assure the highest quality and confidence leading up to product release.",
+      "url": "https://www.linkedin.com/jobs/view/4075370904",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "92ed60cdd4714c35",
+      "slug": "endava",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-11-15",
+      "title": "Job post: Data-Data Engineer",
+      "quote": "+4 years of experience as a Data Engineer.Knowledge of Python.Proficient in Database (Snowflake) SQL.Knowledge of any ETL Tools experience.Experience working with GIT, and Jenkins Pipeline.Knowledge of Databricks.",
+      "url": "https://www.linkedin.com/jobs/view/4076004661",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "178209b73bab4c68",
+      "slug": "endava",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-11-18",
+      "title": "Job post: Automation QA Engineer",
+      "quote": "AutomationExperience of working within Agile SDLC processes.Preferably good knowledge about C# and .NET Framework tech stack.Alternatively, any other tech stack like Java or JavaScript is acceptable with willing to learn target technology stackClear understanding and experience of CI/CD.Database skills (SQL Server preferred)Experience in working with any defect tracking tool, like Jira.Experience in building test automation for WebApps using Selenium/WebDriver, Playwright",
+      "url": "https://www.linkedin.com/jobs/view/4077153654",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": ".NET Framework"
+      }
+    },
+    {
+      "id": "025a832ede044fc0",
+      "slug": "endava",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-11-18",
+      "title": "Job post: Automation QA Engineer",
+      "quote": "of Web applications, Client/Server environments using Agile and Scrum test methodologies.Experience developing test automation scripts to cover the demand of the business and technical requirements.Well conversant in performing White, Black and Grey Box testing on both.Proficient in writing, executing, and managing Test Cases, Bug Reporting and Tracking Defects.Expertise on triaging internal/customer defects.Good experience in analyzing changes and identifying areas of",
+      "url": "https://www.linkedin.com/jobs/view/4077153654",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "c45636178ca04aea",
+      "slug": "endava",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-11-18",
+      "title": "Job post: Performance Tester",
+      "quote": "FiddlerAzure DevOpsMicrosoft SQL ServerMicrosoft Windows ServerSelenium/Playwright (desirable, but not essential)Understanding of possible performance workflows/issues and Windows Server monitoring toolsSQL scripting skills and knowledge of MS SQL tracing and profilingExperience in use of defect management tools, in particular AzureDevOpsKnowledge and experience in Web Services/API testing (SOAP/REST API).Knowledge in scripting and programming languages based on OOP.Proficiency in understanding software development life cycle",
+      "url": "https://www.linkedin.com/jobs/view/4077155520",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "Playwright"
+      }
+    },
+    {
+      "id": "d94d497c85b0b882",
+      "slug": "endava",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-11-22",
+      "title": "Job post: Senior Data Engineer with GCP",
+      "quote": "and at least one language used in Data Analytics/Science space (Python, R, SAS)Knowledge of at least one programming language (Java, C#, C++)Knowledge of Big Data and Orchestration tools such as Apache Airflow or SparkExperience working with Relational and NoSQL databasesWorking experience with BI Tools (Looker, Power BI, Tableau, Data Studio)Basin understanding of GIT various automation servers (Jenkins, CircleCI, GitLab CI)Knowledge",
+      "url": "https://www.linkedin.com/jobs/view/4081124052",
+      "tier": 1,
+      "days_before_conversion": 358,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "a8f1372467b053e6",
+      "slug": "endava",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-11-22",
+      "title": "Job post: Senior Data Engineer with GCP",
+      "quote": "(Java, C#, C++)Knowledge of Big Data and Orchestration tools such as Apache Airflow or SparkExperience working with Relational and NoSQL databasesWorking experience with BI Tools (Looker, Power BI, Tableau, Data Studio)Basin understanding of GIT various automation servers (Jenkins, CircleCI, GitLab CI)Knowledge of messaging systemsBasic Knowledge of containers, Docker and KubernetesCloud certifications such as Associate Cloud Engineer will be an asset",
+      "url": "https://www.linkedin.com/jobs/view/4081124052",
+      "tier": 1,
+      "days_before_conversion": 358,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "a3975e995b07c68b",
+      "slug": "endava",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-11-22",
+      "title": "Job post: Senior Performance Tester",
+      "quote": "FiddlerGCPSelenium/Playwright (desirable, but not essential)Understanding of possible performance workflows/issues and Windows Server monitoring toolsSQL scripting skills and knowledge of MS SQL tracing and profilingExperience in use of defect management toolsKnowledge and experience in Web Services/API testing (SOAP/REST API).Knowledge in scripting and programming languages based on OOP.Proficiency in understanding software development life cycle (SDLC) and performance testing techniques.Strong analytical and organizational",
+      "url": "https://www.linkedin.com/jobs/view/4081124056",
+      "tier": 1,
+      "days_before_conversion": 358,
+      "meta": {
+        "keyword": "Playwright"
+      }
+    },
+    {
+      "id": "cdeb75b1b8fa761e",
+      "slug": "endava",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-11-27",
+      "title": "Job post: .NET Developer",
+      "quote": "SOLID, GoF, MVVM)Proficiency in relevant programming languages, frameworks and tools such as C#, .NET Framework, .NET Core, ASP.NET, Entity Framework, LINQ, Visual Studio,, Azure Fundamentals.",
+      "url": "https://www.linkedin.com/jobs/view/4084128111",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": ".NET Framework"
+      }
+    },
+    {
+      "id": "baf00ce3380359fe",
+      "slug": "endava",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-11-27",
+      "title": "Job post: Senior DevOps Engineer",
+      "quote": "infrastructure provisioningComprehensive understanding of OpenStack architecture and implementationProven track record in Kubernetes deployment and management for container orchestrationIn-depth knowledge and hands-on experience with CI/CD tools such as GitLab or JenkinsAdvanced scripting capabilities, with particular emphasis on Bash, Python, or equivalent languagesExceptional problem-solving skills and ability to troubleshoot complex technical issuesGood communication abilities and capacity to work effectively in high-performance teams",
+      "url": "https://www.linkedin.com/jobs/view/4083888449",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "4b778d1c77288595",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by Endava ()",
+      "quote": "John Cotterell opened with a keynote on becoming AI-native, sharing how organisations can embed AI into strategy, culture and operations.",
+      "url": "https://www.linkedin.com/posts/endava_last-week-high-above-london-at-the-gherkin-ugcPost-7346200743437041687-L-kS",
+      "tier": 1,
+      "days_before_conversion": 94,
+      "meta": {
+        "reactions": 257
+      }
+    },
+    {
+      "id": "345ed6e2122fce05",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Endava ()",
+      "quote": "As organisations explore what\u2019s next in AI, agentic systems are stepping into the spotlight - autonomous, goal-driven and ready to work across dynamic environments.",
+      "url": "https://www.linkedin.com/posts/endava_endava-embraces-the-agentic-ai-era-with-google-activity-7325897240219140097-j_c2",
+      "tier": 1,
+      "days_before_conversion": 93,
+      "meta": {
+        "reactions": 117
+      }
+    },
+    {
+      "id": "5d3cb7f493716ec8",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by Endava ()",
+      "quote": "\ud83c\udfa5 Watch now and step into the agentic era.",
+      "url": "https://www.linkedin.com/posts/endava_agenticai-googlecloud-endava-ugcPost-7350479701708046336-IwPm",
+      "tier": 1,
+      "days_before_conversion": 94,
+      "meta": {
+        "reactions": 110
+      }
+    },
+    {
+      "id": "09922d65a3e7c22f",
+      "slug": "endava",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "company page post by Endava ()",
+      "quote": "Catch our CEO, John Cotterell, as he explains how the AI-driven digital shift is reshaping the industry\u2014and how core modernisation and innovative technologies are enabling our customers to lead this next wave of transformation.",
+      "url": "https://www.linkedin.com/posts/endava_digitalshift-digitaltransformation-coremodernisation-ugcPost-7281973630513672192-V4Tw",
+      "tier": 1,
+      "days_before_conversion": 97,
+      "meta": {
+        "reactions": 94
+      }
+    },
+    {
+      "id": "3c456558ec905e81",
+      "slug": "endava",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-10-06",
+      "title": "company page post by Endava ()",
+      "quote": "#LogisticsSummit #SupplyChainInnovation #Modernisation",
+      "url": "https://www.linkedin.com/posts/endava_logisticssummit-supplychaininnovation-modernisation-activity-7371497792726392832-3eGw",
+      "tier": 1,
+      "days_before_conversion": 40,
+      "meta": {
+        "reactions": 83
+      }
+    },
+    {
+      "id": "a82cca8dafe8a369",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Endava ()",
+      "quote": "\ud83d\udccd our agentic AI Industry accelerator, Morpheus, and our focus on embedding AI in our daily engineering work",
+      "url": "https://www.linkedin.com/posts/endava_wecare-sbti-esg-ugcPost-7242564714029867008-CxEu",
+      "tier": 1,
+      "days_before_conversion": 95,
+      "meta": {
+        "reactions": 80
+      }
+    },
+    {
+      "id": "c01a778d65461b30",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "company page post by Endava ()",
+      "quote": "Put simply, it builds a team of AI agents that \u2018talk to one another.\u2019 These diverse perspectives create the checks and balances to deliver quality results, and do it all so transparently that agentic AI can even be used in highly regulated industries like finance, insurance and healthcare.",
+      "url": "https://www.linkedin.com/posts/endava_agentic-ai-is-a-hot-topic-in-the-tech-world-activity-7249675085668638720-ksT9",
+      "tier": 1,
+      "days_before_conversion": 97,
+      "meta": {
+        "reactions": 79
+      }
+    },
+    {
+      "id": "c59c365c1b1f0ad7",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-29",
+      "title": "company page post by Endava ()",
+      "quote": "\ud83d\udca1 Explore Morpheus, our innovative agentic AI accelerator for industry, and stay up to date with the latest in AI innovation: https://okt.to/b7uHEj",
+      "url": "https://www.linkedin.com/posts/endava_our-ai-driven-solutions-are-transforming-activity-7261679266004684801-oXE1",
+      "tier": 1,
+      "days_before_conversion": 109,
+      "meta": {
+        "reactions": 70
+      }
+    },
+    {
+      "id": "2ac10a92b8c432bd",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-08",
+      "title": "company page post by Endava ()",
+      "quote": "Why use agentic AI over generative AI in the healthcare and life sciences industries?",
+      "url": "https://www.linkedin.com/posts/endava_ai-agenticai-r-activity-7282652281693462528-YQr6",
+      "tier": 1,
+      "days_before_conversion": 68,
+      "meta": {
+        "reactions": 59
+      }
+    },
+    {
+      "id": "e709be55f9f64be2",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "company page post by Endava ()",
+      "quote": "In our latest Payment Talks podcast, Scott Harkey and Worldpay\u2019s Ainsley Merchant discuss what\u2019s coming next in payments \u2013 and why AI-powered, agentic commerce could change everything.",
+      "url": "https://www.linkedin.com/posts/endava_paymenttalks-agenticai-payments-ugcPost-7381675074145136640-4fSX",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 58
+      }
+    },
+    {
+      "id": "346cfec010fb08d4",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-09",
+      "title": "company page post by Endava ()",
+      "quote": "Alastair Lukies CBE and Scott Harkey explore how agentic AI and invisible commerce are reshaping customer experiences.",
+      "url": "https://www.linkedin.com/posts/endava_futureofpayments-agenticai-customerexperience-ugcPost-7350902693650907136-1crJ",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "reactions": 56
+      }
+    },
+    {
+      "id": "7417564d2ebc4f63",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "company page post by Endava ()",
+      "quote": "Our experts were at the event answering questions about AI, sharing demonstrations of our agentic AI solutions and inspiring people to consider innovative uses for this emerging technology.",
+      "url": "https://www.linkedin.com/posts/endava_bigdataldn-aidonedifferently-ugcPost-7243937263225651200-HJjl",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "reactions": 55
+      }
+    },
+    {
+      "id": "5f2b2b6134acd0b1",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Mario Schothuis (Google Cloud Lead for Benelux)",
+      "quote": "\ud83e\udde0\ud83e\uddd1\u200d\ud83c\udf93Continuous self-study on numerous topics, obviously GenAI, GTM, Sales, Investing.",
+      "url": "https://www.linkedin.com/posts/marioschothuis_hello-again-its-been-a-while-since-my-last-activity-7255607663978254337-Jtrz",
+      "tier": 1,
+      "days_before_conversion": 101,
+      "meta": {
+        "reactions": 235
+      }
+    },
+    {
+      "id": "26bf10aa92cec95e",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-18",
+      "title": "employee post by Vlad C\u00ceRA (AI Java Software Engineer)",
+      "quote": "Proud to be part of the\u00a0first generation of AI-native developers\u00a0trained through\u00a0The Dava.X Academy\u00a0\u2014 Endava\u2019s bold initiative to shape the future of tech through an\u00a0AI-first mindset.",
+      "url": "https://www.linkedin.com/posts/vladcira_endavajuniors-endavaearlycareers-ai-activity-7376536872757424129-AGzl",
+      "tier": 1,
+      "days_before_conversion": 28,
+      "meta": {
+        "reactions": 151
+      }
+    },
+    {
+      "id": "fa684f9ff86a1dbc",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "employee post by Nick Georgiou (AMCT) (Group Treasurer)",
+      "quote": "This edition also includes a fascinating article on agentic AI \u2013 an area with huge potential to reshape how Treasury professionals work in the years ahead",
+      "url": "https://www.linkedin.com/posts/nick-georgiou-amct-6140b358_im-really-pleased-to-have-been-featured-activity-7376240617963806720-J8KH",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 108
+      }
+    },
+    {
+      "id": "7a260008bc372b6f",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Dan Ioan Silaghi (Client Partner)",
+      "quote": "In a world where generative AI is increasingly present in our communication, there\u2019s something comforting about a message that hasn't been polished to algorithmic perfection.",
+      "url": "https://www.linkedin.com/posts/dan-ioan-silaghi-56919150_long-time-ago-i-had-some-relatives-visiting-activity-7356229267732520960-l8hm",
+      "tier": 1,
+      "days_before_conversion": 93,
+      "meta": {
+        "reactions": 104
+      }
+    },
+    {
+      "id": "6655e46cc70dfd4a",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-08",
+      "title": "employee post by Reshani F. (Office Experience Manager)",
+      "quote": "\ud83e\udde1 Kirsty Miller- Generative AI is here.",
+      "url": "https://www.linkedin.com/posts/reshani-f-526362136_rising-tides-lift-all-boats-and-what-a-ugcPost-7361896631375421440-nqIT",
+      "tier": 1,
+      "days_before_conversion": 68,
+      "meta": {
+        "reactions": 98
+      }
+    },
+    {
+      "id": "ecb8c3b5196f2bbc",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-09",
+      "title": "employee post by Mujib Mujawar (Machine Learning Engineer)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI with Large Language Models from Amazon Web Services!",
+      "url": "https://www.linkedin.com/posts/mujib-mujawar-b7b58b1b1_certificate-activity-7285911697154830336-nFIL",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "reactions": 97
+      }
+    },
+    {
+      "id": "6bdf234b72d33e24",
+      "slug": "endava",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "employee post by Melba Montague (Chief Growth Officer, Financial Services)",
+      "quote": "#AI #GenAI #transformation",
+      "url": "https://www.linkedin.com/posts/melbamontague_ai-customerexperience-innovation-ugcPost-7226617604298207232-iPrP",
+      "tier": 1,
+      "days_before_conversion": 110,
+      "meta": {
+        "reactions": 93
+      }
+    },
+    {
+      "id": "33aab6c4bc089334",
+      "slug": "endava",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-08",
+      "title": "Chris Metz (Regional CTO | APAC) mentions Devin",
+      "quote": "Cognition have come on as a partner to provide thousands of Endava engineers access to Devin and Windsurf, further accelerating our AI-native delivery model Dava.Flow",
+      "url": "https://www.linkedin.com/posts/chris-metz-au_governed-agentic-engineering-at-scale-endava-activity-7430015844228710400-U3hf",
+      "tier": 1,
+      "days_before_conversion": -113,
+      "meta": {}
+    },
+    {
+      "id": "8bfead15c8b613de",
+      "slug": "endava",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-08",
+      "title": "Matthew Cloke (Chief Technology Officer) mentions Devin",
+      "quote": "Today, I am excited to say we're expanding our partnership with Cognition and getting their amazing Devin and Windsurf tools into the hands of thousands of Endava engineers.",
+      "url": "https://www.linkedin.com/posts/mattcloke_governed-agentic-engineering-at-scale-endava-activity-7429909420727382016-wgLv",
+      "tier": 1,
+      "days_before_conversion": -113,
+      "meta": {}
+    },
+    {
+      "id": "5a06223587702eeb",
+      "slug": "endava",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-20",
+      "title": "Endava () mentions Devin",
+      "quote": "By integrating Cognition\u2019s Devin and Windsurf platforms more deeply into Dava.Flow\u2122\ufe0f, our AI-native delivery framework, we\u2019re helping organisations move beyond isolated agentic AI experimentation to consistent, assured execution across complex programmes.",
+      "url": "https://www.linkedin.com/posts/endava_governed-agentic-engineering-at-scale-endava-activity-7429830830258147328-pDz4",
+      "tier": 1,
+      "days_before_conversion": -125,
+      "meta": {}
+    },
+    {
+      "id": "cb3a4303e45e653f",
+      "slug": "endava",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-04",
+      "title": "Radu Vunvulea (Global SVP of Cloud Capabilities) mentions Devin",
+      "quote": "I conducted a small experiment with Devin, BMAD, and LLM-based architecture workflows to explore whether user technical context can impact technology-stack decisions.",
+      "url": "https://www.linkedin.com/posts/raduvunvulea_can-an-ai-architect-be-influenced-by-user-activity-7478781309159587840-kNAJ",
+      "tier": 1,
+      "days_before_conversion": -231,
+      "meta": {}
+    },
+    {
+      "id": "d746e5897446ba1d",
+      "slug": "endava",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Customer on why they chose Devin",
+      "quote": "It feels like we're being listened to",
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "672e0898a577c427",
+      "slug": "endava",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Customer on why they chose Devin",
+      "quote": "the product is much more capable than it was even a year and a half ago.",
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "848166f3c2ffcc53",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: AI-native delivery of client software via the Dava.Flow methodology",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ca325e735d91cd0a",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Agents handling build and test while engineers review changes and enforce standards (Govern phase)",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "361105a7342aeed8",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Turning problems into agent-ready specifications (Explore phase)",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "eb07daacb6425a22",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Monitoring product metrics with AI-enabled analysis that surfaces new signals (Evolve phase)",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e097986b14298bd2",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Internal IT projects and reusable accelerators later used on client engagements",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7705476c00095d1a",
+      "slug": "endava",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Use by business analysts, product managers, and the growth organization across the delivery lifecycle",
+      "quote": null,
+      "url": "https://devin.ai/customers/endava",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Adrian Suteu",
+      "title": "Head of DevOps Ways of Working",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/adrian-suteu-6193aa4b"
+    },
+    {
+      "name": "Sven Wagner",
+      "title": "Head of Cyber Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-10-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/sven-wagner-71a849b0"
+    },
+    {
+      "name": "Matthew Cloke",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-07-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mattcloke"
+    },
+    {
+      "name": "Joe Dunleavy",
+      "title": "European CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/joedunleavy"
+    },
+    {
+      "name": "John Court",
+      "title": "CIO Advisory, Private Equity Group",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-08-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/courtjohn"
+    },
+    {
+      "name": "Richard Regan",
+      "title": "CTO, Google Cloud Unit",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-12-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/richardjamesregan"
+    },
+    {
+      "name": "David Ferrell",
+      "title": "SVP Technology Services",
+      "seniority": "Vice President",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-08-01",
+      "role": "economic_buyer",
+      "fit": 0.9,
+      "url": "https://www.linkedin.com/in/daferrell"
+    },
+    {
+      "name": "Alejandro Manzocchi",
+      "title": "Chief Technology Officer, Americas",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-04-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/amanzocchi"
+    },
+    {
+      "name": "Harry Powell",
+      "title": "SVP, Data & AI",
+      "seniority": "Vice President",
+      "sub_department": "Data Science & Analytics",
+      "start_date": "2024-04-01",
+      "role": "adjacent",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/harry-powell-633b5147"
+    },
+    {
+      "name": "Amela Teftedarija",
+      "title": "Head of Testing",
+      "seniority": "Director",
+      "sub_department": "Software Quality Assurance & Testing",
+      "start_date": "2021-07-01",
+      "role": "adjacent",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/amela-teftedarija-7b62094"
+    },
+    {
+      "name": "Bogdan Darabaneanu",
+      "title": "Head of Testing",
+      "seniority": "Director",
+      "sub_department": "Software Quality Assurance & Testing",
+      "start_date": "2011-07-01",
+      "role": "adjacent",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/bogdan-darabaneanu-4502bb6"
+    },
+    {
+      "name": "Ernesto Szini",
+      "title": "Information Technology Solutions Architect",
+      "seniority": "Entry Level",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2024-07-01",
+      "role": "technical_evaluator",
+      "fit": 0.8,
+      "url": "https://www.linkedin.com/in/ernesto-szini-11a3aab"
+    },
+    {
+      "name": "Felipe Flores",
+      "title": "Senior Vice President of Data & AI for APAC",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-04-01",
+      "role": "adjacent",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/felipe-flores-analytics"
+    },
+    {
+      "name": "Brian T. Higgins",
+      "title": "VP / Senior Business Development Manager",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-12-01",
+      "role": "technical_evaluator",
+      "fit": 0.69,
+      "url": "https://www.linkedin.com/in/brian-t-higgins-ba828723"
+    },
+    {
+      "name": "Rob Purcell",
+      "title": "Global SVP, AI Solutions & Architecture",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-07-01",
+      "role": "technical_evaluator",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/robertcpurcell"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Co-lead of the Dava.Flow initiative within the Dava.X AI group"
+    ],
+    "economic_buyer_titles": [
+      "CTO"
+    ],
+    "use_cases": [
+      "AI-native delivery of client software via the Dava.Flow methodology",
+      "Agents handling build and test while engineers review changes and enforce standards (Govern phase)",
+      "Turning problems into agent-ready specifications (Explore phase)",
+      "Monitoring product metrics with AI-enabled analysis that surfaces new signals (Evolve phase)",
+      "Internal IT projects and reusable accelerators later used on client engagements",
+      "Use by business analysts, product managers, and the growth organization across the delivery lifecycle"
+    ],
+    "pains_before": [
+      "Engineers bogged down by toil",
+      "Slow problem-to-backlog conversion",
+      "Frequent requirements-led change requests and clarification loops",
+      "Unresolved critical assumptions before build",
+      "Initial engineer skepticism toward AI tooling",
+      "Pressure to adapt to AI reshaping the technology services market"
+    ],
+    "outcomes": [
+      "2,000+ employees provisioned on the Devin platform, up from 200 seats in late 2025",
+      "Roughly 30% increase in delivery productivity and efficiency across selected workflows",
+      "Problem-to-backlog conversion 40 to 60 percent faster",
+      "Requirements-led change requests and clarification loops down 20 to 40 percent",
+      "Unresolved critical assumptions before build down 50 to 70 percent",
+      "1,000+ monthly active users, up 4.3x in four months",
+      "78% PR merge rate via Devin Cloud",
+      "Workshops reached 1,100 engineers across APAC and EMEA, with more than 500 joining hands-on labs",
+      "Devin active on more than 20 client engagements plus eight internal projects"
+    ],
+    "why_quotes": [
+      "It feels like we're being listened to",
+      "the product is much more capable than it was even a year and a half ago."
+    ],
+    "prior_tools_tried": [
+      "Incumbent AI coding assistant already prevalent across the organization (evaluated head-to-head against Devin)"
+    ],
+    "stated_timeline": "Started with 200 seats in late 2025; six months later, 2,000 people on the Cognition platform",
+    "url": "https://devin.ai/customers/endava"
+  },
+  "narrative": {
+    "why_they_bought": "Endava's CEO publicly pushed an AI-native agenda [4b778d1c77288595], with management stressing 'embedding AI in our daily engineering work' [a82cca8dafe8a369] and training AI-native developers through Dava.X Academy [26bf10aa92cec95e]. Devin was slotted into the Dava.Flow delivery methodology [848166f3c2ffcc53], with agents handling build and test under engineer governance [ca325e735d91cd0a]. The why-quotes [d746e5897446ba1d][672e0898a577c427] point to vendor responsiveness and product maturity, beating an incumbent assistant head-to-head. Caveats: the 2024 QA and .NET job posts are generic IT-services hiring. Overall headcount was flat [0df733c48c400db3] despite engineering growth [cc1fa95a9f321bae]. The strongest sponsor evidence, from the CTO and the Regional CTO for APAC, is post-purchase [8bfead15c8b613de][33aab6c4bc089334].",
+    "top_signal_event_ids": [
+      "4b778d1c77288595",
+      "a82cca8dafe8a369",
+      "26bf10aa92cec95e",
+      "848166f3c2ffcc53",
+      "ca325e735d91cd0a",
+      "672e0898a577c427",
+      "d746e5897446ba1d",
+      "ac2e131566fe72a1",
+      "8bfead15c8b613de"
+    ],
+    "buying_center_pattern": "The case study names the champion as the Co-lead of the Dava.Flow initiative within the Dava.X AI group. The Head of DevOps Ways of Working is flagged as a current champion by model fit only. The Group CTO signed as economic buyer, and the Regional CTO for APAC later amplified the deal. Newly hired regional CTOs (European CTO; CTO, MENA & India) and the new SVP, AI Pod likely broadened sponsorship, though this is unconfirmed. The Head of Cyber Security is a modelled likely blocker; the data contains no direct evidence of blocking. An incumbent AI coding assistant was the competitive obstacle.",
+    "approach_order": [
+      "Head of the internal AI-native delivery or AI practice group (e.g., Dava.X / AI Pod lead)",
+      "Head of DevOps Ways of Working / engineering productivity",
+      "Regional CTOs (EMEA, APAC)",
+      "Group CTO (economic buyer)",
+      "Head of Cyber Security (security review)",
+      "Head of Testing (build/test governance adopters)"
+    ],
+    "lookalike_hint": "Look for an IT services firm whose CEO is publicly branding the company 'AI-native'. Other markers: a named proprietary AI delivery methodology or agentic accelerator, an internal AI academy for engineers, and fresh regional CTO or AI-practice leadership hires. Expect an incumbent coding assistant already in place, plus pressure to show productivity gains to clients. Usage tends to start with a small pilot seat count tied to internal projects before rollout to client engagements."
+  },
+  "credits": 18.25,
+  "errors": []
+}

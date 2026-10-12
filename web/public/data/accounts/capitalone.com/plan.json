@@ -1,0 +1,1410 @@
+{
+ "domain": "capitalone.com",
+ "account": {
+  "name": "Capital One",
+  "domain": "capitalone.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:16:47+00:00",
+ "summary": "Capital One has a named Consumer Developer Experience org building out leadership and engineering teams asked to work in agentic coding, plus a large mainframe and COBOL estate. Start with Rashmi and Nima through Charity, our colleague who used to work at Capital One, and ask Raymond for intros to Jeremiah and Raminder in parallel.",
+ "why_now": [
+  {
+   "id": "c0a05abee98a7b24",
+   "text": "Developer experience or platform org: Job post 'Director, Chief of Staff - Consumer Developer Experience - CDX' mentions Developer Experience. Hiring a Director Chief of Staff for the 'Consumer Developer Experience (CDX) leadership team', a named DevEx org with leadership.",
+   "headline": "Hiring a Director, Chief of Staff for Consumer Developer Experience",
+   "so_what": "CDX is adding leadership capacity, so consumer engineering tooling priorities are being set now.",
+   "url": "https://www.linkedin.com/jobs/view/4469546098",
+   "date": "2026-09-19",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "We are seeking a strategic, execution-minded Director, Chief of Staff (CoS), to join the Consumer Developer Experience (CDX) leadership team.",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 15,
+    "of": 46,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-11-01",
+      "days_before_buy": 87,
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "quote": "Director, Integration Platform Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2f034c9d6b43984",
+   "text": "AI-native engineering mandate: Job post 'Front-end Engineer 5 SEO - Shopping (Remote-eligible)' mentions AI-native. Role mentors engineers 'building AI-native workflows' and 'proficient in agentic coding', using MCP to standardize workflows.",
+   "headline": "Shopping front-end role mentors engineers in agentic coding and MCP",
+   "so_what": "Shopping engineers are expected to build AI-native workflows on open standards like Model Context Protocol.",
+   "url": "https://www.linkedin.com/jobs/view/4476199697",
+   "date": "2026-10-06",
+   "cls": "ai_native_mandate",
+   "strength": 3,
+   "quote": "on open standards (e.g., Model Context Protocol), to standardize workflowsMentor and guide senior engineers in building AI-native workflows, shaping the next generation of technical leaders proficient in agentic codingApply mastery of the modern web ecosystem (including PWAs, Wasm, mobile web, and S",
+   "deal_evidence": {
+    "cls": "ai_native_mandate",
+    "seen_in": 41,
+    "of": 46,
+    "lift": 1.4,
+    "median_lead_days": 102,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "EBANX",
+      "event_date": "2026-07-10",
+      "days_before_buy": 12,
+      "title": "company page post by EBANX ()",
+      "url": "https://www.linkedin.com/posts/ebanx_ebanx-payments-activity-7480332762126692352-Eg5H",
+      "quote": "That's the problem our Data & AI Engineering team set out to solve with Obi and Zenith, two specialized AI agents built to help EBANX teams navigate complex operational and financial questions using natural language."
+     },
+     {
+      "customer": "Ramp",
+      "event_date": "2024-08-01",
+      "days_before_buy": 273,
+      "title": "employee post by Nicolas Machado (Product)",
+      "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+      "quote": "This is a prime example of how customer feedback shapes our developer experience."
+     },
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2026-01-11",
+      "days_before_buy": 16,
+      "title": "company page post by Mizuho ()",
+      "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7413217579143647233-KfZ-",
+      "quote": "✅ The next frontier: agentic AI and embodied intelligence."
+     }
+    ]
+   }
+  },
+  {
+   "id": "40b041fb73af928b",
+   "text": "Developer experience or platform org: Jared Sheehan is Vice President, Product Management, Developer Experience (started 2025-10-01). Named \"Vice President, Product Management, Developer Experience\" since 2025-10, a DevEx org leader to target.",
+   "headline": "VP of Product Management, Developer Experience named October 2025",
+   "so_what": "Developer Experience has a product leader owning how engineers get their tools.",
+   "url": "https://www.linkedin.com/in/jaredsheehan",
+   "date": "2025-10-01",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "Vice President, Product Management, Developer Experience",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 15,
+    "of": 46,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-11-01",
+      "days_before_buy": 87,
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "quote": "Director, Integration Platform Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "1049264",
+   "name": "Todd Cassidy",
+   "title": "Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/toddcassidy",
+   "email": "todd.cassidy@capitalone.com",
+   "photo": "/faces/d6d93fbf32bc6022.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Jazem Siddiqui",
+    "via_title": "Software Engineer",
+    "via_company": "Pinterest",
+    "via_linkedin": "https://www.linkedin.com/in/jazems/",
+    "relationship": "Jazem Siddiqui worked at Capital One as Software Engineer until 2026-01; you have been connected on LinkedIn since Mar 2020. Likely to know Todd: Software Engineer there; 36 months; left 2026-01; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Jazem whether they still know Todd Cassidy (Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff), or who is closest to them at Capital One, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Jazem for the intro first, then email Todd if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Associate Experience engineering",
+     "body": "Hi Todd,\n\nCapital One job posts now ask engineers to be proficient in agentic coding, and there is still a lot of mainframe and COBOL work in the estate. I work at Cognition, which makes Devin, an AI software engineer that takes tickets like migrations and test coverage and opens pull requests in GitHub for your engineers to review.\n\nFor the Associate Experience teams, is legacy migration work something your group is trying to get off engineers' plates this year?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Todd, I work at Cognition, which makes Devin, an AI software engineer that picks up migration and test work and opens PRs for review. Capital One posts now ask for agentic coding skills. Curious whether legacy migration work is a priority for the Associate Experience teams this year."
+    },
+    "intro_request": {
+     "body": "Hi Jazem, hope Pinterest is treating you well. Would you be open to introducing me to Todd Cassidy at Capital One, if you two overlapped? Happy to skip it if not. Here is a blurb you can forward:\n\nAnmol at Cognition works with teams using Devin, an AI software engineer that handles migrations and tests and opens PRs for review.\nHe'd like to hear how Associate Experience handles legacy work.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "115742778",
+   "name": "Rashmi Shetty",
+   "title": "Vice President -  Enterprise AI",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/rashmishetty",
+   "email": "rashmi.shetty@capitalone.com",
+   "photo": "/faces/47c5411e51156506.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Charity Quinn",
+    "via_title": "Applied AI Engineer, Cognition; ex-Capital One",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/charity-quinn",
+    "relationship": "Charity Quinn is your colleague at Cognition and used to work at Capital One.",
+    "strength": "medium",
+    "ask": "Ask Charity whether they still know Rashmi Shetty (Vice President -  Enterprise AI), or who is closest to them at Capital One, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Charity for the intro first, then email Rashmi if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Charity suggested connecting",
+     "body": "Hi Rashmi,\n\nCharity Quinn on our Applied AI team at Cognition used to work at Capital One and pointed me to you on Enterprise AI. We make Devin, an AI software engineer that takes scoped tickets, works in your repos and opens pull requests for engineers to review.\n\nCapital One teams already use tools like Claude Code, and new roles ask for agentic coding and MCP experience. How is Enterprise AI deciding which agent workflows get supported across engineering?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Rashmi, Charity Quinn on my team at Cognition used to be at Capital One and suggested we connect. We make Devin, an AI software engineer that opens PRs from scoped tickets. Would like to hear how Enterprise AI is approaching agentic coding across engineering."
+    },
+    "intro_request": {
+     "body": "Hi Charity, would you introduce me to Rashmi Shetty, VP of Enterprise AI at Capital One? Their posts now ask for agentic coding and MCP skills. Blurb you can forward:\n\nAnmol on our team works with engineering orgs rolling out Devin for migrations and test generation.\nHe'd value 30 seconds of your view on how Enterprise AI picks agent workflows.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "177490730",
+   "name": "Nima Vadiee",
+   "title": "Managing Vice President of Engineering, Global Payment Network",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/nimavadiee",
+   "email": "nima.vadiee@capitalone.com",
+   "photo": "/faces/813df08303de3292.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Charity Quinn",
+    "via_title": "Applied AI Engineer, Cognition; ex-Capital One",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/charity-quinn",
+    "relationship": "Charity Quinn is your colleague at Cognition and used to work at Capital One.",
+    "strength": "medium",
+    "ask": "Ask Charity whether they still know Nima Vadiee (Managing Vice President of Engineering, Global Payment Network), or who is closest to them at Capital One, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Charity for the intro first, then email Nima if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Payment Network engineering",
+     "body": "Hi Nima,\n\nCharity Quinn, an Applied AI engineer on my team at Cognition, used to work at Capital One and suggested I reach you. We make Devin, an AI software engineer that takes tickets like migrations, dependency upgrades and test coverage and opens pull requests in GitHub for your engineers to review.\n\nPayments systems tend to carry older code that is risky to touch. Is there a migration or test backlog in Global Payment Network your team keeps pushing to next quarter?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Nima, Charity Quinn on my team at Cognition used to be at Capital One and suggested we connect. We build Devin, an AI software engineer that handles migrations and test coverage and opens PRs for review. Curious what backlog Global Payment Network keeps pushing out."
+    },
+    "intro_request": {
+     "body": "Hi Charity, would you introduce me to Nima Vadiee, MVP of Engineering for Global Payment Network at Capital One? Blurb you can forward:\n\nAnmol on our team works with engineering orgs using Devin on migrations and test backlogs.\nHe'd like to hear what work Global Payment Network keeps deferring.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "152412237",
+   "name": "Jeremiah Pierson",
+   "title": "Vice President of Software Engineering, Identity and Access Management",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/jeremiahpierson",
+   "email": "jeremiah@blue-mtn.org",
+   "photo": "/faces/21907581ed76abe5.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Raymond Lin",
+    "via_title": "Software Engineer",
+    "via_company": "UC Berkeley Electrical Engineering & Computer Sciences (EECS)",
+    "via_linkedin": "https://www.linkedin.com/in/raymondlin7510/",
+    "relationship": "Raymond Lin works at Capital One as Software Engineer; you have been connected on LinkedIn since Aug 2026. Likely to know Jeremiah: Software Engineer there; 5 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Raymond for a short intro to Jeremiah Pierson (Vice President of Software Engineering, Identity and Access Management); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Raymond for the intro first, then email Jeremiah if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "IAM migration backlog",
+     "body": "Hi Jeremiah,\n\nRaymond Lin, a software engineer at Capital One, and I are connected on LinkedIn. I work at Cognition, which makes Devin, an AI software engineer that takes scoped tickets and opens pull requests in GitHub for engineers to review.\n\nIdentity and access code usually has upgrade and test work that is important but slow. Capital One roles now also ask engineers to work in agentic coding. Which part of the IAM backlog would you hand off first if you could?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Jeremiah, Raymond Lin and I are connected, and I work at Cognition on Devin, an AI software engineer that turns scoped tickets into PRs for review. Curious which IAM upgrade or test work your team would hand off first."
+    },
+    "intro_request": {
+     "body": "Hi Raymond, would you be open to introducing me to Jeremiah Pierson, VP of Software Engineering for IAM, if you know him? No pressure if not. Blurb to forward:\n\nAnmol at Cognition works with teams using Devin, an AI software engineer, for upgrades and test coverage.\nHe'd like to hear what IAM work keeps slipping.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "4658991",
+   "name": "Raminder Saluja",
+   "title": "Director, Distinguished Engineer",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/raminder-saluja",
+   "email": "rsaluja@amazon.com",
+   "photo": "/faces/2b0f72271eaab3d1.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Raymond Lin",
+    "via_title": "Software Engineer",
+    "via_company": "UC Berkeley Electrical Engineering & Computer Sciences (EECS)",
+    "via_linkedin": "https://www.linkedin.com/in/raymondlin7510/",
+    "relationship": "Raymond Lin works at Capital One as Software Engineer; you have been connected on LinkedIn since Aug 2026. Likely to know Raminder: Software Engineer there; 5 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Raymond for a short intro to Raminder Saluja (Director, Distinguished Engineer); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Raymond for the intro first, then email Raminder if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agentic coding at Capital One",
+     "body": "Hi Raminder,\n\nRaymond Lin, a software engineer at Capital One, and I are connected on LinkedIn. I work at Cognition on Devin, an AI software engineer that takes tickets, works in the repo and opens pull requests that run through your existing CI like Jenkins.\n\nNew Capital One roles ask engineers to build AI-native workflows on MCP. As a distinguished engineer, what would you need to see from an agent's PRs before trusting it on legacy code?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Raminder, Raymond Lin and I are connected, and I work at Cognition on Devin, an AI software engineer whose PRs run through your normal CI. Curious what bar you'd set before trusting an agent on legacy code."
+    },
+    "intro_request": {
+     "body": "Hi Raymond, would you introduce me to Raminder Saluja, Distinguished Engineer, if you know them? Fine to pass if not. Blurb to forward:\n\nAnmol at Cognition works on Devin, an AI software engineer that opens reviewable PRs for migrations and tests.\nHe'd value a technical view on what an agent must prove.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Send Jazem the intro request for Todd (Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff)",
+   "target_contact_id": "1049264"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Send Charity the intro request for Rashmi (Vice President -  Enterprise AI)",
+   "target_contact_id": "115742778"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Capital One's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Send Charity the intro request for Nima (Managing Vice President of Engineering, Global Payment Network)",
+   "target_contact_id": "177490730"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Send Raymond the intro request for Jeremiah (Vice President of Software Engineering, Identity and Access Management)",
+   "target_contact_id": "152412237"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "If Jazem has not replied, nudge once; if the intro stalls, email Todd directly",
+   "target_contact_id": "1049264"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "If Charity has not replied, nudge once; if the intro stalls, email Rashmi directly",
+   "target_contact_id": "115742778"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Send Raymond the intro request for Raminder (Director, Distinguished Engineer)",
+   "target_contact_id": "4658991"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "If Charity has not replied, nudge once; if the intro stalls, email Nima directly",
+   "target_contact_id": "177490730"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "If Raymond has not replied, nudge once; if the intro stalls, email Jeremiah directly",
+   "target_contact_id": "152412237"
+  }
+ ],
+ "stack": {
+  "source": "sumble",
+  "url": "https://sumble.com/l/org/57TXS6xsaa",
+  "highlights": [
+   "Source control Devin plugs into: GitHub (501 job posts), GitLab (24 job posts).",
+   "AI coding tools already named in job posts: Claude Code (135), GitHub Copilot (41), Cursor (12). Displacement or expansion angle.",
+   "Existing Devin/Windsurf footprint: Windsurf (71 job posts).",
+   "Legacy estate to migrate: Mainframe (73), VB.NET (25), COBOL (21), IBM DB2 (3)."
+  ],
+  "groups": [
+   {
+    "key": "scm",
+    "label": "Source control",
+    "items": [
+     {
+      "name": "GitHub",
+      "jobs": 501,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitLab",
+      "jobs": 24,
+      "integrates": true,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "ci_cd",
+    "label": "CI/CD",
+    "items": [
+     {
+      "name": "Jenkins",
+      "jobs": 776,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Actions",
+      "jobs": 8,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   },
+   {
+    "key": "ai_coding",
+    "label": "AI coding tools",
+    "items": [
+     {
+      "name": "Claude Code",
+      "jobs": 135,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Windsurf",
+      "jobs": 71,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Copilot",
+      "jobs": 41,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Cursor",
+      "jobs": 12,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "legacy",
+    "label": "Legacy and mainframe",
+    "items": [
+     {
+      "name": "Mainframe",
+      "jobs": 73,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "VB.NET",
+      "jobs": 25,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "COBOL",
+      "jobs": 21,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "IBM DB2",
+      "jobs": 3,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "SAS",
+      "jobs": 3,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "languages",
+    "label": "Languages and frameworks",
+    "items": [
+     {
+      "name": "Python",
+      "jobs": 3292,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Java",
+      "jobs": 964,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Golang",
+      "jobs": 365,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Swift",
+      "jobs": 291,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Microsoft C#",
+      "jobs": 262,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   },
+   {
+    "key": "cloud",
+    "label": "Cloud and infrastructure",
+    "items": [
+     {
+      "name": "AWS",
+      "jobs": 13979,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "GCP",
+      "jobs": 22,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Azure",
+      "jobs": 14,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   }
+  ],
+  "retrieved_at": "2026-10-10"
+ },
+ "people": {
+  "1049264": {
+   "name": "Todd Cassidy",
+   "title": "Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff",
+   "company": "Capital One",
+   "linkedin": "https://www.linkedin.com/in/toddcassidy",
+   "photo": "/faces/d6d93fbf32bc6022.jpg",
+   "kind": "target",
+   "contact_id": "1049264",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Todd on LinkedIn yet; Todd is Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff at Capital One.",
+   "why_relevant": "Todd is Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff at Capital One, the economic buyer this plan targets; the way in is through Jazem Siddiqui.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff at Capital One since 2018-01-01 | persona keyword: /chief information officer|\\bcio\\b/",
+     "url": "https://www.linkedin.com/in/toddcassidy",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "How AI and machine learning are improving the banking experience #AI #Eno #CapitalOneTech",
+     "url": "https://www.linkedin.com/posts/toddcassidy_how-ai-and-machine-learning-are-improving-activity-6543941527046012928-LXtF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABDf4ioB4n5hDRoTk7JAkgwE5q0xLk7l2dg",
+     "date": "2019-10-10",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/jazems": {
+   "name": "Jazem Siddiqui",
+   "title": "Software Engineer",
+   "company": "Pinterest",
+   "linkedin": "https://www.linkedin.com/in/jazems/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/af3ac1d90939464e27e3de3a274296d6d3aabf094bc818ac0a169a5db80ff32c.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2020-03",
+   "how_known": "You have been connected on LinkedIn since Mar 2020; Jazem is Software Engineer at Pinterest.",
+   "why_relevant": "Jazem used to work at Capital One and may still know who is close to Todd there.",
+   "relations": [
+    {
+     "to": "1049264",
+     "kind": "former_colleague",
+     "text": "Used to work at Capital One, where Todd is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Software Engineer at Pinterest, connected 06 Mar 2020",
+     "url": "https://www.linkedin.com/in/jazems/",
+     "date": "2020-03-06",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "115742778": {
+   "name": "Rashmi Shetty",
+   "title": "Vice President -  Enterprise AI",
+   "company": "Capital One",
+   "linkedin": "https://www.linkedin.com/in/rashmishetty",
+   "photo": "/faces/47c5411e51156506.jpg",
+   "kind": "target",
+   "contact_id": "115742778",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Rashmi on LinkedIn yet; Rashmi is Vice President -  Enterprise AI at Capital One.",
+   "why_relevant": "Rashmi is Vice President -  Enterprise AI at Capital One, the champion this plan targets; the way in is through Charity Quinn.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Vice President -  Enterprise AI at Capital One since 2026-07-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bgenai\\b|enterprise ai/",
+     "url": "https://www.linkedin.com/in/rashmishetty",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "Exciting opportunity for AI engineering leads to join us in San Jose and help build enterprise GenAI platforms at scale",
+     "url": "https://www.linkedin.com/posts/activity-7501719144124493824-7onG?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADgutMQB7J4sudKsJMmoNKOLLE0ShyJm4Yg",
+     "date": "2026-09-08",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/charity-quinn": {
+   "name": "Charity Quinn",
+   "title": "Applied AI Engineer, Cognition; ex-Capital One",
+   "company": "Cognition",
+   "linkedin": "https://www.linkedin.com/in/charity-quinn",
+   "photo": null,
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Charity Quinn is your colleague at Cognition.",
+   "why_relevant": "Charity used to work at Capital One and can say who still owes them a favour there.",
+   "relations": [
+    {
+     "to": "115742778",
+     "kind": "former_colleague",
+     "text": "Used to work at Capital One, where Rashmi is now",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "177490730",
+     "kind": "former_colleague",
+     "text": "Used to work at Capital One, where Nima is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Charity Quinn: Applied AI Engineer at Cognition; previously Senior Associate Software Engineer at Capital One",
+     "url": "https://www.linkedin.com/in/charity-quinn",
+     "date": "2025-06-01",
+     "source": "crustdata.person_search"
+    }
+   ]
+  },
+  "177490730": {
+   "name": "Nima Vadiee",
+   "title": "Managing Vice President of Engineering, Global Payment Network",
+   "company": "Capital One",
+   "linkedin": "https://www.linkedin.com/in/nimavadiee",
+   "photo": "/faces/813df08303de3292.jpg",
+   "kind": "target",
+   "contact_id": "177490730",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Nima on LinkedIn yet; Nima is Managing Vice President of Engineering, Global Payment Network at Capital One.",
+   "why_relevant": "Nima is Managing Vice President of Engineering, Global Payment Network at Capital One, the champion this plan targets; the way in is through Charity Quinn.",
+   "relations": [
+    {
+     "to": "in/andrewfoong",
+     "kind": "former_colleague",
+     "text": "Both worked at Amazon (until Jan 2020): Andrew",
+     "count": null,
+     "last_at": "2020-01"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Managing Vice President of Engineering, Global Payment Network at Capital One since 2026-06-01 | persona keyword: /head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(software )",
+     "url": "https://www.linkedin.com/in/nimavadiee",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "Capital One’s billionaire cofounder and CEO Rich Fairbank has a long history of asking investors to be patient while his biggest bets pay off. One of the largest to date came in May 2025, when he bought 40-year-old credi",
+     "url": "https://www.linkedin.com/posts/forbes-magazine_capital-ones-billionaire-cofounder-and-ceo-activity-7486155753733402626-Ohgu?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+     "date": "2026-08-09",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "152412237": {
+   "name": "Jeremiah Pierson",
+   "title": "Vice President of Software Engineering, Identity and Access Management",
+   "company": "Capital One",
+   "linkedin": "https://www.linkedin.com/in/jeremiahpierson",
+   "photo": "/faces/21907581ed76abe5.jpg",
+   "kind": "target",
+   "contact_id": "152412237",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Jeremiah on LinkedIn yet; Jeremiah is Vice President of Software Engineering, Identity and Access Management at Capital One.",
+   "why_relevant": "Jeremiah is Vice President of Software Engineering, Identity and Access Management at Capital One, the champion this plan targets; the way in is through Raymond Lin.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Vice President of Software Engineering, Identity and Access Management at Capital One since 2026-07-01 | persona keyword: /head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(so",
+     "url": "https://www.linkedin.com/in/jeremiahpierson",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "Is AI the End of the IAM Engineer? (Spoiler: It’s the Beginning of the IAM \"Superjob\") There is a lot of noise about AI replacing technical roles, but Josh Bersin’s latest analysis suggests the opposite for IT and Health",
+     "url": "https://www.linkedin.com/posts/jeremiahpierson_iam-identitymanagement-cybersecurity-activity-7444484098011713536-C5vJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+     "date": "2026-04-11",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/raymondlin7510": {
+   "name": "Raymond Lin",
+   "title": "Software Engineer",
+   "company": "UC Berkeley Electrical Engineering & Computer Sciences (EECS)",
+   "linkedin": "https://www.linkedin.com/in/raymondlin7510/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1c66eb4b044e855059786fdfaaec7b14a41ec38aaaa83d034f84cf9bee76771b.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2026; Raymond is Software Engineer at UC Berkeley Electrical Engineering & Computer Sciences (EECS).",
+   "why_relevant": "Raymond is Software Engineer at UC Berkeley Electrical Engineering & Computer Sciences (EECS) and can get you to Jeremiah and Raminder at Capital One.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Software Engineer at UC Berkeley Electrical Engineering & Computer Sciences (EECS), connected 24 Aug 2026",
+     "url": "https://www.linkedin.com/in/raymondlin7510/",
+     "date": "2026-08-24",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "4658991": {
+   "name": "Raminder Saluja",
+   "title": "Director, Distinguished Engineer",
+   "company": "Capital One",
+   "linkedin": "https://www.linkedin.com/in/raminder-saluja",
+   "photo": "/faces/2b0f72271eaab3d1.jpg",
+   "kind": "target",
+   "contact_id": "4658991",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Raminder on LinkedIn yet; Raminder is Director, Distinguished Engineer at Capital One.",
+   "why_relevant": "Raminder is Director, Distinguished Engineer at Capital One, the technical evaluator this plan targets; the way in is through Raymond Lin.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Director, Distinguished Engineer at Capital One since 2026-05-01 | persona keyword: /(principal|staff|distinguished|senior principal|technical fellow|fellow)[, ]+(software |cloud |platform |data |ml |ai )?(engineer|devel",
+     "url": "https://www.linkedin.com/in/raminder-saluja",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "I'm excited to share that I've joined Capital One as Director, Distinguished Engineer on the Financial Core team. After 26+ years across federal modernization, identity platforms, and AI-driven legacy transformation, the",
+     "url": "https://www.linkedin.com/posts/raminder-saluja_capitalone-distinguishedengineer-bankmodernization-activity-7462312769296637953-wm-I?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+     "date": "2026-06-10",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "https://media.licdn.com/dms/image/v2/C5603AQGv1jyUoktRcA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1550720257619?e=1792022400&v=beta&t=XauMzbDGFdwayWfiC3KxvYW3S7krBKmK6eI4pAjAJKw",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Capital One's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    },
+    {
+     "to": "177490730",
+     "kind": "former_colleague",
+     "text": "Both worked at Amazon (until Jan 2020): Nima",
+     "count": null,
+     "last_at": "2020-01"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Jeremiah Pierson",
+   "key": "152412237"
+  },
+  {
+   "text": "Raminder Saluja",
+   "key": "4658991"
+  },
+  {
+   "text": "Jazem Siddiqui",
+   "key": "in/jazems"
+  },
+  {
+   "text": "Rashmi Shetty",
+   "key": "115742778"
+  },
+  {
+   "text": "Charity Quinn",
+   "key": "in/charity-quinn"
+  },
+  {
+   "text": "Todd Cassidy",
+   "key": "1049264"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Nima Vadiee",
+   "key": "177490730"
+  },
+  {
+   "text": "Raymond Lin",
+   "key": "in/raymondlin7510"
+  },
+  {
+   "text": "Jeremiah",
+   "key": "152412237"
+  },
+  {
+   "text": "Raminder",
+   "key": "4658991"
+  },
+  {
+   "text": "Charity",
+   "key": "in/charity-quinn"
+  },
+  {
+   "text": "Raymond",
+   "key": "in/raymondlin7510"
+  },
+  {
+   "text": "Rashmi",
+   "key": "115742778"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Jazem",
+   "key": "in/jazems"
+  },
+  {
+   "text": "Todd",
+   "key": "1049264"
+  },
+  {
+   "text": "Nima",
+   "key": "177490730"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Pratham Muriki",
+     "title": "Product Developer",
+     "linkedin": "https://www.linkedin.com/in/pratham-muriki/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e35bf23bbb1d713e2a4cd764c81d78f72e19c377d7dee6deb41664a07f0375ce.jpg",
+     "connected_since": "2025-12",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.29,
+     "vouch_reason": "Product Developer there; 8 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Kevin Z",
+     "title": "LO equities",
+     "linkedin": "https://www.linkedin.com/in/kevinzhong248/",
+     "photo": null,
+     "connected_since": "2019-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.27,
+     "vouch_reason": "LO equities there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jalen Patel",
+     "title": "Top of House Strategy",
+     "linkedin": "https://www.linkedin.com/in/jalenpatel/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7437de3cbd70ae3d3828607080f247ef88ee951f6e7045c7d7778be5c0e342cb.jpg",
+     "connected_since": "2020-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.18,
+     "vouch_reason": "Top of House Strategy there; 2 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sarah Kathuria",
+     "title": "Associate Product Manager",
+     "linkedin": "https://www.linkedin.com/in/sarahkathuria12/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7b3e56b361651d91fa9e186fe3b918708445a8569ab3d238a5d5ed09615c2a48.jpg",
+     "connected_since": "2022-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.17,
+     "vouch_reason": "Associate Product Manager there; 2 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Anne Wu",
+     "title": "Associate, Legal & Compliance",
+     "linkedin": "https://www.linkedin.com/in/anneshengwu/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b8f3c8047ac4dd7c0a9b6d01aa1e1d7574a8beaaf0566f9982f35755bc6cb7d4.jpg",
+     "connected_since": "2024-05",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Associate, Legal & Compliance there; 13 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Samhita Nagubandi",
+     "title": "Business Associate- Business Risk & Strategy",
+     "linkedin": "https://www.linkedin.com/in/samhitanagubandi/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/4922f9020565055557a5165ef63fc4651bdd51b98c8f859f8629475b50053959.jpg",
+     "connected_since": "2020-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Business Associate- Business Risk & Strategy there; 14 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Akshita Madireddy",
+     "title": "Strategy Consulting Associate",
+     "linkedin": "https://www.linkedin.com/in/akshitamadireddy/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/c4fdc1bd1212337cd9ff2329f133472a4cbf49b63e7949e16b98a35273ff4146.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Strategy Consulting Associate there; 2 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ishan Patel",
+     "title": "Associate",
+     "linkedin": "https://www.linkedin.com/in/ishan-patel-0584b2285/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6e5fc4d9f54737b7f861665bc3b78f344478640b60272c2cbaa72e929454fdc4.jpg",
+     "connected_since": "2025-04",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Associate there; 3 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jazem Siddiqui",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/jazems/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/af3ac1d90939464e27e3de3a274296d6d3aabf094bc818ac0a169a5db80ff32c.jpg",
+     "connected_since": "2020-03",
+     "former": true,
+     "left": "2026-01",
+     "can_vouch": true,
+     "vouch_score": 0.48,
+     "vouch_reason": "Software Engineer there; 36 months; left 2026-01; both technology roles",
+     "vouch_for": {
+      "contact_id": "1049264",
+      "name": "Todd Cassidy",
+      "title": "Managing Vice President | Divisional CIO Associate Experience | Technology Chief of Staff"
+     }
+    },
+    {
+     "name": "Ruaa Abushareefh",
+     "title": "Data Scientist",
+     "linkedin": "https://www.linkedin.com/in/ruaa-abushareefh/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/85646324d442dfe688029062760ea1e7957f8e015bdac2f7b49f5500b48562f7.jpg",
+     "connected_since": "2025-04",
+     "former": true,
+     "left": "2025-12",
+     "can_vouch": false,
+     "vouch_score": 0.29,
+     "vouch_reason": "Data Scientist there; 2 months; left 2025-12; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Sanjay Amirthraj",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/sanjay-amirthraj/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/d2ccba79700e075f6899d687d3848ebcd43a6ee20cc8cc5cf7a3b0396cf079e9.jpg",
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.24,
+     "vouch_reason": "Software Engineer there; 2 months; left 2025-08; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Aayush Seth",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/aayush-seth/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b25f3a92ccb544ac688a914d5c16b0c7d47f75a3f9c84703f91fc7668928d09a.jpg",
+     "connected_since": "2020-10",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Akshay Guthal",
+     "title": "Software Engineering Intern",
+     "linkedin": "https://www.linkedin.com/in/akguthal/",
+     "photo": null,
+     "connected_since": "2026-06",
+     "former": true,
+     "left": "2018-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineering Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Aneek Kamsetty",
+     "title": "Associate Product Management Intern",
+     "linkedin": "https://www.linkedin.com/in/aneekkam/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/054230ebfe89c4ff87db9d6f097a1e9ecf759cf7048b894320fe570f6e1ae1ff.jpg",
+     "connected_since": "2025-04",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Associate Product Management Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Anna Cheng",
+     "title": "Product & Analytics Intern",
+     "linkedin": "https://www.linkedin.com/in/annaccheng/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bbd58510b33fdade78ef1bda320911c1d6831fb1dda9522d5425c7291fa7280f.jpg",
+     "connected_since": "2025-06",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Product & Analytics Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Charlie Gu",
+     "title": "Product Management Intern",
+     "linkedin": "https://www.linkedin.com/in/charleszgu/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/3ce18437a7cd6962f2816066ef805e913c3f278ca9e8bd4699c257a78bcb8e0b.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Product Management Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Karthik Karuppiah",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/karthikmkaruppiah/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2e9f90c24f064f4a8978094c3efc2551d180452a16034bcb5f3f1d191dc2056e.jpg",
+     "connected_since": "2019-07",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Nihar Nuthikattu",
+     "title": "Intern",
+     "linkedin": "https://www.linkedin.com/in/nihar-n/",
+     "photo": null,
+     "connected_since": "2024-02",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Pranav Dulepet",
+     "title": "Machine Learning Intern",
+     "linkedin": "https://www.linkedin.com/in/pranavdulepet/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/5ba1b4eb26c381179b2697f4e4e36dfaf29d478a1002e1cc96841f9ad215beaa.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2023-05",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Machine Learning Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Sulphia Iqbal",
+     "title": "Summer Analyst Intern",
+     "linkedin": "https://www.linkedin.com/in/sulphia-iqbal/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/caa91f6c938ec09e0c668d5609ec23bccaedf375e40d20fdcca6c55cfcf82335.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Summer Analyst Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Terrance Shao",
+     "title": "Intern",
+     "linkedin": "https://www.linkedin.com/in/terranceshao/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f8dbf8076cbfc873970801301bdf4ed59f7fa1ab06eed24bef6c00f60c30361e.jpg",
+     "connected_since": "2022-10",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Thomas Macheras",
+     "title": "Software Engineering Intern",
+     "linkedin": "https://www.linkedin.com/in/thomasmacheras/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/4e2054a061afe5e916be1b3463672e96b24164ca78fd6804c23ce99df93077a2.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2019-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineering Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Vibhor Narang",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/vibhorn/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/407f1508541a5afed554898f7578edb7324f2a8f253e62ad34372a52f799c83b.jpg",
+     "connected_since": "2025-04",
+     "former": true,
+     "left": "2026-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 1
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "Pratham Muriki",
+     "title": "Product Developer",
+     "linkedin": "https://www.linkedin.com/in/pratham-muriki/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e35bf23bbb1d713e2a4cd764c81d78f72e19c377d7dee6deb41664a07f0375ce.jpg",
+     "connected_since": "2025-09",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.29,
+     "vouch_reason": "Product Developer there; 8 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Christy Lin",
+     "title": "Sr. Associate Product Manager",
+     "linkedin": "https://www.linkedin.com/in/christy-lin-/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/75ebacdda2caaafd876331224afb2d85a5e1b7353a915485a4a3fa5fd87e6832.jpg",
+     "connected_since": "2024-09",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.24,
+     "vouch_reason": "Sr. Associate Product Manager there; 16 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Iman Hundal",
+     "title": "Senior Data Analyst",
+     "linkedin": "https://www.linkedin.com/in/iman-hundal/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/0513bdc875aa6951e7c91efe2d35d156442d0e7fcf52a800cc712cb5c502e259.jpg",
+     "connected_since": "2023-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Senior Data Analyst there; 3 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Joshua Chon",
+     "title": "Associate Product Manager",
+     "linkedin": "https://www.linkedin.com/in/joshuajchon/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/533fdafa0e86e42974737697c28cbffb455974fbee9b642e01c0fca0688b01ba.jpg",
+     "connected_since": "2024-04",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.17,
+     "vouch_reason": "Associate Product Manager there; 2 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Maimuna Muntaha",
+     "title": "Associate Product Manager",
+     "linkedin": "https://www.linkedin.com/in/maimuna-muntaha/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ff03caa543fb86aafb054201af7631f6e5abacce86084df9000e12f248a94111.jpg",
+     "connected_since": "2024-07",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.17,
+     "vouch_reason": "Associate Product Manager there; 2 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Sarah Kathuria",
+     "title": "Associate Product Manager",
+     "linkedin": "https://www.linkedin.com/in/sarahkathuria12/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7b3e56b361651d91fa9e186fe3b918708445a8569ab3d238a5d5ed09615c2a48.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.17,
+     "vouch_reason": "Associate Product Manager there; 2 months; still there; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Anne Wu",
+     "title": "Associate",
+     "linkedin": "https://www.linkedin.com/in/anneshengwu/",
+     "photo": null,
+     "connected_since": "2024-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Associate there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Akshita Madireddy",
+     "title": "Strategy Consulting Associate",
+     "linkedin": "https://www.linkedin.com/in/akshitamadireddy/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/c4fdc1bd1212337cd9ff2329f133472a4cbf49b63e7949e16b98a35273ff4146.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Strategy Consulting Associate there; 2 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ishan Patel",
+     "title": "Associate",
+     "linkedin": "https://www.linkedin.com/in/ishan-patel-0584b2285/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6e5fc4d9f54737b7f861665bc3b78f344478640b60272c2cbaa72e929454fdc4.jpg",
+     "connected_since": "2024-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Associate there; 3 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Manya Lamba",
+     "title": "FP&A Analyst",
+     "linkedin": "https://www.linkedin.com/in/manyalamba/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/807580f600349555ff8f4ed31a711c99baa2af9f0dfbf27f55dd0afadf86891e.jpg",
+     "connected_since": "2023-02",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.13,
+     "vouch_reason": "FP&A Analyst there; 13 months; left 2025-08; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Emilie Salas",
+     "title": "Capital One FGF",
+     "linkedin": "https://www.linkedin.com/in/emiliesalas/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6f7feb397c2fa6c95d175d8b7d490b00b86842f9c09e7dfd508e0c648087d1a0.jpg",
+     "connected_since": "2022-09",
+     "former": true,
+     "left": "2023-05",
+     "can_vouch": false,
+     "vouch_score": 0.07,
+     "vouch_reason": "Capital One FGF there; 3 months; left 2023-05; a different part of the company from the target",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  }
+ ]
+}

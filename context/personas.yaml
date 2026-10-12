@@ -1,0 +1,186 @@
+# Devin buying-center persona model. Read by ara/researchers/org.py (deterministic scoring; no model edits this file).
+#
+# Scoring (code, not model):
+#   title_score  = best matching keyword weight for the role (regex, case-insensitive, word-bounded)
+#   seniority    = 1.0 if seniority in role.seniority.preferred, 0.6 if in role.seniority.acceptable, 0.3 otherwise
+#   sub_dept     = 1.0 if sub_department in role.sub_departments, 0.5 if department is Engineering & Technology,
+#                  0.4 if unknown, 0.2 otherwise
+#   persona_fit  = 0.6*title_score + 0.25*seniority + 0.15*sub_dept ; capped at no_title_match_cap when title_score == 0
+#   ambiguous    = persona_fit in [ambiguous.low, ambiguous.high] -> LLM judge (Haiku) picks the role, writes a reason
+#   rank_score   = persona_fit * seniority_weight(size band adjusted) * timing_boost
+version: 1
+
+ambiguous:
+  low: 0.30
+  high: 0.60
+no_title_match_cap: 0.45
+min_fit_to_keep: 0.30
+
+# Base weight by Crustdata seniority_level (for rank_score).
+seniority_weight:
+  CXO: 1.00
+  Vice President: 0.95
+  Director: 0.85
+  Owner / Partner: 0.70
+  Experienced Manager: 0.60
+  Entry Level Manager: 0.45
+  Senior: 0.45
+  Strategic: 0.40
+  Entry Level: 0.25
+  In Training: 0.10
+  unknown: 0.40
+
+# Size-band seniority points (from the Mural ICP prompt). Added to seniority_weight as points/40 so +4 = +0.10.
+# bands: employee count ranges (inclusive lower bound, exclusive upper; null = open).
+size_band_points:
+  - band: {min: 5001, max: null}
+    points: {Vice President: 4, Director: 4, CXO: 3}
+  - band: {min: 0, max: 50}
+    points: {founder_ceo: 9}
+  - band: {min: 51, max: 500}
+    points: {founder_ceo: 4}
+  - band: {min: 501, max: null}
+    points: {founder_ceo: -2}
+founder_ceo_pattern: "\\b(founder|co-founder|cofounder|chief executive officer|ceo)\\b"
+
+timing_boost:
+  started_within_days_180: 1.3
+  started_within_days_365: 1.1
+
+# Off-domain titles. At a manufacturer most "engineering" titles are product or plant engineering, not software.
+# persona_fit is multiplied by the lowest matching multiplier (title, then sub_department).
+exclusions:
+  - {pattern: "executive assistant|assistant to|administrative|\\bea\\b to|office manager", multiplier: 0.1}
+  - {pattern: "vehicle|powertrain|chassis|battery|energy storage|propulsion|electrical architecture|wiring|\\badas\\b|\\bav\\b|offboard|on-?board|in-?vehicle|autonomous driving|driver assist", multiplier: 0.5}
+  - {pattern: "embedded|firmware|hardware|electronics|silicon|\\becu\\b|\\bbms\\b|mechatronic|calibration", multiplier: 0.5}
+  - {pattern: "manufacturing|plant|industrial|supply chain|logistics|quality (control|systems)|warranty|stamping|assembly|body (shop|engineering)|paint", multiplier: 0.4}
+  - {pattern: "system safety|functional safety|\\biso ?26262\\b|homologation|regulatory", multiplier: 0.5}
+  - {pattern: "marketing|sales|dealer|retail|finance(?! systems)|accounting|treasury|human resources|\\bhr\\b|communications|public affairs", multiplier: 0.3}
+off_domain_sub_departments:
+  - Embedded Systems & Firmware Engineering
+  - Industrial & Process Engineering
+  - Hardware Engineering
+  - Mechanical Engineering
+  - Electrical Engineering
+  - Manufacturing Engineering
+  - Automotive Engineering
+  - Civil & Structural Engineering
+  - Chemical & Materials Engineering
+
+# One level down, for the wider net (step 4).
+seniority_step_down:
+  CXO: [Vice President]
+  Vice President: [Director]
+  Director: [Experienced Manager, Senior]
+  Experienced Manager: [Senior]
+
+roles:
+  economic_buyer:
+    description: Owns the engineering budget and the decision to standardize on an autonomous engineering platform.
+    cares_about:
+      - engineering throughput per dollar and the $10M AI productivity guarantee
+      - modernization backlog (COBOL, Java, .NET) measured in years to weeks
+      - vendor consolidation, model-agnostic platform, one contract for multiple frontier models
+      - board-level AI narrative and proof from peers (Mercedes-Benz, GE Aerospace, Nubank)
+    seniority:
+      preferred: [CXO]
+      acceptable: [Vice President]
+    sub_departments: [IT Leadership & Management, Software Engineering, Systems & Solutions Architecture]
+    title_keywords:
+      - {pattern: "chief technology officer|\\bcto\\b", weight: 1.0}
+      - {pattern: "chief information officer|\\bcio\\b", weight: 1.0}
+      - {pattern: "chief digital (and|&)? ?(information )?officer|chief digital|\\bcdio\\b|\\bcdo\\b", weight: 1.0}
+      - {pattern: "chief (software |enterprise |technology )?architect", weight: 0.9}
+      - {pattern: "chief (software|engineering|technology|information|product and technology) officer", weight: 1.0}
+      - {pattern: "(svp|evp|senior vice president|executive vice president)[, ]+(of )?(global )?(software )?(engineering|technology|information technology|\\bit\\b)", weight: 1.0}
+      - {pattern: "(svp|evp|senior vice president|executive vice president)[, ]+(of )?(global )?(digital|software)", weight: 0.9}
+      - {pattern: "\\b(chief (ai|artificial intelligence) (and|&) (data|technology) officer)\\b", weight: 0.8}
+      - {pattern: "\\bpresident[, ]+(of )?(technology|engineering|digital)", weight: 0.8}
+      - {pattern: "chief enterprise technology officer|chief enterprise technology", weight: 1.0}
+
+  champion:
+    description: Runs the teams that would adopt Devin first; owns developer productivity or platform outcomes.
+    cares_about:
+      - developer experience and lead time; PR merge rate and cycle time
+      - platform engineering backlog, SRE toil, test coverage, dependency upgrades
+      - safe rollout (sandboxed VMs, audit logs, SSO) so they can champion internally
+      - a 4-week pilot with measurable outcomes (Mercedes-Benz, Ramp, Bilt playbooks)
+    seniority:
+      preferred: [Vice President, Director]
+      acceptable: [CXO, Experienced Manager]
+    sub_departments: [Cloud & DevOps Engineering, Software Engineering, Machine Learning & AI Engineering, IT Leadership & Management]
+    title_keywords:
+      - {pattern: "developer experience|\\bdevex\\b|\\bdx\\b", weight: 1.0}
+      - {pattern: "developer productivity|engineering productivity|developer (tools|tooling|platform)", weight: 1.0}
+      - {pattern: "platform engineering|engineering platform|platforms? (and|&) (infrastructure|tools)|technology platforms", weight: 1.0}
+      - {pattern: "engineering effectiveness|engineering excellence|engineering enablement|engineering operations|engineering systems", weight: 1.0}
+      - {pattern: "cloud transformation|cloud (platform|engineering|infrastructure)|cloud (and|&) (devops|platform)", weight: 0.9}
+      - {pattern: "site reliability|\\bsre\\b|\\bdevops\\b|reliability engineering", weight: 0.9}
+      - {pattern: "applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bgenai\\b|enterprise ai", weight: 0.95}
+      - {pattern: "head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(software )?engineering|director[, ]+(of )?(software )?engineering", weight: 0.85}
+      - {pattern: "quality engineering|\\bqe\\b|test automation|software quality", weight: 0.8}
+      - {pattern: "(technical|technology) chief of staff|chief of staff.*(technology|engineering|cto|cio)", weight: 0.8}
+      - {pattern: "software (development|engineering)|digital engineering|product engineering", weight: 0.6}
+      - {pattern: "(modernization|modernisation)|legacy (systems|platforms?)|mainframe", weight: 0.75}
+
+  technical_evaluator:
+    description: Evaluates architecture, security posture of the agent, and whether it works on their codebase.
+    cares_about:
+      - codebase understanding on large monorepos and legacy stacks
+      - IDE, CI, repo and ticketing integrations (GitHub, GitLab, Jira, Azure DevOps)
+      - model choice, context handling, reproducibility, guardrails
+      - benchmarks on their own repos, not vendor demos
+    seniority:
+      preferred: [Director, Senior, Strategic]
+      acceptable: [Experienced Manager, Vice President, CXO]
+    sub_departments: [Systems & Solutions Architecture, Software Engineering, Machine Learning & AI Engineering, Cloud & DevOps Engineering]
+    title_keywords:
+      - {pattern: "chief software architect|chief architect|enterprise architect|solutions? architect|software architect|principal architect|technical architect", weight: 0.95}
+      - {pattern: "(principal|staff|distinguished|senior principal|technical fellow|fellow)[, ]+(software |cloud |platform |data |ml |ai )?(engineer|developer|technologist)|technical fellow", weight: 0.9}
+      - {pattern: "head of (ai|ml|machine learning|applied ai) engineering|director[, ]+(of )?(ai|ml|machine learning) engineering", weight: 0.9}
+      - {pattern: "engineering manager|software engineering manager|development manager|manager[, ]+(of )?(software )?engineering", weight: 0.8}
+      - {pattern: "technical (lead|leader)|tech lead|lead (software )?engineer", weight: 0.7}
+      - {pattern: "\\barchitect(ure)?\\b", weight: 0.6}
+
+  blocker:
+    description: Can stop or slow the deal on security, procurement, legal or AI governance grounds; pre-empt them.
+    cares_about:
+      - data retention, IP ownership, zero data retention with model providers
+      - SOC 2 Type 2, ISO 27001, FedRAMP High in process, single-tenant VPC options
+      - AI governance policy, acceptable use, audit logs, human-in-the-loop controls
+      - vendor risk review, commercial terms, usage-based billing predictability
+    seniority:
+      preferred: [CXO, Vice President, Director]
+      acceptable: [Experienced Manager, Senior]
+    sub_departments: [Cybersecurity & Security Engineering, Legal, Procurement, Risk & Compliance, Governance]
+    title_keywords:
+      - {pattern: "chief information security officer|\\bciso\\b|chief security officer|\\bcso\\b", weight: 1.0}
+      - {pattern: "(vp|vice president|director|head)[, ]+(of )?(information |cyber|product |application |cloud )?security", weight: 1.0}
+      - {pattern: "application security|\\bappsec\\b|product security|security architect|security engineering|cybersecurity|cyber security", weight: 0.9}
+      - {pattern: "procurement|sourcing (manager|director|lead)|strategic sourcing|purchasing", weight: 0.9}
+      - {pattern: "vendor management|supplier management|third[- ]party risk|vendor risk", weight: 0.9}
+      - {pattern: "commercial counsel|(legal|general) counsel|contracts? (manager|director|counsel)|technology transactions", weight: 0.85}
+      - {pattern: "ai governance|responsible ai|ai (risk|ethics|policy|compliance|assurance|safety)|model risk|trustworthy ai", weight: 1.0}
+      - {pattern: "data (privacy|protection)|privacy (officer|counsel|engineering)|\\bgrc\\b|risk (and|&) compliance", weight: 0.8}
+
+  adjacent:
+    description: Not the core buyer but owns neighbouring budgets or runs programs Devin can attach to.
+    cares_about:
+      - data platform migrations (Redshift to Snowflake, PySpark conversions, dbt)
+      - QA automation and regression time (Litera, WPP proof points)
+      - IT applications backlog, ERP and internal tools
+      - offshore and vendor spend displacement; innovation program wins
+    seniority:
+      preferred: [Vice President, Director, CXO]
+      acceptable: [Experienced Manager]
+    sub_departments: [Data Science & Analytics, Data Engineering, Quality Assurance, IT Leadership & Management, Product Management]
+    title_keywords:
+      - {pattern: "(vp|vice president|director|head)[, ]+(of )?(data engineering|data platform|data (and|&) analytics|data science|analytics)", weight: 0.9}
+      - {pattern: "head of (qa|quality assurance|testing)|(vp|director)[, ]+(of )?(qa|quality assurance|testing)", weight: 0.85}
+      - {pattern: "head of it applications|(vp|director)[, ]+(of )?(it|enterprise) applications|enterprise (systems|applications)|business (systems|applications)", weight: 0.8}
+      - {pattern: "offshore|global delivery|managed services|vendor (delivery|operations)", weight: 0.75}
+      - {pattern: "chief ai officer|chief (artificial intelligence|data) officer|\\bcaio\\b", weight: 0.9}
+      - {pattern: "head of innovation|(vp|director)[, ]+(of )?innovation|innovation (lab|office|program)", weight: 0.8}
+      - {pattern: "transformation office|(digital|business|enterprise) transformation|transformation (lead|leader|program)", weight: 0.8}
+      - {pattern: "chief data (and|&) analytics officer|data (and|&) ai", weight: 0.8}
+      - {pattern: "product management|product owner", weight: 0.4}

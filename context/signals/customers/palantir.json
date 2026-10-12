@@ -1,0 +1,827 @@
+{
+  "slug": "palantir",
+  "name": "Palantir",
+  "domain": "palantir.com",
+  "industry": "data software",
+  "industry_crustdata": "Software Development",
+  "employee_range": "1001-5000",
+  "company_id": 663220,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "2c3045091f7f72dd",
+      "slug": "palantir",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 5153 -> 5922 (+14.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 14.9
+      }
+    },
+    {
+      "id": "56ef05d2c389b010",
+      "slug": "palantir",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 400 -> 464 (+16.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 16.0
+      }
+    },
+    {
+      "id": "bb1e75805e97ed1a",
+      "slug": "palantir",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2191 -> 2402 (+9.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 9.6
+      }
+    },
+    {
+      "id": "f85d432c7c62b3f1",
+      "slug": "palantir",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Omar M.: Technical Head, Energy and Critical Infrastructure",
+      "quote": "Technical Head, Energy and Critical Infrastructure",
+      "url": "https://www.linkedin.com/in/wajihuddinomar",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Environmental & Marine Engineering"
+      }
+    },
+    {
+      "id": "5f7b731073f760c8",
+      "slug": "palantir",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Jack Dobson: Head of AI GTM + Head of Motorsports",
+      "quote": "Head of AI GTM + Head of Motorsports",
+      "url": "https://www.linkedin.com/in/jackcbdobson",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "c7445332c77b7d4a",
+      "slug": "palantir",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Mia Croona-Adams: Administrative Business Partner - President & CTO",
+      "quote": "Administrative Business Partner - President & CTO",
+      "url": "https://www.linkedin.com/in/mia-croona-adams-022284b1",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "b2aa3a2f07ad404d",
+      "slug": "palantir",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Naomi K.: Head of Responsible AI Policy",
+      "quote": "Head of Responsible AI Policy",
+      "url": "https://www.linkedin.com/in/naomisk",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "809f345bad418ef1",
+      "slug": "palantir",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-24",
+      "title": "Job post: Site Reliability Operations Analyst - US Government",
+      "quote": "Site Reliability Operations Analyst - US Government",
+      "url": "https://www.linkedin.com/jobs/view/4255280336",
+      "tier": 1,
+      "days_before_conversion": 342,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "7d2f225d1d2c51fc",
+      "slug": "palantir",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, New Grad - Infrastructure",
+      "quote": "\u2022 Developer Infrastructure: Operates the systems and services that underpin all aspects of our developer ecosystem, including off-the-shelf tooling like GitHub and custom tooling for managing automated changes across hundreds of repositories.",
+      "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "repositories"
+      }
+    },
+    {
+      "id": "334e65fcf6e48446",
+      "slug": "palantir",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, Internship - Infrastructure",
+      "quote": "\u2022 Developer Infrastructure: Operates the systems and services that underpin all aspects of our developer ecosystem, including off-the-shelf tooling like GitHub and custom tooling for managing automated changes across hundreds of repositories.",
+      "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "repositories"
+      }
+    },
+    {
+      "id": "728d562d923d6b9b",
+      "slug": "palantir",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+      "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members.",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Windsurf"
+      }
+    },
+    {
+      "id": "d412107efb8ddfdd",
+      "slug": "palantir",
+      "cls": "existing_devin_footprint",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+      "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members.",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Windsurf"
+      }
+    },
+    {
+      "id": "6c74cb00fe9db81f",
+      "slug": "palantir",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, Internship - Production Infrastructure",
+      "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members.",
+      "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Windsurf"
+      }
+    },
+    {
+      "id": "f19357700b4b1398",
+      "slug": "palantir",
+      "cls": "existing_devin_footprint",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer, Internship - Production Infrastructure",
+      "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members.",
+      "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Windsurf"
+      }
+    },
+    {
+      "id": "2046b247ab31c395",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-13",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "Sebastian Steinhaeuser, Chief Operating Officer of SAP reveals how Palantir's AI agents are fundamentally rewriting the path to SAP in the cloud\u2014collapsing migrations from months to weeks, reducing costs dramatically, and delivering business value from day one through purpose-built agents that handle assessment, transformation, mapping, and validation in parallel.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_sebastian-steinhaeuser-chief-operating-officer-ugcPost-7438275737926885376-vBGb",
+      "tier": 1,
+      "days_before_conversion": 49,
+      "meta": {
+        "reactions": 1591
+      }
+    },
+    {
+      "id": "efd6fc16d314378e",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-29",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "We're selecting an elite cohort of startups to build agentic AI products on AIP \u2014 with hands-on support from the Palantir team.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_the-next-generational-company-will-be-powered-activity-7435007112122011648-ydb_",
+      "tier": 1,
+      "days_before_conversion": 64,
+      "meta": {
+        "reactions": 1360
+      }
+    },
+    {
+      "id": "a442d62dd73c3ea9",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "At DevCon 3, watch as Palantir Software Engineer Ankit Shankar unveils the AI Forward Deployed Engineer \u2014 an agentic system that can build data transformations, create and edit your ontology, create functions, build entire applications, and much more.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_the-ai-forward-deployed-engineer-is-here-ugcPost-7348765339796615170-E6BJ",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 1280
+      }
+    },
+    {
+      "id": "14acdbe60c7d0e50",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-16",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "AI agents trained on tens of thousands of pages of project documents identify problems in hours instead of months.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_jonathan-webb-the-nuclear-company-america-activity-7390018064286863360-kjtI",
+      "tier": 1,
+      "days_before_conversion": 197,
+      "meta": {
+        "reactions": 993
+      }
+    },
+    {
+      "id": "ea2259249b5b0f18",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "We are teaming up with Deloitte to drive end-to-end transformation, through the integration of Palantir Foundry and AIP with Deloitte Ascend and Zora AI agents.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_deloitteus-activity-7353129941154033666-1gwI",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 875
+      }
+    },
+    {
+      "id": "bf8fe9dae71ccdb6",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "With Palantir,\u00a0The HEINEKEN Company\u00a0transformed its supply chain in the US using AI agents to optimize delivery, movement, and shipping.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_in-three-months-the-team-built-what-took-ugcPost-7308918885569712130-n8Uf",
+      "tier": 1,
+      "days_before_conversion": 295,
+      "meta": {
+        "reactions": 857
+      }
+    },
+    {
+      "id": "eb1b89c85d175615",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-14",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "We showed the latest releases \u2014 across AI FDE, Orchestrator, Ontology Foundations, the revamped Developer Experience, and more.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_devcon-5-was-about-putting-new-products-and-ugcPost-7435781311425867777-Taq0",
+      "tier": 1,
+      "days_before_conversion": 79,
+      "meta": {
+        "reactions": 647
+      }
+    },
+    {
+      "id": "d7f71a30ee2b65ec",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "Ashis Barad, Chief Digital and Technology Officer at Hospital for Special Surgery, demonstrates how AI agents have transformed their healthcare operations and patient care.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_45-minutes-of-manual-work-by-a-lot-of-people-ugcPost-7378415926276194304-5xTl",
+      "tier": 1,
+      "days_before_conversion": 227,
+      "meta": {
+        "reactions": 617
+      }
+    },
+    {
+      "id": "ad5427715f40a36c",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "We're excited to share our expanded partnership with Fujitsu, bringing Palantir AIP to more customers in Japan to accelerate generative AI adoption and business transformation across industries.",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_were-excited-to-share-our-expanded-partnership-activity-7363631013245165569-eyKW",
+      "tier": 1,
+      "days_before_conversion": 257,
+      "meta": {
+        "reactions": 594
+      }
+    },
+    {
+      "id": "63f65a08b14c34d0",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-02",
+      "title": "company page post by Palantir Technologies ()",
+      "quote": "\u2705 Agentic prioritization of supply chain risks",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_agentic-prioritization-of-supply-chain-ugcPost-7374066311972417536-hyg4",
+      "tier": 1,
+      "days_before_conversion": 242,
+      "meta": {
+        "reactions": 553
+      }
+    },
+    {
+      "id": "b742896f39571034",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-13",
+      "title": "employee post by Jason Hadzikostas (People Embedded Engineer)",
+      "quote": "Lately, I've been wondering what happens to that model in the age of #GenAI.",
+      "url": "https://www.linkedin.com/posts/jason-hadzi_genai-activity-7435428407607336960-vTDM",
+      "tier": 1,
+      "days_before_conversion": 80,
+      "meta": {
+        "reactions": 275
+      }
+    },
+    {
+      "id": "a7048ca0035e0ade",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Andy Cooper (Deployment Strategist)",
+      "quote": "Six AI agents, seven automations, and Palantir AIP: How I learn German",
+      "url": "https://www.linkedin.com/posts/andycooper234_palantir-buildwithaip-ugcPost-7254198295017766912-8bel",
+      "tier": 1,
+      "days_before_conversion": 258,
+      "meta": {
+        "reactions": 224
+      }
+    },
+    {
+      "id": "ab1162a0ec0890cd",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-01",
+      "title": "employee post by Casey Talbot (American Tech Fellow)",
+      "quote": "Curating my knowledge of agentic coding with my other strong backgrounds has been expansive.",
+      "url": "https://www.linkedin.com/posts/caseyrtalbot_i-just-wrapped-up-my-first-year-at-the-wharton-activity-7451369954035150848-wwYQ",
+      "tier": 1,
+      "days_before_conversion": 31,
+      "meta": {
+        "reactions": 221
+      }
+    },
+    {
+      "id": "8485f014fec427e4",
+      "slug": "palantir",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Theodoros Varvadoukas (Forward Deployed Engineer)",
+      "quote": "Not only will we be showing how Palantir\u2019s AI Platform (AIP) powers up business efficiency and sparks innovation, but we\u2019re also pulling back the curtain to give you an insider\u2019s view of the architecture that makes it all happen.",
+      "url": "https://www.linkedin.com/posts/theo-varvadoukas_genaisummit-ai-palantir-activity-7262760228952145921-N1lP",
+      "tier": 1,
+      "days_before_conversion": 305,
+      "meta": {
+        "reactions": 217
+      }
+    },
+    {
+      "id": "d166bfdee6055ff0",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-20",
+      "title": "employee post by Aryav Rastogi (Forward Deployed Software Engineer)",
+      "quote": "\ud83d\udcde Created an agentic workflow in Amazon Connect using Bedrock and Lex V2 that allowed first responders to dial a number and report outages",
+      "url": "https://www.linkedin.com/posts/aryavrastogi_aws-atandt-deloitte-activity-7376333663548084224-quxK",
+      "tier": 1,
+      "days_before_conversion": 224,
+      "meta": {
+        "reactions": 212
+      }
+    },
+    {
+      "id": "8c94213a7cbea245",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "employee post by Ted Mabrey (Head of Palantir Technologies Commercial)",
+      "quote": "The investment follows the successful launch of\u00a0R37, R1\u2019s enterprise-grade AI lab developed in partnership with Palantir Technologies, which is dedicated to strengthening the financial health of providers through core agentic AI applications.\"",
+      "url": "https://www.linkedin.com/posts/ted-mabrey_r1-announces-investment-from-khosla-ventures-activity-7333687657933262848-HinS",
+      "tier": 1,
+      "days_before_conversion": 295,
+      "meta": {
+        "reactions": 199
+      }
+    },
+    {
+      "id": "c5f01bf8fa57d962",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-02",
+      "title": "employee post by Arnav Chauhan (Meritocracy Fellow)",
+      "quote": "Vitalis was built using Vite, Express, and Supabase with AI agents to enable intelligent context filtering and request routing to reduce administrative load on nurses.",
+      "url": "https://www.linkedin.com/posts/arnavcn_went-up-to-new-york-this-past-weekend-for-activity-7396544682790641664--PNR",
+      "tier": 1,
+      "days_before_conversion": 181,
+      "meta": {
+        "reactions": 191
+      }
+    },
+    {
+      "id": "fcd922a8c950bfae",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Chad Wahlquist (Architect)",
+      "quote": "This is then available for AIP agentic flows to also utilize for Autonomy.",
+      "url": "https://www.linkedin.com/posts/chad-wahlquist_did-you-know-that-in-foundry-there-is-an-activity-7363524856585342976-7ZGI",
+      "tier": 1,
+      "days_before_conversion": 259,
+      "meta": {
+        "reactions": 185
+      }
+    },
+    {
+      "id": "6d5046d43a215aae",
+      "slug": "palantir",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Kyriaki (Sandy) Papadimitriou (Enterprise Lead)",
+      "quote": "Join us as we explore how Palantir's Artificial Intelligence Platform (AIP) can be seamlessly integrated into and transform business processes, driving efficiency, innovation, and value.",
+      "url": "https://www.linkedin.com/posts/kyriakipapadimitriou_genaisummit-ai-operationalizingai-activity-7262182187578310656-q580",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 180
+      }
+    },
+    {
+      "id": "11ed2d99e977a637",
+      "slug": "palantir",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2025-12-16",
+      "title": "Accenture and Palantir Expand Global Strategic Partnership to Drive AI Reinvention",
+      "quote": "These statements are not guarantees of future performance nor promises that goals or targets will be met, and involve a number of risks, uncertainties and other factors that are difficult to predict and could cause actual results to differ materially from those expressed or implied. These risks incl",
+      "url": "https://newsroom.accenture.com/news/2025/accenture-and-palantir-expand-global-strategic-partnership-to-drive-ai-reinvention",
+      "tier": 3,
+      "days_before_conversion": 167,
+      "meta": {
+        "si": "Accenture"
+      }
+    },
+    {
+      "id": "ab4f1d66d9e1fd85",
+      "slug": "palantir",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2025-07-30",
+      "title": "Computer on X: \"Palantir and Infosys are indeed connected ...",
+      "quote": "Palantir and Infosys are indeed connected\u2014they have an official partnership in which Infosys helps implement and extend the reach of Palantir\u2019s software platforms for clients around the world. Infosys isn\u2019t an owner or subsidiary of Palantir, but rather acts as a strategic partner, bringing Palan",
+      "url": "https://x.com/AskPerplexity/status/1950382768711459291",
+      "tier": 3,
+      "days_before_conversion": 306,
+      "meta": {
+        "si": "Infosys"
+      }
+    },
+    {
+      "id": "052f14b9007aaf7e",
+      "slug": "palantir",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2026-02-05",
+      "title": "\n\tCognizant partners with Palantir to Accelerate AI-Driven Modernization in Healthcare and Enterprise Operations | Cognizant\n",
+      "quote": "# Investor Relations ## News & Investor Events\n\n[Home](https://investors.cognizant.com/home/default.aspx) News & Investor Events [News](https://investors.cognizant.com/news-and-events/news/default.aspx) News Details\n\n[View All News](https://investors.cognizant.com/news-and-events/news/default.aspx)\n",
+      "url": "https://investors.cognizant.com/news-and-events/news/news-details/2026/Cognizant-partners-with-Palantir-to-Accelerate-AI-Driven-Modernization-in-Healthcare-and-Enterprise-Operations/default.aspx",
+      "tier": 3,
+      "days_before_conversion": 116,
+      "meta": {
+        "si": "Cognizant"
+      }
+    },
+    {
+      "id": "9db6924060df89fc",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-05-05",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm",
+      "tier": 1,
+      "days_before_conversion": 27,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "f71a8b528959444c",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-17",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "71e12b941bf8db7a",
+      "slug": "palantir",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-11-04",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/pltr-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "83058005e6929da9",
+      "slug": "palantir",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2026-05-05",
+      "title": "10-Q mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm",
+      "tier": 1,
+      "days_before_conversion": 27,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "f73a8e11f9f52f5a",
+      "slug": "palantir",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2025-11-04",
+      "title": "10-Q mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/pltr-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "550ba6863ec65dcb",
+      "slug": "palantir",
+      "cls": "earnings_tech_forward",
+      "source": "filings",
+      "date": "2025-08-05",
+      "title": "10-Q mentions \"technology investments\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000106/pltr-20250630.htm",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "form": "10-Q"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Palvinder Sander",
+      "title": "Head of Forward Deployed AI Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/palvinder-sander"
+    },
+    {
+      "name": "Mazin Abdulmahmood",
+      "title": "Head of Forward Deployed AI Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-09-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/mazin-abdulmahmood-aa2882199"
+    },
+    {
+      "name": "Keith Kelly",
+      "title": "Head of Foundry Solutions Architecture, Europe",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2021-12-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/keith-kelly-fr"
+    },
+    {
+      "name": "Zac Dannelly",
+      "title": "Office of the CTO, Platform Engineering",
+      "seniority": "CXO",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-11-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/zac-dannelly"
+    },
+    {
+      "name": "Arnav Jagasia",
+      "title": "Head of Software Engineering for Privacy and Responsible AI",
+      "seniority": "Director",
+      "sub_department": "Software Engineering",
+      "start_date": "2024-08-01",
+      "role": "blocker",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/arnavjagasia"
+    },
+    {
+      "name": "Naomi K.",
+      "title": "Head of Responsible AI Policy",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-08-01",
+      "role": "blocker",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/naomisk"
+    },
+    {
+      "name": "Peter M.",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-05-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/peter-m-50087039"
+    },
+    {
+      "name": "Shyam Sankar",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/shyamsankar"
+    },
+    {
+      "name": "Akash J.",
+      "title": "CTO, USG",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-06-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/aki51"
+    },
+    {
+      "name": "Michael L.",
+      "title": "Chief Information Security Officer",
+      "seniority": "CXO",
+      "sub_department": "Operational Security Services",
+      "start_date": "2024-09-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/michaellosapio"
+    },
+    {
+      "name": "Robert Blount",
+      "title": "Head of Forward Deployed Infrastructure Engineering and Site Reliability Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2022-07-01",
+      "role": "champion",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/robert-blount-639a2b28"
+    },
+    {
+      "name": "Matt Welsh",
+      "title": "Head of AI Systems",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/welsh-matt"
+    },
+    {
+      "name": "Tobe T.",
+      "title": "GM, Palantir Technologies UAE",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/tobet"
+    },
+    {
+      "name": "Jack Dobson",
+      "title": "Head of AI GTM + Head of Motorsports",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/jackcbdobson"
+    },
+    {
+      "name": "Kevin An",
+      "title": "Vice President of Machine Learning / Head of AI",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2021-09-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/kevin-an-76b18aa0"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin; the date is a logo-page proxy and there is no case study. The strongest signal is that job posts already list agentic tools such as Windsurf (Cognition-owned) and Cline in the production-infrastructure stack [d412107efb8ddfdd][728d562d923d6b9b]. Developer Infrastructure also runs custom tooling for automated changes across hundreds of repositories [7d2f225d1d2c51fc], a natural fit for Devin. Engineering headcount grew 9.6% [bb1e75805e97ed1a], adding capacity pressure. Most 'ai_native_mandate' posts [a442d62dd73c3ea9][eb1b89c85d175615] describe Palantir selling its own agents (AI FDE). That is a culture signal, and also a build-vs-buy risk, not proof of an internal buying need.",
+    "top_signal_event_ids": [
+      "d412107efb8ddfdd",
+      "728d562d923d6b9b",
+      "7d2f225d1d2c51fc",
+      "bb1e75805e97ed1a",
+      "a442d62dd73c3ea9"
+    ],
+    "buying_center_pattern": "No named champions are recorded, so the following is inferred from the current org only. Likely champions are the Head of Forward Deployed AI Engineering (two roles) and the Head of Engineering, with the Head of Foundry Solutions Architecture, Europe as technical evaluator. Likely signers are the CTO, the CTO USG, or the Office of the CTO, Platform Engineering. Likely blockers are the CISO, the Head of Responsible AI Policy (new hire [b2aa3a2f07ad404d]), and the Head of Software Engineering for Privacy and Responsible AI. These blockers are especially likely to matter for US Government workloads [809f345bad418ef1].",
+    "approach_order": [
+      "Developer Infrastructure / Platform Engineering lead (champion)",
+      "Head of Forward Deployed AI Engineering (champion)",
+      "Technical evaluator (Solutions Architecture)",
+      "Responsible AI / Privacy engineering and CISO (pre-empt blockers)",
+      "CTO / Office of the CTO (economic buyer)"
+    ],
+    "lookalike_hint": "Data-software firms showing these signals: agentic coding tools (Windsurf/Cline/Cursor) named in engineering job posts; developer-infra teams owning automated multi-repo change tooling; engineering headcount growing about 10% per year; and a public AI-agent product narrative. Discount signals from a firm's own AI marketing, and expect security and responsible-AI gatekeepers if the firm serves government customers."
+  },
+  "credits": 2.5,
+  "errors": []
+}

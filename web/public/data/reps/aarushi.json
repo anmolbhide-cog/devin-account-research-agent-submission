@@ -1,0 +1,93 @@
+{
+ "rep_id": "aarushi",
+ "summary_markdown": "# Learning summary for aarushi\n\n## Rules (0 active, 0 candidate, 0 retired)\n- none yet\n\n## Accepted examples: 0\n\n## A/B cells (reply rate given sent)\n| variant | format | drafts | sent | replied | meeting | reply rate | p | label |\n|---|---|---|---|---|---|---|---|---|\n| (no drafts) | | | | | | | | |\n\n## Call findings (1 extracted calls)\n| feature | with -> booked | without -> booked | odds | p | label |\n|---|---|---|---|---|---|\n| objection:cost | n/a | 1.00 | n/a | 1.00 | insufficient |\n| objection:ip | n/a | 1.00 | n/a | 1.00 | insufficient |\n| objection:other | n/a | 1.00 | n/a | 1.00 | insufficient |\n| objection:prior_tool | 1.00 | n/a | n/a | 1.00 | insufficient |\n| objection:procurement | n/a | 1.00 | n/a | 1.00 | insufficient |\n| objection:security | 1.00 | n/a | n/a | 1.00 | insufficient |\n| objection:steering | n/a | 1.00 | n/a | 1.00 | insufficient |\n| offer_made | 1.00 | n/a | n/a | 1.00 | insufficient |\n| proof_point_cited | n/a | 1.00 | n/a | 1.00 | insufficient |\n| question_count>5 | 1.00 | n/a | n/a | 1.00 | insufficient |\n| use_case_named | 1.00 | n/a | n/a | 1.00 | insufficient |\n\nThresholds: candidate at n >= 10, rule at n >= 30 and p < 0.05.",
+ "style_card": null,
+ "rules": [],
+ "feedback": [],
+ "drafts": [],
+ "voice": {
+  "active": null,
+  "adapters": [],
+  "trend": [],
+  "plan": {
+   "rep_id": "aarushi",
+   "ok": false,
+   "reasons": [
+    "SFT needs 40 training bodies, have 0"
+   ],
+   "stage": "sft",
+   "thresholds": {
+    "sft_min": 40,
+    "dpo_min": 30,
+    "new_rows_min": 25,
+    "retrain_days": 7
+   },
+   "counts": {
+    "sft_total": 0,
+    "sft_train": 0,
+    "sft_holdout": 0,
+    "dpo_total": 0,
+    "dpo_train": 0,
+    "dpo_holdout": 0
+   },
+   "new_rows": 0,
+   "days_since_last": null,
+   "dpo_ready": false,
+   "active": null,
+   "latest": null,
+   "base": "Qwen/Qwen3.5-9B",
+   "est_cost_usd": {
+    "sft": 0.0,
+    "dpo": 0.0
+   },
+   "sources": {
+    "sft": {},
+    "dpo": {}
+   },
+   "hosting": {
+    "serverless_lora": "discontinued",
+    "endpoint": "LoRA-enabled dedicated endpoint, per GPU-minute",
+    "max_adapters_per_qwen_endpoint": 5,
+    "min_replicas": 1,
+    "idle": "inactive_timeout / STOPPED state"
+   }
+  },
+  "progress": {
+   "sft": {
+    "have": 0,
+    "need": 40
+   },
+   "dpo": {
+    "have": 0,
+    "need": 30
+   },
+   "new_rows": {
+    "have": 0,
+    "need": 25
+   },
+   "retrain_days": 7
+  },
+  "can_train": false,
+  "reasons": [
+   "SFT needs 40 training bodies, have 0"
+  ],
+  "ab_by_adapter": {
+   "rep_id": "aarushi",
+   "by": "adapter",
+   "cells": {},
+   "ranked": [],
+   "totals": {
+    "drafts": 0,
+    "sent": 0,
+    "replied": 0,
+    "meeting": 0
+   },
+   "thresholds": {
+    "candidate_n": 10,
+    "rule_n": 30,
+    "p": 0.05
+   }
+  }
+ },
+ "hints": []
+}

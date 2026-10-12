@@ -1,0 +1,57 @@
+{
+  "account": {
+    "domain": "ford.com",
+    "name": "Ford Motor Company",
+    "crustdata_company_id": 681811,
+    "linkedin_url": "https://www.linkedin.com/company/ford-motor-company",
+    "linkedin_id": "1483",
+    "cik": "0000037996",
+    "ticker": "F",
+    "is_public": true,
+    "github_org": "Ford",
+    "hq": "Dearborn, Michigan, United States",
+    "industries": [
+      "Motor Vehicle Manufacturing",
+      "Transportation Equipment Manufacturing",
+      "Manufacturing"
+    ],
+    "employee_range": "10001+",
+    "description": "We don't just make history -- we make the future. Ford put the world on wheels over a century ago, and our teams are re-inventing icons and creating groundbreaking connected and electric vehicles for the next century. We believe in serving our customers, our communities, and the world. If you do, too, come move the world and make the future with us.Ford is a global company with shared ideals and a deep sense of family. From our earliest days as a pioneer of modern transportation, we have sought to make the world a better place \u2013 one that benefits lives, communities and the planet. We are here to provide the means for every person to move and pursue their dreams, serving as a bridge between personal freedom and the future of mobility. In that pursuit, our 186,000 employees around the world help to set the pace of innovation every day. Privacy Policy: https://www.ford.com/help/privacy/",
+    "resolution_confidence": 0.95,
+    "resolution_rationale": "Crustdata identify matched on domain ford.com with confidence 1.0. SEC ticker file: FORD MOTOR CO (F, CIK 0000037996). GitHub org Ford verified: homepage https://www.ford.com/ matches ford.com.",
+    "aliases": [
+      "F",
+      "FORD MOTOR CO",
+      "ford"
+    ]
+  },
+  "run": {
+    "run_id": "9fffcaa1ff858694",
+    "account_domain": "ford.com",
+    "mode": "full",
+    "rep_id": "anmol",
+    "started_at": "2026-10-08T22:17:40+00:00",
+    "finished_at": "2026-10-08T22:32:01+00:00",
+    "stage": "done",
+    "cost": {
+      "crustdata_credits": 0.0,
+      "anthropic_usd": 3.5483,
+      "together_usd": 0.024,
+      "other_usd": 0.0,
+      "calls": 144,
+      "cache_hits": 117
+    },
+    "counts": {
+      "facts": 48,
+      "contacts": 102,
+      "signals": 12,
+      "warm_paths": 22,
+      "relationships": 226,
+      "touches": 314,
+      "interactions": 1,
+      "drafts": 31
+    },
+    "errors": [],
+    "notes": []
+  }
+}

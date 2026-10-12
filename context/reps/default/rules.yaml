@@ -1,0 +1,7 @@
+rep_id: default
+updated_at: '2026-10-09T01:14:06+00:00'
+thresholds:
+  promote_min_applicable: 8
+  promote_min_ratio: 0.75
+  demote_contradictions: 3
+rules: []

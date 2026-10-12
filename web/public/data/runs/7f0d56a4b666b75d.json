@@ -1,0 +1,33 @@
+{
+ "run_id": "7f0d56a4b666b75d",
+ "account_domain": "galaxy.app",
+ "mode": "full",
+ "rep_id": "anmol",
+ "started_at": "2026-10-10T22:19:03+00:00",
+ "finished_at": "2026-10-10T22:37:42+00:00",
+ "stage": "done",
+ "cost": {
+  "crustdata_credits": 322.37,
+  "anthropic_usd": 4.83462,
+  "together_usd": 0.03408,
+  "other_usd": 0.0,
+  "calls": 283,
+  "cache_hits": 37
+ },
+ "counts": {
+  "facts": 30,
+  "contacts": 41,
+  "signals": 12,
+  "warm_paths": 352,
+  "relationships": 175,
+  "touches": 41,
+  "drafts": 29,
+  "interactions": 0
+ },
+ "errors": [],
+ "notes": [
+  "deep: 55.4 of 300 credits",
+  "photos: 338 of 403 people have a local face; 63.0 credits"
+ ],
+ "effective_run_id": "7f0d56a4b666b75d"
+}

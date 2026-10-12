@@ -1,0 +1,746 @@
+[
+  {
+    "id": "e45e57004b8c997f",
+    "account_domain": "capitalone.com",
+    "cls": "existing_devin_footprint",
+    "claim": "Existing Devin footprint: Job post 'Sr. Director Software Engineering' mentions Windsurf. Sr. Director post says the team is \"aggressive in adopting cutting-edge AI tooling (including Claude Code, Windsurf, and custom AI agents)\".",
+    "quote": "We are 100% cloud-native, deeply committed to engineering excellence, and aggressive in adopting cutting-edge AI tooling (including Claude Code, Windsurf, and custom AI agents) to dramatically accelerate our development lifecycle.",
+    "url": "https://www.linkedin.com/jobs/view/4464993493",
+    "published_at": "2026-09-09",
+    "contact_id": null,
+    "devin_use_case": "Upsell from Windsurf to Devin for autonomous migrations and PR generation across cloud-native teams.",
+    "proof_point": null,
+    "strength": 5,
+    "confidence": 0.921,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4464993493",
+        "quote": "We are 100% cloud-native, deeply committed to engineering excellence, and aggressive in adopting cutting-edge AI tooling (including Claude Code, Windsurf, and custom AI agents) to dramatically accelerate our development lifecycle.",
+        "observed_at": "2026-09-09",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:existing_devin_footprint:Windsurf"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "existing_devin_footprint",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 186,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-27",
+          "days_before_buy": 0,
+          "title": "Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019",
+          "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin",
+          "quote": "[artificial intelligence](https://www.fintechobserver.com/tag/artificial-intelligence/)\n\n# Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019\n\n[Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)\n\n#### [Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)"
+        },
+        {
+          "customer": "FE fundinfo",
+          "event_date": "2025-08-21",
+          "days_before_buy": 133,
+          "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+          "url": "https://www.linkedin.com/jobs/view/4289237243",
+          "quote": "You must have prior experience working extensively with AI tools such as Devin, Replit, and Co-pilot."
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 4.605
+  },
+  {
+    "id": "c6e1f8599de7a63f",
+    "account_domain": "capitalone.com",
+    "cls": "ai_tooling_in_jobs",
+    "claim": "AI coding tools required in jobs: Job post 'Staff Full-stack Engineer - FS Tech Architecture' mentions AI coding tools. Staff role requires 'expertise in the strategic application of agentic AI coding tools to solve systemic development challenges'.",
+    "quote": "third party distributed systems5+ years of experience with message-oriented middleware and asynchronous, event-driven communication patterns (e.g., pub/sub, queuing, event streaming)5+ years of experience mentoring senior engineers and driving professional development within technical teams2+ years of experience leading cross-domain architectural reviews and establishing coding and design standardsExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges",
+    "url": "https://www.linkedin.com/jobs/view/4475339081",
+    "published_at": "2026-10-03",
+    "contact_id": null,
+    "devin_use_case": "Position Devin as the agentic coding tool for architecture-level systemic development work.",
+    "proof_point": null,
+    "strength": 4,
+    "confidence": 0.946,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4475339081",
+        "quote": "third party distributed systems5+ years of experience with message-oriented middleware and asynchronous, event-driven communication patterns (e.g., pub/sub, queuing, event streaming)5+ years of experience mentoring senior engineers and driving professional development within technical teams2+ years of experience leading cross-domain architectural reviews and establishing coding and design standardsExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges",
+        "observed_at": "2026-10-03",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_tooling_in_jobs:AI coding tools"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_tooling_in_jobs",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 321,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2025-09-09",
+          "days_before_buy": 364,
+          "title": "Job post: Senior HPC Support Engineer, InfiniBand - NVLink",
+          "url": "https://www.linkedin.com/jobs/view/4298199203",
+          "quote": "TechnologiesAble to debug networking protocols using tools such as TCPDUMP and Wireshark or similar packet generation and analysis toolsBash/Python scripting abilitiesStrong organizational skills and able to prioritize/multi-task easily with limited supervisionIntegrating AI tools (Cursor, Gemini, ChatGPT, Copilot, Glean, etc.) into your daily workflow.Four-year degree from an accredited University, College, or equivalent experience in Computer Science, or Electrical or Computer Engineering"
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        },
+        {
+          "customer": "Crosby",
+          "event_date": "2025-10-02",
+          "days_before_buy": 91,
+          "title": "Job post: Strategic Project Lead",
+          "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+          "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 3.784
+  },
+  {
+    "id": "a58a86feca9ed404",
+    "account_domain": "capitalone.com",
+    "cls": "ai_tooling_in_jobs",
+    "claim": "AI coding tools required in jobs: Job post 'Senior Director, Ad Tech Engineering, Capital One Shopping Tech (Remote - Eligible)' mentions AI coding tools. Senior Director role requires 'strategic application of agentic AI coding tools to solve systemic development challenges'.",
+    "quote": "Azure), cloud-based productivity tools, or virtualization technologies12+ years of experience with Networking protocols and integration with third party distributed systems7+ years of experience mentoring senior engineers and driving professional development within technical teams3+ years of experience leading cross-domain architectural reviews or establishing coding and design standardsExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges",
+    "url": "https://www.linkedin.com/jobs/view/4473993493",
+    "published_at": "2026-10-01",
+    "contact_id": null,
+    "devin_use_case": "Pitch Devin to engineering leadership adopting agentic coding across Shopping Tech.",
+    "proof_point": null,
+    "strength": 4,
+    "confidence": 0.944,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4473993493",
+        "quote": "Azure), cloud-based productivity tools, or virtualization technologies12+ years of experience with Networking protocols and integration with third party distributed systems7+ years of experience mentoring senior engineers and driving professional development within technical teams3+ years of experience leading cross-domain architectural reviews or establishing coding and design standardsExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges",
+        "observed_at": "2026-10-01",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_tooling_in_jobs:AI coding tools"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_tooling_in_jobs",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 321,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2025-09-09",
+          "days_before_buy": 364,
+          "title": "Job post: Senior HPC Support Engineer, InfiniBand - NVLink",
+          "url": "https://www.linkedin.com/jobs/view/4298199203",
+          "quote": "TechnologiesAble to debug networking protocols using tools such as TCPDUMP and Wireshark or similar packet generation and analysis toolsBash/Python scripting abilitiesStrong organizational skills and able to prioritize/multi-task easily with limited supervisionIntegrating AI tools (Cursor, Gemini, ChatGPT, Copilot, Glean, etc.) into your daily workflow.Four-year degree from an accredited University, College, or equivalent experience in Computer Science, or Electrical or Computer Engineering"
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        },
+        {
+          "customer": "Crosby",
+          "event_date": "2025-10-02",
+          "days_before_buy": 91,
+          "title": "Job post: Strategic Project Lead",
+          "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+          "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 3.776
+  },
+  {
+    "id": "c0a05abee98a7b24",
+    "account_domain": "capitalone.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Job post 'Director, Chief of Staff - Consumer Developer Experience - CDX' mentions Developer Experience. Hiring a Director Chief of Staff for the 'Consumer Developer Experience (CDX) leadership team', a named DevEx org with leadership.",
+    "quote": "We are seeking a strategic, execution-minded Director, Chief of Staff (CoS), to join the Consumer Developer Experience (CDX) leadership team.",
+    "url": "https://www.linkedin.com/jobs/view/4469546098",
+    "published_at": "2026-09-19",
+    "contact_id": null,
+    "devin_use_case": "Pitch CDX leadership on Devin for migrations and test generation across consumer engineering.",
+    "proof_point": "fefundinfo",
+    "strength": 4,
+    "confidence": 0.931,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4469546098",
+        "quote": "We are seeking a strategic, execution-minded Director, Chief of Staff (CoS), to join the Consumer Developer Experience (CDX) leadership team.",
+        "observed_at": "2026-09-19",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Developer Experience"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        },
+        {
+          "customer": "Citi",
+          "event_date": "2024-10-01",
+          "days_before_buy": 299,
+          "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+          "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+          "quote": "Director, Engineering Excellence - Chief Technology Office"
+        },
+        {
+          "customer": "Goldman Sachs",
+          "event_date": "2025-01-01",
+          "days_before_buy": 191,
+          "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+          "url": "https://www.linkedin.com/in/anshuman-bora",
+          "quote": "Vice President | Ledger Engineering | Platform Solutions"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 4.2267
+  },
+  {
+    "id": "5bca8ad339a16fe8",
+    "account_domain": "capitalone.com",
+    "cls": "existing_devin_footprint",
+    "claim": "Existing Devin footprint: Job post 'Lead Software Engineer, Full Stack' mentions Windsurf. Lead engineer role uses \"Codex, Orca, Windsurf\" to \"orchestrate multi-agent workflows\", showing Windsurf usage and agentic adoption.",
+    "quote": "achieve financial empowermentUtilize programming languages like JavaScript, Java, HTML/CSS, TypeScript, SQL, Python, and Go, Open Source RDBMS and NoSQL databases, Container Orchestration services including Docker and Kubernetes, and a variety of AWS tools and services Utilize advanced AI frameworks, Agentic Orchestration architectures, and Next-Gen tools including Claude, Gemini, Codex, Orca, Windsurf and more to design, build, and orchestrate multi-agent workflows.",
+    "url": "https://www.linkedin.com/jobs/view/4462778629",
+    "published_at": "2026-09-03",
+    "contact_id": null,
+    "devin_use_case": "Position Devin as an autonomous agent alongside Windsurf in multi-agent engineering workflows.",
+    "proof_point": null,
+    "strength": 4,
+    "confidence": 0.915,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4462778629",
+        "quote": "achieve financial empowermentUtilize programming languages like JavaScript, Java, HTML/CSS, TypeScript, SQL, Python, and Go, Open Source RDBMS and NoSQL databases, Container Orchestration services including Docker and Kubernetes, and a variety of AWS tools and services Utilize advanced AI frameworks, Agentic Orchestration architectures, and Next-Gen tools including Claude, Gemini, Codex, Orca, Windsurf and more to design, build, and orchestrate multi-agent workflows.",
+        "observed_at": "2026-09-03",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:existing_devin_footprint:Windsurf"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "existing_devin_footprint",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 186,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-27",
+          "days_before_buy": 0,
+          "title": "Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019",
+          "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin",
+          "quote": "[artificial intelligence](https://www.fintechobserver.com/tag/artificial-intelligence/)\n\n# Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019\n\n[Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)\n\n#### [Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)"
+        },
+        {
+          "customer": "FE fundinfo",
+          "event_date": "2025-08-21",
+          "days_before_buy": 133,
+          "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+          "url": "https://www.linkedin.com/jobs/view/4289237243",
+          "quote": "You must have prior experience working extensively with AI tools such as Devin, Replit, and Co-pilot."
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 3.66
+  },
+  {
+    "id": "245298de9eb74744",
+    "account_domain": "capitalone.com",
+    "cls": "existing_devin_footprint",
+    "claim": "Existing Devin footprint: Job post 'Staff Software Engineer - Card' mentions Windsurf. Staff engineer role says to \"Leverage modern AI coding tools such as Windsurf and Claude Code to augment software product delivery.\"",
+    "quote": "powering loyalty rewards and benefits capabilitiesResponsible for the quality and engineering excellence across systems that process hundreds of thousands of orders per dayLead by example by spending a significant portion of time writing code and directly contributing to code bases in conjunction with our engineersLeverage modern AI coding tools such as Windsurf and Claude Code to augment software product delivery.",
+    "url": "https://www.linkedin.com/jobs/view/4460819407",
+    "published_at": "2026-08-29",
+    "contact_id": null,
+    "devin_use_case": "Extend Windsurf use in Card engineering to Devin-driven autonomous PRs and test generation.",
+    "proof_point": null,
+    "strength": 4,
+    "confidence": 0.909,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4460819407",
+        "quote": "powering loyalty rewards and benefits capabilitiesResponsible for the quality and engineering excellence across systems that process hundreds of thousands of orders per dayLead by example by spending a significant portion of time writing code and directly contributing to code bases in conjunction with our engineersLeverage modern AI coding tools such as Windsurf and Claude Code to augment software product delivery.",
+        "observed_at": "2026-08-29",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:existing_devin_footprint:Windsurf"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "existing_devin_footprint",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 186,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-27",
+          "days_before_buy": 0,
+          "title": "Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019",
+          "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin",
+          "quote": "[artificial intelligence](https://www.fintechobserver.com/tag/artificial-intelligence/)\n\n# Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019\n\n[Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)\n\n#### [Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)"
+        },
+        {
+          "customer": "FE fundinfo",
+          "event_date": "2025-08-21",
+          "days_before_buy": 133,
+          "title": "Job post: Technical Lead (PHP Full Stack Developer)",
+          "url": "https://www.linkedin.com/jobs/view/4289237243",
+          "quote": "You must have prior experience working extensively with AI tools such as Devin, Replit, and Co-pilot."
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 3.636
+  },
+  {
+    "id": "40b041fb73af928b",
+    "account_domain": "capitalone.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Jared Sheehan is Vice President, Product Management, Developer Experience (started 2025-10-01). Named \"Vice President, Product Management, Developer Experience\" since 2025-10 \u2014 a DevEx org leader to target.",
+    "quote": "Vice President, Product Management, Developer Experience",
+    "url": "https://www.linkedin.com/in/jaredsheehan",
+    "published_at": "2025-10-01",
+    "contact_id": "1049240",
+    "devin_use_case": "Engage DevEx VP to deploy Devin as a developer productivity platform.",
+    "proof_point": "fefundinfo",
+    "strength": 4,
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "source": "crustdata.person_search",
+        "tier": 2,
+        "url": "https://www.linkedin.com/in/jaredsheehan",
+        "quote": "Vice President, Product Management, Developer Experience",
+        "observed_at": "2026-10-08",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Developer Experience"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        },
+        {
+          "customer": "Citi",
+          "event_date": "2024-10-01",
+          "days_before_buy": 299,
+          "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+          "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+          "quote": "Director, Engineering Excellence - Chief Technology Office"
+        },
+        {
+          "customer": "Goldman Sachs",
+          "event_date": "2025-01-01",
+          "days_before_buy": 191,
+          "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+          "url": "https://www.linkedin.com/in/anshuman-bora",
+          "quote": "Vice President | Ledger Engineering | Platform Solutions"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 3.632
+  },
+  {
+    "id": "e97473ae670c8729",
+    "account_domain": "capitalone.com",
+    "cls": "devex_platform_org",
+    "claim": "Developer experience or platform org: Jennifer Honermann is Sr. Director Product Management:  Developer Experience (started 2024-09-01). 'Sr. Director Product Management: Developer Experience' confirms a dedicated DevEx org with a senior product leader.",
+    "quote": "Sr. Director Product Management:  Developer Experience",
+    "url": "https://www.linkedin.com/in/jennifer-honermann",
+    "published_at": "2024-09-01",
+    "contact_id": "924845",
+    "devin_use_case": "Engage the DevEx product leader to pilot Devin for internal engineering toil reduction.",
+    "proof_point": "fefundinfo",
+    "strength": 4,
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "source": "crustdata.person_search",
+        "tier": 2,
+        "url": "https://www.linkedin.com/in/jennifer-honermann",
+        "quote": "Sr. Director Product Management:  Developer Experience",
+        "observed_at": "2026-10-08",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:devex_platform_org:Developer Experience"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "devex_platform_org",
+      "seen_in": 15,
+      "of": 46,
+      "lift": 1.27,
+      "median_lead_days": 213,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2025-11-01",
+          "days_before_buy": 87,
+          "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+          "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+          "quote": "Director, Integration Platform Engineering"
+        },
+        {
+          "customer": "Citi",
+          "event_date": "2024-10-01",
+          "days_before_buy": 299,
+          "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+          "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+          "quote": "Director, Engineering Excellence - Chief Technology Office"
+        },
+        {
+          "customer": "Goldman Sachs",
+          "event_date": "2025-01-01",
+          "days_before_buy": 191,
+          "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+          "url": "https://www.linkedin.com/in/anshuman-bora",
+          "quote": "Vice President | Ledger Engineering | Platform Solutions"
+        }
+      ]
+    },
+    "deal_weight": 1.135,
+    "rank_score": 3.632
+  },
+  {
+    "id": "b2f034c9d6b43984",
+    "account_domain": "capitalone.com",
+    "cls": "ai_native_mandate",
+    "claim": "AI-native engineering mandate: Job post 'Front-end Engineer 5 SEO - Shopping (Remote-eligible)' mentions AI-native. Role mentors engineers 'building AI-native workflows' and 'proficient in agentic coding', using MCP to standardize workflows.",
+    "quote": "on open standards (e.g., Model Context Protocol), to standardize workflowsMentor and guide senior engineers in building AI-native workflows, shaping the next generation of technical leaders proficient in agentic codingApply mastery of the modern web ecosystem (including PWAs, Wasm, mobile web, and Service Workers) to make complex, high-leverage, hands-on technical contributions that solve the most challenging problems within your product area",
+    "url": "https://www.linkedin.com/jobs/view/4476199697",
+    "published_at": "2026-10-06",
+    "contact_id": null,
+    "devin_use_case": "Position Devin as the agentic coding agent standardizing Shopping engineering workflows via MCP.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.949,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4476199697",
+        "quote": "on open standards (e.g., Model Context Protocol), to standardize workflowsMentor and guide senior engineers in building AI-native workflows, shaping the next generation of technical leaders proficient in agentic codingApply mastery of the modern web ecosystem (including PWAs, Wasm, mobile web, and Service Workers) to make complex, high-leverage, hands-on technical contributions that solve the most challenging problems within your product area",
+        "observed_at": "2026-10-06",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_native_mandate:AI-native"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_native_mandate",
+      "seen_in": 41,
+      "of": 46,
+      "lift": 1.4,
+      "median_lead_days": 102,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "EBANX",
+          "event_date": "2026-07-10",
+          "days_before_buy": 12,
+          "title": "company page post by EBANX ()",
+          "url": "https://www.linkedin.com/posts/ebanx_ebanx-payments-activity-7480332762126692352-Eg5H",
+          "quote": "That's the problem our Data & AI Engineering team set out to solve with Obi and Zenith, two specialized AI agents built to help EBANX teams navigate complex operational and financial questions using natural language."
+        },
+        {
+          "customer": "Ramp",
+          "event_date": "2024-08-01",
+          "days_before_buy": 273,
+          "title": "employee post by Nicolas Machado (Product)",
+          "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+          "quote": "This is a prime example of how customer feedback shapes our developer experience."
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-11",
+          "days_before_buy": 16,
+          "title": "company page post by Mizuho ()",
+          "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7413217579143647233-KfZ-",
+          "quote": "\u2705 The next frontier: agentic AI and embodied intelligence."
+        }
+      ]
+    },
+    "deal_weight": 1.2,
+    "rank_score": 3.4164
+  },
+  {
+    "id": "002147d6c6e755f3",
+    "account_domain": "capitalone.com",
+    "cls": "ai_tooling_in_jobs",
+    "claim": "AI coding tools required in jobs: Job post 'Front-end Engineer 4 (Manager, IC)' mentions AI coding tools. Engineer post lists 'Expertise with agentic AI coding tools and AI-assisted workflow patterns' as a qualification.",
+    "quote": "front-end architectures and reusable component librariesExperience implementing and maintaining comprehensive automated testingDemonstrated experience designing and developing client Backend-for-Frontends (BFFs) to orchestrate data using technologies like GraphQL and efficient networking protocols (e.g., gRPC/Protobuf)Demonstrated experience with micro frontend (MFE) architectures or federated architectural patternsDemonstrated experience in metrics-driven canary release and feature flag strategiesExpertise with agentic AI coding tools and AI-assisted workflow patterns",
+    "url": "https://www.linkedin.com/jobs/view/4476314109",
+    "published_at": "2026-10-06",
+    "contact_id": null,
+    "devin_use_case": "Devin for automated testing and front-end refactors in agentic workflows.",
+    "proof_point": null,
+    "strength": 3,
+    "confidence": 0.949,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4476314109",
+        "quote": "front-end architectures and reusable component librariesExperience implementing and maintaining comprehensive automated testingDemonstrated experience designing and developing client Backend-for-Frontends (BFFs) to orchestrate data using technologies like GraphQL and efficient networking protocols (e.g., gRPC/Protobuf)Demonstrated experience with micro frontend (MFE) architectures or federated architectural patternsDemonstrated experience in metrics-driven canary release and feature flag strategiesExpertise with agentic AI coding tools and AI-assisted workflow patterns",
+        "observed_at": "2026-10-06",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_tooling_in_jobs:AI coding tools"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_tooling_in_jobs",
+      "seen_in": 4,
+      "of": 46,
+      "lift": null,
+      "median_lead_days": 321,
+      "label": null,
+      "examples": [
+        {
+          "customer": "Nvidia",
+          "event_date": "2025-09-09",
+          "days_before_buy": 364,
+          "title": "Job post: Senior HPC Support Engineer, InfiniBand - NVLink",
+          "url": "https://www.linkedin.com/jobs/view/4298199203",
+          "quote": "TechnologiesAble to debug networking protocols using tools such as TCPDUMP and Wireshark or similar packet generation and analysis toolsBash/Python scripting abilitiesStrong organizational skills and able to prioritize/multi-task easily with limited supervisionIntegrating AI tools (Cursor, Gemini, ChatGPT, Copilot, Glean, etc.) into your daily workflow.Four-year degree from an accredited University, College, or equivalent experience in Computer Science, or Electrical or Computer Engineering"
+        },
+        {
+          "customer": "Palantir",
+          "event_date": "2025-06-26",
+          "days_before_buy": 340,
+          "title": "Job post: Software Engineer, New Grad - Production Infrastructure",
+          "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "quote": "\u2022 A variety of languages, including Java and Go for backend and Typescript for frontend \u2022 Open-source technologies like Kubernetes, Cilium, Envoy, Grafana, React, and Redux \u2022 Industry-standard tooling, including Gradle and GitHub, and agentic tools like Windsurf & Cline What We Value Ability to communicate and collaborate with a variety of individuals, including engineers, users and non-technical team members."
+        },
+        {
+          "customer": "Crosby",
+          "event_date": "2025-10-02",
+          "days_before_buy": 91,
+          "title": "Job post: Strategic Project Lead",
+          "url": "https://jobs.ashbyhq.com/crosby/90a094ce-5f2c-449d-bcf1-247ae46bea5e",
+          "quote": "Crosby is the first AI-native law firm, helping ambitious companies like Cursor, Ramp, and Cognition sign commercial contracts faster."
+        }
+      ]
+    },
+    "deal_weight": 1.0,
+    "rank_score": 2.847
+  },
+  {
+    "id": "7ccc07d843092d99",
+    "account_domain": "capitalone.com",
+    "cls": "ai_native_mandate",
+    "claim": "AI-native engineering mandate: Job post 'Mobile Engineer 4 - Android (Remote-Eligible)' mentions AI-native. Job post asks engineer to 'champion the adoption of agentic AI tools' and AI-native development to increase team velocity.",
+    "quote": "improve product delivery and qualityChampion the adoption of agentic AI tools, mentoring engineers in AI-native development practices to increase team velocityApply mastery of the modern mobile ecosystem (including deep platform-specific capabilities and advanced UI patterns) to make complex, high-leverage, hands-on technical contributionsDrive a culture of quality, performance, accessibility, and customer empathy, establishing high standards for coding, testing, and user experience",
+    "url": "https://www.linkedin.com/jobs/view/4472275941",
+    "published_at": "2026-09-26",
+    "contact_id": null,
+    "devin_use_case": "Position Devin as the agentic tool mobile teams adopt to boost delivery velocity.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.939,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4472275941",
+        "quote": "improve product delivery and qualityChampion the adoption of agentic AI tools, mentoring engineers in AI-native development practices to increase team velocityApply mastery of the modern mobile ecosystem (including deep platform-specific capabilities and advanced UI patterns) to make complex, high-leverage, hands-on technical contributionsDrive a culture of quality, performance, accessibility, and customer empathy, establishing high standards for coding, testing, and user experience",
+        "observed_at": "2026-09-26",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_native_mandate:AI-native"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_native_mandate",
+      "seen_in": 41,
+      "of": 46,
+      "lift": 1.4,
+      "median_lead_days": 102,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "EBANX",
+          "event_date": "2026-07-10",
+          "days_before_buy": 12,
+          "title": "company page post by EBANX ()",
+          "url": "https://www.linkedin.com/posts/ebanx_ebanx-payments-activity-7480332762126692352-Eg5H",
+          "quote": "That's the problem our Data & AI Engineering team set out to solve with Obi and Zenith, two specialized AI agents built to help EBANX teams navigate complex operational and financial questions using natural language."
+        },
+        {
+          "customer": "Ramp",
+          "event_date": "2024-08-01",
+          "days_before_buy": 273,
+          "title": "employee post by Nicolas Machado (Product)",
+          "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+          "quote": "This is a prime example of how customer feedback shapes our developer experience."
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-11",
+          "days_before_buy": 16,
+          "title": "company page post by Mizuho ()",
+          "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7413217579143647233-KfZ-",
+          "quote": "\u2705 The next frontier: agentic AI and embodied intelligence."
+        }
+      ]
+    },
+    "deal_weight": 1.2,
+    "rank_score": 3.3804
+  },
+  {
+    "id": "3764bb037b9892db",
+    "account_domain": "capitalone.com",
+    "cls": "ai_native_mandate",
+    "claim": "AI-native engineering mandate: Job post 'Sr. Staff Software Engineer - Card Tech' mentions AI-native. Role mentors a team 'to become elite AI-native builders' shipping production code in hours, implying an AI-native engineering push.",
+    "quote": "In this role, you won't just manage; you will operate as a \"Player-Coach,\" functioning both as a high-leverage developer who ships production-ready code in hours as well as mentoring a team to become elite AI-native builders.",
+    "url": "https://www.linkedin.com/jobs/view/4472006846",
+    "published_at": "2026-09-25",
+    "contact_id": null,
+    "devin_use_case": "Offer Devin to Card Tech teams scaling AI-native development practices.",
+    "proof_point": "ramp",
+    "strength": 3,
+    "confidence": 0.938,
+    "evidence": [
+      {
+        "source": "crustdata.job_search",
+        "tier": 1,
+        "url": "https://www.linkedin.com/jobs/view/4472006846",
+        "quote": "In this role, you won't just manage; you will operate as a \"Player-Coach,\" functioning both as a high-leverage developer who ships production-ready code in hours as well as mentoring a team to become elite AI-native builders.",
+        "observed_at": "2026-09-25",
+        "retrieved_at": "2026-10-08T22:39:19+00:00",
+        "extractor": "ara.researchers.signals:ai_native_mandate:AI-native"
+      }
+    ],
+    "quote_verified": true,
+    "deal_evidence": {
+      "cls": "ai_native_mandate",
+      "seen_in": 41,
+      "of": 46,
+      "lift": 1.4,
+      "median_lead_days": 102,
+      "label": "weak",
+      "examples": [
+        {
+          "customer": "EBANX",
+          "event_date": "2026-07-10",
+          "days_before_buy": 12,
+          "title": "company page post by EBANX ()",
+          "url": "https://www.linkedin.com/posts/ebanx_ebanx-payments-activity-7480332762126692352-Eg5H",
+          "quote": "That's the problem our Data & AI Engineering team set out to solve with Obi and Zenith, two specialized AI agents built to help EBANX teams navigate complex operational and financial questions using natural language."
+        },
+        {
+          "customer": "Ramp",
+          "event_date": "2024-08-01",
+          "days_before_buy": 273,
+          "title": "employee post by Nicolas Machado (Product)",
+          "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+          "quote": "This is a prime example of how customer feedback shapes our developer experience."
+        },
+        {
+          "customer": "Mizuho Securities",
+          "event_date": "2026-01-11",
+          "days_before_buy": 16,
+          "title": "company page post by Mizuho ()",
+          "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7413217579143647233-KfZ-",
+          "quote": "\u2705 The next frontier: agentic AI and embodied intelligence."
+        }
+      ]
+    },
+    "deal_weight": 1.2,
+    "rank_score": 3.3768
+  }
+]

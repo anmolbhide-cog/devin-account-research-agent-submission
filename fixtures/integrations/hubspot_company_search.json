@@ -1,0 +1,23 @@
+{
+  "total": 1,
+  "results": [
+    {
+      "id": "2001",
+      "properties": {
+        "name": "Ford Motor Company",
+        "domain": "ford.com",
+        "website": "https://www.ford.com",
+        "hubspot_owner_id": "102",
+        "lifecyclestage": "opportunity",
+        "hs_target_account": "true",
+        "hs_ideal_customer_profile_tier": "tier_1",
+        "num_associated_contacts": "14",
+        "hs_num_open_deals": "1",
+        "industry": "AUTOMOTIVE"
+      },
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2026-10-01T00:00:00Z",
+      "archived": false
+    }
+  ]
+}

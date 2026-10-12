@@ -1,0 +1,40 @@
+{
+  "requestId": "r1",
+  "records": {
+    "totalRecords": 2,
+    "currentPageSize": 2,
+    "currentPageNumber": 0
+  },
+  "calls": [
+    {
+      "id": "7782342274025937895",
+      "url": "https://app.gong.io/call?id=7782342274025937895",
+      "title": "Ford x Cognition discovery",
+      "scheduled": "2026-10-02T16:00:00Z",
+      "started": "2026-10-02T16:01:40Z",
+      "duration": 2775,
+      "primaryUserId": "234599484848423",
+      "direction": "Conference",
+      "system": "Zoom",
+      "scope": "External",
+      "media": "Video",
+      "language": "eng",
+      "workspaceId": "623457276584334"
+    },
+    {
+      "id": "7782342274025937896",
+      "url": "https://app.gong.io/call?id=7782342274025937896",
+      "title": "Internal pipeline review",
+      "scheduled": "2026-10-03T16:00:00Z",
+      "started": "2026-10-03T16:00:00Z",
+      "duration": 1200,
+      "primaryUserId": "234599484848423",
+      "direction": "Conference",
+      "system": "Zoom",
+      "scope": "Internal",
+      "media": "Audio",
+      "language": "eng",
+      "workspaceId": "623457276584334"
+    }
+  ]
+}

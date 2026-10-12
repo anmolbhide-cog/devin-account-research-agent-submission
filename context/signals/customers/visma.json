@@ -1,0 +1,466 @@
+{
+  "slug": "visma",
+  "name": "Visma",
+  "domain": "visma.com",
+  "industry": "software",
+  "industry_crustdata": "Software Development",
+  "employee_range": "10001+",
+  "company_id": 1067628,
+  "conversion_date": "2025-05-29",
+  "window_start": "2024-05-29",
+  "devin_first_mention": "2025-08-01",
+  "events": [
+    {
+      "id": "71a1607da329610d",
+      "slug": "visma",
+      "cls": "hiring_freeze_or_cut",
+      "source": "headcount",
+      "date": "2025-05-26",
+      "title": "Headcount 6346 -> 5465 (-13.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": -13.9
+      }
+    },
+    {
+      "id": "09510b5fa1000299",
+      "slug": "visma",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Engineering headcount 1084 -> 1088 (+0.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.4
+      }
+    },
+    {
+      "id": "de33716067d62a0c",
+      "slug": "visma",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Information Technology headcount 724 -> 721 (-0.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -0.4
+      }
+    },
+    {
+      "id": "550b725a05682780",
+      "slug": "visma",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Anneli Vitikainen: Director, AI Development",
+      "quote": "Director, AI Development",
+      "url": "https://www.linkedin.com/in/anneli-vitikainen",
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "70b41345a26d99d6",
+      "slug": "visma",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Janne Poikulainen: Chief Information Officer",
+      "quote": "Chief Information Officer",
+      "url": "https://www.linkedin.com/in/janne-poikulainen",
+      "tier": 2,
+      "days_before_conversion": 89,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "f1ee6f9f01a4fde5",
+      "slug": "visma",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-02",
+      "title": "company page post by Visma ()",
+      "quote": "And, by the end of the week, participants put what they learned to the test in a two-day hackathon \u2013 tackling technical debt using generative AI.",
+      "url": "https://www.linkedin.com/posts/visma_ai-vismaai-makeprogresshappen-ugcPost-7165709110527700992-xBod",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "reactions": 160
+      }
+    },
+    {
+      "id": "30235fb63b4c3dfe",
+      "slug": "visma",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-14",
+      "title": "employee post by Anneli Vitikainen (Director, AI Development)",
+      "quote": "It is a combination of smooth usability, versatile and flexibility, and brilliant use of generative and non-generative AI.",
+      "url": "https://www.linkedin.com/posts/anneli-vitikainen_aiagent-aisolutions-twoday-activity-7203844263288201217-RPq4",
+      "tier": 1,
+      "days_before_conversion": 288,
+      "meta": {
+        "reactions": 86
+      }
+    },
+    {
+      "id": "762dbdebf172d896",
+      "slug": "visma",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "employee post by Alin Iacob (Head of AI Engineering and Technology)",
+      "quote": "Smiling - that's how we concluded a 3-days workshop in Stockholm with Visma Flex, using the latest AI tools available to ramp up their codebase modernisation.",
+      "url": "https://www.linkedin.com/posts/iacobalin_smiling-thats-how-we-concluded-a-3-days-activity-7171150432852021248-c1oO",
+      "tier": 1,
+      "days_before_conversion": 290,
+      "meta": {
+        "reactions": 75
+      }
+    },
+    {
+      "id": "aa79a3d8edc2eb73",
+      "slug": "visma",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-07-30",
+      "title": "employee post by Jesper Plantener (Director of Technology & Engineering)",
+      "quote": "For et halvt \u00e5r siden var jeg midt i min karrieres 'Mount Everest' - at lede vores flugt fra mainframe til det skinnende rige af AWS.",
+      "url": "https://www.linkedin.com/posts/jesper-plantener_hold-nu-op-sikke-et-%C3%A5r-det-har-v%C3%A6ret-for-activity-7137726599533113344-U9il",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 59
+      }
+    },
+    {
+      "id": "3549e141fc2878fc",
+      "slug": "visma",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-09",
+      "title": "employee post by Ville H\u00e4m\u00e4l\u00e4inen (Chief Technology Officer)",
+      "quote": "Excited to share our Labs Director's demo video of Rebot, our #GenAI friend!",
+      "url": "https://www.linkedin.com/posts/villehamalainen_tommi-vilkamos-post-video-activity-7206961786913239040-Jppr",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "reactions": 45
+      }
+    },
+    {
+      "id": "267afa13a3bcb573",
+      "slug": "visma",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-01",
+      "title": "T. Alexander Lystad (CTO) mentions Devin",
+      "quote": "Flex is also 1 of 5 Visma companies who recently started using Devin Enterprise from Cognition (David Morse, Bryce Hunt, Piyush Puri, Calvin Giroud) in conjunction with GitHub Copilot.",
+      "url": "https://www.linkedin.com/posts/alexanderlystad_on-monday-i-spoke-at-microsoft-build-about-activity-7330823428796502016-kiaX",
+      "tier": 1,
+      "days_before_conversion": -64,
+      "meta": {}
+    },
+    {
+      "id": "864ac4ffb4133bc3",
+      "slug": "visma",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Customer on why they chose Devin",
+      "quote": "At Cognition we love working with partners like Visma and Microsoft who provide the expertise and tools to accelerate value from Devin. Devin only gets better when combined with great humans and access to tools like Copilot and Azure.",
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "51c6b48ecc9fdda7",
+      "slug": "visma",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Customer on why they chose Devin",
+      "quote": "Azure's robust environment made it easy to support complex infrastructure needs for customers like Visma",
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6a626613cab962be",
+      "slug": "visma",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Use case: Enterprise software modernization",
+      "quote": null,
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "73496b7e4e3e29b4",
+      "slug": "visma",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Use case: Migration of legacy .NET and PHP applications to the cloud",
+      "quote": null,
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a1b4771dad46dbce",
+      "slug": "visma",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Use case: App modernization and cloud migration for large organizations",
+      "quote": null,
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "06d1e36a761c4aaa",
+      "slug": "visma",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-29",
+      "title": "Use case: Scaling Devin across large enterprises",
+      "quote": null,
+      "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Cindy Wubben",
+      "title": "Chief Information Security Officer Public Segment at Visma",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-10-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/cindy-wubben-1234214"
+    },
+    {
+      "name": "ISCA Medlem",
+      "title": "Head of Security Awareness and Training, Visma",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": null,
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/isaca-medlem-73b416247"
+    },
+    {
+      "name": "Vaidas Komskis",
+      "title": "Head of Engineering Department",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vaidas-komskis-880b55b9"
+    },
+    {
+      "name": "Hossam Laanait",
+      "title": "CTO Visma France",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/objectbrain"
+    },
+    {
+      "name": "Mika Muurinen",
+      "title": "Chief Information Security Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-03-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mikamuurinen"
+    },
+    {
+      "name": "Ville H\u00e4m\u00e4l\u00e4inen",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/villehamalainen"
+    },
+    {
+      "name": "T. Alexander Lystad",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/alexanderlystad"
+    },
+    {
+      "name": "Michael Quemener",
+      "title": "CISO",
+      "seniority": "CXO",
+      "sub_department": "Operational Security Services",
+      "start_date": "2026-08-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/michael-quemener"
+    },
+    {
+      "name": "Daniela Cruzes",
+      "title": "Director of Security / CISO",
+      "seniority": "CXO",
+      "sub_department": "Operational Security Services",
+      "start_date": "2026-01-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/daniela-cruzes-72162315"
+    },
+    {
+      "name": "Janne Poikulainen",
+      "title": "Chief Information Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/janne-poikulainen"
+    },
+    {
+      "name": "Henri Lehtonen",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/lehtonenhenri"
+    },
+    {
+      "name": "Magnus Moan",
+      "title": "CTO - Public Segment",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-09-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/magnus-moan-46434994"
+    },
+    {
+      "name": "Shivaramakrishnan Ramamoorthy",
+      "title": "Head of AI Operations, IT Security, GRC - Manager(Senior) Norway and Sweden",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2023-04-01",
+      "role": "blocker",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/shivaramakrishnan-ramamoorthy-63333726"
+    },
+    {
+      "name": "Thomas Schjerpen",
+      "title": "Director of Cloud and Ecosystem",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/thomasschjerpen"
+    },
+    {
+      "name": "Anneli Vitikainen",
+      "title": "Director, AI Development",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/anneli-vitikainen"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "VP of Enterprise, Cognition"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Enterprise software modernization",
+      "Migration of legacy .NET and PHP applications to the cloud",
+      "App modernization and cloud migration for large organizations",
+      "Scaling Devin across large enterprises"
+    ],
+    "pains_before": [
+      "High costs and long timelines of migrating legacy .NET and PHP applications to the cloud",
+      "Need for a platform that could meet demanding infrastructure needs of large-scale enterprises",
+      "Need for integration with the existing software development lifecycle",
+      "Need for joint go-to-market support to reach large enterprise customers"
+    ],
+    "outcomes": [
+      "50% reduction in engineering costs",
+      "2x increase in developer productivity",
+      "Up to 10x improvement on complex modernization projects",
+      "Faster time-to-market and improved customer satisfaction",
+      "Better software and API performance",
+      "Improved developer engagement (+16 eNPS)"
+    ],
+    "why_quotes": [
+      "At Cognition we love working with partners like Visma and Microsoft who provide the expertise and tools to accelerate value from Devin. Devin only gets better when combined with great humans and access to tools like Copilot and Azure.",
+      "Azure's robust environment made it easy to support complex infrastructure needs for customers like Visma"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://www.microsoft.com/en/customers/story/24262-cognition-ai-azure"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence points to a central AI enablement push applied to legacy-code modernization. Visma ran a GenAI tech-debt hackathon [f1ee6f9f01a4fde5], and its Head of AI Engineering ran an AI codebase-modernisation workshop with Visma Flex [762dbdebf172d896]. Flex later appeared as 1 of 5 Visma companies on Devin Enterprise alongside Copilot [267afa13a3bcb573]. Engineering headcount was flat [09510b5fa1000299][de33716067d62a0c] and total headcount fell 13.9% [71a1607da329610d], which suggests pressure to do more with fewer people. The stated use case is .NET/PHP cloud migration [73496b7e4e3e29b4]. Caveat: the 'why' quotes [864ac4ffb4133bc3][51c6b48ecc9fdda7] come from Cognition and Microsoft, not Visma. No Visma buyer is quoted.",
+    "top_signal_event_ids": [
+      "267afa13a3bcb573",
+      "762dbdebf172d896",
+      "f1ee6f9f01a4fde5",
+      "73496b7e4e3e29b4",
+      "71a1607da329610d",
+      "09510b5fa1000299"
+    ],
+    "buying_center_pattern": "Champion (inferred): the central Head of AI Engineering and Technology, who ran AI modernization workshops with subsidiaries [762dbdebf172d896]. A subsidiary CTO (Visma Flex) publicly confirmed adoption [267afa13a3bcb573]. Signer: not evidenced; the case study names no economic buyer. A Chief Information Officer was hired roughly 3 months before conversion [70b41345a26d99d6] and is a plausible but unconfirmed signer. Blocker: none documented at purchase. The CISO-type roles in the current buying center are generic, and several start after conversion. Microsoft and Azure acted as a co-sell partner.",
+    "approach_order": [
+      "Head of AI Engineering / central AI enablement lead",
+      "Subsidiary CTO running a modernization program",
+      "Chief Information Officer",
+      "CISO / security leadership",
+      "Microsoft/Azure partner team (co-sell)"
+    ],
+    "lookalike_hint": "A multi-subsidiary software group would typically show a central AI team running GenAI hackathons and tech-debt or modernization workshops for portfolio companies. Other signals would be legacy .NET/PHP or mainframe-to-cloud migration posts, flat engineering headcount alongside overall cuts, a recent CIO/CTO hire, and an existing Copilot/Azure relationship. Expect a pilot across a handful of subsidiaries rather than a group-wide deal."
+  },
+  "credits": 10.19,
+  "errors": []
+}

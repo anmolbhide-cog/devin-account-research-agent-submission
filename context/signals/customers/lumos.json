@@ -1,0 +1,344 @@
+{
+  "slug": "lumos",
+  "name": "Lumos",
+  "domain": "lumos.com",
+  "industry": "identity software",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 689616,
+  "conversion_date": "2026-01-31",
+  "window_start": "2025-01-31",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "331edb4f7a22e66d",
+      "slug": "lumos",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 147 -> 162 (+10.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 10.2
+      }
+    },
+    {
+      "id": "3ef8fe5460a1b144",
+      "slug": "lumos",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 38 -> 41 (+7.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 91,
+      "meta": {
+        "function": "Engineering",
+        "pct": 7.9
+      }
+    },
+    {
+      "id": "19ec2ec9a3a61446",
+      "slug": "lumos",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 19 -> 21 (+10.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 91,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 10.5
+      }
+    },
+    {
+      "id": "16e661e7afc63c7b",
+      "slug": "lumos",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-05-21",
+      "title": "Job post: Platform Software Engineer, Data",
+      "quote": "with a track record of delivering complex software projects.Proven experience in scaling data heavy applications and administering a production database cluster.Solid understanding of data structures, algorithms, and database concepts.Experience in designing and implementing software solutions that interact with data systems.Knowledge and experience with modern data stack technologies (e.g., Snowflake, Delta Lake, Dagster, Airflow, cloud platforms like AWS, GCP, or Azure).",
+      "url": "https://www.linkedin.com/jobs/view/4231986969",
+      "tier": 1,
+      "days_before_conversion": 255,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "b4fdd20e07cbef59",
+      "slug": "lumos",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-07-02",
+      "title": "Job post: Senior Software Engineer, Security Platform",
+      "quote": "the company to execute those projectsExtend our detection and response capabilities by building solutions to identify malicious activity, triage alerts, and investigate and remediate incidentsIdentify and remediate vulnerabilities within the Lumos code baseAssist with control enforcement and policy creation in alignment with our compliance obligations (SOC 2 Type II, ISO 27001)Support ongoing penetration testing programsParticipate in security related incident response",
+      "url": "https://www.linkedin.com/jobs/view/4259924387",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "1dae238a87316860",
+      "slug": "lumos",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-10-29",
+      "title": "Job post: DevOps Engineer",
+      "quote": "Code (Terraform, CloudFormation, Pulumi, etc.).Deep knowledge of CI/CD tools (Jenkins, GitHub Actions, GitLab CI/CD, ArgoCD, etc.).Knowledge with build optimization tools/frameworks (poetry, pants/bazel, docker, etc.).Experience with observability tools (Datadog, Prometheus, Grafana, ELK Stack, etc.) and defining SLOs.Software Development Expertise:Strong bias towards software development with no fear of writing/contributing code to large codebases.Comfortable reading, debugging and optimizing large codebases (Python experience preferred).Problem",
+      "url": "https://www.linkedin.com/jobs/view/4319552854",
+      "tier": 1,
+      "days_before_conversion": 94,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "d4b780df593b370d",
+      "slug": "lumos",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-10-29",
+      "title": "Job post: DevOps Engineer",
+      "quote": "etc.).Knowledge with build optimization tools/frameworks (poetry, pants/bazel, docker, etc.).Experience with observability tools (Datadog, Prometheus, Grafana, ELK Stack, etc.) and defining SLOs.Software Development Expertise:Strong bias towards software development with no fear of writing/contributing code to large codebases.Comfortable reading, debugging and optimizing large codebases (Python experience preferred).Problem Solving & Troubleshooting:Ability to diagnose and resolve infrastructure and performance issues.Strong debugging skills across distributed",
+      "url": "https://www.linkedin.com/jobs/view/4319552854",
+      "tier": 1,
+      "days_before_conversion": 94,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "df46e874d793d00c",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-14",
+      "title": "company page post by Lumos ()",
+      "quote": "(UARs),\u00a0the industry\u2019s first access review system powered by autonomous AI agents.",
+      "url": "https://www.linkedin.com/posts/lumosidentity_the-end-of-rubber-stamping-introducing-agentic-activity-7404203640032473088-dt7Q",
+      "tier": 1,
+      "days_before_conversion": 48,
+      "meta": {
+        "reactions": 45
+      }
+    },
+    {
+      "id": "0c767f66f9d6ad32",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Lumos ()",
+      "quote": "At his session on Autonomous Identity Governance with Agentic AI, he shared how organizations can move beyond static models and manual reviews to a smarter, AI-driven approach:",
+      "url": "https://www.linkedin.com/posts/lumosidentity_iam-identitygovernance-activity-7404954767841492992-lMSr",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 44
+      }
+    },
+    {
+      "id": "45acd0931743b788",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Lumos ()",
+      "quote": "It\u2019s\u00a0intensifying\u00a0it - more SaaS, more AI agents, more permissions, more decisions than humans can reasonably govern.",
+      "url": "https://www.linkedin.com/posts/lumosidentity_ismgmedianetwork-activity-7404558809094057984-6a9r",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 37
+      }
+    },
+    {
+      "id": "b08379aad3c98953",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Jean Philippe A. (Growth)",
+      "quote": "Outlier operates a global marketplace where we connect people with various forms of expertise \u2014 people like you \u2014 with our customers, who develop the world's most advanced generative AI models.",
+      "url": "https://www.linkedin.com/posts/jeanausina_hi-everyone-im-jean-youre-probably-looking-activity-7265520476792188928-OUwp",
+      "tier": 1,
+      "days_before_conversion": 179,
+      "meta": {
+        "reactions": 1543
+      }
+    },
+    {
+      "id": "fbe45e999a13a9cd",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Rich Wodehouse (Regional Vice President - West)",
+      "quote": "Instabase is transforming how enterprises handle unstructured data by enabling users to automate critical business processes using generative AI.",
+      "url": "https://www.linkedin.com/posts/rich-wodehouse_i-am-excited-to-share-that-i-have-joined-activity-7336532122192531457-sEV5",
+      "tier": 1,
+      "days_before_conversion": 188,
+      "meta": {
+        "reactions": 337
+      }
+    },
+    {
+      "id": "557a860b80359ec3",
+      "slug": "lumos",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-02",
+      "title": "employee post by Andrej Safundzic (Co-Founder, CEO, Alchemist)",
+      "quote": "As we turn identity into an AI-first, agentic problem, education matters.",
+      "url": "https://www.linkedin.com/posts/andrejsafundzic_excited-to-share-that-laura-thomson-has-joined-activity-7402005914712604672-MZeJ",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 316
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Ahmed Owainati",
+      "title": "Sr. Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/aowainati"
+    },
+    {
+      "name": "Laura Thomson",
+      "title": "SVP of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-12-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/laurathomson"
+    },
+    {
+      "name": "Clay Walker",
+      "title": "Director of Data and GTM Engineering",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/claywalker"
+    },
+    {
+      "name": "Anthony Fanale",
+      "title": "Regional Vice President - East",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-05-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/anthonyfanale"
+    },
+    {
+      "name": "Billy Bond",
+      "title": "Vice President of Channels and Partnerships",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/billy-bond-1266522"
+    },
+    {
+      "name": "Rich Wodehouse",
+      "title": "Regional Vice President - West",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/rich-wodehouse"
+    },
+    {
+      "name": "Mike Alksninis",
+      "title": "SVP, Customer Success",
+      "seniority": "Vice President",
+      "sub_department": "Customer Success & Retention",
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/mfa111"
+    },
+    {
+      "name": "Andrej Safundzic",
+      "title": "Co-Founder, CEO, Alchemist",
+      "seniority": "CXO",
+      "sub_department": "Founder & Entrepreneurship Leadership",
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/andrejsafundzic"
+    },
+    {
+      "name": "Alix Farhat Childs",
+      "title": "COO & SVP Finance",
+      "seniority": "CXO",
+      "sub_department": "Vice President Leadership",
+      "start_date": "2026-02-01",
+      "role": "economic_buyer",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/alexandrafarhatchilds"
+    },
+    {
+      "name": "Ken Olivolo",
+      "title": "Senior Vice President of Sales",
+      "seniority": "Vice President",
+      "sub_department": "Sales & Marketing Leadership",
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/ken-olivolo-a972222a"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [],
+    "pains_before": [],
+    "outcomes": [],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://research.contrary.com/company/cognition"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin: the only conversion evidence is an analyst report listing Lumos as a customer around January 2026, with no case study, champion or use case. The most plausible story is a small engineering team, roughly 38 to 41 people [3ef8fe5460a1b144], maintaining large Python codebases [1dae238a87316860] with security remediation and on-call load [b4fdd20e07cbef59][d4b780df593b370d]. The CEO was pushing an 'AI-first, agentic' identity strategy [557a860b80359ec3], and company headcount grew about 10% [331edb4f7a22e66d]. The agentic posts [df46e874d793d00c] describe Lumos's own product, not internal tooling. Posts [fbe45e999a13a9cd] and [b08379aad3c98953] concern other companies and are noise.",
+    "top_signal_event_ids": [
+      "557a860b80359ec3",
+      "1dae238a87316860",
+      "b4fdd20e07cbef59",
+      "3ef8fe5460a1b144",
+      "df46e874d793d00c"
+    ],
+    "buying_center_pattern": "Unconfirmed, since no champion or signer is named in the source. The likely champion is the Sr. Director, Engineering, who has been in seat since 2024 and has the highest fit score (0.91). The SVP of Engineering also fits; that role started in December 2025, about two months before the conversion proxy, which suggests a new-leader tooling decision. The likely signer is the Co-Founder/CEO, given the AI-first mandate. The COO & SVP Finance start date of February 2026 falls after the conversion proxy, so that person likely was not involved. No blocker is identified. Sales, customer success and channel VPs show low fit, and some of their start dates are in the future, which points to data errors.",
+    "approach_order": [
+      "Sr. Director, Engineering",
+      "SVP of Engineering",
+      "Co-Founder, CEO",
+      "COO & SVP Finance"
+    ],
+    "lookalike_hint": "A Series B/C identity or security SaaS company would show these signals before buying: an engineering team of about 40 that is growing slowly relative to the company, and DevOps or security job posts that stress large Python codebases, CI/CD, vulnerability remediation and SOC 2/ISO compliance work. It would also have a founder publicly reframing the product as AI/agentic, and a newly hired engineering VP or SVP in the preceding quarter. These signals are weak and inferred, not confirmed by a case study."
+  },
+  "credits": 7.16,
+  "errors": []
+}

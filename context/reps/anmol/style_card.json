@@ -1,0 +1,83 @@
+{
+  "rep_id": "anmol",
+  "name": "Anmol",
+  "style_card": {
+    "avg_sentence_len": 9.46,
+    "sentence_len_sd": 4.0,
+    "avg_word_len": 4.16,
+    "paragraphs_mean": 3.0,
+    "greeting_forms": [
+      "Hi <first name>,"
+    ],
+    "signoff_forms": [
+      "Anmol"
+    ],
+    "contraction_rate": 0.033,
+    "exclamation_rate": 0.0,
+    "question_rate": 0.178,
+    "first_person_rate": 0.035,
+    "typical_length_words": 45.0,
+    "formality_1to5": 2,
+    "humor_1to5": 2,
+    "favorite_phrases": [
+      "Quick one.",
+      "Worth a look?",
+      "Want me to",
+      "I can run it",
+      "Fair?",
+      "nobody"
+    ],
+    "banned_phrases": [
+      "I hope this email finds you well",
+      "just circling back",
+      "touch base",
+      "synergy",
+      "Let me know if you have 15 minutes",
+      "I'd love to hop on a call",
+      "I hope this finds you well",
+      "Hope this finds you well",
+      "Hope you're doing well",
+      "Hope all is well",
+      "Thanks for your time",
+      "Looking forward to hearing from you",
+      "Have a great day",
+      "Quick one",
+      "Hope you're well",
+      "Hope you are well"
+    ],
+    "how_they_ask": "Offers a concrete, low-effort deliverable (estimate, diff, one-pager, runbook) and closes with a very short yes/no question like \"Worth a look?\" or \"Fair?\"",
+    "examples": [
+      "200 services on Java 8 is a lot of coffee.",
+      "That number doesn't go down on its own, and nobody gets promoted for closing it.",
+      "I can run it on one of your public PRs today. Which one hurts most?"
+    ],
+    "source_count": 12,
+    "built_at": "2026-10-08T22:03:42+00:00",
+    "feature_sds": {
+      "avg_sentence_len": 4.0,
+      "avg_word_len": 0.5,
+      "contraction_rate": 0.03,
+      "exclamation_rate": 0.15,
+      "question_rate": 0.15,
+      "first_person_rate": 0.03,
+      "paragraph_count": 1.0,
+      "word_count": 20.0
+    },
+    "description": "Short and direct: no pleasantries, at most 3 sentences per email, always anchored on a number. Greets with \"Hi <first name>,\" (capital H), signs off with just \"Anmol\", never opens with \"Quick one\"; closes with one question answerable in a sentence, never a meeting ask on first touch."
+  },
+  "voice_profile_id": "eeff44436520dc99",
+  "exemplar_ids": [
+    "e920ed5447d4ffb0",
+    "105bcccccc35c11f",
+    "a80848fce5ea3735",
+    "55b5a0138f833198",
+    "efa324176f75ec9d",
+    "6e4655390160e863",
+    "7ec2cbe9e60d8263",
+    "b5762b6c092362bb",
+    "20a79f685046ab95",
+    "250b389fa329dd3e",
+    "ad39fd0b7c68c744",
+    "b4f501d2e1421e83"
+  ]
+}

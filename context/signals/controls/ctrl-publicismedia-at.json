@@ -1,0 +1,326 @@
+{
+  "slug": "ctrl-publicismedia-at",
+  "name": "Publicis Media",
+  "domain": "publicismedia.at",
+  "is_customer": false,
+  "paired_with": "wpp",
+  "industry": "Advertising Services",
+  "industry_crustdata": "Advertising Services",
+  "employee_range": "10001+",
+  "company_id": 14613,
+  "conversion_date": "2026-05-01",
+  "window_start": "2025-05-01",
+  "devin_mentions": [
+    {
+      "id": "2a2ffbd74ed39e3a",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-05",
+      "title": "Victor Lafosse (Digital Media Trader) mentions Devin",
+      "quote": "ChatGPT Pro co\u00fbte 200 dollars par mois, l'IA pour les d\u00e9veloppeurs Devin co\u00fbte 500 dollars par mois.",
+      "url": "https://www.linkedin.com/posts/activity-7273012351656706050-NyAG",
+      "tier": 1,
+      "days_before_conversion": 269,
+      "meta": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "1de85294d17fdbcc",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-04-27",
+      "title": "Headcount 10578 -> 10935 (+3.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 4,
+      "meta": {
+        "pct": 3.4
+      }
+    },
+    {
+      "id": "0d6e2ca2aa252326",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 184 -> 183 (-0.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "function": "Engineering",
+        "pct": -0.5
+      }
+    },
+    {
+      "id": "80950fdf6e709f90",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 274 -> 272 (-0.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -0.7
+      }
+    },
+    {
+      "id": "3f48daf232be3070",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Laetitia Pfeiffer: Chief AI Officer",
+      "quote": "Chief AI Officer",
+      "url": "https://www.linkedin.com/in/laetitiapfeiffer",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "f212e53fa0279d18",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "John Picciano: Associate Director, Verified Technology",
+      "quote": "Associate Director, Verified Technology",
+      "url": "https://www.linkedin.com/in/john-picciano-11bbb370",
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "2a6fcce273402348",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Thomas Allemand: Director, Identity Product & Architecture",
+      "quote": "Director, Identity Product & Architecture",
+      "url": "https://www.linkedin.com/in/thomasallemand",
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "17be6c7d59495457",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Simon Lloyd: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/simon-lloyd-9224996",
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3a6afb915562003f",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Laurence Heinrichs: Chief Digital Officer (CDO)",
+      "quote": "Chief Digital Officer (CDO)",
+      "url": "https://www.linkedin.com/in/laurenceheinrichs",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Digital & Social Media Marketing"
+      }
+    },
+    {
+      "id": "02865e9655b7e80c",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Dan Vianello: Vice President Data Engineering",
+      "quote": "Vice President Data Engineering",
+      "url": "https://www.linkedin.com/in/dan-vianello-8343b49",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "545fa0d305409944",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Andre Friedrich: Chief Technology Officer DACH",
+      "quote": "Chief Technology Officer DACH",
+      "url": "https://www.linkedin.com/in/andre-friedrich-083aa0229",
+      "tier": 2,
+      "days_before_conversion": 30,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "51a86bdd8b136787",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Beth Robertson: Network & Strategy Director",
+      "quote": "Network & Strategy Director",
+      "url": "https://www.linkedin.com/in/beth-robertson-417b679a",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "45e1e659cb260468",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-13",
+      "title": "company page post by Publicis Media ()",
+      "quote": "Through PMX and PMCI, we\u2019re advancing our Connected Intent solution to help brands optimize for a new era of discovery, where GEO, LLMs, and agentic experiences shape how consumers find, evaluate, and act.",
+      "url": "https://www.linkedin.com/posts/publicismedia_testing-ads-in-chatgpt-activity-7426757636194320385-Mhl8",
+      "tier": 1,
+      "days_before_conversion": 77,
+      "meta": {
+        "reactions": 1013
+      }
+    },
+    {
+      "id": "eca67720c319bc7b",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Publicis Media ()",
+      "quote": "#WinningRoar #GenAI #ConversationalSearch #Innovation",
+      "url": "https://www.linkedin.com/posts/publicismedia_winningroar-genai-conversationalsearch-activity-7247663815293550594-QJi2",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 99
+      }
+    },
+    {
+      "id": "fef13d84dbdc0b9a",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-07",
+      "title": "company page post by Publicis Media ()",
+      "quote": "9h45\u00a0: Table ronde\u00a0autour de la th\u00e9matique : \u00ab\u00a0IA et Agentic Commerce : quels impacts sur les investissements retail media ?",
+      "url": "https://www.linkedin.com/posts/publicismedia_%F0%9D%97%A6%F0%9D%97%94%F0%9D%97%A9%F0%9D%97%98-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-%F0%9D%97%97%F0%9D%97%94%F0%9D%97%A7%F0%9D%97%98-publicis-commerce-activity-7392470993757282304-BUKr",
+      "tier": 1,
+      "days_before_conversion": 145,
+      "meta": {
+        "reactions": 55
+      }
+    },
+    {
+      "id": "70a8e8e76c5b3cb6",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-05",
+      "title": "employee post by Laetitia Pfeiffer (Chief AI Officer)",
+      "quote": "Mardi 9 d\u00e9cembre, j\u2019ai eu la joie d\u2019animer la table ronde\u00a0\u201cQuiet Generative AI\u201d\u00a0lors de la 12e \u00e9dition du\u00a0Paris Luxury Summit\u00a0sur le th\u00e8me \"Time to reload\" au Th\u00e9\u00e2tre Marigny \u2014 un moment d\u2019\u00e9changes rares o\u00f9 l\u2019on a parl\u00e9 d\u2019innovation\u2026 avec pudeur et exigence, comme le luxe sait si bien le faire.",
+      "url": "https://www.linkedin.com/posts/laetitiapfeiffer_mardi-9-d%C3%A9cembre-jai-eu-la-joie-danimer-ugcPost-7405285866031443968-FEp5",
+      "tier": 1,
+      "days_before_conversion": 116,
+      "meta": {
+        "reactions": 131
+      }
+    },
+    {
+      "id": "c136b8a366bbb046",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Thomas Allemand (Director, Identity Product & Architecture)",
+      "quote": "I\u2019ll be there with Jellyfish and our The Brandtech Group colleagues, diving into some of the key topics shaping the future of programmatic & digital marketing: AI agents, CTV, addressability, media efficiency and transparency.",
+      "url": "https://www.linkedin.com/posts/thomasallemand_excited-to-head-to-cannes-for-the-lions-festival-activity-7333075132376117248-b0ZI",
+      "tier": 1,
+      "days_before_conversion": 271,
+      "meta": {
+        "reactions": 99
+      }
+    },
+    {
+      "id": "2a2ffbd74ed39e3a",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-05",
+      "title": "Victor Lafosse (Digital Media Trader) mentions Devin",
+      "quote": "ChatGPT Pro co\u00fbte 200 dollars par mois, l'IA pour les d\u00e9veloppeurs Devin co\u00fbte 500 dollars par mois.",
+      "url": "https://www.linkedin.com/posts/activity-7273012351656706050-NyAG",
+      "tier": 1,
+      "days_before_conversion": 269,
+      "meta": {}
+    },
+    {
+      "id": "a42eb910cd3a475f",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "modernization_program",
+      "source": "news",
+      "date": "2025-07-08",
+      "title": "Legacy System Modernization with AI | Slingshot | Publicis Sapient",
+      "quote": "* Sapient Slingshot wins Technology Breakthrough of the Year.\n  \n  [Explore Slingshot](https://www.publicissapient.com/platforms/slingshot)\n* Sapient Bodhi ranked #1 for deep research.\n  \n  [Explore Bodhi](https://www.publicissapient.com/platforms/bodhi)\n* Meet Sapient Sustain: context-aware AI for ",
+      "url": "https://www.publicissapient.com/platforms/slingshot/legacy-modernization",
+      "tier": 3,
+      "days_before_conversion": 297,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "c1cdb4d82be1ec19",
+      "slug": "ctrl-publicismedia-at",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-11-06",
+      "title": "Publicis Groupe to Create AI Center of Excellence and Enterprise AI Factories with Nvidia | Publicis Groupe",
+      "quote": "The COE will focus on supporting clients in their journey to adopt AI-accelerated business IT software and architecture, leveraging NVIDIA\u2019s cutting-edge technologies and infrastructure. Publicis Sapient will utilize NVIDIA AI software and accelerated computing to develop bespoke AI models and servi",
+      "url": "https://www.publicisgroupe.com/en/news/press-releases/publicis-groupe-to-create-ai-center-of-excellence-and-enterprise-ai-factories-with-nvidia",
+      "tier": 3,
+      "days_before_conversion": 176,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "credits": 8.52,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

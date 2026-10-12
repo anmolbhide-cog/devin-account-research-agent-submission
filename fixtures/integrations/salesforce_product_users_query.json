@@ -1,0 +1,22 @@
+{
+  "totalSize": 2,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact"
+      },
+      "Id": "003Hs00000User01",
+      "Name": "Dev One",
+      "Product_User__c": true
+    },
+    {
+      "attributes": {
+        "type": "Contact"
+      },
+      "Id": "003Hs00000User02",
+      "Name": "Dev Two",
+      "Product_User__c": true
+    }
+  ]
+}

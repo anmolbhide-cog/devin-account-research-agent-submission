@@ -1,0 +1,30 @@
+{
+ "run_id": "8ffec4f0ac7f1b04",
+ "account_domain": "capitalone.com",
+ "mode": "full",
+ "rep_id": "anmol",
+ "started_at": "2026-10-08T22:32:43+00:00",
+ "finished_at": "2026-10-08T22:44:21+00:00",
+ "stage": "done",
+ "cost": {
+  "crustdata_credits": 139.54,
+  "anthropic_usd": 2.16324,
+  "together_usd": 0.01698,
+  "other_usd": 0.0,
+  "calls": 200,
+  "cache_hits": 43
+ },
+ "counts": {
+  "facts": 23,
+  "contacts": 261,
+  "signals": 12,
+  "warm_paths": 15,
+  "relationships": 140,
+  "touches": 261,
+  "drafts": 18,
+  "interactions": 0
+ },
+ "errors": [],
+ "notes": [],
+ "effective_run_id": "8ffec4f0ac7f1b04"
+}

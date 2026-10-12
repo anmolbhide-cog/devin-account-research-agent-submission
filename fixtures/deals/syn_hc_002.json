@@ -1,0 +1,28 @@
+{
+  "deal_id": "SYN-HC-002",
+  "company": "Corvane Pharmaceuticals (fictional)",
+  "industry_group": "healthcare_and_pharma",
+  "closed_at": "2026-05-06",
+  "champion_title": "Head of R&D Software Engineering and DevOps",
+  "economic_buyer_title": "Chief Information Officer",
+  "blocker_titles": [
+    "Head of Computer System Validation (GxP)",
+    "Chief Information Security Officer",
+    "Director, Global Procurement"
+  ],
+  "first_meeting_role": "Head of R&D Software Engineering and DevOps",
+  "meeting_sequence": [
+    "Head of R&D Software Engineering and DevOps",
+    "Chief Information Officer",
+    "Head of Computer System Validation (GxP)",
+    "Chief Information Security Officer",
+    "Director, Global Procurement"
+  ],
+  "signals_before": [
+    "ai_native_mandate",
+    "test_quality_push",
+    "outsourcing_spend"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

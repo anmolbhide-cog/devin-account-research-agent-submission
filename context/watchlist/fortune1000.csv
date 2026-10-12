@@ -1,0 +1,998 @@
+rank,name,domain,industry,ticker
+1,Walmart,walmart.com,General Merchandisers,WMT
+2,Amazon,amazon.com,Internet Services and Retailing,AMZN
+3,Apple,apple.com,"Computers, Office Equipment",AAPL
+4,UnitedHealth Group,unitedhealthgroup.com,Health Care: Insurance and Managed Care,UNH
+5,Berkshire Hathaway,berkshirehathaway.com,Insurance: Property and Casualty (Stock),BRK-A
+6,CVS Health,cvshealth.com,Health Care: Pharmacy and Other Services,CVS
+7,Exxon Mobil,exxonmobil.com,Petroleum Refining,XOM
+8,Alphabet,google.com,Internet Services and Retailing,GOOGL
+9,McKesson,mckesson.com,Wholesalers: Health Care,MCK
+10,Cencora,cencora.com,Wholesalers: Health Care,COR
+11,Costco Wholesale,costco.com,General Merchandisers,COST
+12,JPMorgan Chase,jpmorganchase.com,Commercial Banks,JPM
+13,Microsoft,microsoft.com,Computer Software,MSFT
+14,Cardinal Health,cardinalhealth.com,Wholesalers: Health Care,CAH
+15,Chevron,chevron.com,Petroleum Refining,CVX
+16,Cigna,thecignagroup.com,Health Care: Pharmacy and Other Services,CI
+17,Ford Motor,ford.com,Motor Vehicles & Parts,F
+18,Bank of America,bankofamerica.com,Commercial Banks,BAC
+19,General Motors,gm.com,Motor Vehicles & Parts,GM
+20,Elevance Health,elevancehealth.com,Health Care: Insurance and Managed Care,ELV
+21,Citigroup,citigroup.com,Commercial Banks,C
+22,Centene,centene.com,Health Care: Insurance and Managed Care,CNC
+23,Home Depot,homedepot.com,Specialty Retailers: Other,HD
+24,Marathon Petroleum,marathonpetroleum.com,Petroleum Refining,MPC
+25,Kroger,thekrogerco.com,Food & Drug Stores,KR
+26,Phillips 66,phillips66.com,Petroleum Refining,PSX
+27,Fannie Mae,fanniemae.com,Diversified Financials,FNMA
+28,Walgreens Boots Alliance,walgreensbootsalliance.com,Food & Drug Stores,WBA
+29,Valero Energy,valero.com,Petroleum Refining,VLO
+30,Meta Platforms,meta.com,Internet Services and Retailing,META
+31,Verizon Communications,verizon.com,Telecommunications,VZ
+32,AT&T,att.com,Telecommunications,T
+33,Comcast,comcastcorporation.com,Telecommunications,CMCSA
+34,Wells Fargo,wellsfargo.com,Commercial Banks,WFC
+35,Goldman Sachs Group,goldmansachs.com,Commercial Banks,GS
+36,Freddie Mac,freddiemac.com,Diversified Financials,FMCC
+37,Target,target.com,General Merchandisers,TGT
+38,Humana,humana.com,Health Care: Insurance and Managed Care,HUM
+39,State Farm Insurance,statefarm.com,Insurance: Property and Casualty (Mutual),
+40,Tesla,tesla.com,Motor Vehicles & Parts,TSLA
+41,Morgan Stanley,morganstanley.com,Commercial Banks,MS
+42,Johnson & Johnson,jnj.com,Pharmaceuticals,JNJ
+43,Archer Daniels Midland,adm.com,Food Production,ADM
+44,PepsiCo,pepsico.com,Food Consumer Products,PEP
+45,United Parcel Service,ups.com,"Mail, Package, and Freight Delivery",UPS
+46,FedEx,fedex.com,"Mail, Package, and Freight Delivery",FDX
+47,Walt Disney,thewaltdisneycompany.com,Entertainment,DIS
+48,Dell Technologies,delltechnologies.com,"Computers, Office Equipment",DELL
+49,Lowe's,lowes.com,Specialty Retailers: Other,LOW
+50,Procter & Gamble,pginvestor.com,Household and Personal Products,PG
+51,Energy Transfer,energytransfer.com,Pipelines,ET
+52,Boeing,boeing.com,Aerospace & Defense,BA
+53,Albertsons,albertsonscompanies.com,Food & Drug Stores,ACI
+54,Sysco,sysco.com,Wholesalers: Food and Grocery,SYY
+55,RTX,rtx.com,Aerospace & Defense,RTX
+56,General Electric,ge.com,Industrial Machinery,GE
+57,Lockheed Martin,lockheedmartin.com,Aerospace & Defense,LMT
+58,American Express,americanexpress.com,Diversified Financials,AXP
+59,Caterpillar,caterpillar.com,Construction and Farm Machinery,CAT
+60,MetLife,metlife.com,"Insurance: Life, Health (stock)",MET
+61,HCA Healthcare,hcahealthcare.com,Health Care: Medical Facilities,HCA
+62,Progressive,progressive.com,Insurance: Property and Casualty (Stock),PGR
+63,IBM,ibm.com,Information Technology Services,IBM
+64,Deere,deere.com,Construction and Farm Machinery,DE
+65,Nvidia,nvidia.com,Semiconductors and Other Electronic Components,NVDA
+66,StoneX Group,stonex.com,Diversified Financials,SNEX
+67,Merck,merck.com,Pharmaceuticals,MRK
+68,ConocoPhillips,conocophillips.com,"Mining, Crude-Oil Production",COP
+69,Pfizer,pfizer.com,Pharmaceuticals,PFE
+70,Delta Air Lines,delta.com,Airlines,DAL
+71,TD Synnex,tdsynnex.com,Wholesalers: Electronics and Office Equipment,SNX
+72,Publix Super Markets,publix.com,Food & Drug Stores,PFE
+73,Allstate,allstate.com,Insurance: Property and Casualty (Stock),ALL
+74,Cisco Systems,cisco.com,Network and Other Communications Equipment,CSCO
+75,Nationwide,nationwide.com,Insurance: Property and Casualty (Mutual),
+76,Charter Communications,charter.com,Telecommunications,CHTR
+77,AbbVie,abbvie.com,Pharmaceuticals,ABBV
+78,New York Life Insurance,newyorklife.com,"Insurance: Life, Health (Mutual)",
+79,Intel,intel.com,Semiconductors and Other Electronic Components,INTC
+80,TJX,tjx.com,Specialty Retailers: Apparel,TJX
+81,Prudential Financial,prudential.com,"Insurance: Life, Health (stock)",PRU
+82,HP,hp.com,"Computers, Office Equipment",HPQ
+83,United Airlines Holdings,united.com,Airlines,UAL
+84,Performance Food Group,pfgc.com,Wholesalers: Food and Grocery,PFGC
+85,Tyson Foods,tysonfoods.com,Food Production,TSN
+86,American Airlines Group,aa.com,Airlines,AAL
+87,Liberty Mutual Insurance Group,libertymutual.com,Insurance: Property and Casualty (Stock),
+88,Nike,nike.com,Apparel,NKE
+89,Oracle,oracle.com,Computer Software,ORCL
+90,Enterprise Products Partners,enterpriseproducts.com,Pipelines,EPD
+91,Capital One Financial,capitalone.com,Commercial Banks,COF
+92,Plains GP Holdings,plains.com,Pipelines,PAGP
+93,World Kinect,world-kinect.com,Energy,WKC
+94,AIG,aig.com,Insurance: Property and Casualty (Stock),AIG
+95,Coca-Cola,coca-colacompany.com,Beverages,KO
+96,TIAA,tiaa.org,"Insurance: Life, Health (Mutual)",
+97,CHS,chsinc.com,Food Production,
+98,Bristol-Myers Squibb,bms.com,Pharmaceuticals,BMY
+99,Dow,dow.com,Chemicals,DOW
+100,Best Buy,bestbuy.com,Specialty Retailers: Other,BBY
+101,Thermo Fisher Scientific,thermofisher.com,"Scientific,Photographic and  Control Equipment",TMO
+102,Massachusetts Mutual Life Insurance,massmutual.com,"Insurance: Life, Health (Mutual)",
+103,USAA,usaa.com,Insurance: Property and Casualty (Stock),
+104,General Dynamics,gd.com,Aerospace & Defense,GD
+105,Travelers,travelers.com,Insurance: Property and Casualty (Stock),TRV
+106,Warner Bros. Discovery,wbd.com,Entertainment,WBD
+107,U.S. Bancorp,usbank.com,Commercial Banks,USB
+108,Abbott Laboratories,abbott.com,Medical Products and Equipment,ABT
+109,Northrop Grumman,northropgrumman.com,Aerospace & Defense,NOC
+110,Northwestern Mutual,northwesternmutual.com,"Insurance: Life, Health (Mutual)",
+111,Dollar General,dollargeneral.com,Specialty Retailers: Other,DG
+112,PBF Energy,pbfenergy.com,Petroleum Refining,PBF
+113,Uber Technologies,uber.com,Internet Services and Retailing,UBER
+114,Honeywell International,honeywell.com,Industrial Machinery,HON
+115,Mondelez International,mondelezinternational.com,Food Consumer Products,MDLZ
+116,Starbucks,starbucks.com,Food Services,SBUX
+117,Qualcomm,qualcomm.com,Semiconductors and Other Electronic Components,QCOM
+118,Broadcom,broadcom.com,Semiconductors and Other Electronic Components,AVGO
+119,US Foods Holding,usfoods.com,Wholesalers: Food and Grocery,USFD
+120,D.R. Horton,drhorton.com,Homebuilders,DHI
+121,Philip Morris International,pmi.com,Tobacco,PM
+122,Paccar,paccar.com,Motor Vehicles & Parts,PCAR
+123,Salesforce,salesforce.com,Computer Software,CRM
+124,Nucor,nucor.com,Metals,NUE
+125,Jabil,jabil.com,Semiconductors and Other Electronic Components,JBL
+126,Lennar,lennar.com,Homebuilders,LEN
+127,Eli Lilly,lilly.com,Pharmaceuticals,LLY
+128,Molina Healthcare,molinahealthcare.com,Health Care: Insurance and Managed Care,MOH
+129,Cummins,cummins.com,Industrial Machinery,CMI
+130,Bank of New York Mellon,bnymellon.com,Commercial Banks,BK
+131,Netflix,netflix.com,Entertainment,NFLX
+132,Truist Financial,truist.com,Commercial Banks,TFC
+133,Arrow Electronics,arrow.com,Wholesalers: Electronics and Office Equipment,ARW
+134,3M,3m.com,Chemicals,MMM
+135,Visa,visa.com,Financial Data Services,V
+136,Apollo Global Management,apollo.com,Securities,APO
+137,HF Sinclair,hfsinclair.com,Petroleum Refining,DINO
+138,CBRE Group,cbre.com,Real estate,CBRE
+139,PNC Financial Services Group,pnc.com,Commercial Banks,PNC
+140,Lithia Motors,lithia.com,"Automotive Retailing, Services",LAD
+141,CarMax,carmax.com,"Automotive Retailing, Services",KMX
+142,Paramount Global,paramount.com,Entertainment,PARA
+143,Dollar Tree,dollartree.com,Specialty Retailers: Other,DLTR
+144,United Natural Foods,unfi.com,Wholesalers: Food and Grocery,UNFI
+145,PayPal Holdings,paypal.com,Financial Data Services,PYPL
+146,Penske Automotive Group,penskeautomotive.com,"Automotive Retailing, Services",PAG
+147,Hewlett Packard Enterprise,hpe.com,"Computers, Office Equipment",HPE
+148,Duke Energy,duke-energy.com,Utilities: Gas and Electric,DUK
+149,Occidental Petroleum,oxy.com,"Mining, Crude-Oil Production",OXY
+150,NRG Energy,nrg.com,Energy,NRG
+151,Amgen,amgen.com,Pharmaceuticals,AMGN
+152,NextEra Energy,nexteraenergy.com,Utilities: Gas and Electric,NEE
+153,Danaher,danaher.com,Medical Products and Equipment,DHR
+154,Gilead Sciences,gilead.com,Pharmaceuticals,GILD
+155,AutoNation,autonation.com,"Automotive Retailing, Services",AN
+156,Kraft Heinz,kraftheinzcompany.com,Food Consumer Products,KHC
+157,Avnet,avnet.com,Wholesalers: Electronics and Office Equipment,AVT
+158,Applied Materials,appliedmaterials.com,Semiconductors and Other Electronic Components,AMAT
+159,Southwest Airlines,southwest.com,Airlines,LUV
+160,Charles Schwab,aboutschwab.com,Securities,SCHW
+161,Baker Hughes,bakerhughes.com,"Oil and Gas Equipment, Services",BKR
+162,McDonald's,mcdonalds.com,Food Services,MCD
+163,Southern Company,southerncompany.com,Utilities: Gas and Electric,SO
+164,Mastercard,mastercard.com,Financial Data Services,MA
+165,Constellation Energy,constellationenergy.com,Energy,CEG
+166,Hartford Financial Services Group,thehartford.com,Insurance: Property and Casualty (Stock),HIG
+167,PG&E,pgecorp.com,Utilities: Gas and Electric,PCG
+168,Coupang,aboutcoupang.com,Internet Services and Retailing,CPNG
+169,EOG Resources,eogresources.com,"Mining, Crude-Oil Production",EOG
+170,Union Pacific,up.com,Railroads,UNP
+171,Rite Aid,riteaid.com,Food & Drug Stores,RADCQ
+172,Macy's,macysinc.com,General Merchandisers,M
+173,Marriott International,marriott.com,"Hotels, Casinos, Resorts",MAR
+174,Lear,lear.com,Motor Vehicles & Parts,LEA
+175,Genuine Parts,genpt.com,Wholesalers: Diversified,GPC
+176,Sherwin-Williams,sherwin.com,Chemicals,SHW
+177,Halliburton,halliburton.com,"Oil and Gas Equipment, Services",HAL
+178,Freeport-McMoRan,fcx.com,"Mining, Crude-Oil Production",FCX
+179,Live Nation Entertainment,livenationentertainment.com,Entertainment,LYV
+180,Marsh & McLennan,marshmclennan.com,Diversified Financials,MMC
+181,Advanced Micro Devices,amd.com,Semiconductors and Other Electronic Components,AMD
+182,First Citizens BancShares,firstcitizens.com,Commercial Banks,FCNCA
+183,WESCO International,wesco.com,Wholesalers: Diversified,WCC
+184,Carrier Global,carrier.com,Industrial Machinery,CARR
+185,Cleveland-Cliffs,clevelandcliffs.com,Metals,CLF
+186,Block,block.xyz,Financial Data Services,SQ
+187,Exelon,exeloncorp.com,Utilities: Gas and Electric,EXC
+188,KKR,kkr.com,Securities,KKR
+189,CDW,cdw.com,Information Technology Services,CDW
+190,Booking Holdings,bookingholdings.com,Internet Services and Retailing,BKNG
+191,Synchrony,synchrony.com,Diversified Financials,SYF
+192,Quanta Services,quantaservices.com,Engineering & Construction,PWR
+193,Jones Lang LaSalle,jll.com,Real estate,JLL
+194,Discover Financial Services,discover.com,Commercial Banks,DFS
+195,Tenet Healthcare,tenethealth.com,Health Care: Medical Facilities,THC
+196,Altria Group,altria.com,Tobacco,MO
+197,Stryker,stryker.com,Medical Products and Equipment,SYK
+198,Kimberly-Clark,kimberly-clark.com,Household and Personal Products,KMB
+199,Waste Management,wm.com,Waste Management,WM
+200,Cheniere Energy,cheniere.com,Pipelines,LNG
+201,Ross Stores,rossstores.com,Specialty Retailers: Apparel,ROST
+202,WestRock,westrock.com,"Packaging, Containers",
+203,General Mills,generalmills.com,Food Consumer Products,GIS
+204,Goodyear Tire & Rubber,goodyear.com,Motor Vehicles & Parts,GT
+205,BJ's Wholesale Club,bjs.com,General Merchandisers,BJ
+206,GE HealthCare Technologies,gehealthcare.com,Medical Products and Equipment,GEHC
+207,Colgate-Palmolive,colgatepalmolive.com,Household and Personal Products,CL
+208,Whirlpool,whirlpoolcorp.com,"Electronics, Electrical Equip.",WHR
+209,L3Harris Technologies,l3harris.com,Aerospace & Defense,LHX
+210,Adobe,adobe.com,Computer Software,ADBE
+211,Becton Dickinson,bd.com,Medical Products and Equipment,BDX
+212,Pioneer Natural Resources,pxd.com,"Mining, Crude-Oil Production",PXD
+213,Cognizant Technology Solutions,cognizant.com,Information Technology Services,CTSH
+214,Murphy USA,murphyusa.com,Specialty Retailers: Other,MUSA
+215,Fiserv,fiserv.com,Financial Data Services,FI
+216,Parker-Hannifin,phstock.com,Industrial Machinery,PH
+217,American Electric Power,aep.com,Utilities: Gas and Electric,AEP
+218,International Paper,internationalpaper.com,"Packaging, Containers",IP
+219,ManpowerGroup,manpowergroup.com,Temporary Help,MAN
+220,Aramark,aramark.com,Diversified Outsourcing Services,ARMK
+221,Steel Dynamics,steeldynamics.com,Metals,STLD
+222,Aflac,aflac.com,"Insurance: Life, Health (stock)",AFL
+223,Reinsurance Group of America,rgare.com,"Insurance: Life, Health (stock)",RGA
+224,Emerson Electric,emerson.com,Industrial Machinery,EMR
+225,State Street,statestreet.com,Commercial Banks,STT
+226,PPG Industries,ppg.com,Chemicals,PPG
+227,United States Steel,ussteel.com,Metals,X
+228,Automatic Data Processing,adp.com,Diversified Outsourcing Services,ADP
+229,Group 1 Automotive,group1auto.com,"Automotive Retailing, Services",GPI
+230,Dominion Energy,dominionenergy.com,Utilities: Gas and Electric,D
+231,BlackRock,blackrock.com,Securities,BLK
+232,Oneok,oneok.com,Pipelines,OKE
+233,C.H. Robinson Worldwide,chrobinson.com,Transportation and Logistics,CHRW
+234,Texas Instruments,ti.com,Semiconductors and Other Electronic Components,TXN
+235,Kohl's,kohls.com,General Merchandisers,KSS
+236,AutoZone,autozone.com,Specialty Retailers: Other,AZO
+237,Lam Research,lamresearch.com,Semiconductors and Other Electronic Components,LRCX
+238,Corteva,corteva.com,Food Production,CTVA
+239,Peter Kiewit Sons',kiewit.com,Engineering & Construction,
+240,Builders FirstSource,bldr.com,"Building Materials, Glass",BLDR
+241,Kyndryl Holdings,kyndryl.com,Information Technology Services,KD
+242,EchoStar,echostar.com,Telecommunications,SATS
+243,American Family Insurance Group,amfam.com,Insurance: Property and Casualty (Stock),
+244,Delek US Holdings,delekus.com,Petroleum Refining,DK
+245,Land O'Lakes,landolakesinc.com,Food Consumer Products,
+246,Sempra,sempra.com,Utilities: Gas and Electric,SRE
+247,Global Partners,globalp.com,Wholesalers: Diversified,GLP
+248,Grainger,grainger.com,Wholesalers: Diversified,GWW
+249,Jacobs Solutions,jacobs.com,Diversified Outsourcing Services,J
+250,Edison International,edisoninvestor.com,Utilities: Gas and Electric,EIX
+251,MGM Resorts International,mgmresorts.com,"Hotels, Casinos, Resorts",MGM
+252,Guardian Life Ins. Co. of America,guardianlife.com,"Insurance: Life, Health (Mutual)",
+253,Illinois Tool Works,itw.com,Industrial Machinery,ITW
+254,Ameriprise Financial,ameriprise.com,Diversified Financials,AMP
+255,PulteGroup,pultegroupinc.com,Homebuilders,PHM
+256,Targa Resources,targaresources.com,Pipelines,TRGP
+257,Ally Financial,ally.com,Diversified Financials,ALLY
+258,BorgWarner,borgwarner.com,Motor Vehicles & Parts,BWA
+259,Estée Lauder,elcompanies.com,Household and Personal Products,EL
+260,Loews,loews.com,Insurance: Property and Casualty (Stock),L
+261,O'Reilly Automotive,oreillyauto.com,Specialty Retailers: Other,ORLY
+262,Markel Group,mklgroup.com,Insurance: Property and Casualty (Stock),MKL
+263,Stanley Black & Decker,stanleyblackanddecker.com,"Home Equipment, Furnishings",SWK
+264,Micron Technology,micron.com,Semiconductors and Other Electronic Components,MU
+265,Fluor,fluor.com,Engineering & Construction,FLR
+266,Leidos Holdings,leidos.com,Information Technology Services,LDOS
+267,Viatris,viatris.com,Pharmaceuticals,VTRS
+268,Kinder Morgan,kindermorgan.com,Pipelines,KMI
+269,Ecolab,ecolab.com,Chemicals,ECL
+270,Baxter International,baxter.com,Medical Products and Equipment,BAX
+271,Devon Energy,devonenergy.com,"Mining, Crude-Oil Production",DVN
+272,Kellanova,kellanova.com,Food Consumer Products,K
+273,Farmers Insurance Exchange,farmers.com,Insurance: Property and Casualty (Mutual),
+274,Casey's General Stores,caseys.com,Specialty Retailers: Other,CASY
+275,IQVIA Holdings,iqvia.com,Health Care: Pharmacy and Other Services,IQV
+276,Republic Services,republicservices.com,Waste Management,RSG
+277,Fox,foxcorporation.com,Entertainment,FOXA
+278,Gap,gapinc.com,Specialty Retailers: Apparel,GPS
+279,Keurig Dr Pepper,keurig.com,Beverages,KDP
+280,Reliance,reliance.com,Metals,RS
+281,Asbury Automotive Group,asburyauto.com,"Automotive Retailing, Services",ABG
+282,Pacific Life,pacificlife.com,"Insurance: Life, Health (stock)",
+283,Vistra,vistracorp.com,Energy,VST
+284,Western & Southern Financial Group,westernsouthern.com,"Insurance: Life, Health (Mutual)",
+285,Andersons,andersonsinc.com,Food Production,ANDE
+286,Nordstrom,nordstrom.com,General Merchandisers,JWN
+287,Omnicom Group,omnicomgroup.com,"Advertising, marketing",OMC
+288,Fidelity National Information Services,fisglobal.com,Financial Data Services,FIS
+289,Consolidated Edison,conedison.com,Utilities: Gas and Electric,ED
+290,CSX,csx.com,Railroads,CSX
+291,AECOM,aecom.com,Engineering & Construction,ACM
+292,Lumen Technologies,lumen.com,Telecommunications,LUMN
+293,Tractor Supply,tractorsupply.com,Specialty Retailers: Other,TSCO
+294,DXC Technology,dxc.com,Information Technology Services,DXC
+295,AGCO,agcocorp.com,Construction and Farm Machinery,AGCO
+296,Sonic Automotive,sonicautomotive.com,"Automotive Retailing, Services",SAH
+297,Intuit,intuit.com,Computer Software,INTU
+298,United Rentals,unitedrentals.com,Equipment Leasing,URI
+299,Universal Health Services,uhs.com,Health Care: Medical Facilities,UHS
+300,Boston Scientific,bostonscientific.com,Medical Products and Equipment,BSX
+301,Otis Worldwide,otis.com,Industrial Machinery,OTIS
+302,Xcel Energy,xcelenergy.com,Utilities: Gas and Electric,XEL
+303,Edward Jones,edwardjones.com,Securities,
+304,Ball,ball.com,"Packaging, Containers",BALL
+305,LKQ,lkqcorp.com,Wholesalers: Diversified,LKQ
+306,Mutual of Omaha,mutualofomaha.com,"Insurance: Life, Health (Mutual)",
+307,Mosaic,mosaicco.com,Chemicals,MOS
+308,Textron,textron.com,Aerospace & Defense,TXT
+309,Labcorp Holdings,labcorp.com,Health Care: Pharmacy and Other Services,LH
+310,Principal Financial,principal.com,"Insurance: Life, Health (stock)",PFG
+311,Regeneron Pharmaceuticals,regeneron.com,Pharmaceuticals,REGN
+312,Raymond James Financial,raymondjames.com,Securities,RJF
+313,Dick's Sporting Goods,dickssportinggoods.com,Specialty Retailers: Other,DKS
+314,Auto-Owners Insurance,auto-owners.com,Insurance: Property and Casualty (Mutual),
+315,Expedia Group,expediagroup.com,Internet Services and Retailing,EXPE
+316,J.B. Hunt Transport Services,jbhunt.com,"Trucking, Truck Leasing",JBHT
+317,M&T Bank,mtb.com,Commercial Banks,MTB
+318,DTE Energy,dteenergy.com,Utilities: Gas and Electric,DTE
+319,AES,aes.com,Utilities: Gas and Electric,AES
+320,Berry Global Group,berryglobal.com,"Packaging, Containers",BERY
+321,Fifth Third Bancorp,53.com,Commercial Banks,FITB
+322,Air Products & Chemicals,airproducts.com,Chemicals,APD
+323,Corning,corning.com,"Electronics, Electrical Equip.",GLW
+324,EMCOR Group,emcorgroup.com,Engineering & Construction,EME
+325,Amphenol,amphenol.com,Network and Other Communications Equipment,APH
+326,Westlake,westlake.com,Chemicals,WLK
+327,DuPont,dupont.com,Chemicals,DD
+328,Liberty Media,libertymedia.com,Entertainment,LSXMA
+329,S&P Global,spglobal.com,Financial Data Services,SPGI
+330,Community Health Systems,chs.net,Health Care: Medical Facilities,CYH
+331,FirstEnergy,firstenergycorp.com,Utilities: Gas and Electric,FE
+332,Unum Group,unum.com,"Insurance: Life, Health (stock)",UNM
+333,Henry Schein,henryschein.com,Wholesalers: Health Care,HSIC
+334,Western Digital,westerndigital.com,"Computers, Office Equipment",WDC
+335,Analog Devices,analog.com,Semiconductors and Other Electronic Components,ADI
+336,Conagra Brands,conagrabrands.com,Food Consumer Products,CAG
+337,Citizens Financial Group,citizensbank.com,Commercial Banks,CFG
+338,Norfolk Southern,norfolksouthern.com,Railroads,NSC
+339,Entergy,entergy.com,Utilities: Gas and Electric,ETR
+340,W.R. Berkley,berkley.com,Insurance: Property and Casualty (Stock),WRB
+341,DaVita,davita.com,Health Care: Medical Facilities,DVA
+342,Northern Trust,northerntrust.com,Commercial Banks,NTRS
+343,Hormel Foods,hormelfoods.com,Food Consumer Products,HRL
+344,Crown Holdings,crowncork.com,"Packaging, Containers",CCK
+345,Avis Budget Group,avisbudgetgroup.com,"Automotive Retailing, Services",CAR
+346,Wayfair,wayfair.com,Internet Services and Retailing,W
+347,MasTec,mastec.com,Engineering & Construction,MTZ
+348,Eversource Energy,eversource.com,Utilities: Gas and Electric,ES
+349,Newmont,newmont.com,"Mining, Crude-Oil Production",NEM
+350,Ryder System,ryder.com,Transportation and Logistics,R
+351,Fidelity National Financial,fnf.com,Insurance: Property and Casualty (Stock),FNF
+352,Molson Coors Beverage,molsoncoors.com,Beverages,TAP
+353,Caesars Entertainment,caesars.com,"Hotels, Casinos, Resorts",CZR
+354,Lincoln National,lincolnfinancial.com,"Insurance: Life, Health (stock)",LNC
+355,VF,vfc.com,Apparel,VFC
+356,International Flavors & Fragrances,iff.com,Chemicals,IFF
+357,Huntington Ingalls Industries,hii.com,Aerospace & Defense,HII
+358,Advance Auto Parts,advanceautoparts.com,Specialty Retailers: Other,AAP
+359,Public Service Enterprise Group,pseg.com,Utilities: Gas and Electric,PEG
+360,Ulta Beauty,ulta.com,Specialty Retailers: Other,ULTA
+361,Hershey,thehersheycompany.com,Food Consumer Products,HSY
+362,Chewy,chewy.com,Internet Services and Retailing,CHWY
+363,American Tower,americantower.com,Real estate,AMT
+364,Mohawk Industries,mohawkind.com,"Home Equipment, Furnishings",MHK
+365,Assurant,assurant.com,Insurance: Property and Casualty (Stock),AIZ
+366,Thor Industries,thorindustries.com,Motor Vehicles & Parts,THO
+367,Graybar Electric,graybar.com,Wholesalers: Diversified,
+368,Yum China Holdings,yumchina.com,Food Services,YUMC
+369,Celanese,celanese.com,Chemicals,CE
+370,Qurate Retail,qurateretail.com,Internet Services and Retailing,QRTEA
+371,Williams,williams.com,Pipelines,WMB
+372,Interpublic Group,interpublic.com,"Advertising, marketing",IPG
+373,Ovintiv,ovintiv.com,"Mining, Crude-Oil Production",OVV
+374,Icahn Enterprises,ielp.com,Diversified Financials,IEP
+375,Huntington Bancshares,huntington.com,Commercial Banks,HBAN
+376,Erie Insurance Group,erieinsurance.com,Insurance: Property and Casualty (Mutual),
+377,Carvana,carvana.com,"Automotive Retailing, Services",CVNA
+378,Hess,hess.com,"Mining, Crude-Oil Production",HES
+379,Dana,dana.com,Motor Vehicles & Parts,DAN
+380,Alcoa,alcoa.com,Metals,AA
+381,Equitable Holdings,equitableholdings.com,"Insurance: Life, Health (stock)",EQH
+382,KLA,kla.com,Semiconductors and Other Electronic Components,KLAC
+383,Darden Restaurants,darden.com,Food Services,DRI
+384,Autoliv,autoliv.com,Motor Vehicles & Parts,ALV
+385,Alaska Air Group,alaskaair.com,Airlines,ALK
+386,KeyCorp,key.com,Commercial Banks,KEY
+387,Las Vegas Sands,sands.com,"Hotels, Casinos, Resorts",LVS
+388,Owens & Minor,owens-minor.com,Wholesalers: Health Care,OMI
+389,Hilton Worldwide Holdings,hilton.com,"Hotels, Casinos, Resorts",HLT
+390,Ebay,ebay.com,Internet Services and Retailing,EBAY
+391,Arthur J. Gallagher,ajg.com,Diversified Financials,AJG
+392,LPL Financial Holdings,lpl.com,Securities,LPLA
+393,Cincinnati Financial,cinfin.com,Insurance: Property and Casualty (Stock),CINF
+394,Toll Brothers,tollbrothers.com,Homebuilders,TOL
+395,Motorola Solutions,motorolasolutions.com,Network and Other Communications Equipment,MSI
+396,Airbnb,airbnb.com,Internet Services and Retailing,ABNB
+397,Intercontinental Exchange,ice.com,Securities,ICE
+398,News Corp.,newscorp.com,"Publishing, Printing",NWSA
+399,Chipotle Mexican Grill,chipotle.com,Food Services,CMG
+400,Vertex Pharmaceuticals,vrtx.com,Pharmaceuticals,VRTX
+401,Biogen,biogen.com,Pharmaceuticals,BIIB
+402,GXO Logistics,gxo.com,Transportation and Logistics,GXO
+403,SpartanNash,spartannash.com,Wholesalers: Food and Grocery,SPTN
+404,Burlington Stores,burlingtoninvestors.com,Specialty Retailers: Apparel,BURL
+405,Thrivent Financial for Lutherans,thrivent.com,"Insurance: Life, Health (Mutual)",
+406,NVR,nvrinc.com,Homebuilders,NVR
+407,Owens Corning,owenscorning.com,"Building Materials, Glass",OC
+407,Westinghouse Air Brake Technologies,wabteccorp.com,Industrial Machinery,WAB
+409,Oshkosh,oshkoshcorp.com,Construction and Farm Machinery,OSK
+410,Global Payments,globalpaymentsinc.com,Financial Data Services,GPN
+411,Lululemon athletica,lululemon.com,Specialty Retailers: Apparel,LULU
+412,Albemarle,albemarle.com,Chemicals,ALB
+413,JetBlue Airways,jetblue.com,Airlines,JBLU
+414,Seaboard,seaboardcorp.com,Food Production,SEB
+415,Constellation Brands,cbrands.com,Beverages,STZ
+416,Graphic Packaging Holding,graphicpkg.com,"Packaging, Containers",GPK
+417,Hertz Global Holdings,hertz.com,"Automotive Retailing, Services",HTZ
+418,FM Global,fmglobal.com,Insurance: Property and Casualty (Stock),
+419,Campbell Soup,campbellsoupcompany.com,Food Consumer Products,CPB
+420,Expeditors Intl. of Washington,expeditors.com,Transportation and Logistics,EXPD
+421,A-Mark Precious Metals,amark.com,Wholesalers: Diversified,AMRK
+422,Booz Allen Hamilton Holding,boozallen.com,Information Technology Services,BAH
+423,Quest Diagnostics,questdiagnostics.com,Health Care: Pharmacy and Other Services,DGX
+424,Altice USA,alticeusa.com,Telecommunications,ATUS
+425,PVH,pvh.com,Apparel,PVH
+426,Eastman Chemical,eastman.com,Chemicals,EMN
+427,Insight Enterprises,insight.com,Information Technology Services,NSIT
+428,Regions Financial,regions.com,Commercial Banks,RF
+429,Beacon Roofing Supply,becn.com,Wholesalers: Diversified,BECN
+430,Rockwell Automation,rockwellautomation.com,"Electronics, Electrical Equip.",ROK
+431,Polaris,polaris.com,Transportation Equipment,PII
+432,ServiceNow,servicenow.com,Computer Software,NOW
+433,Sanmina,sanmina.com,Semiconductors and Other Electronic Components,SANM
+434,UGI,ugicorp.com,Utilities: Gas and Electric,UGI
+435,WEC Energy Group,wecenergygroup.com,Utilities: Gas and Electric,WEC
+437,Cintas,cintas.com,Diversified Outsourcing Services,CTAS
+438,Commercial Metals,cmc.com,Metals,CMC
+439,Continental Resources,clr.com,"Mining, Crude-Oil Production",CLR
+440,Chesapeake Energy,chk.com,"Mining, Crude-Oil Production",CHK
+441,CenterPoint Energy,centerpointenergy.com,Utilities: Gas and Electric,CNP
+442,NGL Energy Partners,nglenergypartners.com,Pipelines,NGL
+443,DoorDash,doordash.com,Internet Services and Retailing,DASH
+444,NOV,nov.com,"Oil and Gas Equipment, Services",NOV
+445,Zoetis,zoetis.com,Pharmaceuticals,ZTS
+446,J.M. Smucker,jmsmucker.com,Food Consumer Products,SJM
+447,Microchip Technology,microchip.com,Semiconductors and Other Electronic Components,MCHP
+448,Dover,dovercorporation.com,Industrial Machinery,DOV
+449,Diamondback Energy,diamondbackenergy.com,"Mining, Crude-Oil Production",FANG
+450,Avery Dennison,averydennison.com,"Packaging, Containers",AVY
+451,PPL,pplweb.com,Utilities: Gas and Electric,PPL
+452,ON Semiconductor,onsemi.com,Semiconductors and Other Electronic Components,ON
+453,ARKO,arkocorp.com,Specialty Retailers: Other,ARKO
+454,Par Pacific Holdings,parpacific.com,Petroleum Refining,PARR
+455,APA,apacorp.com,"Mining, Crude-Oil Production",APA
+456,Equinix,equinix.com,Real estate,EQIX
+457,New York Community Bancorp,mynycb.com,Commercial Banks,NYCB
+458,Foot Locker,footlocker.com,Specialty Retailers: Apparel,FL
+459,Ingredion,ingredion.com,Food Production,INGR
+460,Newell Brands,newellbrands.com,"Home Equipment, Furnishings",NWL
+461,ABM Industries,abm.com,Diversified Outsourcing Services,ABM
+462,Securian Financial Group,securian.com,"Insurance: Life, Health (stock)",
+463,Prologis,prologis.com,Real estate,PLD
+464,Blackstone,blackstone.com,Diversified Financials,BX
+465,Skechers U.S.A.,skechers.com,Apparel,SKX
+466,Masco,masco.com,"Home Equipment, Furnishings",MAS
+467,Rush Enterprises,rushenterprises.com,"Automotive Retailing, Services",RUSHB
+468,Franklin Resources,franklinresources.com,Securities,BEN
+469,ODP,theodpcorp.com,Specialty Retailers: Other,ODP
+470,American Financial Group,afginc.com,Insurance: Property and Casualty (Stock),AFG
+471,Packaging Corp. of America,packagingcorp.com,"Packaging, Containers",PKG
+472,Vulcan Materials,vulcanmaterials.com,"Building Materials, Glass",VMC
+473,Interactive Brokers Group,interactivebrokers.com,Securities,IBKR
+474,Williams-Sonoma,williams-sonomainc.com,Specialty Retailers: Other,WSM
+475,XPO,xpo.com,Transportation and Logistics,XPO
+476,Weyerhaeuser,weyerhaeuser.com,Forest and Paper Products,WY
+477,Genworth Financial,genworth.com,"Insurance: Life, Health (stock)",GNW
+478,CMS Energy,cmsenergy.com,Utilities: Gas and Electric,CMS
+479,Science Applications International,saic.com,Information Technology Services,SAIC
+480,Jefferies Financial Group,jefferies.com,Diversified Financials,JEF
+481,Bath & Body Works,bbwinc.com,Specialty Retailers: Other,BBWI
+482,Electronic Arts,ea.com,Entertainment,EA
+483,Taylor Morrison Home,taylormorrison.com,Homebuilders,TMHC
+484,Zimmer Biomet Holdings,zimmerbiomet.com,Medical Products and Equipment,ZBH
+485,Clorox,thecloroxcompany.com,Household and Personal Products,CLX
+486,Xylem,xylem.com,Industrial Machinery,XYL
+487,Voya Financial,voya.com,Diversified Financials,VOYA
+488,Fastenal,fastenal.com,Wholesalers: Diversified,FAST
+489,Watsco,watsco.com,Wholesalers: Diversified,WSO
+490,Workday,workday.com,Computer Software,WDAY
+491,Old Republic International,oldrepublic.com,Insurance: Property and Casualty (Stock),ORI
+492,RPM International,rpminc.com,Chemicals,RPM
+493,UFP Industries,ufpi.com,"Building Materials, Glass",UFPI
+494,Ameren,ameren.com,Utilities: Gas and Electric,AEE
+495,Knight-Swift Transportation Hldgs.,knight-swift.com,"Trucking, Truck Leasing",KNX
+496,Monster Beverage,monsterbevcorp.com,Beverages,MNST
+497,Intuitive Surgical,intuitive.com,Medical Products and Equipment,ISRG
+498,Super Micro Computer,supermicro.com,"Computers, Office Equipment",SMCI
+499,Concentrix,concentrix.com,Information Technology Services,CNXC
+500,O-I Glass,o-i.com,"Packaging, Containers",OI
+501,Yum Brands,yum.com,Food Services,YUM
+502,Domtar,domtar.com,Forest and Paper Products,
+503,CommScope Holding,commscope.com,Network and Other Communications Equipment,COMM
+504,Post Holdings,postholdings.com,Food Consumer Products,POST
+505,Crown Castle,crowncastle.com,Real estate,CCI
+506,Avantor,avantorsciences.com,"Scientific,Photographic and  Control Equipment",AVTR
+507,KBR,kbr.com,Information Technology Services,KBR
+508,Opendoor Technologies,opendoor.com,Internet Services and Retailing,OPEN
+509,APi Group,apigroupcorp.com,Engineering & Construction,APG
+510,EQT,eqt.com,Energy,EQT
+511,EnLink Midstream,enlink.com,Pipelines,ENLC
+512,Palo Alto Networks,paloaltonetworks.com,Network and Other Communications Equipment,PANW
+513,Xerox Holdings,xerox.com,"Computers, Office Equipment",XRX
+514,Ingersoll Rand,irco.com,Industrial Machinery,IR
+515,Dillard's,dillards.com,General Merchandisers,DDS
+516,Martin Marietta Materials,martinmarietta.com,"Building Materials, Glass",MLM
+517,Vertiv Holdings,vertiv.com,"Electronics, Electrical Equip.",VRT
+518,Moderna,modernatx.com,Pharmaceuticals,MRNA
+519,Boise Cascade,bc.com,Wholesalers: Diversified,BCC
+520,Sprouts Farmers Market,sprouts.com,Food & Drug Stores,SFM
+521,Agilent Technologies,agilent.com,"Scientific,Photographic and  Control Equipment",A
+521,Olin,olin.com,Chemicals,OLN
+523,Darling Ingredients,darlingii.com,Food Production,DAR
+524,Sonoco Products,sonoco.com,"Packaging, Containers",SON
+525,CACI International,caci.com,Information Technology Services,CACI
+526,Core & Main,coreandmain.com,Wholesalers: Diversified,CNM
+527,Marathon Oil,marathonoil.com,"Mining, Crude-Oil Production",MRO
+528,Hyatt Hotels,hyatt.com,"Hotels, Casinos, Resorts",H
+529,Select Medical Holdings,selectmedicalholdings.com,Health Care: Medical Facilities,SEM
+530,McCormick,mccormickcorporation.com,Food Consumer Products,MKC
+531,Tapestry,tapestry.com,Apparel,TPR
+532,Coca-Cola Consolidated,cokeconsolidated.com,Beverages,COKE
+533,Howmet Aerospace,howmet.com,Aerospace & Defense,HWM
+534,Welltower,welltower.com,Real estate,WELL
+535,CF Industries Holdings,cfindustries.com,Chemicals,CF
+536,Ametek,ametek.com,"Scientific,Photographic and  Control Equipment",AME
+537,TransDigm Group,transdigm.com,Aerospace & Defense,TDG
+538,Wynn Resorts,wynnresorts.com,"Hotels, Casinos, Resorts",WYNN
+539,Southwestern Energy,swn.com,"Mining, Crude-Oil Production",SWN
+540,Amkor Technology,amkor.com,Semiconductors and Other Electronic Components,AMKR
+541,Insperity,insperity.com,Diversified Outsourcing Services,NSP
+542,Patterson,pattersoncompanies.com,Wholesalers: Health Care,PDCO
+543,T. Rowe Price,troweprice.com,Securities,TROW
+544,Ralph Lauren,ralphlauren.com,Apparel,RL
+545,KB Home,kbhome.com,Homebuilders,KBH
+546,Brunswick,brunswick.com,Transportation Equipment,BC
+547,Robert Half,roberthalf.com,Temporary Help,RHI
+548,PENN Entertainment,pennentertainment.com,"Hotels, Casinos, Resorts",PENN
+549,NetApp,netapp.com,"Computers, Office Equipment",NTAP
+550,Organon,organon.com,Pharmaceuticals,OGN
+551,Petco Health and Wellness,petco.com,Specialty Retailers: Other,WOOF
+552,Regal Rexnord,regalrexnord.com,"Electronics, Electrical Equip.",RRX
+553,Resideo Technologies,resideo.com,"Building Materials, Glass",REZI
+554,Camping World Holdings,campingworld.com,"Automotive Retailing, Services",CWH
+555,Huntsman,huntsman.com,Chemicals,HUN
+556,Victoria's Secret,victoriassecretandco.com,Specialty Retailers: Apparel,VSCO
+557,Levi Strauss,levistrauss.com,Apparel,LEVI
+558,Roper Technologies,ropertech.com,Computer Software,ROP
+559,Academy Sports and Outdoors,academy.com,Specialty Retailers: Other,ASO
+560,Meritage Homes,meritagehomes.com,Homebuilders,MTH
+561,American Axle & Manufacturing,aam.com,Motor Vehicles & Parts,AXL
+562,Fortive,fortive.com,"Electronics, Electrical Equip.",FTV
+563,Nasdaq,nasdaq.com,Securities,NDAQ
+564,Broadridge Financial Solutions,broadridge.com,Financial Data Services,BR
+565,Spirit AeroSystems Holdings,spiritaero.com,Aerospace & Defense,SPR
+566,Warner Music Group,wmg.com,Entertainment,WMG
+567,Chemours,chemours.com,Chemicals,CC
+568,ADT,adt.com,Diversified Outsourcing Services,ADT
+569,Edwards Lifesciences,edwards.com,Medical Products and Equipment,EW
+570,First American Financial,firstam.com,Insurance: Property and Casualty (Stock),FAF
+571,Hanover Insurance Group,hanover.com,Insurance: Property and Casualty (Stock),THG
+572,Silgan Holdings,silganholdings.com,"Packaging, Containers",SLGN
+573,Endeavor Group Holdings,endeavorco.com,Entertainment,EDR
+574,Moody's,moodys.com,Financial Data Services,MCO
+575,Coterra Energy,coterra.com,"Mining, Crude-Oil Production",CTRA
+576,Gartner,gartner.com,Information Technology Services,IT
+577,Under Armour,underarmour.com,Apparel,UAA
+578,Ingles Markets,ingles-markets.com,Food & Drug Stores,IMKTA
+579,Church & Dwight,churchdwight.com,Household and Personal Products,CHD
+580,Old Dominion Freight Line,odfl.com,"Trucking, Truck Leasing",ODFL
+581,U-Haul Holding,uhaul.com,"Trucking, Truck Leasing",UHAL
+582,Oscar Health,hioscar.com,Health Care: Insurance and Managed Care,OSCR
+583,Arista Networks,arista.com,Network and Other Communications Equipment,ANET
+584,Synopsys,synopsys.com,Computer Software,SNPS
+585,Harley-Davidson,harley-davidson.com,Transportation Equipment,HOG
+586,Frontier Communications,frontier.com,Telecommunications,FYBR
+587,Primoris Services,prim.com,Engineering & Construction,PRIM
+588,Carlisle,carlisle.com,"Building Materials, Glass",CSL
+589,Simon Property Group,simon.com,Real estate,SPG
+590,Hanesbrands,hanes.com,Apparel,HBI
+591,Anywhere Real Estate,anywhere.re,Real estate,HOUS
+592,Teledyne Technologies,teledyne.com,Aerospace & Defense,TDY
+593,CME Group,cmegroup.com,Securities,CME
+594,Juniper Networks,juniper.net,Network and Other Communications Equipment,JNPR
+595,Coty,coty.com,Household and Personal Products,COTY
+596,Pool,poolcorp.com,Wholesalers: Diversified,POOL
+597,Evergy,evergy.com,Utilities: Gas and Electric,EVRG
+598,Marvell Technology,marvell.com,Semiconductors and Other Electronic Components,MRVL
+599,NiSource,nisource.com,Utilities: Gas and Electric,NI
+600,SS&C Technologies Holdings,ssctech.com,Computer Software,SSNC
+601,Schneider National,schneider.com,Transportation and Logistics,SNDR
+602,Autodesk,autodesk.com,Computer Software,ADSK
+603,Sealed Air,sealedair.com,"Packaging, Containers",SEE
+604,Iron Mountain,ironmountain.com,Diversified Outsourcing Services,IRM
+605,Digital Realty Trust,digitalrealty.com,Real estate,DLR
+606,Keysight Technologies,keysight.com,"Scientific,Photographic and  Control Equipment",KEYS
+607,Globe Life,globelifeinsurance.com,"Insurance: Life, Health (stock)",GL
+608,Parsons,parsons.com,Aerospace & Defense,PSN
+609,Mattel,mattel.com,"Toys, Sporting Goods",MAT
+610,Southwest Gas Holdings,swgasholdings.com,Utilities: Gas and Electric,SWX
+611,CUNA Mutual Group (TruStage),cunamutual.com,"Insurance: Life, Health (stock)",
+612,Clean Harbors,cleanharbors.com,Waste Management,CLH
+613,Cornerstone Building Brands,cornerstonebuildingbrands.com,"Building Materials, Glass",
+614,Hubbell,hubbell.com,"Electronics, Electrical Equip.",HUBB
+615,Spirit Airlines,spirit.com,Airlines,SAVE
+616,Lamb Weston Holdings,lambweston.com,Food Consumer Products,LW
+617,Take-Two Interactive Software,take2games.com,Entertainment,TTWO
+618,GMS,gms.com,Wholesalers: Diversified,GMS
+619,Penn Mutual Life Insurance,pennmutual.com,"Insurance: Life, Health (stock)",
+620,Landstar System,landstar.com,"Trucking, Truck Leasing",LSTR
+621,Host Hotels & Resorts,hosthotels.com,Real estate,HST
+622,Fortinet,fortinet.com,Computer Software,FTNT
+623,OneMain Holdings,onemainfinancial.com,Diversified Financials,OMF
+624,GameStop,gamestop.com,Specialty Retailers: Other,GME
+625,Equifax,equifax.com,Financial Data Services,EFX
+626,American Eagle Outfitters,aeo-inc.com,Specialty Retailers: Apparel,AEO
+627,Comerica,comerica.com,Commercial Banks,CMA
+628,Greif,greif.com,"Packaging, Containers",GEF
+629,Comfort Systems USA,comfortsystemsusa.com,Engineering & Construction,FIX
+630,TopBuild,topbuild.com,Engineering & Construction,BLD
+631,Bread Financial Holdings,breadfinancial.com,Financial Data Services,BFH
+632,Coherent,coherent.com,Semiconductors and Other Electronic Components,COHR
+633,Telephone & Data Systems,tdsinc.com,Telecommunications,TDS
+634,Stifel Financial,stifel.com,Securities,SF
+635,Urban Outfitters,urbn.com,Specialty Retailers: Apparel,URBN
+636,Terex,terex.com,Construction and Farm Machinery,TEX
+637,Ryerson Holding,ryerson.com,Metals,RYI
+638,Snap-on,snapon.com,Industrial Machinery,SNA
+639,Flowers Foods,flowersfoods.com,Food Consumer Products,FLO
+640,First Horizon,firsthorizon.com,Commercial Banks,FHN
+641,Paychex,paychex.com,Diversified Outsourcing Services,PAYX
+642,Hasbro,hasbro.com,"Toys, Sporting Goods",HAS
+643,Sentry Insurance Group,sentry.com,Insurance: Property and Casualty (Mutual),
+644,Ares Management,aresmgmt.com,Securities,ARES
+645,Lennox International,lennox.com,Industrial Machinery,LII
+646,Peabody Energy,peabodyenergy.com,"Mining, Crude-Oil Production",BTU
+647,Kemper,kemper.com,Insurance: Property and Casualty (Stock),KMPR
+648,Nexstar Media Group,nexstar.tv,Entertainment,NXST
+649,TelevisaUnivision,televisaunivision.com,Entertainment,
+650,Tempur Sealy International,tempursealy.com,"Home Equipment, Furnishings",TPX
+651,TriNet Group,trinet.com,Diversified Outsourcing Services,TNET
+652,Worthington Enterprises,worthingtonenterprises.com,Metals,WOR
+653,Maximus,maximus.com,Information Technology Services,MMS
+654,Compass,compass.com,Internet Services and Retailing,COMP
+655,Brink's,brinks.com,Diversified Outsourcing Services,BCO
+656,Kelly Services,kellyservices.com,Temporary Help,KELYA
+657,Navient,navient.com,Diversified Financials,NAVI
+658,Puget Energy,pugetenergy.com,Utilities: Gas and Electric,
+659,AMC Entertainment Holdings,amctheatres.com,Entertainment,AMC
+660,Encompass Health,encompasshealth.com,Health Care: Medical Facilities,EHC
+661,Skyworks Solutions,skyworksinc.com,Semiconductors and Other Electronic Components,SWKS
+662,Timken,timken.com,Industrial Machinery,TKR
+663,Liberty Energy,libertyenergy.com,"Oil and Gas Equipment, Services",LBRT
+664,Marriott Vacations Worldwide,marriottvacationsworldwide.com,"Hotels, Casinos, Resorts",VAC
+665,Leggett & Platt,leggett.com,"Home Equipment, Furnishings",LEG
+666,Big Lots,biglots.com,Specialty Retailers: Other,BIG
+667,Weis Markets,weismarkets.com,Food & Drug Stores,WMK
+668,Pinnacle West Capital,pinnaclewest.com,Utilities: Gas and Electric,PNW
+669,EPAM Systems,epam.com,Information Technology Services,EPAM
+670,Antero Resources,anteroresources.com,"Mining, Crude-Oil Production",AR
+671,Bloomin' Brands,bloominbrands.com,Food Services,BLMN
+672,MDU Resources Group,mdu.com,Energy,MDU
+673,MDC Holdings,mdcholdings.com,Homebuilders,
+674,Texas Roadhouse,texasroadhouse.com,Food Services,TXRH
+675,Mercury General,mercuryinsurance.com,Insurance: Property and Casualty (Stock),MCY
+676,Fortune Brands Innovations,fbin.com,"Building Materials, Glass",FBIN
+677,Zions Bancorp.,zionsbancorporation.com,Commercial Banks,ZION
+678,JELD-WEN Holding,jeld-wen.com,"Building Materials, Glass",JELD
+679,Snap,snap.com,Internet Services and Retailing,SNAP
+680,Zebra Technologies,zebra.com,"Electronics, Electrical Equip.",ZBRA
+681,Agilon Health,agilonhealth.com,Health Care: Pharmacy and Other Services,AGL
+682,Toro,thetorocompany.com,Construction and Farm Machinery,TTC
+683,Zoom Video Communications,zoom.com,Computer Software,ZM
+684,Tetra Tech,tetratech.com,Engineering & Construction,TTEK
+685,Public Storage,publicstorage.com,Real estate,PSA
+686,Illumina,illumina.com,"Scientific,Photographic and  Control Equipment",ILMN
+687,Ventas,ventasreit.com,Real estate,VTR
+688,FMC,fmc.com,Chemicals,FMC
+689,ArcBest,arcb.com,"Trucking, Truck Leasing",ARCB
+690,Domino's Pizza,dominos.com,Food Services,DPZ
+691,ASGN,asgn.com,Diversified Outsourcing Services,ASGN
+692,Rivian Automotive,rivian.com,Motor Vehicles & Parts,RIVN
+693,Elanco Animal Health,elanco.com,Pharmaceuticals,ELAN
+694,Graham Holdings,ghco.com,Education,GHC
+695,Floor & Decor Holdings,flooranddecor.com,Specialty Retailers: Other,FND
+696,Applied Industrial Technologies,applied.com,Wholesalers: Diversified,AIT
+697,PriceSmart,pricesmart.com,General Merchandisers,PSMT
+698,Lyft,lyft.com,Internet Services and Retailing,LYFT
+699,Ciena,ciena.com,Network and Other Communications Equipment,CIEN
+700,IAC,iac.com,Internet Services and Retailing,IAC
+701,Country Financial,countryfinancial.com,Insurance: Property and Casualty (Mutual),
+702,Western Union,westernunion.com,Financial Data Services,WU
+703,Flowserve,flowserve.com,Industrial Machinery,FLS
+704,Western Alliance Bancorp.,westernalliancebancorporation.com,Commercial Banks,WAL
+705,Option Care Health,optioncarehealth.com,Health Care: Pharmacy and Other Services,OPCH
+706,SiteOne Landscape Supply,siteone.com,Wholesalers: Diversified,SITE
+707,Topgolf Callaway Brands,topgolfcallawaybrands.com,"Toys, Sporting Goods",MODG
+708,eXp World Holdings,expworldholdings.com,Real estate,EXPI
+709,Abercrombie & Fitch,abercrombie.com,Specialty Retailers: Apparel,ANF
+710,Atmos Energy,atmosenergy.com,Utilities: Gas and Electric,ATO
+711,Catalent,catalent.com,Pharmaceuticals,CTLT
+712,Brown & Brown,bbinsurance.com,Insurance: Property and Casualty (Stock),BRO
+713,GoDaddy,godaddy.com,Internet Services and Retailing,GDDY
+714,American Water Works,amwater.com,Utilities: Gas and Electric,AWK
+715,Selective Insurance Group,selective.com,Insurance: Property and Casualty (Stock),SIGI
+717,Advantage Solutions,advantagesolutions.net,"Advertising, marketing",ADV
+718,ResMed,resmed.com,Medical Products and Equipment,RMD
+719,Splunk,splunk.com,Computer Software,
+720,Plexus,plexus.com,Semiconductors and Other Electronic Components,PLXS
+721,Hub Group,hubgroup.com,Transportation and Logistics,HUBG
+722,Lincoln Electric Holdings,lincolnelectric.com,Industrial Machinery,LECO
+723,NCR Atleos,ncratleos.com,Financial Data Services,NATL
+724,Calumet,calumetspecialty.com,Petroleum Refining,CLMT
+725,Dycom Industries,dycomind.com,Engineering & Construction,DY
+726,Valmont Industries,valmont.com,Metals,VMI
+727,ATI,atimaterials.com,Metals,ATI
+728,Twilio,twilio.com,Internet Services and Retailing,TWLO
+729,CNO Financial Group,cnoinc.com,"Insurance: Life, Health (stock)",CNO
+730,Patterson-UTI Energy,patenergy.com,"Oil and Gas Equipment, Services",PTEN
+731,Brinker International,brinker.com,Food Services,EAT
+732,Charles River Laboratories International,criver.com,Health Care: Pharmacy and Other Services,CRL
+733,Hyster-Yale,hyster-yale.com,Industrial Machinery,HY
+734,Brighthouse Financial,brighthousefinancial.com,"Insurance: Life, Health (stock)",BHF
+735,Service Corp. International,sci-corp.com,Miscellaneous,SCI
+736,CrossAmerica Partners,crossamericapartners.com,"Oil and Gas Equipment, Services",CAPL
+737,Cadence,cadence.com,Computer Software,CDNS
+738,MillerKnoll,millerknoll.com,"Home Equipment, Furnishings",MLKN
+739,Realty Income,realtyincome.com,Real estate,O
+740,Middleby,middleby.com,Industrial Machinery,MIDD
+741,M/I Homes,mihomes.com,Homebuilders,MHO
+742,Hologic,hologic.com,Medical Products and Equipment,HOLX
+743,Alliant Energy,alliantenergy.com,Utilities: Gas and Electric,LNT
+744,Generac Holdings,generac.com,Industrial Machinery,GNRC
+745,MSC Industrial Direct,mscdirect.com,Wholesalers: Diversified,MSM
+746,Rocket Companies,rocketcompanies.com,Diversified Financials,RKT
+747,Upbound Group,upbound.com,Specialty Retailers: Other,UPBD
+748,East West Bancorp,eastwestbank.com,Commercial Banks,EWBC
+749,Hilton Grand Vacations,hgv.com,"Hotels, Casinos, Resorts",HGV
+750,Grocery Outlet Holding,groceryoutlet.com,Food & Drug Stores,GO
+751,Dentsply Sirona,dentsplysirona.com,Medical Products and Equipment,XRAY
+752,V2X,gov2x.com,Aerospace & Defense,VVX
+753,Crocs,crocs.com,Apparel,CROX
+754,Spectrum Brands Holdings,spectrumbrands.com,Household and Personal Products,SPB
+755,Visteon,visteon.com,Motor Vehicles & Parts,VC
+756,Acuity Brands,acuitybrands.com,"Electronics, Electrical Equip.",AYI
+757,Greenbrier,gbrx.com,Transportation Equipment,GBX
+758,Webster Financial,websterbank.com,Commercial Banks,WBS
+759,Cabot,cabotcorp.com,Chemicals,CBT
+760,RXO,rxo.com,"Trucking, Truck Leasing",RXO
+761,Chord Energy,chordenergy.com,"Mining, Crude-Oil Production",CHRD
+762,Popular,popular.com,Commercial Banks,BPOP
+763,Garrett Motion,garrettmotion.com,Motor Vehicles & Parts,GTX
+764,Tutor Perini,tutorperini.com,Engineering & Construction,TPC
+765,Copart,copart.com,"Automotive Retailing, Services",CPRT
+766,Toast,toasttab.com,Financial Data Services,TOST
+767,Align Technology,aligntech.com,Medical Products and Equipment,ALGN
+768,A.O. Smith,aosmith.com,"Electronics, Electrical Equip.",AOS
+769,TransUnion,transunion.com,Financial Data Services,TRU
+770,NCR Voyix,ncrvoyix.com,Computer Software,VYX
+771,Akamai Technologies,akamai.com,Internet Services and Retailing,AKAM
+772,Trimble,trimble.com,"Electronics, Electrical Equip.",TRMB
+773,Medical Mutual of Ohio,medmutual.com,"Insurance: Life, Health (Mutual)",
+774,AMN Healthcare Services,amnhealthcare.com,Health Care: Pharmacy and Other Services,AMN
+775,Mettler-Toledo International,mt.com,"Scientific,Photographic and  Control Equipment",MTD
+776,ScanSource,scansource.com,Wholesalers: Electronics and Office Equipment,SCSC
+777,LCI Industries,lci1.com,Motor Vehicles & Parts,LCII
+778,Cboe Global Markets,cboe.com,Securities,CBOE
+779,Diebold Nixdorf,dieboldnixdorf.com,"Computers, Office Equipment",DBD
+780,ChampionX,championx.com,"Oil and Gas Equipment, Services",CHX
+781,Corpay,fleetcor.com,Financial Data Services,CPAY
+782,iHeartMedia,iheartmedia.com,Entertainment,IHRT
+783,Travel + Leisure,travelandleisureco.com,"Hotels, Casinos, Resorts",TNL
+784,Dream Finders Homes,dreamfindershomes.com,Homebuilders,DFH
+785,Boyd Gaming,boydgaming.com,"Hotels, Casinos, Resorts",BYD
+786,NLV Financial,nationallife.com,"Insurance: Life, Health (stock)",
+787,Ensign Group,ensigngroup.net,Health Care: Medical Facilities,ENSG
+788,Sally Beauty Holdings,sallybeautyholdings.com,Specialty Retailers: Other,SBH
+789,Conduent,conduent.com,Diversified Outsourcing Services,CNDT
+790,Sylvamo,sylvamo.com,Forest and Paper Products,SLVM
+791,Tri Pointe Homes,tripointehomes.com,Homebuilders,TPH
+792,EnerSys,enersys.com,"Electronics, Electrical Equip.",ENS
+793,Incyte,incyte.com,Pharmaceuticals,INCY
+794,Century Communities,centurycommunities.com,Homebuilders,CCS
+795,Rithm Capital,rithmcap.com,Real estate,RITM
+796,Euronet Worldwide,euronetworldwide.com,Financial Data Services,EEFT
+797,Hawaiian Electric Industries,hei.com,Utilities: Gas and Electric,HE
+798,DraftKings,draftkings.com,"Hotels, Casinos, Resorts",DKNG
+799,IDEXX Laboratories,idexx.com,Medical Products and Equipment,IDXX
+800,MYR Group,myrgroup.com,Engineering & Construction,MYRG
+801,Deckers Outdoor,deckers.com,Apparel,DECK
+802,DexCom,dexcom.com,Medical Products and Equipment,DXCM
+803,MKS Instruments,mks.com,Semiconductors and Other Electronic Components,MKSI
+804,VICI Properties,viciproperties.com,Real estate,VICI
+805,Cooper Cos.,coopercos.com,Medical Products and Equipment,COO
+806,Frontier Group Holdings,flyfrontier.com,Airlines,ULCC
+807,Qorvo,qorvo.com,Semiconductors and Other Electronic Components,QRVO
+808,Five Below,fivebelow.com,Specialty Retailers: Other,FIVE
+809,TreeHouse Foods,treehousefoods.com,Food Consumer Products,THS
+810,Scotts Miracle-Gro,scotts.com,Chemicals,SMG
+811,Atlassian,atlassian.com,Computer Software,TEAM
+812,Entegris,entegris.com,Semiconductors and Other Electronic Components,ENTG
+813,Atkore,atkore.com,"Electronics, Electrical Equip.",ATKR
+814,H.B. Fuller,hbfuller.com,Chemicals,FUL
+815,Granite Construction,graniteconstruction.com,Engineering & Construction,GVA
+816,Winnebago Industries,winnebagoind.com,Motor Vehicles & Parts,WGO
+817,FTI Consulting,fticonsulting.com,Diversified Outsourcing Services,FCN
+818,AptarGroup,aptar.com,"Packaging, Containers",ATR
+819,Columbia Sportswear,columbia.com,Apparel,COLM
+820,Roku,roku.com,Entertainment,ROKU
+821,Civitas Resources,civitasresources.com,"Mining, Crude-Oil Production",CIVI
+822,H&R Block,hrblock.com,Diversified Financials,HRB
+823,Alpha Metallurgical Resources,alphametresources.com,"Mining, Crude-Oil Production",AMR
+824,Patrick Industries,patrickind.com,Motor Vehicles & Parts,PATK
+825,Murphy Oil,murphyoilcorp.com,"Mining, Crude-Oil Production",MUR
+826,Synovus Financial,synovus.com,Commercial Banks,SNV
+827,Cracker Barrel Old Country Store,crackerbarrel.com,Food Services,CBRL
+828,Cheesecake Factory,thecheesecakefactory.com,Food Services,CAKE
+829,CNX Resources,cnx.com,"Mining, Crude-Oil Production",CNX
+830,Chefs' Warehouse,chefswarehouse.com,Wholesalers: Food and Grocery,CHEF
+831,Donaldson,donaldson.com,Industrial Machinery,DCI
+832,Mueller Industries,muellerindustries.com,Industrial Machinery,MLI
+833,MRC Global,mrcglobal.com,Wholesalers: Diversified,MRC
+834,Chart Industries,chartindustries.com,Industrial Machinery,GTLS
+835,Alight,alight.com,Diversified Outsourcing Services,ALIT
+836,Vishay Intertechnology,vishay.com,Semiconductors and Other Electronic Components,VSH
+837,Range Resources,rangeresources.com,"Mining, Crude-Oil Production",RRC
+838,Valley National Bancorp,valley.com,Commercial Banks,VLY
+839,Match Group,mtch.com,Internet Services and Retailing,MTCH
+840,Gen Digital,gendigital.com,Computer Software,GEN
+841,Wintrust Financial,wintrust.com,Commercial Banks,WTFC
+843,First Solar,firstsolar.com,Energy,FSLR
+844,Central Garden & Pet,central.com,Household and Personal Products,CENT
+845,Green Plains,gpreinc.com,Energy,GPRE
+846,Werner Enterprises,werner.com,"Trucking, Truck Leasing",WERN
+847,AppLovin,applovin.com,Computer Software,APP
+848,ITT,itt.com,Industrial Machinery,ITT
+849,Herc Holdings,hercrentals.com,Equipment Leasing,HRI
+850,Gray Television,gray.tv,Entertainment,GTN
+851,IDEX,idexcorp.com,Industrial Machinery,IEX
+852,Boston Properties,bxp.com,Real estate,BXP
+853,Pitney Bowes,pitneybowes.com,Computer Software,PBI
+854,Steelcase,steelcase.com,"Home Equipment, Furnishings",SCS
+855,Sun Communities,suninc.com,Real estate,SUI
+856,AdaptHealth,adapthealth.com,Wholesalers: Health Care,AHCO
+857,Vertex Energy,vertexenergy.com,Petroleum Refining,VTNR
+858,Genesis Energy,genesisenergy.com,Pipelines,GEL
+859,Jackson Financial,jackson.com,"Insurance: Life, Health (stock)",JXN
+860,FirstCash Holdings,firstcash.com,Specialty Retailers: Other,FCFS
+861,Cal-Maine Foods,calmainefoods.com,Food Production,CALM
+862,Arch Resources,archrsc.com,"Mining, Crude-Oil Production",ARCH
+863,Avient,avient.com,Chemicals,AVNT
+864,Cano Health,canohealth.com,Health Care: Medical Facilities,
+865,BlueLinx Holdings,bluelinxco.com,Wholesalers: Diversified,BXC
+866,Sinclair,sbgi.net,Entertainment,SBGI
+867,BOK Financial,bokf.com,Commercial Banks,BOKF
+868,Permian Resources,permianres.com,"Mining, Crude-Oil Production",PR
+869,PACS Group,pacs.com,Health Care: Medical Facilities,PACS
+870,Coinbase Global,coinbase.com,Securities,COIN
+871,Western Midstream Partners,westernmidstream.com,Pipelines,WES
+872,Federated Mutual Insurance,federatedinsurance.com,Insurance: Property and Casualty (Mutual),
+873,G-III Apparel Group,giii.com,Apparel,GIII
+874,Vontier,vontier.com,"Electronics, Electrical Equip.",VNT
+875,Matson,matson.com,Shipping,MATX
+876,Kirby,kirbycorp.com,Shipping,KEX
+877,Kaiser Aluminum,kaiseraluminum.com,Metals,KALU
+878,Vista Outdoor,vistaoutdoor.com,"Toys, Sporting Goods",VSTO
+879,Designer Brands,designerbrands.com,Specialty Retailers: Apparel,DBI
+880,Rollins,rollins.com,Diversified Outsourcing Services,ROL
+881,Advanced Drainage Systems,adspipe.com,"Building Materials, Glass",WMS
+882,Cinemark Holdings,cinemark.com,Entertainment,CNK
+883,CrowdStrike,crowdstrike.com,Computer Software,CRWD
+884,Pinterest,pinterest.com,Internet Services and Retailing,PINS
+885,Instacart,instacart.com,Internet Services and Retailing,CART
+886,Hillenbrand,hillenbrand.com,Industrial Machinery,HI
+887,Allison Transmission Holdings,allisontransmission.com,Motor Vehicles & Parts,ALSN
+888,RH,rh.com,Specialty Retailers: Other,RH
+889,Brookdale Senior Living,brookdale.com,Health Care: Medical Facilities,BKD
+890,QuidelOrtho,quidelortho.com,Medical Products and Equipment,QDEL
+891,Trinity Industries,trin.net,Transportation Equipment,TRN
+892,Teleflex,teleflex.com,Medical Products and Equipment,TFX
+893,HEICO,heico.com,Aerospace & Defense,HEI
+894,Bruker,bruker.com,"Scientific,Photographic and  Control Equipment",BRKR
+895,Carlyle Group,carlyle.com,Securities,CG
+896,Energizer Holdings,energizerholdings.com,Household and Personal Products,ENR
+897,Quad/Graphics,quad.com,"Publishing, Printing",QUAD
+898,Rackspace Technology,rackspace.com,Internet Services and Retailing,RXT
+899,Waters,waters.com,"Scientific,Photographic and  Control Equipment",WAT
+900,West Pharmaceutical Services,westpharma.com,Medical Products and Equipment,WST
+901,Carter's,carters.com,Apparel,CRI
+902,NeueHealth,neuehealth.com,Health Care: Insurance and Managed Care,NEUE
+903,SkyWest,skywest.com,Airlines,SKYW
+904,Acadia Healthcare,acadiahealthcare.com,Health Care: Medical Facilities,ACHC
+905,Revvity,revvity.com,Medical Products and Equipment,RVTY
+906,Portland General Electric,portlandgeneral.com,Utilities: Gas and Electric,POR
+907,Woodward,woodward.com,Aerospace & Defense,WWD
+908,TEGNA,tegna.com,Entertainment,TGNA
+909,Sabre,sabre.com,Internet Services and Retailing,SABR
+910,Light & Wonder,lnw.com,"Hotels, Casinos, Resorts",LNW
+911,Vail Resorts,vailresorts.com,"Hotels, Casinos, Resorts",MTN
+912,Radius Recycling,radiusrecycling.com,Metals,RDUS
+913,PennyMac Financial Services,pennymacfinancial.com,Diversified Financials,PFSI
+914,Saia,saia.com,"Trucking, Truck Leasing",SAIA
+915,Equity Residential,equityapartments.com,Real estate,EQR
+916,Helmerich & Payne,hpinc.com,"Oil and Gas Equipment, Services",HP
+917,Korn Ferry,kornferry.com,Diversified Outsourcing Services,KFY
+918,PC Connection,connection.com,Wholesalers: Electronics and Office Equipment,CNXN
+919,Curtiss-Wright,curtisswright.com,Aerospace & Defense,CW
+920,SLM,salliemae.com,Diversified Financials,SLM
+921,Benchmark Electronics,bench.com,Semiconductors and Other Electronic Components,BHE
+922,American National Group,american-equity.com,"Insurance: Life, Health (stock)",AEL
+923,Pure Storage,purestorage.com,"Computers, Office Equipment",PSTG
+924,Knife River,kniferiver.com,"Building Materials, Glass",KNF
+925,Caleres,caleres.com,Specialty Retailers: Apparel,CAL
+926,BrightView Holdings,brightview.com,Diversified Outsourcing Services,BV
+927,Cooper-Standard Holdings,cooperstandard.com,Motor Vehicles & Parts,CPS
+928,Primerica,primerica.com,"Insurance: Life, Health (stock)",PRI
+929,F5,f5.com,Network and Other Communications Equipment,FFIV
+930,Matador Resources,matadorresources.com,"Mining, Crude-Oil Production",MTDR
+931,Snowflake,snowflake.com,Internet Services and Retailing,SNOW
+932,Viasat,viasat.com,Network and Other Communications Equipment,VSAT
+933,California Resources,crc.com,"Mining, Crude-Oil Production",CRC
+934,Peloton Interactive,onepeloton.com,"Toys, Sporting Goods",PTON
+935,Roblox,roblox.com,Entertainment,RBLX
+936,Installed Building Products,installedbuildingproducts.com,Homebuilders,IBP
+937,First National of Nebraska,fnni.com,Commercial Banks,FINN
+938,Guess,guess.com,Specialty Retailers: Apparel,GES
+939,ESAB,esabcorporation.com,Industrial Machinery,ESAB
+940,Amica Mutual Insurance,amica.com,Insurance: Property and Casualty (Mutual),
+941,AvalonBay Communities,avalonbay.com,Real estate,AVB
+942,DocuSign,docusign.com,Computer Software,DOCU
+943,Titan Machinery,titanmachinery.com,Specialty Retailers: Other,TITN
+944,ModivCare,modivcare.com,Health Care: Pharmacy and Other Services,MODV
+945,Hovnanian Enterprises,khov.com,Homebuilders,HOV
+946,Etsy,etsy.com,Internet Services and Retailing,ETSY
+947,Adams Resources & Energy,adamsresources.com,Petroleum Refining,AE
+948,Surgery Partners,surgerypartners.com,Health Care: Medical Facilities,SGRY
+949,Columbia Banking System,columbiabankingsystem.com,Commercial Banks,COLB
+950,Verisk,verisk.com,Financial Data Services,VRSK
+951,MasterBrand,masterbrand.com,"Building Materials, Glass",MBC
+952,Hawaiian Holdings,hawaiianairlines.com,Airlines,HA
+953,AMC Networks,amcnetworks.com,Entertainment,AMCX
+954,SBA Communications,sbasite.com,Real estate,SBAC
+955,Americold Realty Trust,americold.com,Real estate,COLD
+956,NewMarket,newmarket.com,Chemicals,NEU
+957,Park Hotels & Resorts,pkhotelsandresorts.com,Real estate,PK
+958,Alexandria Real Estate Equities,are.com,Real estate,ARE
+959,Griffon,griffon.com,"Building Materials, Glass",GFF
+960,Air Lease,airleasecorp.com,Equipment Leasing,AL
+961,UL Solutions,ul.com,Diversified Outsourcing Services,ULS
+962,Teradyne,teradyne.com,Semiconductors and Other Electronic Components,TER
+963,OGE Energy,ogeenergy.com,Utilities: Gas and Electric,OGE
+964,Bio-Rad Laboratories,bio-rad.com,"Scientific,Photographic and  Control Equipment",BIO
+965,Spire,spireenergy.com,Utilities: Gas and Electric,SR
+966,Gannett,gannett.com,"Publishing, Printing",GCI
+967,Stericycle,stericycle.com,Waste Management,SRCL
+968,Cullen/Frost Bankers,frostbank.com,Commercial Banks,CFR
+969,Extra Space Storage,extraspace.com,Real estate,EXR
+970,REV Group,revgroup.com,Motor Vehicles & Parts,REVG
+971,ProFrac Holding,pfholdingscorp.com,"Oil and Gas Equipment, Services",ACDC
+972,Nordson,nordson.com,Industrial Machinery,NDSN
+973,Summit Materials,summit-materials.com,"Building Materials, Glass",SUM
+974,Valvoline,valvoline.com,Chemicals,VVV
+975,Kontoor Brands,kontoorbrands.com,Apparel,KTB
+976,Skyline Champion,skylinechampion.com,Homebuilders,SKY
+977,Teladoc Health,teladochealth.com,Health Care: Pharmacy and Other Services,TDOC
+978,Louisiana-Pacific,lpcorp.com,"Building Materials, Glass",LPX
+979,Universal,universalcorp.com,Tobacco,UVV
+980,Consol Energy,consolenergy.com,"Mining, Crude-Oil Production",CEIX
+981,Encore Wire,encorewire.com,"Electronics, Electrical Equip.",
+982,Playtika Holding,playtika.com,Entertainment,PLTK
+983,Alliance Resource Partners,arlp.com,"Mining, Crude-Oil Production",ARLP
+984,Envista Holdings,envistaco.com,Medical Products and Equipment,NVST
+985,Shift4 Payments,shift4.com,Financial Data Services,FOUR
+986,Talen Energy,talenenergy.com,Energy,TLNE
+987,Carpenter Technology,carpentertechnology.com,Metals,CRS
+988,WEX,wexinc.com,Financial Data Services,WEX
+989,Old National Bancorp,oldnational.com,Commercial Banks,ONB
+990,AGNC Investment,agnc.com,Real estate,AGNC
+991,Wabash National,onewabash.com,Motor Vehicles & Parts,WNC
+992,MSCI,msci.com,Financial Data Services,MSCI
+993,Stagwell,stagwellglobal.com,"Advertising, marketing",STGW
+994,Mativ Holdings,mativ.com,Chemicals,MATV
+995,Belden,belden.com,"Electronics, Electrical Equip.",BDC
+996,Allegiant Travel,allegiant.com,Airlines,ALGT
+997,Dropbox,dropbox.com,Computer Software,DBX
+998,Exact Sciences,exactsciences.com,Pharmaceuticals,EXAS
+999,BWX Technologies,bwxt.com,Aerospace & Defense,BWXT
+1000,Clear Channel Outdoor Hldgs.,clearchanneloutdoor.com,"Advertising, marketing",CCO

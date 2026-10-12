@@ -1,0 +1,806 @@
+{
+  "slug": "rvtech",
+  "name": "RV Tech (Rivian and VW Group Technologies)",
+  "domain": "rivian.com",
+  "industry": "automotive software",
+  "industry_crustdata": "Motor Vehicle Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 631519,
+  "conversion_date": "2026-03-01",
+  "window_start": "2025-03-01",
+  "devin_first_mention": "2026-07-11",
+  "events": [
+    {
+      "id": "9619281f26b92c8a",
+      "slug": "rvtech",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 11506 -> 11800 (+2.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 2.6
+      }
+    },
+    {
+      "id": "01920c02bd9cf991",
+      "slug": "rvtech",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 3110 -> 3275 (+5.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Engineering",
+        "pct": 5.3
+      }
+    },
+    {
+      "id": "8a0098388b9c7365",
+      "slug": "rvtech",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 956 -> 1037 (+8.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 8.5
+      }
+    },
+    {
+      "id": "0a5ea4465ce6652f",
+      "slug": "rvtech",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Felipe Freitas: Director of Procurement - Raw Materials, Chassis and Structures",
+      "quote": "Director of Procurement - Raw Materials, Chassis and Structures",
+      "url": "https://www.linkedin.com/in/freitas-felipe",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "f1f152686e744c8d",
+      "slug": "rvtech",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Gerard Dwyer: Chief Information Officer",
+      "quote": "Chief Information Officer",
+      "url": "https://www.linkedin.com/in/gerard-dwyer-5819832",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "31e15c2c288efb96",
+      "slug": "rvtech",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "James Philbin: SVP, Autonomy & AI",
+      "quote": "SVP, Autonomy & AI",
+      "url": "https://www.linkedin.com/in/james-philbin-3a816114",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "819e96d14dae5913",
+      "slug": "rvtech",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Khaled Bahei-eldin: Director, Charging & Energy Engineering",
+      "quote": "Director, Charging & Energy Engineering",
+      "url": "https://www.linkedin.com/in/khaled-bahei-eldin-30601447",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Environmental & Marine Engineering"
+      }
+    },
+    {
+      "id": "263e3df3bd40c430",
+      "slug": "rvtech",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Sri Allaparthi: Senior Director, Software Engineering -Enterprise Systems",
+      "quote": "Senior Director, Software Engineering -Enterprise Systems",
+      "url": "https://www.linkedin.com/in/sriallaparthi",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e82a800b3a54e7a1",
+      "slug": "rvtech",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Kamlesh Rao: Sr Director - Global IT Infrastructure & Cloud Operations",
+      "quote": "Sr Director - Global IT Infrastructure & Cloud Operations",
+      "url": "https://www.linkedin.com/in/kamlesh-rao-9553971",
+      "tier": 2,
+      "days_before_conversion": 334,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "53b6ae92d53351ab",
+      "slug": "rvtech",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Mark Ostin: Director - Technical Program Management",
+      "quote": "Director - Technical Program Management",
+      "url": "https://www.linkedin.com/in/mark-ostin-7a21814",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "44f5e94030023234",
+      "slug": "rvtech",
+      "cls": "version_upgrade_wave",
+      "source": "jobs",
+      "date": "2025-03-05",
+      "title": "Job post: Staff PLM Solutions Engineer - Web Applications",
+      "quote": "Platform upgrade: Part experience in 3DEXPERIENCE upgrade to newer versions.",
+      "url": "https://www.linkedin.com/jobs/view/4173339003",
+      "tier": 1,
+      "days_before_conversion": 361,
+      "meta": {
+        "keyword": "upgrade to"
+      }
+    },
+    {
+      "id": "bb88b5e76ff5fb4b",
+      "slug": "rvtech",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-03-11",
+      "title": "Job post: Sr. Autonomy Software Engineer, Tooling",
+      "quote": "You'll take ownership of building a robust CI/CD pipeline for our internal data acquisition and analysis repositories, while also collaborating with the team to develop and maintain crucial data analysis and utility scripts.",
+      "url": "https://www.linkedin.com/jobs/view/4181668723",
+      "tier": 1,
+      "days_before_conversion": 355,
+      "meta": {
+        "keyword": "repositories"
+      }
+    },
+    {
+      "id": "41e5999a3f5217e8",
+      "slug": "rvtech",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-03-13",
+      "title": "Job post: Staff Thermal Attributes Engineer",
+      "quote": "end airflow, coolant loops, cabin and heat pump systems including",
+      "url": "https://www.linkedin.com/jobs/view/4179954942",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "9baf132d122e4419",
+      "slug": "rvtech",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-03-14",
+      "title": "Job post: Staff PLM Technical Analyst",
+      "quote": "performance tuning.Experience with PLM production support management, troubleshooting and license management.Experience with GitLab project administration or any other SCM tools.Very good knowledge and experience in PLM platform upgrades, 3DSpace Index, 3D Index full and partial indexation, and Access Control List (ACL) generation and repairs.Excellent knowledge working in Linux OS and setting up cron jobs.Expertise in CAE tools such as LS-DYNA,",
+      "url": "https://www.linkedin.com/jobs/view/4181372658",
+      "tier": 1,
+      "days_before_conversion": 352,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "aa44df475b376753",
+      "slug": "rvtech",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-03-18",
+      "title": "Job post: Android Developer, Mapping",
+      "quote": "and Android Jetpack APIs, including knowledge of Android NDK and JNIKnowledge of Android design principles and application interface guidelinesExcellent coding and proofreading skillsFamiliarity with the best-in-class Software development practicesProficient in code versioning tools including Git, Bitbucket and othersExperience with continuous integration tools, such as JenkinsExcellent inter-personal skills with the ability to collaboratively work with cross-functional teamsTop-notch teamwork and communication skills",
+      "url": "https://www.linkedin.com/jobs/view/4185906702",
+      "tier": 1,
+      "days_before_conversion": 348,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "82657b0f125d4795",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-16",
+      "title": "employee post by T. Reeves, CIPP/G, CIPM (Director of Privacy)",
+      "quote": "With the rise of autonomous AI agents, \"checklist compliance\" is no longer enough.",
+      "url": "https://www.linkedin.com/posts/activity-7416479169540329472-i_54",
+      "tier": 1,
+      "days_before_conversion": 44,
+      "meta": {
+        "reactions": 161
+      }
+    },
+    {
+      "id": "76046c43fadf3438",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Radhika Ravindra (Business Analyst)",
+      "quote": "Excited to build more scalable and production-ready AI agents that can reshape the way we work, one workflow at a time!",
+      "url": "https://www.linkedin.com/posts/radhika-ravindra_ai-hackathons-hackathon-activity-7367349473951301632-B_Me",
+      "tier": 1,
+      "days_before_conversion": 166,
+      "meta": {
+        "reactions": 156
+      }
+    },
+    {
+      "id": "d1e5a312f5956881",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Dragan Gajic (Director of Engineering, Commercial Tech)",
+      "quote": "\ud83c\udf1f Thrilled to join the generative AI hackathon as a mentor!",
+      "url": "https://www.linkedin.com/posts/gajic-dragan_dragan-is-an-og-of-the-serbian-tech-scene-activity-7256389634065137665-LrpP",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "reactions": 148
+      }
+    },
+    {
+      "id": "c74f8ec4a2418f74",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Dejan Vukmirovic (Director of Engineering)",
+      "quote": "Nice thing that happened is that one of my posts was picked up by the \"Generative AI\" publication!",
+      "url": "https://www.linkedin.com/posts/dejanvukmirovic_dejan-vukmirovi%C4%87-medium-activity-7271241594496827393-WU7Y",
+      "tier": 1,
+      "days_before_conversion": 217,
+      "meta": {
+        "reactions": 109
+      }
+    },
+    {
+      "id": "eaccb2685368c6b3",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Mike Johnson (CISO)",
+      "quote": "To enable teams to use generative AI, we built an environment in Azure OpenAI and wired it up with infrastructure as code to allow teams to stand up their own instances.",
+      "url": "https://www.linkedin.com/posts/mikevj_how-is-a-powerful-question-when-a-stakeholder-activity-7280629390474944514-ruh-",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "reactions": 106
+      }
+    },
+    {
+      "id": "34a717b037d0c748",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Darshit Shah (AI Technical Lead)",
+      "quote": "\ud83c\udf89 I\u2019m happy to share that this Fall 2024, I\u2019ll be working as a Teaching Assistant for the course \"Generative AI with Applications in Data Engineering\" under Prof.",
+      "url": "https://www.linkedin.com/posts/darshit131998_generativeai-dataengineering-aiineducation-activity-7244486780932997121-vNgf",
+      "tier": 1,
+      "days_before_conversion": 209,
+      "meta": {
+        "reactions": 91
+      }
+    },
+    {
+      "id": "e6895a973b721064",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Arunava Seal (Sr. Lead Software Engineer, ML Applications, Autonomy)",
+      "quote": "We're also expanding our capabilities in Generative AI for exciting new applications.",
+      "url": "https://www.linkedin.com/posts/arunava-seal_sr-software-engineer-ml-applications-autonomy-activity-7337885430232530944-xbpx",
+      "tier": 1,
+      "days_before_conversion": 211,
+      "meta": {
+        "reactions": 79
+      }
+    },
+    {
+      "id": "50145c6f5f79b739",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-14",
+      "title": "employee post by Kinjal Singh (AI Engineer)",
+      "quote": "From the keynote by Matt Garman, it became obvious that the focus is no longer on isolated AI features, but on agentic systems, AI that can reason, act autonomously, and still operate within well-defined guardrails.",
+      "url": "https://www.linkedin.com/posts/kinjal-singh-uiuc_awsreinvent-aws-abw-activity-7408907861805674496-p0a3",
+      "tier": 1,
+      "days_before_conversion": 46,
+      "meta": {
+        "reactions": 77
+      }
+    },
+    {
+      "id": "20b9c75b9f0374aa",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Emily N. (Head of Product Management, Enterprise Data & AI Productivity)",
+      "quote": "#GleanGo conference in San Fran this week, exploring the future of Ai and the agentic space.",
+      "url": "https://www.linkedin.com/posts/ugcPost-7330722710936780800-3AnD",
+      "tier": 1,
+      "days_before_conversion": 207,
+      "meta": {
+        "reactions": 51
+      }
+    },
+    {
+      "id": "1403ffe3fc0260d5",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Arunava Seal (Sr. Lead Software Engineer, ML Applications, Autonomy)",
+      "quote": "We're also expanding our capabilities in Generative AI for exciting new applications.",
+      "url": "https://www.linkedin.com/posts/arunava-seal_were-hiring-im-looking-for-software-activity-7295226219715862528-gU4I",
+      "tier": 1,
+      "days_before_conversion": 202,
+      "meta": {
+        "reactions": 50
+      }
+    },
+    {
+      "id": "d270c47dffec9f34",
+      "slug": "rvtech",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-11",
+      "title": "Teodora Popovi\u0107 (Recruiter) mentions Devin",
+      "quote": "If you\u2019re passionate about Python, SQL, and dbt, and want to leverage cutting-edge AI tools (Gemini, Claude, Devin) to eliminate manual drudgery and focus on complex logic, we want to talk to you.",
+      "url": "https://www.linkedin.com/posts/teodora-popovic_senior-cloud-engineer-data-platforms-in-activity-7470788508077441024-ruQD",
+      "tier": 1,
+      "days_before_conversion": -132,
+      "meta": {}
+    },
+    {
+      "id": "e33ecfbffd5cc8b6",
+      "slug": "rvtech",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-18",
+      "title": "Teodora Popovi\u0107 (Recruiter) mentions Devin",
+      "quote": "If you\u2019re passionate about cloud infrastructure, Python/SQL, and want to leverage cutting-edge AI tools (Gemini, Claude, Devin) to eliminate boilerplate and focus on scaling our global data environment, we want to talk to you.",
+      "url": "https://www.linkedin.com/posts/teodora-popovic_senior-cloud-engineer-data-platforms-activity-7483791230456307712-2hTN",
+      "tier": 1,
+      "days_before_conversion": -139,
+      "meta": {}
+    },
+    {
+      "id": "50bd40a8cf46969b",
+      "slug": "rvtech",
+      "cls": "efficiency_pressure",
+      "source": "filings",
+      "date": "2025-05-06",
+      "title": "10-Q mentions \"reduction in force\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000026/rivn-20250331.htm",
+      "tier": 1,
+      "days_before_conversion": 299,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "9435686679125026",
+      "slug": "rvtech",
+      "cls": "efficiency_pressure",
+      "source": "filings",
+      "date": "2025-08-05",
+      "title": "10-Q mentions \"reduction in force\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000036/rivn-20250630.htm",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "8dce0648aeca24ec",
+      "slug": "rvtech",
+      "cls": "efficiency_pressure",
+      "source": "filings",
+      "date": "2025-11-04",
+      "title": "10-Q mentions \"reduction in force\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000052/rivn-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 117,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "67fa4cabaa9b6816",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-12",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000007/ex-991pressrelease4q25earn.htm",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "8719668f40ff8b36",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-12",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000007/ex-9924q25shareholderletter.htm",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "99304fd3707d83e0",
+      "slug": "rvtech",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-11-04",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000051/ex-991pressrelease3q25earn.htm",
+      "tier": 1,
+      "days_before_conversion": 117,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "54326c344ba4763b",
+      "slug": "rvtech",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "The first thing that really piqued our interest was the culture match with Cognition. We're a very fast-moving team\u2014we're lean, very practical, product-focused, and customer-focused.",
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "54326c344ba4763b",
+      "slug": "rvtech",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "It's not a vendor-customer relationship. It's a true partnership, where we feel that our requests are heard and we're really at the forefront of what the technology can offer today.",
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "67b913740952e319",
+      "slug": "rvtech",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Customer-reported vehicle access ticket triage",
+      "quote": null,
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "09533cc838ed7550",
+      "slug": "rvtech",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Proactive fleet monitoring",
+      "quote": null,
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9e5bf62d76ea7c63",
+      "slug": "rvtech",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: SIL test case generation",
+      "quote": null,
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a0184c6eda0bb32c",
+      "slug": "rvtech",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-03-01",
+      "title": "Use case: Autonomous background engineering tasks",
+      "quote": null,
+      "url": "https://devin.ai/customers/rvtech",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Chris Mandich",
+      "title": "Director, Cybersecurity Operations",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-12-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/chrismandich"
+    },
+    {
+      "name": "Wassym Bensaid",
+      "title": "Chief Software Officer",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-01-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/wassymbensaid"
+    },
+    {
+      "name": "Keith Kelly",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/keith-kelly-31b29211"
+    },
+    {
+      "name": "Sri Allaparthi",
+      "title": "Senior Director, Software Engineering -Enterprise Systems",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/sriallaparthi"
+    },
+    {
+      "name": "Sidharth Balasubramaniam",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/sidharth-balasubramaniam-a0301718"
+    },
+    {
+      "name": "Mike Johnson",
+      "title": "CISO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-04-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mikevj"
+    },
+    {
+      "name": "Gerard Dwyer",
+      "title": "Chief Information Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/gerard-dwyer-5819832"
+    },
+    {
+      "name": "Mark Jaffe",
+      "title": "Chief Ethics, Compliance and Privacy Officer",
+      "seniority": "CXO",
+      "sub_department": "Regulatory & Environmental Compliance",
+      "start_date": "2021-03-01",
+      "role": "blocker",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/markjaffe"
+    },
+    {
+      "name": "James Philbin",
+      "title": "SVP, Autonomy & AI",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/james-philbin-3a816114"
+    },
+    {
+      "name": "Matt Rosa",
+      "title": "Director, Service Applied Intelligence",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/matt-a-rosa"
+    },
+    {
+      "name": "Naveed Ahmad",
+      "title": "Global Technical Director \u2013 Future Mobility",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2020-01-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/naveed-ahmad-5ba192317"
+    },
+    {
+      "name": "Senthilkumar Murugesan",
+      "title": "Director ASIC Product Development",
+      "seniority": "Director",
+      "sub_department": "Mechanical & Electrical Engineering",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/senthilkumar-murugesan-1570095"
+    },
+    {
+      "name": "Khaled Bahei-eldin",
+      "title": "Director, Charging & Energy Engineering",
+      "seniority": "Director",
+      "sub_department": "Environmental & Marine Engineering",
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/khaled-bahei-eldin-30601447"
+    },
+    {
+      "name": "Pete Jacobsen",
+      "title": "Sr. Director of Global Test & Development at Rivian",
+      "seniority": "Director",
+      "sub_department": "Software Quality Assurance & Testing",
+      "start_date": "2022-09-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/peterjacobsen"
+    },
+    {
+      "name": "Jennifer Sterling",
+      "title": "Director, Cockpit and Trim Engineering",
+      "seniority": "Director",
+      "sub_department": "Field & Technical Service Engineering",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/jennifer-sterling-7189165"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "VP of Infotainment & Connectivity",
+      "Engineering Manager, Vehicle Access team",
+      "Dynamics and propulsion controls team lead"
+    ],
+    "economic_buyer_titles": [
+      "Co-CEO & CTO"
+    ],
+    "use_cases": [
+      "Customer-reported vehicle access ticket triage",
+      "Proactive fleet monitoring",
+      "SIL test case generation",
+      "Autonomous background engineering tasks"
+    ],
+    "pains_before": [
+      "Manual triage of customer-reported vehicle access issues consumed full capacity of multiple engineers each sprint",
+      "Time-sensitive tickets required on-call engineers",
+      "Brute-force meetings to enforce requirements-to-code-to-test traceability",
+      "Limited capacity to investigate fleet-wide failures customers never report",
+      "Need for enterprise-grade AI tooling with IDE support, large legacy codebase context, security, and dedicated support"
+    ],
+    "outcomes": [
+      "10-15x increase in test generation velocity",
+      "3-4 engineers redirected from customer support back to product work",
+      "Engineers write 10 to 15 tests per day with Devin versus one or two manually",
+      "Devin identified conflicting logic between two requirements, confirmed by a human reviewer"
+    ],
+    "why_quotes": [
+      "The first thing that really piqued our interest was the culture match with Cognition. We're a very fast-moving team\u2014we're lean, very practical, product-focused, and customer-focused.",
+      "It's not a vendor-customer relationship. It's a true partnership, where we feel that our requests are heard and we're really at the forefront of what the technology can offer today."
+    ],
+    "prior_tools_tried": [
+      "Several AI coding tools adopted across workflows before evaluation",
+      "Windsurf (retained alongside Devin for interactive coding)"
+    ],
+    "stated_timeline": "R2 launching in 2026; first Volkswagen Group models to follow in 2027",
+    "url": "https://devin.ai/customers/rvtech"
+  },
+  "narrative": {
+    "why_they_bought": "Thin pre-sale evidence; most events are Rivian-parent signals, not RV Tech-specific. The strongest driver is the case study's stated pain: vehicle-access ticket triage and requirements-to-test traceability consumed engineers, with outcomes of 3-4 engineers redirected and 10-15x test generation [67b913740952e319][9e5bf62d76ea7c63]. Context includes repeated reduction-in-force mentions in 10-Qs [50bd40a8cf46969b][8dce0648aeca24ec] and roughly flat headcount [9619281f26b92c8a], which together suggest pressure for capacity without hiring. AI readiness shows in a CISO-built Azure OpenAI environment [eaccb2685368c6b3] and 8-K AI/software-development language [67fa4cabaa9b6816]. The stated reason they chose Devin was culture fit and partnership [54326c344ba4763b]. That is soft, and it is unclear what Devin beat besides retained Windsurf.",
+    "top_signal_event_ids": [
+      "67b913740952e319",
+      "9e5bf62d76ea7c63",
+      "54326c344ba4763b",
+      "8dce0648aeca24ec",
+      "9619281f26b92c8a",
+      "eaccb2685368c6b3",
+      "67fa4cabaa9b6816"
+    ],
+    "buying_center_pattern": "Per the case study, adoption was championed bottom-up by the VP of Infotainment & Connectivity, the Engineering Manager of the Vehicle Access team, and the Dynamics and propulsion controls team lead, and signed off by the Co-CEO & CTO. No blocker is documented. The likely gatekeepers are the CISO, who owns the internal Azure OpenAI guardrails [eaccb2685368c6b3], and privacy/compliance, given the Director of Privacy's post on agent compliance [82657b0f125d4795]; this is inferred, not confirmed. The CIO hire [f1f152686e744c8d] and Senior Director of Enterprise Systems hire [263e3df3bd40c430] are not linked to the deal in the data.",
+    "approach_order": [
+      "Engineering Manager owning a ticket-heavy vehicle software team (e.g., Vehicle Access)",
+      "Controls/SIL test team lead",
+      "VP of Infotainment & Connectivity (or equivalent vehicle software VP)",
+      "CISO / security review",
+      "Co-CEO & CTO or Chief Software Officer as signer"
+    ],
+    "lookalike_hint": "An automotive software org under cost pressure, with RIF disclosures and flat headcount, ahead of a hard vehicle launch date (here, R2 in 2026). Engineers would be stuck on customer-ticket triage and traceability testing, and an internal sanctioned LLM environment run by security would already exist. Existing AI coding IDE tools (e.g., Windsurf) would already be in use, with the team seeking an autonomous agent for background tasks rather than a replacement."
+  },
+  "credits": 4.0,
+  "errors": []
+}

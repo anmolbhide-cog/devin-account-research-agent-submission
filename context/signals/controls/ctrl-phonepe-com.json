@@ -1,0 +1,259 @@
+{
+  "slug": "ctrl-phonepe-com",
+  "name": "PhonePe",
+  "domain": "phonepe.com",
+  "is_customer": false,
+  "paired_with": "nubank",
+  "industry": "Financial Services",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "5001-10000",
+  "company_id": 5729,
+  "conversion_date": "2025-06-01",
+  "window_start": "2024-06-01",
+  "devin_mentions": [
+    {
+      "id": "3951122bc0758136",
+      "slug": "ctrl-phonepe-com",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-05",
+      "title": "Sarthak Sachdev (Business Analyst) mentions Devin",
+      "quote": "In case some of you don't know the brains behind Devin-",
+      "url": "https://www.linkedin.com/posts/sarthak2004_job-tech-ai-activity-7176549260237176832-xVao",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "66c74592352279f9",
+      "slug": "ctrl-phonepe-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-05-26",
+      "title": "Headcount 14205 -> 17432 (+22.7%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 22.7
+      }
+    },
+    {
+      "id": "242a7056c186d767",
+      "slug": "ctrl-phonepe-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-06-01",
+      "title": "Engineering headcount 1756 -> 1962 (+11.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 11.7
+      }
+    },
+    {
+      "id": "d16222c56c38dc9a",
+      "slug": "ctrl-phonepe-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-06-01",
+      "title": "Information Technology headcount 665 -> 740 (+11.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 11.3
+      }
+    },
+    {
+      "id": "c91a39982b35cb10",
+      "slug": "ctrl-phonepe-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Ranjitha R: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/ranjithapr",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b988ec721cd8788b",
+      "slug": "ctrl-phonepe-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-06-13",
+      "title": "Job post: Site Reliability Engineer - CDN",
+      "quote": "Site Reliability Engineer - CDN",
+      "url": "https://www.linkedin.com/jobs/view/3945819982",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "117a85aa09890d9a",
+      "slug": "ctrl-phonepe-com",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-06-24",
+      "title": "Job post: SDET",
+      "quote": "SDET",
+      "url": "https://www.linkedin.com/jobs/view/3957713592",
+      "tier": 1,
+      "days_before_conversion": 342,
+      "meta": {
+        "keyword": "SDET"
+      }
+    },
+    {
+      "id": "d33f1a6fdd5c214f",
+      "slug": "ctrl-phonepe-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-08-27",
+      "title": "Job post: SRE- Hadoop",
+      "quote": "SRE- Hadoop",
+      "url": "https://www.linkedin.com/jobs/view/4011460918",
+      "tier": 1,
+      "days_before_conversion": 278,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "3ad4e5042db6c53f",
+      "slug": "ctrl-phonepe-com",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2024-09-04",
+      "title": "Job post: System Integrator-PSE",
+      "quote": "System Integrator-PSE",
+      "url": "https://in.linkedin.com/jobs/view/system-integrator-pse-at-phonepe-4017160034",
+      "tier": 1,
+      "days_before_conversion": 270,
+      "meta": {
+        "keyword": "system integrator"
+      }
+    },
+    {
+      "id": "bd8cd3f9f870acb3",
+      "slug": "ctrl-phonepe-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-09-06",
+      "title": "Job post: Site Reliability Engineer-Hadoop",
+      "quote": "Practical experience with the Hadoop stack, including Hdfs,HBase,Hive, Pig, Airflow, YARN, HDFS, Ranger, Kafka, and Druid..",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-hadoop-at-phonepe-4016485855",
+      "tier": 1,
+      "days_before_conversion": 268,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "70652d14868a038f",
+      "slug": "ctrl-phonepe-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-09-06",
+      "title": "Job post: Site Reliability Engineer-Hadoop",
+      "quote": "Experience and participation during on-call rotation.Excellent communication skills..",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-hadoop-at-phonepe-4016485855",
+      "tier": 1,
+      "days_before_conversion": 268,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "cc61596523a9b365",
+      "slug": "ctrl-phonepe-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-09-11",
+      "title": "Job post: SRE - Systems",
+      "quote": "SRE - Systems",
+      "url": "https://in.linkedin.com/jobs/view/sre-systems-at-phonepe-4023078925",
+      "tier": 1,
+      "days_before_conversion": 263,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "6f0adad8536ad6c4",
+      "slug": "ctrl-phonepe-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-28",
+      "title": "employee post by Arya Pathak (Software Engineer)",
+      "quote": "\ud83d\ude80 Exciting Day at Generative AI Day Pune!",
+      "url": "https://www.linkedin.com/posts/arya-m-pathak_generativeaiday-punetechcommunity-aiinnovation-activity-7160009395408404480-NXlY",
+      "tier": 1,
+      "days_before_conversion": 277,
+      "meta": {
+        "reactions": 219
+      }
+    },
+    {
+      "id": "dd77ab087a5c9d9b",
+      "slug": "ctrl-phonepe-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-05",
+      "title": "employee post by Aarushi Koolwal (Security Engineer)",
+      "quote": "The panel with Vandana Verma, Deepika kumari and Ankita Dhakar revolved around the topic\u00a0Generative AI and Data Security: Deep Fakes, Generative AI, and Privacy Laws.",
+      "url": "https://www.linkedin.com/posts/aarushikool_bsidesahmedabad-securityconference-cybersecurity-activity-7124415883191472128--mh_",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "reactions": 207
+      }
+    },
+    {
+      "id": "3951122bc0758136",
+      "slug": "ctrl-phonepe-com",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-05",
+      "title": "Sarthak Sachdev (Business Analyst) mentions Devin",
+      "quote": "In case some of you don't know the brains behind Devin-",
+      "url": "https://www.linkedin.com/posts/sarthak2004_job-tech-ai-activity-7176549260237176832-xVao",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {}
+    },
+    {
+      "id": "5022fa7b3523e07f",
+      "slug": "ctrl-phonepe-com",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2024-10-21",
+      "title": "PhonePe cuts 60% of support staff as AI drives a 40-fold transaction surge | Company News - Business Standard",
+      "quote": "During the same period, PhonePe recorded a staggering 40-fold increase in transactions, from FY19 to FY24.\n\n  \n\u201cThis efficiency was achieved by increasing automated customer service issue resolutions, powered by AI-driven chatbots, to over 90 per cent,\u201d PhonePe stated in the report.\n\n  \nThe company ",
+      "url": "https://www.business-standard.com/companies/news/phonepe-cuts-60-of-support-staff-as-ai-drives-a-40-fold-transaction-surge-124102100673_1.html",
+      "tier": 3,
+      "days_before_conversion": 223,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "credits": 6.39,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

@@ -1,0 +1,565 @@
+{
+  "slug": "nubank",
+  "name": "Nubank",
+  "domain": "nubank.com.br",
+  "industry": "fintech",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "5001-10000",
+  "company_id": 673667,
+  "conversion_date": "2025-06-01",
+  "window_start": "2024-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "d074ddc4df6d8074",
+      "slug": "nubank",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-05-26",
+      "title": "Headcount 9002 -> 9987 (+10.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 10.9
+      }
+    },
+    {
+      "id": "95f71e54d30cd13b",
+      "slug": "nubank",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-06-01",
+      "title": "Information Technology headcount 792 -> 856 (+8.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 8.1
+      }
+    },
+    {
+      "id": "128410ab06afe597",
+      "slug": "nubank",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-06-01",
+      "title": "Engineering headcount 2408 -> 2722 (+13.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 13.0
+      }
+    },
+    {
+      "id": "944fe6943f4034fd",
+      "slug": "nubank",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Aman Gupta: Principal Machine Learning Scientist (Director-level)",
+      "quote": "Principal Machine Learning Scientist (Director-level)",
+      "url": "https://www.linkedin.com/in/aman-gupta1",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "84b793089a6690c3",
+      "slug": "nubank",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Caio Banti: Chief Risk Officer, International",
+      "quote": "Chief Risk Officer, International",
+      "url": "https://www.linkedin.com/in/caio-banti-b004538",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "3ac380215e3a1d66",
+      "slug": "nubank",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Bruno Simioni: Senior Director of Engineering",
+      "quote": "Senior Director of Engineering",
+      "url": "https://www.linkedin.com/in/brunosimioni",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "a745960777f9ecae",
+      "slug": "nubank",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-05-21",
+      "title": "Job post: Senior/Staff Software Engineer (Infrastructure)",
+      "quote": "a plus.Experience writing ETL pipelines (experience with Spark or BigQuery is preferred)Experience with ML infrastructure, including model training, batch and online inference, and monitoring.Strong knowledge of networking, storage, and security in large-scale systems.Familiarity with workflow orchestration tools (e.g., Dagster, Airflow) and model-serving frameworks (e.g., Ray Serve, vLLM).Experience optimizing performance and cost efficiency of AI workloads on cloud and on-prem environments.",
+      "url": "https://www.linkedin.com/jobs/view/4234726773",
+      "tier": 1,
+      "days_before_conversion": 11,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "ef716330463c0f06",
+      "slug": "nubank",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-07-27",
+      "title": "company page post by Nubank ()",
+      "quote": "Voc\u00ea sabe o que o 1\u00ba computador a ser comercializado nos EUA e a linguagem de programa\u00e7\u00e3o COBOL, usada em produtos e servi\u00e7os financeiros, t\u00eam em comum?",
+      "url": "https://www.linkedin.com/posts/nubank_base-da-linguagem-cobol-voc%C3%AA-sabem-quem-activity-7183818511964651520-0v2Y",
+      "tier": 1,
+      "days_before_conversion": 309,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "53c6ee2f94689f7b",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-02",
+      "title": "employee post by Rodrigo Oliveira (Transformation Office Lead)",
+      "quote": "Refor\u00e7o que, por mais poderosa que seja, GenAI ainda ser\u00e1 um meio para o fim.",
+      "url": "https://www.linkedin.com/posts/rodrigo-oliveira-4483a1126_csc-gbs-lideranaexa-activity-7198246078238879744-PMJH",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 179
+      }
+    },
+    {
+      "id": "2b7fc277bca47538",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-07-29",
+      "title": "employee post by Leonardo Neves (Senior Staff Machine Learning Engineer (IC8))",
+      "quote": "I set my success metrics to be leading increasingly larger teams and influencing the direction of research in NLP in this GenAI era.",
+      "url": "https://www.linkedin.com/posts/lrmneves_aidevs2watch-snap-nlp-activity-7148021881646821376-UqfK",
+      "tier": 1,
+      "days_before_conversion": 307,
+      "meta": {
+        "reactions": 176
+      }
+    },
+    {
+      "id": "0365d1138ee12d8f",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-08",
+      "title": "employee post by Patricia Whitaker (General Manager)",
+      "quote": "Desde o ano passado, lideramos o uso de GenAI no mercado financeiro.",
+      "url": "https://www.linkedin.com/posts/patricia-whitaker-439b9a39_picpay-tem-primeiro-lucro-anual-e-chega-a-activity-7178919124540997632-4vSX",
+      "tier": 1,
+      "days_before_conversion": 297,
+      "meta": {
+        "reactions": 163
+      }
+    },
+    {
+      "id": "5342fd100939baf0",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-14",
+      "title": "employee post by Gabriel Brasileiro (Lead Software Engineer)",
+      "quote": "Agora faltando apenas 5 dias gostaria de anunciar que estarei l\u00e1 no Roga Developer Experience no dia 7.",
+      "url": "https://www.linkedin.com/posts/gabrielbrasileiro_maceio-software-engineering-activity-7114760360586338304-qVtT",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 122
+      }
+    },
+    {
+      "id": "980b2341da140d72",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-02",
+      "title": "employee post by Rodrigo Oliveira (Transformation Office Lead)",
+      "quote": "Em um cen\u00e1rio cada vez mais focado na intelig\u00eancia artificial (GenAI), o futuro ainda reside no poder de transformar dados em insights acion\u00e1veis que gerem valor para os neg\u00f3cios.",
+      "url": "https://www.linkedin.com/posts/rodrigo-oliveira-4483a1126_inteligenciaartificial-genai-transformaaexaetodigital-activity-7201167186390880256-uFUq",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 122
+      }
+    },
+    {
+      "id": "d3000d0208261495",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-01",
+      "title": "employee post by Gustavo Beltrami (Technical Product Leader)",
+      "quote": "2) AWS is expanding its generative AI offerings across all three layers of the stack, with new capabilities for customizing models, leveraging proprietary data, and accelerating developer productivity.",
+      "url": "https://www.linkedin.com/posts/gustavo-beltrami_amazon-announced-today-that-it-will-invest-activity-7112059940239794177-pJYB",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 108
+      }
+    },
+    {
+      "id": "3445c0aa17f5da9f",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-04",
+      "title": "employee post by Letticia Nicoli (Engineering Manager (Coding Experience))",
+      "quote": "With 150+ speakers, and 30,000 people attending virtually, PlatformCon 2024 is the world\u2019s largest platform engineering event.",
+      "url": "https://www.linkedin.com/posts/letticia-nicoli_platformcon2024-activity-7201576781345132545-U8Q3",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "reactions": 105
+      }
+    },
+    {
+      "id": "4204978109273dde",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-17",
+      "title": "employee post by Karen Rebello (Product Operations Senior Manager & Developer Experience Squad Leader)",
+      "quote": "Nos \u00faltimos 02 anos, temos testemunhado uma revolu\u00e7\u00e3o no gerenciamento de produtos gra\u00e7as \u00e0 GenAI.",
+      "url": "https://www.linkedin.com/posts/karenrebello_genai-productmanagement-inovaaexaeto-activity-7183780762289135616-BXpS",
+      "tier": 1,
+      "days_before_conversion": 257,
+      "meta": {
+        "reactions": 85
+      }
+    },
+    {
+      "id": "0555a6f431117c45",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-12",
+      "title": "employee post by Jo\u00e3o V\u00edtor Franco (Lead Machine Learning Engineer)",
+      "quote": "You'll work on problems like demand forecasting, route optimization, resource allocation, product recommendation, causal inference, experimentation, and generative AI.",
+      "url": "https://www.linkedin.com/posts/joaovitorfranco_datascience-remotework-ai-activity-7199470833625419776-66Ri",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 83
+      }
+    },
+    {
+      "id": "7c58ad77db65e43f",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-01",
+      "title": "employee post by Felipe Lamounier (AI/ML Strategist)",
+      "quote": "A Visa e o This Week in Fintech criaram em conjunto um white paper sobre o potencial revolucion\u00e1rio da #GenAI para servi\u00e7os financeiros, que menciona o trabalho da Hyperplane!",
+      "url": "https://www.linkedin.com/posts/lamounier_genai-activity-7183527108156006401-WXFD",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 78
+      }
+    },
+    {
+      "id": "491a8fee7ddcabae",
+      "slug": "nubank",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-02",
+      "title": "employee post by Milton Gama Neto (Senior Data Scientist)",
+      "quote": "Gostaria de compartilhar o artigo que publiquei no Medium do Data Hackers falando sobre RAG (Retrieve Augmented Generation), uma t\u00e9cnica que ajuda a construir uma solu\u00e7\u00e3o de Generative AI com seus pr\u00f3prios dados.",
+      "url": "https://www.linkedin.com/posts/milton-gama-neto_construindo-aplica%C3%A7%C3%B5es-personalizadas-com-activity-7158795460915126272-wg35",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "reactions": 77
+      }
+    },
+    {
+      "id": "7bcf7e73c9e631a2",
+      "slug": "nubank",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-02-17",
+      "title": "Enhancing engineering workflows with AI: a real-world experience - Building Nubank",
+      "quote": "# Enhancing engineering workflows with AI: a real-world experience\n\nHow Nubank uses AI to revolutionize engineering workflows with LLMs\n\n[](https://www.facebook.com/sharer/sharer.php?u=) [](https://www.linkedin.com/shareArticle?mini=true&url=) [](https://twitter.com/intent/tweet) [](https://wa.me/?t",
+      "url": "https://building.nubank.com/enhancing-engineering-workflows-with-ai-a-real-world-experience",
+      "tier": 3,
+      "days_before_conversion": 104,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "e92e480decaaf5f8",
+      "slug": "nubank",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-06-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin provided an easy way to reduce the number of engineering hours for the migration, in a way that was more stable and less prone to human error. Rather than engineers having to work across several files and complete an entire migration task 100%, they could just review Devin\u2019s changes, make minor adjustments, then merge their PR",
+      "url": "https://devin.ai/customers/nubank/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "24749a683ff91a56",
+      "slug": "nubank",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-06-01",
+      "title": "Use case: Migration of a monolithic 8-year-old ETL repository (over 6 million lines of code) into smaller sub-modules",
+      "quote": null,
+      "url": "https://devin.ai/customers/nubank/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5599043a1b318e30",
+      "slug": "nubank",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-06-01",
+      "title": "Use case: Refactoring of data class implementations from one architecture to another, including tracing imports and handling edge cases",
+      "quote": null,
+      "url": "https://devin.ai/customers/nubank/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Mike Rosenberg",
+      "title": "Senior Director Of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-04-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mike-rosenberg-48171a5"
+    },
+    {
+      "name": "Cat Swetel",
+      "title": "General Manager and Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/catswetel"
+    },
+    {
+      "name": "Vitor Monteiro Puente",
+      "title": "Director Of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vitor-monteiro-puente-42617023"
+    },
+    {
+      "name": "Bruno Simioni",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/brunosimioni"
+    },
+    {
+      "name": "Parth Shah",
+      "title": "Director of Software Engineering, Conversation Platform",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/parthshahus"
+    },
+    {
+      "name": "Bruno Ferreira da Silva",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/brunoferreirasilva"
+    },
+    {
+      "name": "John Walton",
+      "title": "CISO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-06-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/john-walton-6960341"
+    },
+    {
+      "name": "Aman Gupta",
+      "title": "Principal Machine Learning Scientist (Director-level)",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/aman-gupta1"
+    },
+    {
+      "name": "David V\u00e9lez",
+      "title": "Founder and CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2013-05-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/david-v%C3%A9lez-1004875"
+    },
+    {
+      "name": "Gt Nitro",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/gt-nitro-56554b2a5"
+    },
+    {
+      "name": "Livia Chanes",
+      "title": "CEO Nubank Latin America",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/livia-chanes-1b147a4"
+    },
+    {
+      "name": "Rob Livingston",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/rob-livingston-4a8924"
+    },
+    {
+      "name": "Carlos Ignacio Rojas-Gaitan",
+      "title": "CRO Colombia",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-02-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/carlos-ignacio-rojas-gaitan-66b34a"
+    },
+    {
+      "name": "Caio Banti",
+      "title": "Chief Risk Officer, International",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/caio-banti-b004538"
+    },
+    {
+      "name": "Laura Marino",
+      "title": "VP and General Manager, Global Bank Account",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/lamarino"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Senior Product Manager"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Migration of a monolithic 8-year-old ETL repository (over 6 million lines of code) into smaller sub-modules",
+      "Refactoring of data class implementations from one architecture to another, including tracing imports and handling edge cases"
+    ],
+    "pains_before": [
+      "Entangled, behemoth ETL monolith with countless cross-dependencies and no clear path to scale",
+      "Business-critical data transformations taking increasingly long to run, with dependency chains as deep as 70",
+      "Insufficient formal agreements on who was responsible for maintaining what",
+      "Repetitive, tedious manual migration work that was too complex to script but high-volume",
+      "Migration scope of more than 1,000 engineers moving about 100,000 data class implementations over an expected 18-month timeline"
+    ],
+    "outcomes": [
+      "8-12x efficiency gain in engineering hours saved",
+      "Over 20x cost savings on the migration scope delegated to Devin",
+      "Doubling of Devin's task completion scores after fine-tuning",
+      "4x improvement in task speed, with roughly 40 minutes per sub-task dropping to 10",
+      "Business units including Data, Collections, and Risk completed migrations in weeks instead of months or years",
+      "Migration completed months ahead of schedule"
+    ],
+    "why_quotes": [
+      "Devin provided an easy way to reduce the number of engineering hours for the migration, in a way that was more stable and less prone to human error. Rather than engineers having to work across several files and complete an entire migration task 100%, they could just review Devin\u2019s changes, make minor adjustments, then merge their PR"
+    ],
+    "prior_tools_tried": [
+      "Manual code changes performed by engineers, since no scripting approach fit the discretionary, multi-variation migration work"
+    ],
+    "stated_timeline": "Expected migration timeline of 18 months prior to Devin; migrations completed in weeks with Devin",
+    "url": "https://devin.ai/customers/nubank/"
+  },
+  "narrative": {
+    "why_they_bought": "Core driver was one painful migration: splitting an 8-year-old, 6M-line ETL monolith into sub-modules [24749a683ff91a56] and refactoring ~100k data class implementations [5599043a1b318e30]. The work was scoped at 1,000+ engineers over 18 months and was too varied to script. Devin turned it into review-and-merge work [e92e480decaaf5f8]. Context: a public push to apply LLMs to engineering workflows four months earlier [7bcf7e73c9e631a2], and engineering headcount up 13% [128410ab06afe597], which raised the cost of manual toil. Most 'GenAI mandate' posts are generic or likely misattributed (PicPay earnings, COBOL trivia) and add little signal. No economic buyer is documented. The date is a case-study publish proxy, so timing is approximate.",
+    "top_signal_event_ids": [
+      "24749a683ff91a56",
+      "5599043a1b318e30",
+      "e92e480decaaf5f8",
+      "7bcf7e73c9e631a2",
+      "128410ab06afe597",
+      "3ac380215e3a1d66",
+      "a745960777f9ecae"
+    ],
+    "buying_center_pattern": "Champion per the case study: a Senior Product Manager who owned the data/ETL migration program. A new Senior Director of Engineering hire four months before conversion [3ac380215e3a1d66] is a plausible engineering sponsor, but this is unconfirmed. Signer: unknown, since the case study lists no economic buyer. The CEO and Founder appearing as economic buyer is a model inference, not evidence. Blocker: none documented. A Chief Risk Officer, International was hired [84b793089a6690c3], which is relevant in a regulated fintech. The CISO listed has a 2026 start date, after conversion, so that person was not part of this deal. Several buying-center entries are post-conversion and should be ignored for this deal.",
+    "approach_order": [
+      "Product/program owner of a large internal migration (e.g., Senior Product Manager, data platform)",
+      "Senior Director / Director of Engineering owning the affected platform",
+      "Risk/Security leadership (CRO, CISO) for code-access and compliance review",
+      "Executive economic buyer (CTO/CEO) only if spend requires it"
+    ],
+    "lookalike_hint": "A fintech with a large, aging monolith (ETL or data layer) and a formally scoped, multi-quarter migration involving hundreds of engineers. It has repetitive but non-scriptable refactors and deep dependency chains slowing critical jobs. It shows public engineering-blog interest in LLM-assisted workflows and fast engineering headcount growth. Data-infra hiring mentioning ETL/Airflow [a745960777f9ecae] is a weak supporting cue. The evidence base for pre-buy signals here is thin beyond the migration itself."
+  },
+  "credits": 0.0,
+  "errors": []
+}

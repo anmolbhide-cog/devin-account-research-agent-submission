@@ -1,0 +1,920 @@
+{
+  "slug": "mizuho",
+  "name": "Mizuho Securities",
+  "domain": "mizuho-sc.com",
+  "industry": "securities",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "10001+",
+  "company_id": 1053204,
+  "conversion_date": "2026-01-27",
+  "window_start": "2025-01-27",
+  "devin_first_mention": "2025-08-03",
+  "events": [
+    {
+      "id": "ff716551e9192e9b",
+      "slug": "mizuho",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 13333 -> 14009 (+5.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 1,
+      "meta": {
+        "pct": 5.1
+      }
+    },
+    {
+      "id": "8178787b6a5206c6",
+      "slug": "mizuho",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 409 -> 456 (+11.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "function": "Engineering",
+        "pct": 11.5
+      }
+    },
+    {
+      "id": "096597dd8a5bd60a",
+      "slug": "mizuho",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 913 -> 1007 (+10.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 10.3
+      }
+    },
+    {
+      "id": "f675d2fe29ad1026",
+      "slug": "mizuho",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Shawn Qureshi: Vice President, DevOps Engineering | Engineering Manager & Technical Lead",
+      "quote": "Vice President, DevOps Engineering | Engineering Manager & Technical Lead",
+      "url": "https://www.linkedin.com/in/shawn-qureshi",
+      "tier": 2,
+      "days_before_conversion": 301,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "697241dd14c2d47f",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Guada Vergel De Dios: Director, Chief Compliance Officer",
+      "quote": "Director, Chief Compliance Officer",
+      "url": "https://www.linkedin.com/in/guada-vergel-de-dios",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "fea870272925345d",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Marco Maiurano: Chief Information Security Officer - Americas",
+      "quote": "Chief Information Security Officer - Americas",
+      "url": "https://www.linkedin.com/in/marcomaiurano",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "31d6f819f8c4f01a",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Sarah Campbell: Head of Corporate Functions Technology, EMEA",
+      "quote": "Head of Corporate Functions Technology, EMEA",
+      "url": "https://www.linkedin.com/in/sarah-campbell-61029a6",
+      "tier": 2,
+      "days_before_conversion": 57,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "6104a8cc7a1bae34",
+      "slug": "mizuho",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "David A.: Vice President of AI, Analytics and Automation Support",
+      "quote": "Vice President of AI, Analytics and Automation Support",
+      "url": "https://www.linkedin.com/in/davidaufox",
+      "tier": 2,
+      "days_before_conversion": 148,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "cc141d74ac91c0c3",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Joanna G. Huisman: Vice President - Cybersecurity Business Intelligence and Reporting",
+      "quote": "Vice President - Cybersecurity Business Intelligence and Reporting",
+      "url": "https://www.linkedin.com/in/joannahuisman",
+      "tier": 2,
+      "days_before_conversion": 210,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "52e826a23b79d574",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Dan T.: VP, IT Security",
+      "quote": "VP, IT Security",
+      "url": "https://www.linkedin.com/in/danthio",
+      "tier": 2,
+      "days_before_conversion": 210,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "80ce17f7d235741b",
+      "slug": "mizuho",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Ken Utsunomiya: Chief Information Officer, Global IT Head, Mizuho Securities",
+      "quote": "Chief Information Officer, Global IT Head, Mizuho Securities",
+      "url": "https://www.linkedin.com/in/ken-utsunomiya-a054055",
+      "tier": 2,
+      "days_before_conversion": 301,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "f917d7acb3d1a80f",
+      "slug": "mizuho",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Thierry Morkos Doueihi: Director - Cloud SRE Lead",
+      "quote": "Director - Cloud SRE Lead",
+      "url": "https://www.linkedin.com/in/thierrydouaihy",
+      "tier": 2,
+      "days_before_conversion": 301,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "e47256a59995504e",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Brian Kiernan: Vice President - IT Regulatory & Compliance",
+      "quote": "Vice President - IT Regulatory & Compliance",
+      "url": "https://www.linkedin.com/in/brian-kiernan",
+      "tier": 2,
+      "days_before_conversion": 301,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "1803f89eb6b03396",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Manu M.: Head of IT Infrastructure Services",
+      "quote": "Head of IT Infrastructure Services",
+      "url": "https://www.linkedin.com/in/manumanohar",
+      "tier": 2,
+      "days_before_conversion": 210,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "4fba109fb7b61562",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Fook Won Foong: Director, Regional Integration Hub Lead",
+      "quote": "Director, Regional Integration Hub Lead",
+      "url": "https://www.linkedin.com/in/fookwon",
+      "tier": 2,
+      "days_before_conversion": 210,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "e7d55b8e8c78aa96",
+      "slug": "mizuho",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Kiran Krishnamaneni: Director, Senior DevOps Engineer",
+      "quote": "Director, Senior DevOps Engineer",
+      "url": "https://www.linkedin.com/in/kirankrishnamaneni",
+      "tier": 2,
+      "days_before_conversion": 271,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "bbd0293746fce252",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Arun Suri: Deputy CISO & Head of Cyber Security Management",
+      "quote": "Deputy CISO & Head of Cyber Security Management",
+      "url": "https://www.linkedin.com/in/arun-suri-1b96863",
+      "tier": 2,
+      "days_before_conversion": 301,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "398aff760c480db1",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Nekhil Mistry: Datacentre, Networks and Voice  EMEA Head",
+      "quote": "Datacentre, Networks and Voice  EMEA Head",
+      "url": "https://www.linkedin.com/in/nekhil-mistry-3125b514",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "92c3cdd26bf215ef",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Collin Ng: Executive Director Application System Delivery (SG Branch)",
+      "quote": "Executive Director Application System Delivery (SG Branch)",
+      "url": "https://www.linkedin.com/in/collinsan",
+      "tier": 2,
+      "days_before_conversion": 240,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "f6c7d2508e81412f",
+      "slug": "mizuho",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "quote": "Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "cb84fc276c3efa0f",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Dominic Marafioti: Director - Senior Java Developer",
+      "quote": "Director - Senior Java Developer",
+      "url": "https://www.linkedin.com/in/dominic-marafioti-38152a3",
+      "tier": 2,
+      "days_before_conversion": 271,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "56b2f3afaf9d3868",
+      "slug": "mizuho",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Rosa Ellis: Head of Identity Access Management ",
+      "quote": "Head of Identity Access Management ",
+      "url": "https://www.linkedin.com/in/rosa-ellis-7236473",
+      "tier": 2,
+      "days_before_conversion": 148,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "33cc7821c790b974",
+      "slug": "mizuho",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Jay A.: AVP, Cyber Security Engineer",
+      "quote": "AVP, Cyber Security Engineer",
+      "url": "https://www.linkedin.com/in/jay-a-a5606759",
+      "tier": 2,
+      "days_before_conversion": 240,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "c3b2883277dba1d3",
+      "slug": "mizuho",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-04-01",
+      "title": "Job post: Security Engineer",
+      "quote": "Experience with the any of the following tools are a plus:ExtraHop/Reveal(x), FortiNetCisco Umbrella, ISE, AMP/Secure EndpointDUOLastPassCrowdstrikeSplunkJIRA, Gitlab, Puppet/AnsibleExperience working with the Financial Services IndustryPrevious experience in system/network administration, or desktop engineering a plus",
+      "url": "https://www.linkedin.com/jobs/view/4198411034",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "0fde640c49763b42",
+      "slug": "mizuho",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-04-01",
+      "title": "Job post: Security Engineer",
+      "quote": "Required to be on-call.",
+      "url": "https://www.linkedin.com/jobs/view/4198411034",
+      "tier": 1,
+      "days_before_conversion": 301,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "9d75c7afca1bf53c",
+      "slug": "mizuho",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-04-11",
+      "title": "Job post: Senior SQL Server DBA",
+      "quote": "data integrity and security (manage roles and permissions of database users).Effectively coordinate and communicate with all stakeholders.Learn and exercise relevant business procedures, processes and understand data flow, criticality and dependencies.Participate in 24x7 on-call rotation to support database environment.Support ancillary systems in the database environment (Delphix, monitoring applications, etc.)Other general DBA administration tasksAt least a minimum of 8+ years of experience",
+      "url": "https://www.linkedin.com/jobs/view/4208237640",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "e7aaadadd1d036a8",
+      "slug": "mizuho",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-14",
+      "title": "Job post: Business Intelligence Operations Manager",
+      "quote": "intelligence/analytics and reporting systems.Minimum 3+ years of relational and multi-dimensional (OLAP) data modeling.Proficiency in the use of SQL, including relational and dimensional database structures, query optimization, specifically with SQL Server and SnowflakeExperience with the following technologies will be required: Power BI Dashboards, Paginated Reports, DAX, Snowflake, PBRS (Power BI Report Scheduler), SQL Server, Data warehousing and Semantic Model Tooling (i.e..",
+      "url": "https://www.linkedin.com/jobs/view/4208461855",
+      "tier": 1,
+      "days_before_conversion": 288,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "fce320f680ef5c54",
+      "slug": "mizuho",
+      "cls": "regulatory_code_change",
+      "source": "jobs",
+      "date": "2025-05-14",
+      "title": "Job post: Associate - Compliance, Policy & Regulatory",
+      "quote": "and respond to regulatory issues on a timely basisKeeping abreast of regulatory developments, managing regulatory consultations and overseeing regulatory change implementationAssisting in the formulation and/or review of compliance framework, policies and procedures to ensure ongoing compliance with relevant laws and regulations Identifying and managing compliance and regulatory risksConducting periodic internal compliance trainings and compliance risk assessmentsAssisting in ad-hoc regulatory projects",
+      "url": "https://www.linkedin.com/jobs/view/4229827554",
+      "tier": 1,
+      "days_before_conversion": 258,
+      "meta": {
+        "keyword": "regulatory change"
+      }
+    },
+    {
+      "id": "240fba4a40fb3dd0",
+      "slug": "mizuho",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-20",
+      "title": "Job post: AI, Analytics & RPA Support SRE Lead",
+      "quote": "AI, Analytics & RPA Support SRE Lead",
+      "url": "https://www.linkedin.com/jobs/view/4233660573",
+      "tier": 1,
+      "days_before_conversion": 252,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "82781c5d41a9af54",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-30",
+      "title": "company page post by Mizuho ()",
+      "quote": "Ashutosh also spoke with The Asian Banker about how Mizuho is experimenting with tokenized deposits and blockchain, investing in GenAI, and working with partners to make cross-border payments faster, cheaper and more secure while driving interoperability in trade finance: https://lnkd.in/ggSi9XvA",
+      "url": "https://www.linkedin.com/posts/mizuho_sibos2025-ugcPost-7382988391304413184-qBXj",
+      "tier": 1,
+      "days_before_conversion": 89,
+      "meta": {
+        "reactions": 185
+      }
+    },
+    {
+      "id": "ed46a9b76e1a9d02",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Mizuho ()",
+      "quote": "\u2705 The next frontier: agentic AI and embodied intelligence.",
+      "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7413217579143647233-KfZ-",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 72
+      }
+    },
+    {
+      "id": "69b38405d4a252b9",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-02",
+      "title": "company page post by Mizuho ()",
+      "quote": "\u2705 The next frontier: agentic AI and embodied intelligence.",
+      "url": "https://www.linkedin.com/posts/mizuho_gregg-moskowitz-mizuho-senior-enterprise-activity-7392198828579475457-JIj3",
+      "tier": 1,
+      "days_before_conversion": 56,
+      "meta": {
+        "reactions": 42
+      }
+    },
+    {
+      "id": "a6128d7cb0f0f711",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-07",
+      "title": "company page post by Mizuho ()",
+      "quote": "Generative AI is spreading rapidly across retail, but its most transformative applications are emerging in the form of AI agents \u2013 technology designed to act on behalf of the user.",
+      "url": "https://www.linkedin.com/posts/mizuho_the-next-chapter-of-online-shopping-from-ugcPost-7400177610724372481-5GK1",
+      "tier": 1,
+      "days_before_conversion": 51,
+      "meta": {
+        "reactions": 33
+      }
+    },
+    {
+      "id": "fb86c58c7ad5cb78",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Mizuho ()",
+      "quote": "Generative AI is spreading rapidly across retail, but its most transformative applications are emerging in the form of AI agents \u2013 technology designed to act on behalf of the user.",
+      "url": "https://www.linkedin.com/posts/mizuho_generative-ai-is-spreading-rapidly-across-activity-7412130414217302016-nuvZ",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 25
+      }
+    },
+    {
+      "id": "393938ef2bdc08ea",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-07",
+      "title": "company page post by Mizuho ()",
+      "quote": "In fact, the next chapter of online shopping will very likely take consumers from search bars to AI agents.",
+      "url": "https://www.linkedin.com/posts/mizuho_advances-in-artificial-intelligence-are-set-ugcPost-7386393323391062016-I-xC",
+      "tier": 1,
+      "days_before_conversion": 81,
+      "meta": {
+        "reactions": 22
+      }
+    },
+    {
+      "id": "f6a3ac202f54fd17",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-09",
+      "title": "company page post by Mizuho ()",
+      "quote": "Generative AI is spreading rapidly across retail, but its most transformative applications are emerging in the form of AI agents \u2013 technology designed to act on behalf of the user.",
+      "url": "https://www.linkedin.com/posts/mizuho_generative-ai-is-spreading-rapidly-across-activity-7380957506077872128-TkFK",
+      "tier": 1,
+      "days_before_conversion": 79,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "a4722ff4771c1c78",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Michal Katz (Head of Investment and Corporate Banking, Americas)",
+      "quote": "Other conversations included: CFO generative AI playbook with R.",
+      "url": "https://www.linkedin.com/posts/michal-katz-246348_mergersandacquisitions-thisismizuho-activity-7303528771666493440--OJG",
+      "tier": 1,
+      "days_before_conversion": 178,
+      "meta": {
+        "reactions": 301
+      }
+    },
+    {
+      "id": "d0961b636c25d154",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Smita Sonawane (VP - Global Transaction Banking and Payments)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI for Executives and Business Leaders from IBM!",
+      "url": "https://www.linkedin.com/posts/smita-sonawane_im-happy-to-share-that-ive-obtained-a-new-activity-7224355923643760640-_C2J",
+      "tier": 1,
+      "days_before_conversion": 180,
+      "meta": {
+        "reactions": 262
+      }
+    },
+    {
+      "id": "88d43295f703314b",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-16",
+      "title": "employee post by Ed Bharucha (Managing Director, Chief Information Officer, Mizuho Securities APAC)",
+      "quote": "Supported by #\ud835\udde0\ud835\uddf6\ud835\uddf0\ud835\uddff\ud835\uddfc\ud835\ude00\ud835\uddfc\ud835\uddf3\ud835\ude01, the event focused on building \ud835\uddfd\ud835\uddff\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddf0\ud835\uddee\ud835\uddf9 \ud835\ude00\ud835\uddf8\ud835\uddf6\ud835\uddf9\ud835\uddf9\ud835\ude00 \ud835\uddf6\ud835\uddfb \ud835\ude02\ud835\ude00\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddd4\ud835\ude07\ud835\ude02\ud835\uddff\ud835\uddf2 \ud835\uddd4\ud835\udddc \ud835\uddd9\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\uddf1\ud835\uddff\ud835\ude06 \ud835\ude00\ud835\uddf2\ud835\uddff\ud835\ude03\ud835\uddf6\ud835\uddf0\ud835\uddf2\ud835\ude00 and applying agentic patterns.",
+      "url": "https://www.linkedin.com/posts/ebharucha_microsoft-cio100-microsoft-ugcPost-7395617858732552193-g7r-",
+      "tier": 1,
+      "days_before_conversion": 42,
+      "meta": {
+        "reactions": 249
+      }
+    },
+    {
+      "id": "7abf60df06f487dd",
+      "slug": "mizuho",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Ed Bharucha (Managing Director, Chief Information Officer, Mizuho Securities APAC)",
+      "quote": "\u2022 \ud835\uddd9\ud835\uddf6\ud835\uddff\ud835\uddf2\ud835\ude00\ud835\uddf6\ud835\uddf1\ud835\uddf2 \ud835\uddd6\ud835\uddf5\ud835\uddee\ud835\ude01: \u201c\ud835\udddb\ud835\uddfc\ud835\ude04 \ud835\ude01\ud835\uddfc \ud835\uddd7\ud835\uddff\ud835\uddf6\ud835\ude03\ud835\uddf2 \ud835\uddd4\ud835\udddc \ud835\uddd4\ud835\uddf1\ud835\uddfc\ud835\uddfd\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\uddf6\ud835\uddfb \ud835\uddd9\ud835\uddf6\ud835\uddfb\ud835\uddee\ud835\uddfb\ud835\uddf0\ud835\uddf6\ud835\uddee\ud835\uddf9 \ud835\udde6\ud835\uddf2\ud835\uddff\ud835\ude03\ud835\uddf6\ud835\uddf0\ud835\uddf2\ud835\ude00,\u201d covering practical steps for integrating AI into financial services to enhance decision-making and operational efficiency, along with the dangers and pitfalls of AI usage and the required governance and oversight.",
+      "url": "https://www.linkedin.com/posts/ebharucha_ai-artificialintelligence-innovation-ugcPost-7254110763802361856-vZxY",
+      "tier": 1,
+      "days_before_conversion": 167,
+      "meta": {
+        "reactions": 209
+      }
+    },
+    {
+      "id": "ba99cdad77cbad7b",
+      "slug": "mizuho",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-09-03",
+      "title": "employee post by Tatsuto Fujii (CAIO | \u57f7\u884c\u5f79\u54e1 | Mizuho Financial Group)",
+      "quote": "This collaboration aims to revolutionize corporate sales operations through enhanced efficiency and advanced AI capabilities.",
+      "url": "https://www.linkedin.com/posts/tatsuto-fujii_aiinnovation-generativeai-financialservices-activity-7275042144610885632-GZ8J",
+      "tier": 1,
+      "days_before_conversion": 146,
+      "meta": {
+        "reactions": 122
+      }
+    },
+    {
+      "id": "8897dc538a9e9c43",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-08",
+      "title": "employee post by Ramesh Palanisamy (Vice President - Platform)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: AI Agents Fundamentals from Hugging Face!",
+      "url": "https://www.linkedin.com/posts/ramesh2790_im-happy-to-share-that-ive-obtained-a-new-activity-7326558606424702977-G97_",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 68
+      }
+    },
+    {
+      "id": "b426a2112fa29fc7",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-13",
+      "title": "employee post by Abhilasha Singh (Vice President Business Management)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI for Everyone from DeepLearning.AI!",
+      "url": "https://www.linkedin.com/posts/abhilasha-singh-793111239_im-happy-to-share-that-ive-obtained-a-new-activity-7348008842498076672-7EEv",
+      "tier": 1,
+      "days_before_conversion": 136,
+      "meta": {
+        "reactions": 64
+      }
+    },
+    {
+      "id": "16fd715e8fac2831",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Oussama D. (Managing Director, Head of Infrastructure Engineering & Architecture)",
+      "quote": "\ud83c\udf1f I'm #hiring a Director of Infrastructure Platform Engineering in NYC (hybrid) \ud83c\udf1f",
+      "url": "https://www.linkedin.com/posts/activity-7347609613959131137-FHks",
+      "tier": 1,
+      "days_before_conversion": 133,
+      "meta": {
+        "reactions": 63
+      }
+    },
+    {
+      "id": "7ef34256cbecd0ed",
+      "slug": "mizuho",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-16",
+      "title": "employee post by Richard Lecl\u00e9zio, PMP\u00ae, AIPMC (Senior AI Project Manager, AI Analytics & Robotics Solutions)",
+      "quote": "This experience has been an incredible deep dive into the principles and practical applications of\u00a0Generative AI, LLMs, and advanced prompt engineering\u2014skills that are shaping the future of intelligent systems and automation.",
+      "url": "https://www.linkedin.com/posts/richard-leclezio_generativeai-promptengineering-llmops-activity-7405415950272851968-CnVI",
+      "tier": 1,
+      "days_before_conversion": 42,
+      "meta": {
+        "reactions": 57
+      }
+    },
+    {
+      "id": "ccc0789534011420",
+      "slug": "mizuho",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-03",
+      "title": "Ram Rathi (Senior Credit Risk Manager) mentions Devin",
+      "quote": "\u201cGoldman Sachs  Hires AI Engineer Devin\u201d",
+      "url": "https://www.linkedin.com/posts/ramrathi26jbims_learnings-day3-100daychallenge-activity-7349679925416603648-gYlO",
+      "tier": 1,
+      "days_before_conversion": 177,
+      "meta": {}
+    },
+    {
+      "id": "9d0a0900c82361b6",
+      "slug": "mizuho",
+      "cls": "existing_devin_footprint",
+      "source": "news",
+      "date": "2026-01-27",
+      "title": "Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019",
+      "quote": "[artificial intelligence](https://www.fintechobserver.com/tag/artificial-intelligence/)\n\n# Mizuho Securities Taps Cognition AI for Autonomous AI Engineer \u2018Devin\u2019\n\n[Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)\n\n#### [Norbert Gehrke](https://www.fintechobserver.com/author/norbert/)",
+      "url": "https://www.fintechobserver.com/mizuho-securities-taps-cognition-ai-for-autonomous-ai-engineer-devin",
+      "tier": 3,
+      "days_before_conversion": 0,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Christine H.",
+      "title": "Vice President, Information Security Officer",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-11-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/christinehanoman"
+    },
+    {
+      "name": "Randall Reyes",
+      "title": "Vice President of Information Security",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-04-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/randall-reyes-20a11652"
+    },
+    {
+      "name": "Shawn Qureshi",
+      "title": "Vice President, DevOps Engineering | Engineering Manager & Technical Lead",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/shawn-qureshi"
+    },
+    {
+      "name": "Joanna G. Huisman",
+      "title": "Vice President - Cybersecurity Business Intelligence and Reporting",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-07-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/joannahuisman"
+    },
+    {
+      "name": "Thierry Morkos Doueihi",
+      "title": "Director - Cloud SRE Lead",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/thierrydouaihy"
+    },
+    {
+      "name": "Jeff Jaskot",
+      "title": "Director - Security Engineering",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-04-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/jeff-jaskot"
+    },
+    {
+      "name": "Abdul Pathan",
+      "title": "Head of Cyber Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-07-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/abdulp2000"
+    },
+    {
+      "name": "Kiran Krishnamaneni",
+      "title": "Director, Senior DevOps Engineer",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/kirankrishnamaneni"
+    },
+    {
+      "name": "Robert Schneider",
+      "title": "Exec Director - CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/boschneider"
+    },
+    {
+      "name": "Srimantha Rajapaksa",
+      "title": "Senior Software Developer/Tech Lead/Technical Architect(Director)",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-04-01",
+      "role": "technical_evaluator",
+      "fit": 0.9,
+      "url": "https://www.linkedin.com/in/srimantharajapaksa"
+    },
+    {
+      "name": "John Buchanan",
+      "title": "Chief Information Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/john-buchanan-a5414a1a6"
+    },
+    {
+      "name": "Yudhbir Pathania",
+      "title": "Director Data Engineering",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2026-07-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/yudhbir-pathania-3a28a97"
+    },
+    {
+      "name": "Chadwick Edwards",
+      "title": "Director - Manager of Infrastructure GRC",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2026-02-01",
+      "role": "blocker",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/chadwick-edwards"
+    },
+    {
+      "name": "Mike Forman",
+      "title": "Vice President Infrastructure Strategy and Architecture Office",
+      "seniority": "Vice President",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2026-06-01",
+      "role": "technical_evaluator",
+      "fit": 0.58,
+      "url": "https://www.linkedin.com/in/mike-forman-1681442b"
+    },
+    {
+      "name": "Prasad Patil",
+      "title": "Assistant Vice President - AI & Analytics",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/patil-prasad8"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and circumstantial. No named champion, no case study, and the only conversion proof is Jan 2026 press on adoption through ULS Consulting, a consultant/reseller [9d0a0900c82361b6]. The plausible story starts with a new Global IT Head/CIO in Apr 2025 [80ce17f7d235741b] and a DevOps/SRE leadership build-out [f675d2fe29ad1026][f917d7acb3d1a80f][e7d55b8e8c78aa96]. Engineering and IT headcount then grew about 11% [8178787b6a5206c6][096597dd8a5bd60a]. The APAC CIO publicly pushed AI adoption with governance and, later, agentic patterns [7abf60df06f487dd][88d43295f703314b]. Many 'agentic AI' company posts are equity-research content, not internal mandates [f6a3ac202f54fd17]. The sole Devin mention comes from a non-engineering employee [ccc0789534011420].",
+    "top_signal_event_ids": [
+      "9d0a0900c82361b6",
+      "80ce17f7d235741b",
+      "88d43295f703314b",
+      "7abf60df06f487dd",
+      "8178787b6a5206c6",
+      "f675d2fe29ad1026",
+      "6104a8cc7a1bae34",
+      "bbd0293746fce252"
+    ],
+    "buying_center_pattern": "Inferred, not confirmed. Likely champions were the VP DevOps Engineering, the Director Cloud SRE Lead and the Director Senior DevOps Engineer, all new hires in Apr\u2013May 2025. The APAC CIO acted as the visible AI evangelist. The economic buyer was probably the Exec Director CTO or the Global IT Head/CIO. The VP of AI, Analytics and Automation Support may have evaluated. Probable gatekeepers were the Deputy CISO, the VP IT Regulatory & Compliance, the Americas CISO (Dec 2025) and the Chief Compliance Officer (Jan 2026). The external consultant (ULS Consulting) appears to have brokered the deal. No blocking behavior is evidenced.",
+    "approach_order": [
+      "Systems integrator / consulting partner",
+      "VP or Director DevOps / Cloud SRE (champion)",
+      "Regional CIO publicly advocating AI (sponsor)",
+      "Head of AI/Automation (technical evaluator)",
+      "CISO / Deputy CISO and IT Regulatory & Compliance (gatekeepers)",
+      "CTO / Global IT Head (economic buyer)"
+    ],
+    "lookalike_hint": "Watch for a securities firm that:\n- installs a new CIO/Global IT Head and then staffs DevOps, SRE and platform-engineering leadership;\n- grows engineering/IT headcount by about 10% or more while posting on-call-heavy infra roles;\n- has a regional CIO publicly speaking on AI governance and agentic patterns (often with a hyperscaler);\n- adds senior security and compliance hires before purchase;\n- engages a local consulting partner as the procurement route."
+  },
+  "credits": 19.25,
+  "errors": []
+}

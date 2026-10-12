@@ -1,0 +1,29 @@
+{
+  "deal_id": "SYN-AUTO-002",
+  "company": "Halden Automotive Group (fictional)",
+  "industry_group": "automotive_and_mobility",
+  "closed_at": "2026-04-02",
+  "champion_title": "VP Vehicle Software Platform",
+  "economic_buyer_title": "Chief Software Officer",
+  "blocker_titles": [
+    "Head of Functional Safety",
+    "Chief Information Security Officer",
+    "VP Purchasing"
+  ],
+  "first_meeting_role": "VP Vehicle Software Platform",
+  "meeting_sequence": [
+    "VP Vehicle Software Platform",
+    "Director Developer Experience",
+    "Chief Software Officer",
+    "Head of Functional Safety",
+    "VP Purchasing"
+  ],
+  "signals_before": [
+    "devex_platform_org",
+    "eng_headcount_cut",
+    "ai_native_mandate",
+    "test_quality_push"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

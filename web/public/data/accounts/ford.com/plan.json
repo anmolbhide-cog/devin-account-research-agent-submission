@@ -1,0 +1,1282 @@
+{
+ "domain": "ford.com",
+ "account": {
+  "name": "Ford Motor Company",
+  "domain": "ford.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:17:16+00:00",
+ "summary": "Ford has a named DevEx and cloud transformation org, engineering directors already running coding agents, and a large legacy estate on GitHub. Parshuram is already in Sam Patel's sequence, so coordinate with Sam before any intro via Rachit; start cold with Hadi and Vamsi in parallel.",
+ "why_now": [
+  {
+   "id": "5c9df3f1e04dc81a",
+   "text": "Developer experience or platform org: Parshuram Limaye is SVP - Global Head of Cloud Transformation, SRE and Developer Experience (started 2023-09-01). A named SVP leads 'Cloud Transformation, SRE and Developer Experience', a clear DevEx org with a senior leader.",
+   "headline": "SVP leads Cloud Transformation, SRE and Developer Experience since 2023",
+   "so_what": "Cloud migration, reliability and developer tooling sit under one senior leader with one set of priorities.",
+   "url": "https://www.linkedin.com/in/parshuramlimaye",
+   "date": "2023-09-01",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 19,
+    "of": 64,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Nvidia",
+      "event_date": "2026-06-01",
+      "days_before_buy": 99,
+      "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+      "url": "https://www.linkedin.com/in/arunpgupta",
+      "quote": "Director, Open Source Ecosystem and Developer Platform"
+     },
+     {
+      "customer": "Elevance Health",
+      "event_date": "2025-10-01",
+      "days_before_buy": 243,
+      "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "url": "https://www.linkedin.com/in/caleb-chandrabose",
+      "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+     },
+     {
+      "customer": "Fiserv",
+      "event_date": "2025-08-01",
+      "days_before_buy": 300,
+      "title": "Aditya A.: Senior Director Enterprise Architecture - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/in/adianand",
+      "quote": "Senior Director Enterprise Architecture - Cloud & Platform Engineering"
+     }
+    ]
+   }
+  },
+  {
+   "id": "197f9a8df179e0f3",
+   "text": "AI-native engineering mandate: Employee post: Abhijit Bansal (Director of Software Engineering, Product Development Engineering & Advance EV) posted about coding agents. Ford software engineering director describes 'the harness I run my coding agents through' with routing and guardrails, active coding-agent practice.",
+   "headline": "EV software director publishes his coding-agent harness and guardrails",
+   "so_what": "Engineers already route real work through coding agents and are scoring where the tooling falls short.",
+   "url": "https://www.linkedin.com/posts/abhijit-bansal_the-harness-abhijit-bansal-foundry-activity-7483014026868846592-MxW4",
+   "date": "2026-08-06",
+   "cls": "ai_native_mandate",
+   "strength": 3,
+   "quote": "Put up a new page on the site, a walkthrough of the harness I run my coding agents through: how work gets routed, what the guardrails check, and an honest score of where it still falls short.",
+   "deal_evidence": {
+    "cls": "ai_native_mandate",
+    "seen_in": 55,
+    "of": 64,
+    "lift": 1.4,
+    "median_lead_days": 102,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Natura",
+      "event_date": "2026-07-12",
+      "days_before_buy": 72,
+      "title": "employee post by Alexandre Lima (Digital Product Lead)",
+      "url": "https://www.linkedin.com/posts/alexandrelimaa_forumecommercebrasil-ecommerce-ia-activity-7480214045539749888-tIq3",
+      "quote": "Junto com o Ian Borges, da metaKosmos e o Anselmo Sousa da Lojas Marisa vamos conversar sobre o State of Immersive & Agentic Commerce 2026, explorando como IA, realidade aumentada, 3D, XR, CGI e experiências phygital estão transformando a forma como pessoas e marcas se relacionam no e-commerce."
+     },
+     {
+      "customer": "Nvidia",
+      "event_date": "2026-09-04",
+      "days_before_buy": 4,
+      "title": "company page post by NVIDIA ()",
+      "url": "https://www.linkedin.com/posts/nvidia_nvidia-and-crowdstrike-advance-agentic-cyber-ugcPost-7500673714343145474-ByQD",
+      "quote": "NVIDIA and CrowdStrike are advancing agentic cyber defense with SafeMind, a new family of security models and harnesses built on NVIDIA Nemotron."
+     },
+     {
+      "customer": "Dell",
+      "event_date": "2025-12-18",
+      "days_before_buy": 160,
+      "title": "company page post by Dell Technologies ()",
+      "url": "https://www.linkedin.com/posts/delltechnologies_zoho-is-shaping-the-future-of-business-with-ugcPost-7402608679486660608-6BHU",
+      "quote": "Discover how @Zoho accelerates enterprise and agentic AI adoption with cutting-edge technology."
+     }
+    ]
+   }
+  },
+  {
+   "id": "0e09d0c5cbb64cf2",
+   "text": "Developer experience or platform org: Employee post: Ghassan Khreis (Global Director CoreOS & Industrial Software Platforms) posted about Platform Engineering. Global Director of CoreOS & Industrial Software Platforms is hiring a 'Director, Core Runtime & Platform Engineering' at Ford. That points to a named platform",
+   "headline": "Hiring a Director, Core Runtime and Platform Engineering",
+   "so_what": "Core runtime and internal tooling work is growing faster than the current leadership bench.",
+   "url": "https://www.linkedin.com/posts/guskhreis_hiring-ford-platformengineering-ugcPost-7500926996500328448-kOIO",
+   "date": "2026-09-04",
+   "cls": "devex_platform_org",
+   "strength": 3,
+   "quote": "I'm excited to share that my team is hiring a Director, Core Runtime & Platform Engineering to join us at Ford, and I'd love your help finding the right person (or maybe that's you!).",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 19,
+    "of": 64,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Nvidia",
+      "event_date": "2026-06-01",
+      "days_before_buy": 99,
+      "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+      "url": "https://www.linkedin.com/in/arunpgupta",
+      "quote": "Director, Open Source Ecosystem and Developer Platform"
+     },
+     {
+      "customer": "Elevance Health",
+      "event_date": "2025-10-01",
+      "days_before_buy": 243,
+      "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "url": "https://www.linkedin.com/in/caleb-chandrabose",
+      "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+     },
+     {
+      "customer": "Fiserv",
+      "event_date": "2025-08-01",
+      "days_before_buy": 300,
+      "title": "Aditya A.: Senior Director Enterprise Architecture - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/in/adianand",
+      "quote": "Senior Director Enterprise Architecture - Cloud & Platform Engineering"
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "15154851",
+   "name": "Parshuram Limaye",
+   "title": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/parshuramlimaye",
+   "email": null,
+   "photo": "/faces/63e60da65fb5e4a2.jpg",
+   "evidence": "Sumble's engineering-leadership search also returns them (SVP - Global Head of Cloud Transformation, SRE and Developer Experience).",
+   "route": {
+    "type": "warm",
+    "via_name": "Rachit Khandelwal",
+    "via_title": "Senior Forward Deployed Engineer (AI Agent)",
+    "via_company": "Cresta",
+    "via_linkedin": "https://www.linkedin.com/in/rachitkhandelwal09/",
+    "relationship": "Rachit Khandelwal worked at Ford Motor Company as Cloud AI Engineer until 2025-01; you have been connected on LinkedIn since Aug 2020. Likely to know Parshuram: Cloud AI Engineer there; 12 months; left 2025-01; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Rachit whether they still know Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience), or who is closest to them at Ford Motor Company, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [
+    {
+     "date": "2026-10-06T14:02:00Z",
+     "channel": "email",
+     "direction": "out",
+     "subject": "Q4 DevEx Leaders, step 2",
+     "summary": "Sequence step 2 (automated): case study link and a request for 20 minutes.",
+     "owner": "sam.patel@cognition.com",
+     "source": "fake",
+     "url": null
+    },
+    {
+     "date": "2026-10-02T15:04:00Z",
+     "channel": "sequence",
+     "direction": "out",
+     "subject": "Q4 DevEx Leaders",
+     "summary": "Enrolled in sequence; active, step 2/5, last step 2026-10-06",
+     "owner": "sam.patel@cognition.com",
+     "source": "fake",
+     "url": null
+    },
+    {
+     "date": "2026-10-02T15:00:00Z",
+     "channel": "meeting",
+     "direction": null,
+     "subject": "Discovery: Platform Eng + Cognition",
+     "summary": "Discovery call with Platform Eng. Asked for a scoped estimate on the Java 8 to 17 upgrade and security answers before an AppSec intro.",
+     "owner": "jordan.lee@cognition.com",
+     "source": "fake",
+     "url": null
+    },
+    {
+     "date": "2026-09-29T20:15:00Z",
+     "channel": "email",
+     "direction": "in",
+     "subject": "Re: Java 8 services at Ford",
+     "summary": "Replied: interested, wants something concrete on the Java upgrade before a broader conversation; pulled in Platform Eng for a call.",
+     "owner": "sam.patel@cognition.com",
+     "source": "fake",
+     "url": null
+    },
+    {
+     "date": "2026-09-24T16:35:00Z",
+     "channel": "email",
+     "direction": "out",
+     "subject": "Java 8 services at Ford",
+     "summary": "Cold intro from the Q3 DevEx list: asked whether the Java 8 to 17 upgrade backlog sits with his team.",
+     "owner": "sam.patel@cognition.com",
+     "source": "fake",
+     "url": null
+    }
+   ],
+   "last_touch_days": 5,
+   "next_step": "Parshuram is in Sam Patel's sequence \"Q4 DevEx Leaders\" since 2026-10-02; check with Sam before you add a touch.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Java 8 services",
+     "body": "Hi Parshuram,\n\nI work with Sam Patel at Cognition, who has been in touch about the Java 8 services at Ford. I won't repeat his notes. One thing worth adding: your org covers cloud transformation, SRE and developer experience, and Devin is built for the long tail inside all three, like version upgrades, migration tickets and incident follow-up work, opening PRs in GitHub for your engineers to review.\n\nWhich of those three has the biggest backlog right now?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Parshuram, I'm on the Cognition team with Sam Patel. Devin takes on upgrade and migration tickets and opens PRs in GitHub for engineers to review. With cloud transformation, SRE and DevEx under one roof, I'd like to hear where the backlog is heaviest."
+    },
+    "intro_request": {
+     "body": "Hi Rachit, hope Cresta is going well. Since you were on the cloud AI side at Ford, would you be open to introducing me to Parshuram Limaye? Happy to have you forward this:\n\nAnmol at Cognition works on Devin, an AI software engineer that takes on migration and upgrade tickets and opens PRs for review. He'd like to compare notes with Parshuram on cloud transformation and DevEx work.\n\nNo worries if it's not a fit. Thanks!"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "2266543",
+   "name": "Hadi Saab",
+   "title": "Sr. Director, Enterprise AI Transformation Management",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/hadisaab",
+   "email": null,
+   "photo": "/faces/0712603fc1240b20.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Hadi yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [
+    {
+     "date": "2026-10-01T09:35:00Z",
+     "channel": "note",
+     "direction": null,
+     "subject": "Research note",
+     "summary": "New in role (Sr Dir Enterprise AI Transformation, started Sep 2026). Not contacted yet; hold until the Platform Eng pilot scope is clear.",
+     "owner": "jordan.lee@cognition.com",
+     "source": "fake",
+     "url": null
+    }
+   ],
+   "last_touch_days": 10,
+   "next_step": "No outreach on record yet (only internal notes). Email Hadi and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agents at Ford",
+     "body": "Hi Hadi,\n\nOne of Ford's software engineering directors recently published a walkthrough of the harness he runs his coding agents through, with routing, guardrails and an honest score of where it falls short. That kind of practice tends to spread team by team before enterprise AI governance catches up.\n\nI work on Devin at Cognition, an AI software engineer that opens PRs for human review. Is coding-agent adoption part of what your transformation team tracks today?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Hadi, I saw a Ford engineering director publish his coding-agent harness with guardrails and an honest score. Curious whether coding agents fall under your enterprise AI transformation work. I work on Devin at Cognition. Happy to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "15158539",
+   "name": "Srinivasan V.",
+   "title": "Software Engineering Director, Global Product Representation Services",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/srinivasanvaradharajan",
+   "email": null,
+   "photo": "/faces/e64153a0f4c8cf6e.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Srinivasan yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Srinivasan and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Agent guardrails",
+     "body": "Hi Srinivasan,\n\nA Ford EV software director recently wrote up how he routes work to coding agents and what his guardrails check. Teams that try this usually find the hard part is review load and keeping agents inside the CI they already run, like Jenkins or GitHub Actions.\n\nI work on Devin at Cognition, which opens PRs in GitHub and runs through existing CI. Has your team tried coding agents on real tickets yet?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Srinivasan, a Ford EV software director recently shared his coding-agent harness and guardrails. I'm curious whether your team has put agents on real tickets yet. I work on Devin at Cognition. Would be glad to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "156625",
+   "name": "Suresh Kandula",
+   "title": "Chief Technology Officer, Integrated Services",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/nsk",
+   "email": null,
+   "photo": "/faces/24c22dc8449e02bd.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Suresh yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Suresh and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Legacy migration work",
+     "body": "Hi Suresh,\n\nFord job posts keep naming Mainframe, COBOL, DB2 and Informatica alongside GitHub and cloud roles. That mix usually means migration work competes with new feature work for the same engineers.\n\nI work on Devin at Cognition, an AI software engineer that takes on scoped migration and upgrade tickets and opens PRs for your team to review. Is legacy migration a live line item in Integrated Services this year?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Suresh, Ford's job posts mix Mainframe, COBOL and DB2 with cloud roles, which usually means migration work competes with new builds. I work on Devin at Cognition, which takes on scoped migration tickets as PRs. Happy to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "15153042",
+   "name": "Vamsi R.",
+   "title": "Head of Systems Architecture",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/vamsiravulapalli",
+   "email": null,
+   "photo": null,
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Vamsi yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Vamsi and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Core runtime work",
+     "body": "Hi Vamsi,\n\nFord is hiring a Director, Core Runtime and Platform Engineering, posted in September. New runtime leadership usually comes with a queue of version upgrades and dependency cleanup across services that nobody has time for.\n\nI work on Devin at Cognition, which picks up those tickets and opens PRs in GitHub against your existing CI for architects to review. Where do upgrades sit on your architecture roadmap right now?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Vamsi, saw Ford is hiring a Director of Core Runtime engineering. That often brings a queue of upgrades and dependency cleanup. I work on Devin at Cognition, which handles those as reviewable PRs. Would be glad to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Ask Sam Patel about Parshuram before any touch; Parshuram is in their active sequence",
+   "target_contact_id": "15154851"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Email Hadi and send a LinkedIn connect",
+   "target_contact_id": "2266543"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Ford Motor Company's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Email Srinivasan and send a LinkedIn connect",
+   "target_contact_id": "15158539"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Email Suresh and send a LinkedIn connect",
+   "target_contact_id": "156625"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "No reply from Hadi: send the LinkedIn message, then call",
+   "target_contact_id": "2266543"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "Email Vamsi and send a LinkedIn connect",
+   "target_contact_id": "15153042"
+  },
+  {
+   "order": 8,
+   "when": "Day 7",
+   "action": "No reply from Srinivasan: send the LinkedIn message, then call",
+   "target_contact_id": "15158539"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "No reply from Suresh: send the LinkedIn message, then call",
+   "target_contact_id": "156625"
+  },
+  {
+   "order": 10,
+   "when": "Day 9",
+   "action": "No reply from Vamsi: send the LinkedIn message, then call",
+   "target_contact_id": "15153042"
+  }
+ ],
+ "stack": {
+  "source": "sumble",
+  "url": "https://sumble.com/l/org/4hOuea15YN8",
+  "highlights": [
+   "Source control Devin plugs into: GitHub (714 job posts), GitLab (70 job posts), Azure DevOps (21 job posts).",
+   "Also on Perforce: plan a mirror for those repos.",
+   "AI coding tools already named in job posts: GitHub Copilot (67), Cursor (19), Claude Code (13). Displacement or expansion angle.",
+   "Existing Devin/Windsurf footprint: Windsurf (5 job posts)."
+  ],
+  "groups": [
+   {
+    "key": "scm",
+    "label": "Source control",
+    "items": [
+     {
+      "name": "GitHub",
+      "jobs": 714,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitLab",
+      "jobs": 70,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "Azure DevOps",
+      "jobs": 21,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "Perforce",
+      "jobs": 14,
+      "integrates": false,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Enterprise",
+      "jobs": 7,
+      "integrates": true,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "ci_cd",
+    "label": "CI/CD",
+    "items": [
+     {
+      "name": "Jenkins",
+      "jobs": 307,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Actions",
+      "jobs": 65,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "CloudBuild",
+      "jobs": 11,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Concourse",
+      "jobs": 3,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   },
+   {
+    "key": "ai_coding",
+    "label": "AI coding tools",
+    "items": [
+     {
+      "name": "GitHub Copilot",
+      "jobs": 67,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Cursor",
+      "jobs": 19,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Claude Code",
+      "jobs": 13,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Windsurf",
+      "jobs": 5,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "legacy",
+    "label": "Legacy and mainframe",
+    "items": [
+     {
+      "name": "Informatica",
+      "jobs": 52,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Mainframe",
+      "jobs": 51,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "IBM DB2",
+      "jobs": 33,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "SAS",
+      "jobs": 28,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Teradata",
+      "jobs": 26,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "languages",
+    "label": "Languages and frameworks",
+    "items": [
+     {
+      "name": "Python",
+      "jobs": 1345,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Java",
+      "jobs": 695,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "MATLAB",
+      "jobs": 369,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "React",
+      "jobs": 346,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Angular",
+      "jobs": 230,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "cloud",
+    "label": "Cloud and infrastructure",
+    "items": [
+     {
+      "name": "GCP",
+      "jobs": 1813,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Terraform",
+      "jobs": 669,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Azure",
+      "jobs": 107,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "AWS",
+      "jobs": 79,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Ansible",
+      "jobs": 50,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   }
+  ],
+  "retrieved_at": "2026-10-10"
+ },
+ "people": {
+  "15154851": {
+   "name": "Parshuram Limaye",
+   "title": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+   "company": "Ford Motor Company",
+   "linkedin": "https://www.linkedin.com/in/parshuramlimaye",
+   "photo": "/faces/63e60da65fb5e4a2.jpg",
+   "kind": "target",
+   "contact_id": "15154851",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Parshuram on LinkedIn yet; Parshuram is SVP - Global Head of Cloud Transformation, SRE and Developer Experience at Ford Motor Company.",
+   "why_relevant": "Parshuram is SVP - Global Head of Cloud Transformation, SRE and Developer Experience at Ford Motor Company, the champion this plan targets; the way in is through Rachit Khandelwal.",
+   "relations": [
+    {
+     "to": "2266543",
+     "kind": "reports_to",
+     "text": "Hadi reports to them (inferred, 42%)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "156625",
+     "kind": "engages_with",
+     "text": "Suresh reacts to their posts: 2, latest May 2026",
+     "count": 2,
+     "last_at": "2026-05"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Suresh Kandula reaction on Parshuram Limaye's post: I’m honored to be at #GoogleNext26 in Las Vegas this week to join a panel of incredible le",
+     "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq",
+     "date": "2026-05-09",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Suresh Kandula reaction on Parshuram Limaye's post: I had an incredible time speaking at Splunk.Conf25, my very first .Conf as both a partici",
+     "url": "https://www.linkedin.com/posts/parshuramlimaye_ford-splunkconf25-futureofmobility-activity-7372023412216528896-h2A6",
+     "date": "2025-10-11",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Sarah Kathuria and Parshuram Limaye both worked at UKG at the same time",
+     "url": "https://www.linkedin.com/in/sarahkathuria12/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Sumble's engineering-leadership search also returns them (SVP - Global Head of Cloud Transformation, SRE and Developer Experience).",
+     "url": null,
+     "date": null,
+     "source": "sumble"
+    },
+    {
+     "text": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience at Ford Motor Company since 2023-09-01 | persona keyword: /developer experience|\\bdevex\\b|\\bdx\\b/",
+     "url": "https://www.linkedin.com/in/parshuramlimaye",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP/SVP Cloud Platform, SRE and Developer Experience' /cloud (transformation|platform|engineering|infrastructure)|site reliability|\\bsre\\b|developer experience|\\bdevex\\b|\\bdevops\\b/ weight 0.33 (se",
+     "url": null,
+     "date": "2026-10-10",
+     "source": "archetype:automotive_and_mobility"
+    }
+   ]
+  },
+  "in/rachitkhandelwal09": {
+   "name": "Rachit Khandelwal",
+   "title": "Senior Forward Deployed Engineer (AI Agent)",
+   "company": "Cresta",
+   "linkedin": "https://www.linkedin.com/in/rachitkhandelwal09/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8f0d99f26694bf5d98d6aa8e46956ddee402265a4905ce970efa7dc441312cbb.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2020-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2020; Rachit is Senior Forward Deployed Engineer (AI Agent) at Cresta.",
+   "why_relevant": "Rachit used to work at Ford Motor Company and may still know who is close to Parshuram there.",
+   "relations": [
+    {
+     "to": "15154851",
+     "kind": "former_colleague",
+     "text": "Used to work at Ford Motor Company, where Parshuram is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Senior Forward Deployed Engineer (AI Agent) at Cresta, connected 06 Aug 2020",
+     "url": "https://www.linkedin.com/in/rachitkhandelwal09/",
+     "date": "2020-08-06",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "nm/sampatel": {
+   "name": "Sam Patel",
+   "title": null,
+   "company": "Cognition",
+   "linkedin": null,
+   "photo": null,
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Sam Patel is your colleague at Cognition (sam.patel@cognition.com).",
+   "why_relevant": "Sam owns the active CRM sequence on Parshuram; check with Sam before adding a touch.",
+   "relations": [
+    {
+     "to": "15154851",
+     "kind": "engages_with",
+     "text": "Owns the active CRM sequence on Parshuram",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": []
+  },
+  "nm/jordanlee": {
+   "name": "Jordan Lee",
+   "title": null,
+   "company": "Cognition",
+   "linkedin": null,
+   "photo": null,
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Jordan Lee is your colleague at Cognition (jordan.lee@cognition.com).",
+   "why_relevant": "Jordan made 2 of the prior touches on this account.",
+   "relations": [],
+   "evidence": []
+  },
+  "2266543": {
+   "name": "Hadi Saab",
+   "title": "Sr. Director, Enterprise AI Transformation Management",
+   "company": "Ford Motor Company",
+   "linkedin": "https://www.linkedin.com/in/hadisaab",
+   "photo": "/faces/0712603fc1240b20.jpg",
+   "kind": "target",
+   "contact_id": "2266543",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Hadi on LinkedIn yet; Hadi is Sr. Director, Enterprise AI Transformation Management at Ford Motor Company.",
+   "why_relevant": "Hadi is Sr. Director, Enterprise AI Transformation Management at Ford Motor Company, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "15154851",
+     "kind": "reports_to",
+     "text": "Reports to Parshuram (inferred, 42%)",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Andrew Lee reacted to Hadi Saab's post: Exciting opportunity to join our team!",
+     "url": "https://www.linkedin.com/posts/activity-7466206798463799298-yoof?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+     "date": "2026-06-12",
+     "source": "crustdata.social_post_list_live"
+    },
+    {
+     "text": "Luke Kulik and Hadi Saab both studied at Massachusetts Institute of Technology",
+     "url": "https://www.linkedin.com/in/lukekulik/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Robert Chondro and Hadi Saab both studied at Massachusetts Institute of Technology",
+     "url": "https://www.linkedin.com/in/robertchondro/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Larry Chao and Hadi Saab both studied at Massachusetts Institute of Technology",
+     "url": "https://www.linkedin.com/in/lpchao/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Hindy Rossignol and Hadi Saab both studied at Massachusetts Institute of Technology",
+     "url": "https://www.linkedin.com/in/hindyrossignol/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Gabriel Hebbelinck and Hadi Saab both studied at Massachusetts Institute of Technology",
+     "url": "https://www.linkedin.com/in/gabrielhebbelinck/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    }
+   ]
+  },
+  "15158539": {
+   "name": "Srinivasan V.",
+   "title": "Software Engineering Director, Global Product Representation Services",
+   "company": "Ford Motor Company",
+   "linkedin": "https://www.linkedin.com/in/srinivasanvaradharajan",
+   "photo": "/faces/e64153a0f4c8cf6e.jpg",
+   "kind": "target",
+   "contact_id": "15158539",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Srinivasan on LinkedIn yet; Srinivasan is Software Engineering Director, Global Product Representation Services at Ford Motor Company.",
+   "why_relevant": "Srinivasan is Software Engineering Director, Global Product Representation Services at Ford Motor Company, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Software Engineering Director, Global Product Representation Services at Ford Motor Company since 2026-08-01 | persona keyword: /software (development|engineering)|digital engineering|product engineering/",
+     "url": "https://www.linkedin.com/in/srinivasanvaradharajan",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Engineers on the pilot team' /(software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)/ weight 0.67 (evidence; 3 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-10",
+     "source": "archetype:automotive_and_mobility"
+    }
+   ]
+  },
+  "156625": {
+   "name": "Suresh Kandula",
+   "title": "Chief Technology Officer, Integrated Services",
+   "company": "Ford Motor Company",
+   "linkedin": "https://www.linkedin.com/in/nsk",
+   "photo": "/faces/24c22dc8449e02bd.jpg",
+   "kind": "target",
+   "contact_id": "156625",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Suresh on LinkedIn yet; Suresh is Chief Technology Officer, Integrated Services at Ford Motor Company.",
+   "why_relevant": "Suresh is Chief Technology Officer, Integrated Services at Ford Motor Company, the economic buyer this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "15154851",
+     "kind": "engages_with",
+     "text": "Reacts to Parshuram's posts: 2, latest May 2026",
+     "count": 2,
+     "last_at": "2026-05"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Suresh Kandula reaction on Parshuram Limaye's post: I’m honored to be at #GoogleNext26 in Las Vegas this week to join a panel of incredible le",
+     "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq",
+     "date": "2026-05-09",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Suresh Kandula reaction on Parshuram Limaye's post: I had an incredible time speaking at Splunk.Conf25, my very first .Conf as both a partici",
+     "url": "https://www.linkedin.com/posts/parshuramlimaye_ford-splunkconf25-futureofmobility-activity-7372023412216528896-h2A6",
+     "date": "2025-10-11",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Mohammad Ali reacted to Suresh Kandula's post: I’m hiring for a Senior Engineering Manager within Ford Pro, helping shape the future of our commercial business through innovative fleet management products and solutions.",
+     "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAB-bpoYBKYrlMH4j1GG0v9Tho1wzbk-iL0c",
+     "date": "2026-10-03",
+     "source": "crustdata.social_post_list_live"
+    },
+    {
+     "text": "Benjamin Schiller and Suresh Kandula both studied at Syracuse University",
+     "url": "https://www.linkedin.com/in/benjamin-schiller1/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Abhi Khan and Suresh Kandula both studied at Jawaharlal Nehru Technological University",
+     "url": "https://www.linkedin.com/in/abhi-khan-780b552/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "R.J. Napolitano and Suresh Kandula both worked at Goldman Sachs",
+     "url": "https://www.linkedin.com/in/rjnapolitano/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    }
+   ]
+  },
+  "15153042": {
+   "name": "Vamsi R.",
+   "title": "Head of Systems Architecture",
+   "company": "Ford Motor Company",
+   "linkedin": "https://www.linkedin.com/in/vamsiravulapalli",
+   "photo": null,
+   "kind": "target",
+   "contact_id": "15153042",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Vamsi on LinkedIn yet; Vamsi is Head of Systems Architecture at Ford Motor Company.",
+   "why_relevant": "Vamsi is Head of Systems Architecture at Ford Motor Company, the technical evaluator this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Steven Segawa and Vamsi R. both worked at Rivian at the same time",
+     "url": "https://www.linkedin.com/in/steven-segawa/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Akash Verma and Vamsi R. both worked at Rivian at the same time",
+     "url": "https://www.linkedin.com/in/akashverma925/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Rachel Lin and Vamsi R. both worked at Rivian at the same time",
+     "url": "https://www.linkedin.com/in/rachel-l-a3bb91213/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Amal Imran and Vamsi R. both worked at Rivian at the same time",
+     "url": "https://www.linkedin.com/in/amalimran/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Akhil Sachdev and Vamsi R. both worked at Rivian at the same time",
+     "url": "https://www.linkedin.com/in/akhil-sachdev/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Satya Raj, MBA, PMP, CSP and Vamsi R. both studied at Andhra University",
+     "url": "https://www.linkedin.com/in/satyanarayana23/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "/faces/57a30f4149eebe39.jpg",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Ford Motor Company's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Rachit Khandelwal",
+   "key": "in/rachitkhandelwal09"
+  },
+  {
+   "text": "Parshuram Limaye",
+   "key": "15154851"
+  },
+  {
+   "text": "Suresh Kandula",
+   "key": "156625"
+  },
+  {
+   "text": "Srinivasan V.",
+   "key": "15158539"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Jordan Lee",
+   "key": "nm/jordanlee"
+  },
+  {
+   "text": "Srinivasan",
+   "key": "15158539"
+  },
+  {
+   "text": "Parshuram",
+   "key": "15154851"
+  },
+  {
+   "text": "Sam Patel",
+   "key": "nm/sampatel"
+  },
+  {
+   "text": "Hadi Saab",
+   "key": "2266543"
+  },
+  {
+   "text": "Vamsi R.",
+   "key": "15153042"
+  },
+  {
+   "text": "Rachit",
+   "key": "in/rachitkhandelwal09"
+  },
+  {
+   "text": "Jordan",
+   "key": "nm/jordanlee"
+  },
+  {
+   "text": "Suresh",
+   "key": "156625"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Vamsi",
+   "key": "15153042"
+  },
+  {
+   "text": "Hadi",
+   "key": "2266543"
+  },
+  {
+   "text": "Sam",
+   "key": "nm/sampatel"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Rachit Khandelwal",
+     "title": "Cloud AI Engineer",
+     "linkedin": "https://www.linkedin.com/in/rachitkhandelwal09/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8f0d99f26694bf5d98d6aa8e46956ddee402265a4905ce970efa7dc441312cbb.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2025-01",
+     "can_vouch": true,
+     "vouch_score": 0.43,
+     "vouch_reason": "Cloud AI Engineer there; 12 months; left 2025-01; same area as the target",
+     "vouch_for": {
+      "contact_id": "2332775",
+      "name": "Cynthia Gumbs",
+      "title": "Director, AI Governance and Acceleration"
+     }
+    },
+    {
+     "name": "Srijay Vejendla",
+     "title": "Senior Consultant",
+     "linkedin": "https://www.linkedin.com/in/srijay-vejendla-3b5146250/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7a7e06366280a411695f54b5e47a9830510509d815c5fc08f613b385f7a3a1a8.jpg",
+     "connected_since": "2025-06",
+     "former": true,
+     "left": "2026-01",
+     "can_vouch": false,
+     "vouch_score": 0.2,
+     "vouch_reason": "Senior Consultant there; 4 months; left 2026-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Neha Subrahmanyam",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/nehasubrahmanyam/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8b5392d2dc54dafe0632b7e15b0935805fce355d3b6cac6436c9b8501518a4e9.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2021-08",
+     "can_vouch": false,
+     "vouch_score": 0.14,
+     "vouch_reason": "Software Engineer there; 3 months; left 2021-08; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sean Solley",
+     "title": "Tech Consultant",
+     "linkedin": "https://www.linkedin.com/in/seansolley/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1f09df8aef2086c113950a10e4d3757f28abe0c651029b04ec3adafc67fb0ba3.jpg",
+     "connected_since": "2025-06",
+     "former": true,
+     "left": "2024-05",
+     "can_vouch": false,
+     "vouch_score": 0.13,
+     "vouch_reason": "Tech Consultant there; 3 months; left 2024-05; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jacob Tani",
+     "title": "H🥺n🥺rs St🥺🥺dent",
+     "linkedin": "https://www.linkedin.com/in/jacob-t-510343212/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f5286da57a756e833755e37565cdcf637a1f776bb3c1d16557bf9fbc5186d6af.jpg",
+     "connected_since": "2024-04",
+     "former": true,
+     "left": "2023-06",
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "H🥺n🥺rs St🥺🥺dent there; 12 months; left 2023-06; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Samir Banerjee",
+     "title": "Project Manager | Contract Consultant",
+     "linkedin": "https://www.linkedin.com/in/samir-is-here/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/498ac6aef65e7f5a56fcf3bcedd68451351eebd47c3eee2cca41bb79481318d8.jpg",
+     "connected_since": "2020-01",
+     "former": true,
+     "left": "2021-07",
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Project Manager | Contract Consultant there; 9 months; left 2021-07; a different part of the company from the target",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 1
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "Srijay Vejendla",
+     "title": "Senior Consultant",
+     "linkedin": "https://www.linkedin.com/in/srijay-vejendla-3b5146250/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7a7e06366280a411695f54b5e47a9830510509d815c5fc08f613b385f7a3a1a8.jpg",
+     "connected_since": "2025-03",
+     "former": true,
+     "left": "2026-01",
+     "can_vouch": false,
+     "vouch_score": 0.2,
+     "vouch_reason": "Senior Consultant there; 4 months; left 2026-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Loukya Kotla",
+     "title": "Contract Consultant",
+     "linkedin": "https://www.linkedin.com/in/loukyakotla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/95327de873a472c1a44d87b5bab4ed83220b743de41f765349fb70181b117e34.jpg",
+     "connected_since": "2025-10",
+     "former": true,
+     "left": "2024-05",
+     "can_vouch": false,
+     "vouch_score": 0.13,
+     "vouch_reason": "Contract Consultant there; 3 months; left 2024-05; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Sean Solley",
+     "title": "Tech Consultant",
+     "linkedin": "https://www.linkedin.com/in/seansolley/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1f09df8aef2086c113950a10e4d3757f28abe0c651029b04ec3adafc67fb0ba3.jpg",
+     "connected_since": "2025-05",
+     "former": true,
+     "left": "2024-05",
+     "can_vouch": false,
+     "vouch_score": 0.13,
+     "vouch_reason": "Tech Consultant there; 3 months; left 2024-05; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Aarohi Unadkat",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/aarohi-unadkat/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8268f3b0f5bd13d73f5f89200a87b3770cd520f6fd574d2534ad65d62bfe6549.jpg",
+     "connected_since": "2024-05",
+     "former": true,
+     "left": "2022-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  }
+ ]
+}

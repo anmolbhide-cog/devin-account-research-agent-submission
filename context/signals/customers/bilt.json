@@ -1,0 +1,615 @@
+{
+  "slug": "bilt",
+  "name": "Bilt",
+  "domain": "bilt.com",
+  "industry": "fintech",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "201-500",
+  "company_id": 633062,
+  "conversion_date": "2024-12-01",
+  "window_start": "2023-12-02",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "b79a92c75bb9ff2f",
+      "slug": "bilt",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2024-11-25",
+      "title": "Headcount 150 -> 219 (+46.0%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 46.0
+      }
+    },
+    {
+      "id": "c8eab7f365c712e7",
+      "slug": "bilt",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-02-29",
+      "title": "Job post: QA Automation Engineer",
+      "quote": "Your expertise will shine as you design, validate, and implement highly efficient test automation solutions via integration testing, performance testing, and implemented regression suites..",
+      "url": "https://www.linkedin.com/jobs/view/qa-automation-engineer-at-bilt-rewards-3809255032",
+      "tier": 1,
+      "days_before_conversion": 276,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "57d6c24d8aae0f65",
+      "slug": "bilt",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-03-29",
+      "title": "Job post: Security Engineer",
+      "quote": "BurpSuite, BigQuery, Java, GitHub admin experiences a big plus",
+      "url": "https://www.linkedin.com/jobs/view/security-engineer-at-bilt-rewards-3876828871",
+      "tier": 1,
+      "days_before_conversion": 247,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "57d6c24d8aae0f65",
+      "slug": "bilt",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-03-29",
+      "title": "Job post: Security Engineer",
+      "quote": "Interact with all Bilt employees and contractors for incident response followups, containment, security awareness education, tabletops and trainings.",
+      "url": "https://www.linkedin.com/jobs/view/security-engineer-at-bilt-rewards-3876828871",
+      "tier": 1,
+      "days_before_conversion": 247,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "1ce89336149f3e66",
+      "slug": "bilt",
+      "cls": "earnings_tech_forward",
+      "source": "jobs",
+      "date": "2024-04-01",
+      "title": "Job post: Back End Engineer",
+      "quote": "Proven hands-on Software Development experience.",
+      "url": "https://www.linkedin.com/jobs/view/back-end-engineer-at-bilt-rewards-3778196063",
+      "tier": 1,
+      "days_before_conversion": 244,
+      "meta": {
+        "keyword": "software development"
+      }
+    },
+    {
+      "id": "428bb0def7b81035",
+      "slug": "bilt",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2024-04-03",
+      "title": "Job post: Senior SDET Engineer",
+      "quote": "Senior SDET Engineer",
+      "url": "https://www.linkedin.com/jobs/view/senior-sdet-engineer-at-bilt-rewards-3883589405",
+      "tier": 1,
+      "days_before_conversion": 242,
+      "meta": {
+        "keyword": "SDET"
+      }
+    },
+    {
+      "id": "e63a2a2209008777",
+      "slug": "bilt",
+      "cls": "earnings_tech_forward",
+      "source": "jobs",
+      "date": "2024-04-13",
+      "title": "Job post: Senior Back End Engineer",
+      "quote": "Proven hands-on Software Development experience.",
+      "url": "https://www.linkedin.com/jobs/view/senior-back-end-engineer-at-bilt-rewards-3898813192",
+      "tier": 1,
+      "days_before_conversion": 232,
+      "meta": {
+        "keyword": "software development"
+      }
+    },
+    {
+      "id": "f3b68db272406931",
+      "slug": "bilt",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-05-07",
+      "title": "Job post: Manager, Data Analytics",
+      "quote": "A SQL wizard, who feels at home in a data warehouse (BigQuery, Snowflake, Redshift Etc.).",
+      "url": "https://www.linkedin.com/jobs/view/manager-data-analytics-at-bilt-rewards-3920209333",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "b760e047bb94bf34",
+      "slug": "bilt",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-05-08",
+      "title": "Job post: Senior Analytics Engineer",
+      "quote": "BigQuery, Snowflake) and experienced with Python, other programming languages such as Java a plus.",
+      "url": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-bilt-rewards-3921223893",
+      "tier": 1,
+      "days_before_conversion": 207,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "967ec5e402d5d762",
+      "slug": "bilt",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-07-29",
+      "title": "Job post: Senior Manager, Finance",
+      "quote": "be depended on to carry out critical functions efficiently and accuratelyDesire to \u201croll up sleeves\u201d and learn in an exciting, fast-paced start-up environment Outstanding communication skills, both written and spokenHighly proficient in Microsoft Excel and PowerPointExperience with SQL, data warehouses such as Snowflake or BigQuery, and/or BI tools such as Looker, Tableau, and PowerBI is also a plus, not required",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-finance-at-bilt-rewards-3984478818",
+      "tier": 1,
+      "days_before_conversion": 125,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "b3cac8c5f053fe49",
+      "slug": "bilt",
+      "cls": "security_backlog",
+      "source": "jobs",
+      "date": "2024-08-16",
+      "title": "Job post: DevOps Engineer",
+      "quote": "testing)Working knowledge of scripting languages (Python, Perl, etc.) and version control software/platforms like Git/GithubExperience provisioning Infrastructure as Code (Terraform) and container runtimes (Docker) in a production environmentStrong knowledge of databases, relational and non-relational (PostgreSQL, Redis, etc.)General knowledge of Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) tools are a plusWorking knowledge of security protocols, cryptography, authentication, authorization..",
+      "url": "https://www.linkedin.com/jobs/view/devops-engineer-at-bilt-rewards-3999631252",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "keyword": "SAST"
+      }
+    },
+    {
+      "id": "b3cac8c5f053fe49",
+      "slug": "bilt",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-08-16",
+      "title": "Job post: DevOps Engineer",
+      "quote": "have equivalent experienceNew York Based (Office is in-person)5+ years experience as a DevOps/Site Reliability Engineer or similar Software Engineering roleExperience in network, security, IAM, server and application-status monitoring along with a strong foundational understanding of these layers of the stackExperience using Google Cloud Platform tooling and servicesExperience with software development methodologies and best practices (design review, code review, automated testing)Working",
+      "url": "https://www.linkedin.com/jobs/view/devops-engineer-at-bilt-rewards-3999631252",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "710d14643a3f809b",
+      "slug": "bilt",
+      "cls": "applied_ai_team",
+      "source": "jobs",
+      "date": "2024-11-25",
+      "title": "Job post: AI Platform Engineer",
+      "quote": "AI Platform Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4082686091",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {
+        "keyword": "AI Platform"
+      }
+    },
+    {
+      "id": "710d14643a3f809b",
+      "slug": "bilt",
+      "cls": "earnings_tech_forward",
+      "source": "jobs",
+      "date": "2024-11-25",
+      "title": "Job post: AI Platform Engineer",
+      "quote": "AI Platform Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4082686091",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {
+        "keyword": "AI"
+      }
+    },
+    {
+      "id": "b8d23daf7cd94b0b",
+      "slug": "bilt",
+      "cls": "earnings_tech_forward",
+      "source": "posts",
+      "date": "2024-08-02",
+      "title": "employee post by Miles Love (Director of Technical Recruiting)",
+      "quote": "From generative AI to gig work and big data, get the industry-defining trends and salary benchmarks you need to make informed decisions and attract top talent.",
+      "url": "https://www.linkedin.com/posts/miles-love-75987418a_mondo-unveils-industry-defining-trends-and-activity-7150880405024305155-xPQ8",
+      "tier": 1,
+      "days_before_conversion": 121,
+      "meta": {
+        "reactions": 5
+      }
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin has gotten me back into coding. As an engineering leader, I got into this field to build things, and Devin has made that experience great again by handling the tedious parts.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "I use Devin for most implementations \u2014 at the very least to get started. The only things I don't start with Devin are tasks that require 90% business context and 10% code changes.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin gets unfairly pigeon-holed as only being able to handle small tasks. But it's excellent at explaining cross-repository interactions that would take a long time to figure out manually. Devin's been super useful in helping implement features that span multiple repos.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "You can use Devin as a starter to-do list. Even if you're not sure what you want to implement and write Devin a vague prompt, it'll do some of the upfront thinking for you and helps you get out of that coder's block.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Multitasking is a lot more approachable with Devin. You can use the gaps in your schedule with Devin, and you can actually ship code when it would have otherwise been unproductive buffer time.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin has made tedious tasks less involved. You get more joy out of the sheer act of coding because all the things you need to do around coding like test writing are handled, and you can move faster to the next big problem.",
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Java version upgrade (code modernization)",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Daily wins summarizer for engineering management and product ops",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: GCP log investigation and root-cause fix drafting for DevOps",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Transforming Figma designs into frontend MVPs via Figma API",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Implementing new features and multi-repository changes",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5af80fec1eb9caaf",
+      "slug": "bilt",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Helping engineers overcome coder's block with first-pass implementations",
+      "quote": null,
+      "url": "https://devin.ai/customers/bilt",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Duncan McGreggor",
+      "title": "Banyan CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-02-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/oubiwann"
+    },
+    {
+      "name": "Kosta Krauth",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/kostakrauth"
+    },
+    {
+      "name": "Erick Rabin",
+      "title": "General Counsel and Chief Compliance Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2022-07-01",
+      "role": "blocker",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/erick-rabin-472a9921"
+    },
+    {
+      "name": "Will Laughlin",
+      "title": "VP, Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-03-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/will-laughlin-89b64673"
+    },
+    {
+      "name": "Gagen Singh",
+      "title": "Senior Director, Technical Product Management",
+      "seniority": "Director",
+      "sub_department": "Product Management Technical",
+      "start_date": "2025-03-01",
+      "role": "adjacent",
+      "fit": 0.56,
+      "url": "https://www.linkedin.com/in/gagen-singh-98573415"
+    },
+    {
+      "name": "Armaan Pishori",
+      "title": "Director of Technical Product - Agentic Products & AI",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/armaanpishori"
+    },
+    {
+      "name": "John X. Lor",
+      "title": "Director, Integration Specialist (Technical Integrations - Hospitality Engine)",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2026-07-01",
+      "role": "technical_evaluator",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/johnxlor"
+    },
+    {
+      "name": "Tracy Crone",
+      "title": "Senior Director, Technical Integrations",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2023-11-01",
+      "role": "technical_evaluator",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/tracy-crone-b4393712a"
+    },
+    {
+      "name": "Marvin Sugirin",
+      "title": "Senior Director, Technical Product Managment",
+      "seniority": "Director",
+      "sub_department": "Product Management Technical",
+      "start_date": "2025-03-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/marvin-sugirin"
+    },
+    {
+      "name": "Emily C.",
+      "title": "Director, Technical Product Manager",
+      "seniority": "Director",
+      "sub_department": "Product Management Technical",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/emilycwx"
+    },
+    {
+      "name": "Margette Hepfner",
+      "title": "President, Housing",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/margette"
+    },
+    {
+      "name": "Ben Marsh",
+      "title": "VP, Banking Growth",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/benwmarsh"
+    },
+    {
+      "name": "David M. Wyler",
+      "title": "Co-Founder & Chief Business Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2018-08-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/davidwyler"
+    },
+    {
+      "name": "Alli Trussell",
+      "title": "SVP of People",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-05-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/alli-trussell-00142a173"
+    },
+    {
+      "name": "Daniel Seder",
+      "title": "Co-Founder & Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/daniel-seder-95110861"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "VP Engineering",
+      "Software Engineer",
+      "Frontend Engineer",
+      "Engineering leader"
+    ],
+    "economic_buyer_titles": [
+      "VP Engineering"
+    ],
+    "use_cases": [
+      "Java version upgrade (code modernization)",
+      "Daily wins summarizer for engineering management and product ops",
+      "GCP log investigation and root-cause fix drafting for DevOps",
+      "Transforming Figma designs into frontend MVPs via Figma API",
+      "Implementing new features and multi-repository changes",
+      "Helping engineers overcome coder's block with first-pass implementations"
+    ],
+    "pains_before": [
+      "Engineers distracted by tedious code maintenance tasks",
+      "Coder's block and difficulty getting started on projects",
+      "Production issues requiring significant engineering time to diagnose via logs",
+      "Designers producing static Figma mockups rather than code-based prototypes"
+    ],
+    "outcomes": [
+      "800+ PRs merged since February 2025",
+      "117 PRs per week on average in the last 30 days",
+      "More than 50% PR acceptance rate",
+      "Equivalent of 10 engineers' worth of work product every week",
+      "Engineers ship 10x faster",
+      "Devin embedded across 106 engineers, with more than half using it every week",
+      "Usage grew 3x organically in February 2025 leading to access for the entire engineering org",
+      "One-shot resolution of many production DevOps issues"
+    ],
+    "why_quotes": [
+      "Devin has gotten me back into coding. As an engineering leader, I got into this field to build things, and Devin has made that experience great again by handling the tedious parts.",
+      "I use Devin for most implementations \u2014 at the very least to get started. The only things I don't start with Devin are tasks that require 90% business context and 10% code changes.",
+      "Devin gets unfairly pigeon-holed as only being able to handle small tasks. But it's excellent at explaining cross-repository interactions that would take a long time to figure out manually. Devin's been super useful in helping implement features that span multiple repos.",
+      "You can use Devin as a starter to-do list. Even if you're not sure what you want to implement and write Devin a vague prompt, it'll do some of the upfront thinking for you and helps you get out of that coder's block.",
+      "Multitasking is a lot more approachable with Devin. You can use the gaps in your schedule with Devin, and you can actually ship code when it would have otherwise been unproductive buffer time.",
+      "Devin has made tedious tasks less involved. You get more joy out of the sheer act of coding because all the things you need to do around coding like test writing are handled, and you can move faster to the next big problem."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Dec 2024: joined as design partner and ran closed preview with a pilot team; Feb 2025: rolled out across the engineering team and access widened to the entire engineering org",
+    "url": "https://devin.ai/customers/bilt"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is mostly the vendor case study, so treat it as post-hoc rationale. The stated drivers were tedious maintenance and test writing, coder's block, and log-heavy production debugging [5af80fec1eb9caaf]. Pre-purchase signals are weak and keyword-matched. QA/SDET hiring [c8eab7f365c712e7][428bb0def7b81035] fits the test-writing pain. A GCP DevOps/SRE role [b3cac8c5f053fe49] fits the GCP log-investigation use case. Headcount rose 46% [b79a92c75bb9ff2f], and an AI Platform Engineer req appeared [710d14643a3f809b], both 6 days before the Dec 2024 design-partner preview. The BigQuery/Snowflake and generic SWE job tags look like noise. Adoption was bottom-up: usage tripled before org-wide rollout in Feb 2025.",
+    "top_signal_event_ids": [
+      "5af80fec1eb9caaf",
+      "710d14643a3f809b",
+      "b79a92c75bb9ff2f",
+      "b3cac8c5f053fe49",
+      "428bb0def7b81035",
+      "c8eab7f365c712e7"
+    ],
+    "buying_center_pattern": "The VP Engineering (Will Laughlin, in role since 2023) is named in the case study as both champion and economic buyer, a hands-on 'engineering leader' who codes. Individual Software and Frontend Engineers acted as grassroots champions, and their usage drove the expansion. The current CTOs (start dates 2025-01 and 2025-02) arrived around or after the decision, so they likely did not sign the original deal. The General Counsel/CCO is a plausible fintech compliance blocker, but there is no evidence of any blocking. Product and integration directors are mostly post-conversion hires and were not part of the buy.",
+    "approach_order": [
+      "VP Engineering (hands-on)",
+      "Senior/Staff Software Engineers on pilot team",
+      "DevOps/SRE lead",
+      "CTO",
+      "General Counsel / Chief Compliance Officer"
+    ],
+    "lookalike_hint": "Look for a fast-growing (~40%+ headcount) GCP-based fintech that posts QA/SDET and DevOps/SRE roles, then opens its first AI platform role, and is led by a VP Eng who still codes. It should have legacy Java or multi-repo upkeep it is willing to pilot with a small team before an org-wide rollout. Evidence beyond the case study is thin, so validate this profile directly."
+  },
+  "credits": 0.0,
+  "errors": []
+}

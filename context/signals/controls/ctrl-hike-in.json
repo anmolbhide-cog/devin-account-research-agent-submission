@@ -1,0 +1,168 @@
+{
+  "slug": "ctrl-hike-in",
+  "name": "Hike",
+  "domain": "hike.in",
+  "is_customer": false,
+  "paired_with": "angellist",
+  "industry": "Technology, Information and Internet",
+  "industry_crustdata": "Technology, Information and Internet",
+  "employee_range": "51-200",
+  "company_id": 5740,
+  "conversion_date": "2025-08-01",
+  "window_start": "2024-08-01",
+  "devin_mentions": [
+    {
+      "id": "8d19a52692a24caa",
+      "slug": "ctrl-hike-in",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-03",
+      "title": "Kieran Headley (Co-Founder) mentions Devin",
+      "quote": "As someone passionate about integrating AI into everyday tools, I\u2019m especially excited to see what this means for coding assistance tools like Devin.",
+      "url": "https://www.linkedin.com/posts/kieranheadley_introducing-openai-o1-activity-7240239875050860544-k4eM",
+      "tier": 1,
+      "days_before_conversion": -2,
+      "meta": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "6a822ca62445fcb8",
+      "slug": "ctrl-hike-in",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-28",
+      "title": "Headcount 432 -> 446 (+3.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 4,
+      "meta": {
+        "pct": 3.2
+      }
+    },
+    {
+      "id": "deab1cff812ba28b",
+      "slug": "ctrl-hike-in",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-08-01",
+      "title": "Information Technology headcount 21 -> 23 (+9.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 9.5
+      }
+    },
+    {
+      "id": "be9ea3312f084433",
+      "slug": "ctrl-hike-in",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-08-01",
+      "title": "Engineering headcount 105 -> 78 (-25.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": -25.7
+      }
+    },
+    {
+      "id": "68935ccc2777125d",
+      "slug": "ctrl-hike-in",
+      "cls": "security_backlog",
+      "source": "jobs",
+      "date": "2025-07-04",
+      "title": "Job post: Senior SDE Security ( Full Time, Remote)",
+      "quote": "| Think Deeply & Exercise Good Judgement Experience with SAST, DAST, and other application security tools.",
+      "url": "https://www.linkedin.com/jobs/view/4260688801",
+      "tier": 1,
+      "days_before_conversion": 28,
+      "meta": {
+        "keyword": "SAST"
+      }
+    },
+    {
+      "id": "6fffee853b3541a5",
+      "slug": "ctrl-hike-in",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-07-07",
+      "title": "Job post: ML Engineer ( Full Time, Remote)",
+      "quote": "| Top Talent in Every Role Strong AI-first mindset \u2014 you actively use AI tools (e.g., GitHub Copilot, GPT, LangChain) to enhance daily workflows, improve velocity, and automate repetitive dev tasks.",
+      "url": "https://www.linkedin.com/jobs/view/4262189289",
+      "tier": 1,
+      "days_before_conversion": 25,
+      "meta": {
+        "keyword": "GitHub Copilot"
+      }
+    },
+    {
+      "id": "27ba0af72127890f",
+      "slug": "ctrl-hike-in",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-07-07",
+      "title": "Job post: ML Engineer ( Full Time, Remote)",
+      "quote": "You're an AI-first thinker, leveraging state-of-the-art tools and intelligent systems to move faster, build smarter, and continuously push boundaries.Introduction \ud83d\udcd6",
+      "url": "https://www.linkedin.com/jobs/view/4262189289",
+      "tier": 1,
+      "days_before_conversion": 25,
+      "meta": {
+        "keyword": "AI-first"
+      }
+    },
+    {
+      "id": "a64e9027ad4f63e6",
+      "slug": "ctrl-hike-in",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-07-21",
+      "title": "Job post: ML Engineer Intern ( Remote )",
+      "quote": "similar) | Think Deeply & Exercise Good Judgement Ability to be self\u2011directed and learn quickly, with a strong desire to stay on top of the latest AI developments | Be Insatiably Curious & Keep Improving Comfort using AI tools\u2014Cursor, GPT, Claude\u2014to accelerate development | Move Fast & Be Dynamic Strong written and verbal communication skills; collaborative mindset | Pro\u2011Sports Team",
+      "url": "https://www.linkedin.com/jobs/view/4270066790",
+      "tier": 1,
+      "days_before_conversion": 11,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "b923846e6a7f2fc0",
+      "slug": "ctrl-hike-in",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-07-21",
+      "title": "Job post: ML Engineer Intern ( Remote )",
+      "quote": "Familiarity with SQL and eagerness to dive into data pipelines (Kafka, MongoDB, BigQuery, or similar) | Think Deeply & Exercise Good Judgement Ability to be self\u2011directed and learn quickly, with a strong desire to stay on top of the latest AI developments | Be Insatiably Curious & Keep Improving Comfort using AI tools\u2014Cursor, GPT, Claude\u2014to accelerate development | Move Fast",
+      "url": "https://www.linkedin.com/jobs/view/4270066790",
+      "tier": 1,
+      "days_before_conversion": 11,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "8d19a52692a24caa",
+      "slug": "ctrl-hike-in",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-03",
+      "title": "Kieran Headley (Co-Founder) mentions Devin",
+      "quote": "As someone passionate about integrating AI into everyday tools, I\u2019m especially excited to see what this means for coding assistance tools like Devin.",
+      "url": "https://www.linkedin.com/posts/kieranheadley_introducing-openai-o1-activity-7240239875050860544-k4eM",
+      "tier": 1,
+      "days_before_conversion": -2,
+      "meta": {}
+    }
+  ],
+  "credits": 3.75,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

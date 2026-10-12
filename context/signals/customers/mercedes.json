@@ -1,0 +1,691 @@
+{
+  "slug": "mercedes",
+  "name": "Mercedes-Benz",
+  "domain": "mercedes-benz.com",
+  "industry": "automotive",
+  "industry_crustdata": "Motor Vehicle Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 719991,
+  "conversion_date": "2026-04-27",
+  "window_start": "2025-04-27",
+  "devin_first_mention": "2026-05-15",
+  "events": [
+    {
+      "id": "f20f2104eefa8abc",
+      "slug": "mercedes",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-04-27",
+      "title": "Headcount 46240 -> 48306 (+4.5%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 4.5
+      }
+    },
+    {
+      "id": "a166f9e7fd692f6c",
+      "slug": "mercedes",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 2892 -> 2924 (+1.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 1.1
+      }
+    },
+    {
+      "id": "25e724aab2f027ea",
+      "slug": "mercedes",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 7174 -> 7371 (+2.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 177,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.7
+      }
+    },
+    {
+      "id": "e3e43c3372f175e9",
+      "slug": "mercedes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Eva Greiner: Chief Engineer",
+      "quote": "Chief Engineer",
+      "url": "https://www.linkedin.com/in/eva-greiner-3716b6291",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "7b05dab96dfc8b61",
+      "slug": "mercedes",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Oliver Schmill: Regional Chief Information Officer UK & Germany",
+      "quote": "Regional Chief Information Officer UK & Germany",
+      "url": "https://www.linkedin.com/in/oliver-schmill",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "a8873ef59f78fe8d",
+      "slug": "mercedes",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Mehran Malekzadeh: CIO Mercedes-Benz Insurance Group, IT-Credit & IT-Mobility GER",
+      "quote": "CIO Mercedes-Benz Insurance Group, IT-Credit & IT-Mobility GER",
+      "url": "https://www.linkedin.com/in/mehran-malekzadeh-785455105",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "eefb6a233ff49cff",
+      "slug": "mercedes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Vlado Koljibabic: Director Global IT Operations",
+      "quote": "Director Global IT Operations",
+      "url": "https://www.linkedin.com/in/vladokoljibabic",
+      "tier": 2,
+      "days_before_conversion": 300,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "ab18afb39238b54d",
+      "slug": "mercedes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Leila von Salzen: Head of E/E Software Pr\u00fcfmodule & Testing",
+      "quote": "Head of E/E Software Pr\u00fcfmodule & Testing",
+      "url": "https://www.linkedin.com/in/leila-von-salzen-61a49b172",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "3b0525486e151c2c",
+      "slug": "mercedes",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Christoph R\u00f6\u00dfing: Head of ADAS Continuous Testing & Staging",
+      "quote": "Head of ADAS Continuous Testing & Staging",
+      "url": "https://www.linkedin.com/in/christoph-r\u00f6\u00dfing-541a441a0",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "a3d92cad6cc26fb5",
+      "slug": "mercedes",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Noha Hesham: Chief Information Officer",
+      "quote": "Chief Information Officer",
+      "url": "https://www.linkedin.com/in/noha-hesham-80011238",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "462a0c2a5278bfbd",
+      "slug": "mercedes",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Adshaya Arulyogarajah: CIO-Office Mercedes-Benz: Projektmanagement & Kommunikation",
+      "quote": "CIO-Office Mercedes-Benz: Projektmanagement & Kommunikation",
+      "url": "https://www.linkedin.com/in/adshaya",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d130ddd980e4860e",
+      "slug": "mercedes",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Praktikant*in UX/UI Softwareentwicklung \u2013 Fokus CI/CD & AI",
+      "quote": "Was Dich erwartet:Entwicklung und Optimierung komplexer CI/CD-Prozesse mit GitLab CI \u2013 inklusive Containerisierung, automatisierter Tests und intelligenter Fehleranalyse(Optional) Einsatz von KI-Tools zur Verbesserung von Build-Performance, Testabdeckung und AutomatisierungErstellung aussagekr\u00e4ftiger Dashboards zur Analyse von Performance-, Test- und Release-DatenUnterst\u00fctzung bei der Entwicklung interner Tools und AI-Chatbots zur Unterst\u00fctzung unserer Entwickler*innenEnge Zusammenarbeit mit Architektinnen, Product Ownerinnen und global verteilten Dev-Teams",
+      "url": "https://www.linkedin.com/jobs/view/4254861401",
+      "tier": 1,
+      "days_before_conversion": 305,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "c272338bf70f4f5b",
+      "slug": "mercedes",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2026-02-18",
+      "title": "Job post: Full stack Developer - Java/Vue/AI",
+      "quote": "Deploy: Utilize Azure DevOps, Kubernetes, and Docker for efficient deployment and management of applications.",
+      "url": "https://in.indeed.com/viewjob?jk=22669c38d00ca0f3",
+      "tier": 1,
+      "days_before_conversion": 68,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "ea4a89c885b7af56",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-13",
+      "title": "company page post by Mercedes-Benz AG ()",
+      "quote": "The highlights of the new MBUX generation include the new user interface with redesigned welcome animations and the enhanced Zero Layer, an extensive range of apps, the MBUX Virtual Assistant with different avatars and generative AI, plus navigation with Google Maps and MBUX Surround Navigation.",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_intelligence-redefined-the-new-all-electric-ugcPost-7407751563936702464-MXDc",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "reactions": 1890
+      }
+    },
+    {
+      "id": "7ca8f2fe12c6f595",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-13",
+      "title": "company page post by Mercedes-Benz AG ()",
+      "quote": "Step inside a sanctuary reinterpreted as an exquisite lounge, where high craftsmanship meets the graceful modernity of the MBUX Superscreen with Maybach-specific ambient style and generative AI.",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_mercedesbenz-mercedesmaybach-ugcPost-7442193510235131906-u6Oz",
+      "tier": 1,
+      "days_before_conversion": 14,
+      "meta": {
+        "reactions": 1618
+      }
+    },
+    {
+      "id": "72efcc94ec103f4e",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-12",
+      "title": "company page post by Mercedes-Benz AG ()",
+      "quote": "I am now part of the Natural Language Processing and Semantics team and responsible for leading the internal GenAI Community, speaking at internal events and enhancing communication channels.",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_mercedesbenz-mercedesbenzcareers-activity-7406302012612550656-VDkp",
+      "tier": 1,
+      "days_before_conversion": 105,
+      "meta": {
+        "reactions": 311
+      }
+    },
+    {
+      "id": "d669bff649fd2539",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "company page post by Mercedes-Benz AG ()",
+      "quote": "With MBUX Notes, we\u2019re further expanding our in-car generative AI capabilities to elevate the digital experience for drivers and passengers alike.",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_turn-drive-time-into-productive-time-with-ugcPost-7271916511148011521-_5mA",
+      "tier": 1,
+      "days_before_conversion": 260,
+      "meta": {
+        "reactions": 309
+      }
+    },
+    {
+      "id": "a5252e9e3a8cc40d",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-09",
+      "title": "employee post by Sergen Aky\u00fcz (Product Owner Global Website & AI for Finance)",
+      "quote": "I\u2019m stepping into a new role as Product Owner for OneWeb & GenAI in the Digital Marketing Team at Mercedes-Benz Mobility AG.",
+      "url": "https://www.linkedin.com/posts/sergenakyuez_im-stepping-into-a-new-role-as-product-owner-activity-7356977800823640064-FZo1",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "reactions": 170
+      }
+    },
+    {
+      "id": "17e8547006e63dd5",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-30",
+      "title": "employee post by Rashmi Misra (Board Member)",
+      "quote": "Excited to be part of #MIT's GenAI consortium alongside industry giants like #OpenAI, #TheCocaColaCompany, #Tata, #SKTelecom, and #TWGGlobal.",
+      "url": "https://www.linkedin.com/posts/rmisra_mit-generative-ai-impact-consortium-mit-activity-7297019013476270081-_s8t",
+      "tier": 1,
+      "days_before_conversion": 271,
+      "meta": {
+        "reactions": 135
+      }
+    },
+    {
+      "id": "fb70dfe0991af85c",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-29",
+      "title": "employee post by Chaehyuen Liem (Product Owner HeyMercedes Navigation)",
+      "quote": "#CX #GenAI",
+      "url": "https://www.linkedin.com/posts/chaehyuen-liem_heymercedes-caces-caces2024-activity-7260378662208729088-uwis",
+      "tier": 1,
+      "days_before_conversion": 272,
+      "meta": {
+        "reactions": 114
+      }
+    },
+    {
+      "id": "ed1d8f610601694d",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Archana Yadav (Data Scientist)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI with Large Language Models from DeepLearning.AI, Amazon Web Services!",
+      "url": "https://www.linkedin.com/posts/archana-yadav-561944169_im-happy-to-share-that-ive-obtained-a-new-activity-7256688226638155778-Ps6W",
+      "tier": 1,
+      "days_before_conversion": 266,
+      "meta": {
+        "reactions": 97
+      }
+    },
+    {
+      "id": "1b98304251789abf",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-07",
+      "title": "employee post by Dhanunjaya Suggu (Senior Program Manager on Global Assignment)",
+      "quote": "From mastering Python to delving into Generative AI, Deep Learning, and Computer Vision, this program has been enlightening and fulfilling.",
+      "url": "https://www.linkedin.com/posts/dhanunjayasuggu_university-of-texas-austin-digital-verification-activity-7381599334573768705-wxDL",
+      "tier": 1,
+      "days_before_conversion": 171,
+      "meta": {
+        "reactions": 90
+      }
+    },
+    {
+      "id": "ca6b8464474a84ba",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-10",
+      "title": "employee post by Alexander Hiesch (Principal Data Architect)",
+      "quote": "Today at our R&D department day at Mercedes-Benz, the team voted for my tech round session on agentic coding.",
+      "url": "https://www.linkedin.com/posts/hiesch_ai-agenticcoding-agenticai-ugcPost-7442671981495328770-5Abg",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "reactions": 83
+      }
+    },
+    {
+      "id": "5c043986227ef620",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Dhanunjaya Suggu (Senior Program Manager on Global Assignment)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI Overview for Project Managers from Project Management Institute!",
+      "url": "https://www.linkedin.com/posts/dhanunjayasuggu_im-happy-to-share-that-ive-obtained-a-new-activity-7280470693337546753-3PnJ",
+      "tier": 1,
+      "days_before_conversion": 266,
+      "meta": {
+        "reactions": 80
+      }
+    },
+    {
+      "id": "03f37a3b1ec52409",
+      "slug": "mercedes",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Timo Klein (IT-Teamleiter)",
+      "quote": "\ud83d\udd0e PhD Opportunity in Agentic AI for Requirements Engineering at Mercedes-Benz Group AG \ud83e\udde0\ud83d\ude98",
+      "url": "https://www.linkedin.com/posts/timo-klein-aa7073248_promotion-im-bereich-erforschung-und-implementierung-activity-7331022655136874498-sLNi",
+      "tier": 1,
+      "days_before_conversion": 256,
+      "meta": {
+        "reactions": 78
+      }
+    },
+    {
+      "id": "2813cdfe9686e833",
+      "slug": "mercedes",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-15",
+      "title": "Mercedes-Benz AG () mentions Devin",
+      "quote": "That\u2019s why we partnered with Cognition to explore and scale agentic AI in software engineering, using AI development tools such as Devin and Windsurf.",
+      "url": "https://www.linkedin.com/posts/mercedes-benz_ag_software-is-at-the-heart-of-our-entire-value-ugcPost-7454424100241825792-ELJI",
+      "tier": 1,
+      "days_before_conversion": -18,
+      "meta": {}
+    },
+    {
+      "id": "9d8c525a45ce0b49",
+      "slug": "mercedes",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-23",
+      "title": "Mercedes-Benz taps Liquid AI for on-device in-car AI | Automotive World",
+      "quote": "[Home](https://www.automotiveworld.com/) \u203a [News](https://www.automotiveworld.com/news/) \u203a Mercedes-Benz taps Liquid AI for on-device in-car AI\n\n# Mercedes-Benz taps Liquid AI for on-device in-car AI\n\nMercedes-Benz is scaling on-device generative AI in North America through a multi-year partnership ",
+      "url": "https://www.automotiveworld.com/news/mercedes-benz-taps-liquid-ai-for-on-device-in-car-ai",
+      "tier": 3,
+      "days_before_conversion": 4,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "0ae180cbff529057",
+      "slug": "mercedes",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-27",
+      "title": "Use case: Modernization of COBOL code (analyzed over 200,000 lines of COBOL)",
+      "quote": null,
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d85e887947e66544",
+      "slug": "mercedes",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-27",
+      "title": "Use case: Development of cloud-native applications, microservices, and modern web and mobile solutions using Windsurf",
+      "quote": null,
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6442bc48e4824b30",
+      "slug": "mercedes",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-27",
+      "title": "Use case: Asynchronous engineering workflows using Devin as the autonomous, cloud-based agent",
+      "quote": null,
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "eae5a4f2d33a9fa7",
+      "slug": "mercedes",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-27",
+      "title": "Use case: Most complex and demanding engineering tasks using Devin for Terminal",
+      "quote": null,
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "1b7defdf279b0b37",
+      "slug": "mercedes",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-27",
+      "title": "Use case: Software engineering across R&D and IT, including R&D, logistics, cloud infrastructure, and enterprise operations",
+      "quote": null,
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "G\u00f6k\u00e7e Bezmez",
+      "title": "CIO Mercedes Benz T\u00fcrk A.\u015e. / Head of IT / IT Director",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2013-03-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/g\u00f6k\u00e7e-bezmez-17717218"
+    },
+    {
+      "name": "Michael K\u00fcmmel",
+      "title": "Director Engineering MB Vans",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/michael-k\u00fcmmel-993556b8"
+    },
+    {
+      "name": "JanetAndreaLizanaAndrade",
+      "title": "Head of Engineering Department",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/dynamite-bomb-58692a33b"
+    },
+    {
+      "name": "Oliver Schmill",
+      "title": "Regional Chief Information Officer UK & Germany",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/oliver-schmill"
+    },
+    {
+      "name": "Mehran Malekzadeh",
+      "title": "CIO Mercedes-Benz Insurance Group, IT-Credit & IT-Mobility GER",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mehran-malekzadeh-785455105"
+    },
+    {
+      "name": "Thorsten Lamaack",
+      "title": "Chief Enterprise Architect",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-05-01",
+      "role": "economic_buyer",
+      "fit": 0.85,
+      "url": "https://www.linkedin.com/in/thorsten-lamaack-404ab11a2"
+    },
+    {
+      "name": "Matthias Schneider",
+      "title": "Vice President IT RD & Procurement",
+      "seniority": "Vice President",
+      "sub_department": "Procurement & Purchasing",
+      "start_date": "2025-05-01",
+      "role": "blocker",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/matthias-schneider-814a1b78"
+    },
+    {
+      "name": "Ananth K Rao Mocherla",
+      "title": "Chief Technical Architect and Capability Lead",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-08-01",
+      "role": "technical_evaluator",
+      "fit": 0.78,
+      "url": "https://www.linkedin.com/in/ananth-rao-mocherla-740923"
+    },
+    {
+      "name": "Florian Mark Blessing",
+      "title": "Chief Product Owner Insurance Platform of Services @ Mercedes-Benz Insurance",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-08-01",
+      "role": "adjacent",
+      "fit": 0.55,
+      "url": "https://www.linkedin.com/in/florian-mark-blessing-6a06ba142"
+    },
+    {
+      "name": "Eva Greiner",
+      "title": "Chief Engineer",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/eva-greiner-3716b6291"
+    },
+    {
+      "name": "Aritra Ukil",
+      "title": "Head Of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-10-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/aritra-ukil-b3a0b850"
+    },
+    {
+      "name": "Pedro Monteiro",
+      "title": "Director Infotainment Systems MBUX",
+      "seniority": "Director",
+      "sub_department": "Field & Technical Service Engineering",
+      "start_date": "2018-09-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/pedro-monteiro-026695113"
+    },
+    {
+      "name": "Vlado Koljibabic",
+      "title": "Director Global IT Operations",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/vladokoljibabic"
+    },
+    {
+      "name": "Leila von Salzen",
+      "title": "Head of E/E Software Pr\u00fcfmodule & Testing",
+      "seniority": "Director",
+      "sub_department": "Software Quality Assurance & Testing",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/leila-von-salzen-61a49b172"
+    },
+    {
+      "name": "Stephen Travers",
+      "title": "Head of Digitalization, Production System and Automation Technology",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2021-01-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/stephen-travers-224306180"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Modernization of COBOL code (analyzed over 200,000 lines of COBOL)",
+      "Development of cloud-native applications, microservices, and modern web and mobile solutions using Windsurf",
+      "Asynchronous engineering workflows using Devin as the autonomous, cloud-based agent",
+      "Most complex and demanding engineering tasks using Devin for Terminal",
+      "Software engineering across R&D and IT, including R&D, logistics, cloud infrastructure, and enterprise operations"
+    ],
+    "pains_before": [
+      "Teams need to simultaneously ensure reliability, stability, and security while integrating new tools and moving with speed",
+      "COBOL modernization was estimated to take eight months"
+    ],
+    "outcomes": [
+      "Significant productivity gains demonstrated in an initial four-week pilot of Devin and Windsurf",
+      "COBOL modernization time cut from an estimated eight months to eight days"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "Initial four-week pilot",
+    "url": "https://cognition.com/blog/mercedes-benz-cognition"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence for causality is thin. The clearest driver is a concrete legacy pain: COBOL modernization was estimated at eight months, and the pilot reportedly cut it to eight days across 200k+ lines [0ae180cbff529057]. It followed a four-week pilot of Devin plus Windsurf. Engineering and IT headcount stayed roughly flat [25e724aab2f027ea][a166f9e7fd692f6c], which fits a productivity motive. Internal interest in agentic coding was visible at an R&D day session [ca6b8464474a84ba]. Several new CIO-level hires [a8873ef59f78fe8d][7b05dab96dfc8b61] arrived before signing. Most GenAI posts are in-car or consumer marketing [d669bff649fd2539][ea4a89c885b7af56] and say little about the dev-tool purchase. No champion or buyer is named in the case study.",
+    "top_signal_event_ids": [
+      "0ae180cbff529057",
+      "6442bc48e4824b30",
+      "ca6b8464474a84ba",
+      "25e724aab2f027ea",
+      "a8873ef59f78fe8d",
+      "7b05dab96dfc8b61",
+      "d130ddd980e4860e",
+      "c272338bf70f4f5b"
+    ],
+    "buying_center_pattern": "The case study names no champion, signer or blocker, so everything here is inferred. Likely champions are engineering leads in IT and R&D (Director Engineering, Head of Engineering Department), with a Principal Data Architect evangelising agentic coding. Likely signers are CIO-level owners: the newly appointed Regional CIO UK & Germany and the CIO Insurance/IT-Credit/IT-Mobility, the latter plausibly owning the COBOL estate. Technical gating likely sat with the Chief Technical Architect. The VP IT R&D & Procurement is the probable blocker or gatekeeper. A mixed GitLab and Azure DevOps estate [d130ddd980e4860e][c272338bf70f4f5b] implies integration review.",
+    "approach_order": [
+      "Principal/Data Architect or engineering practitioner evangelising agentic coding",
+      "Director/Head of Engineering (champion)",
+      "Chief Technical Architect (technical evaluator)",
+      "Divisional CIO owning legacy/COBOL systems (economic buyer)",
+      "VP IT R&D & Procurement (gatekeeper)"
+    ],
+    "lookalike_hint": "An automaker with a large legacy mainframe/COBOL estate in finance, insurance or mobility subsidiaries. Expect flat engineering headcount despite a heavy software agenda, recent CIO or divisional CIO turnover, and internal talks or communities on agentic coding. A heterogeneous SCM/CI setup (GitLab, Azure DevOps) is also likely. Pitch a time-boxed four-week pilot on one legacy modernization project with a measurable before/after estimate."
+  },
+  "credits": 0.0,
+  "errors": []
+}

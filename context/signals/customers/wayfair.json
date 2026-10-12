@@ -1,0 +1,774 @@
+{
+  "slug": "wayfair",
+  "name": "Wayfair",
+  "domain": "wayfair.com",
+  "industry": "e-commerce",
+  "industry_crustdata": "Retail",
+  "employee_range": "10001+",
+  "company_id": 6035304,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": "2025-08-27",
+  "events": [
+    {
+      "id": "ba006118d4f3eaae",
+      "slug": "wayfair",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 15494 -> 16078 (+3.8%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 3.8
+      }
+    },
+    {
+      "id": "edc594f7cfd8eae5",
+      "slug": "wayfair",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 696 -> 785 (+12.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 12.8
+      }
+    },
+    {
+      "id": "53427546570cb518",
+      "slug": "wayfair",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2200 -> 2818 (+28.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 28.1
+      }
+    },
+    {
+      "id": "67d18ba9650468aa",
+      "slug": "wayfair",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-05-13",
+      "title": "Funding: post_ipo_debt (4878000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 19,
+      "meta": {}
+    },
+    {
+      "id": "7ca7a2e29482f2d5",
+      "slug": "wayfair",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Gaurav Behl: Head of Engineering",
+      "quote": "Head of Engineering",
+      "url": "https://www.linkedin.com/in/gaurav-behl",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "d2634778bd4d702a",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-26",
+      "title": "Job post: Software Engineer III",
+      "quote": "DataDog, Elasticsearch, InfluxDB, etc).",
+      "url": "https://www.linkedin.com/jobs/view/4256396872",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "794863c01b6d9e71",
+      "slug": "wayfair",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-07-02",
+      "title": "Job post: SDE III (Java and BigData)",
+      "quote": "in software engineering and designing systems at scale.Experience in development of new applications using technologies such as Java,Spring; SQL.Experience building web services with Java,REST,Microservices.Expertise with big data technologies & tools like Hadoop, Spark, Hive, Presto, Airflow etc.Experience in cloud platforms such as GCP using technologies like Big Query, Dataproc, GCS, Cloud Composer, Dataflow or related technologies in AWS or Azure.",
+      "url": "https://www.linkedin.com/jobs/view/4259181148",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "01d3f753e70eb6d9",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-07-02",
+      "title": "Job post: SDE III (Java and BigData)",
+      "quote": "DataDog, Elasticsearch, InfluxDB, etc.).Track-record of being a hands-on developer efficiently building technically sound systems.Strong verbal and written communication skills.Ability to work effectively with engineers, product managers, and business stakeholders alike.Proficient in effective troubleshooting and issue resolution techniques.About Wayfair Inc.Wayfair is one of the world\u2019s largest online destinations for the home.",
+      "url": "https://www.linkedin.com/jobs/view/4259181148",
+      "tier": 1,
+      "days_before_conversion": 334,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "cdc859a245b50cdf",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-09-04",
+      "title": "Job post: Site Reliability Engineer 2",
+      "quote": "Site Reliability Engineer 2",
+      "url": "https://www.linkedin.com/jobs/view/4295146870",
+      "tier": 1,
+      "days_before_conversion": 270,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "cc3edcebde6e936f",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-11-03",
+      "title": "Job post: Senior Manager, SRE Observability",
+      "quote": "Senior Manager, SRE Observability",
+      "url": "https://www.linkedin.com/jobs/view/4333729064",
+      "tier": 1,
+      "days_before_conversion": 210,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "887f01f25758dd98",
+      "slug": "wayfair",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-11-07",
+      "title": "Job post: Staff Engineer (Sr Architect) - Reliability & Developer Experience Platforms",
+      "quote": "Staff Engineer (Sr Architect) - Reliability & Developer Experience Platforms",
+      "url": "https://www.linkedin.com/jobs/view/4321167168",
+      "tier": 1,
+      "days_before_conversion": 206,
+      "meta": {
+        "keyword": "Developer Experience"
+      }
+    },
+    {
+      "id": "0bf8f6e0120f9447",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-11",
+      "title": "company page post by Wayfair ()",
+      "quote": "Across two sessions, Fiona shared how agentic commerce is reshaping the shopping journey and how AI is empowering teams to move faster, think bigger and innovate with confidence.",
+      "url": "https://www.linkedin.com/posts/wayfair_nrf2026-wayfairatwork-activity-7420129420998500352-SR8s",
+      "tier": 1,
+      "days_before_conversion": 110,
+      "meta": {
+        "reactions": 214
+      }
+    },
+    {
+      "id": "9841444a080f67eb",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Wayfair ()",
+      "quote": "Muse leverages advanced generative AI to create a visual browsing experience, making it easier than ever to bring your dream style to life.",
+      "url": "https://www.linkedin.com/posts/wayfair_inside-muse-a-qa-with-shrenik-sadalgi-activity-7295094276735070209-Z6UQ",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "reactions": 171
+      }
+    },
+    {
+      "id": "5d581518a7029238",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Wayfair ()",
+      "quote": "\u201cA customer might have a difficult time describing the product that they are looking for, while working with a huge catalog,\u201d said Fiona \u201cWe are using AI, ML, and more recently, generative AI to understand exactly what a customer wants and find a match that is right for them.\u201d",
+      "url": "https://www.linkedin.com/posts/wayfair_how-wayfair-uses-ai-to-continuously-improve-activity-7244350372293615616-7pOY",
+      "tier": 1,
+      "days_before_conversion": 293,
+      "meta": {
+        "reactions": 137
+      }
+    },
+    {
+      "id": "855e5609afce9cfe",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-15",
+      "title": "company page post by Wayfair ()",
+      "quote": "\ud83d\udc49 Read the full story on how Wayfair and Google are helping shape the future of agentic commerce: https://lnkd.in/eEBxev9U",
+      "url": "https://www.linkedin.com/posts/wayfair_wayfair-partners-with-google-to-make-it-easier-activity-7417234121409765377-UfIA",
+      "tier": 1,
+      "days_before_conversion": 106,
+      "meta": {
+        "reactions": 124
+      }
+    },
+    {
+      "id": "be33a7ae16abf8e1",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-24",
+      "title": "company page post by Wayfair ()",
+      "quote": "\u201cWe\u2019re excited to lean further into multimodal capabilities and explore how generative AI can inspire customers in new ways,\u201d she shared.",
+      "url": "https://www.linkedin.com/posts/wayfair_wayfair-cto-on-bringing-ai-into-the-virtual-activity-7290757284735926272-Xjdh",
+      "tier": 1,
+      "days_before_conversion": 281,
+      "meta": {
+        "reactions": 86
+      }
+    },
+    {
+      "id": "43f02ec36b1a981f",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-12",
+      "title": "company page post by Wayfair ()",
+      "quote": "She explores generative AI, the evolving role of technology leadership and what it takes to lead through rapid change.",
+      "url": "https://www.linkedin.com/posts/wayfair_wayfair-cto-fiona-tan-tech-leaders-should-activity-7450241562682404864-Kmew",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 76
+      }
+    },
+    {
+      "id": "d6a9b94cc08052c4",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-13",
+      "title": "company page post by Wayfair ()",
+      "quote": "How will AI agents reshape the way people shop?",
+      "url": "https://www.linkedin.com/posts/wayfair_reutersmomentum-momentumai-ugcPost-7454940900272611328-3FXA",
+      "tier": 1,
+      "days_before_conversion": 19,
+      "meta": {
+        "reactions": 35
+      }
+    },
+    {
+      "id": "6e8bc9b0355bbe41",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-20",
+      "title": "company page post by Wayfair ()",
+      "quote": "We\u2019re excited to see Google announce the Universal Commerce Protocol (UCP), a new open standard designed to power the future of agentic commerce!",
+      "url": "https://www.linkedin.com/posts/wayfair_were-excited-to-see-google-announce-the-activity-7416141341359063040-ReCd",
+      "tier": 1,
+      "days_before_conversion": 132,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "36285468586fd0b2",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-04",
+      "title": "employee post by Pushkar Sharan (Associate Director, Developer Experience)",
+      "quote": "The work this group does every day to improve developer productivity and platform engineering across Wayfair is what makes it all real.",
+      "url": "https://www.linkedin.com/posts/pushkar-sharan_developerexperience-platformengineering-wayfair-activity-7439523517332692992-8TVv",
+      "tier": 1,
+      "days_before_conversion": 58,
+      "meta": {
+        "reactions": 430
+      }
+    },
+    {
+      "id": "000637000e877681",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-30",
+      "title": "employee post by Sangam Sharma (Lead - Early careers and Campus - India)",
+      "quote": null,
+      "url": "https://www.linkedin.com/posts/sangam-talent_wayfair-careers-apply-now-activity-7376516814056591360-fQ4M",
+      "tier": 1,
+      "days_before_conversion": 244,
+      "meta": {
+        "reactions": 194
+      }
+    },
+    {
+      "id": "8e55e7da93c1a8af",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-17",
+      "title": "employee post by Rohit Gupta (Product Lead, API and Developer Platform)",
+      "quote": "At Wayfair, we\u2019ve been rethinking what \u201cdeveloper velocity\u201d means in an AI-first world and it\u2019s evolving fast.",
+      "url": "https://www.linkedin.com/posts/rohitgupta4_graphqlsummit-apollographql-developerexperience-ugcPost-7388664460548333568-0TnP",
+      "tier": 1,
+      "days_before_conversion": 196,
+      "meta": {
+        "reactions": 167
+      }
+    },
+    {
+      "id": "fc1a3800b890eead",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-02",
+      "title": "employee post by Ishwar Raut (Software Engineer I)",
+      "quote": "Machine Learning (ML) \ud83e\udd16 Artificial Intelligence (AI) | \ud83e\uddfe Data Engineering |\ud83d\udcca Data Analysis & Visualization \ud83d\uddc3 BigQuery | \ud83d\udcac Natural Language Processing (NLP) | \ud83d\uddbc Image & Speech Recognition \ud83d\udce1 APIs | \ud83d\udd10 Identity and Access Management (IAM) | \ud83d\udcbb Virtual Machines & Web Servers \ud83e\uddd1\u200d\ud83d\udcbb Python, Go | \ud83e\udde9 Prompt Engineering & Generative AI | \ud83d\udce6 Cloud Storage",
+      "url": "https://www.linkedin.com/posts/ishwarraut_googlecloud-ai-arcadefacilitator-activity-7393151952508928000-71fp",
+      "tier": 1,
+      "days_before_conversion": 181,
+      "meta": {
+        "reactions": 155
+      }
+    },
+    {
+      "id": "6006fbdff06efecb",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Deena Selitsky (Commercial Analyst)",
+      "quote": "We found that GenAI tools can significantly reduce time spent on certain daily tasks among many different job roles, and developed a testing framework that can help MAPFRE evaluate other GenAI tools and tasks in the future.",
+      "url": "https://www.linkedin.com/posts/deenaselitsky_this-past-semester-i-had-the-incredible-activity-7330237343796269056-smLC",
+      "tier": 1,
+      "days_before_conversion": 305,
+      "meta": {
+        "reactions": 142
+      }
+    },
+    {
+      "id": "70f626765610c529",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-16",
+      "title": "employee post by Sergey Kolbin (Staff ML Scientist)",
+      "quote": "You\u2019ll work with a nimble, highly motivated squad of scientists and engineers on modern ML (transformers, multimodal signals, GenAI), owning high-impact systems and taking ML from research to production while shaping the core shopping experience for millions of customers.",
+      "url": "https://www.linkedin.com/posts/sergey-kolbin-a21991116_machine-learning-scientist-iii-recommendations-activity-7406376552512282624-MHdi",
+      "tier": 1,
+      "days_before_conversion": 136,
+      "meta": {
+        "reactions": 134
+      }
+    },
+    {
+      "id": "f37acb4839a251f0",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-05",
+      "title": "employee post by Showmik Bose (Platform Specialist)",
+      "quote": "I spent my Durga Puja vacation building an Agentic Stock Screener on n8n",
+      "url": "https://www.linkedin.com/posts/showmik-bose_i-spent-my-durga-puja-vacation-building-an-activity-7384586826398932992-WBk2",
+      "tier": 1,
+      "days_before_conversion": 208,
+      "meta": {
+        "reactions": 129
+      }
+    },
+    {
+      "id": "440462afffa8d839",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "posts",
+      "date": "2025-10-14",
+      "title": "employee post by Sangam Sharma (Lead - Early careers and Campus - India)",
+      "quote": "#Techtalk #BITS #BPHC #Campushiring #Campusrecruitment #Universityrelations #2026placements #Internship #SDE #Devops #SRE #Java #Python #hiring #India #Innovation #AI #GenAI #Wayfair #WayfairIndia #Culture #Impact #Growth #Development #Hyderabad #Bengaluru",
+      "url": "https://www.linkedin.com/posts/sangam-talent_techtalk-bits-bphc-ugcPost-7380898693421596672-Kier",
+      "tier": 1,
+      "days_before_conversion": 230,
+      "meta": {
+        "reactions": 119
+      }
+    },
+    {
+      "id": "faeac29d483962c3",
+      "slug": "wayfair",
+      "cls": "oncall_toil",
+      "source": "posts",
+      "date": "2025-09-12",
+      "title": "employee post by Chinmaya Chandel (Senior Engineering Manager)",
+      "quote": "#hiring #softwareengineering #platformengineering #seniorengineer #techcareers #engineeringjobs #cloudengineering #sre #DevOps #jobopening #wayfair #careeropportunity #hiring #wayfairindia",
+      "url": "https://www.linkedin.com/posts/chinmaya-chandel-62590566_hiring-softwareengineering-platformengineering-activity-7326218435783184385-xXAy",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 115
+      }
+    },
+    {
+      "id": "33787fad18e8fe94",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-01",
+      "title": "employee post by Yuanli Pei (Senior ML Manager)",
+      "quote": "Our work spans a wide range of high-impact initiatives, including multi-modal product understanding, product relationship and graph modeling, and GenAI-driven Catalog Intelligence at scale.",
+      "url": "https://www.linkedin.com/posts/yuanli-pei-4b369b29_excited-to-share-that-were-hiring-multiple-activity-7424488046345138176-vgvC",
+      "tier": 1,
+      "days_before_conversion": 92,
+      "meta": {
+        "reactions": 115
+      }
+    },
+    {
+      "id": "68c85e69ec506e04",
+      "slug": "wayfair",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-27",
+      "title": "Sriram Maganti (AI Software Engineer) mentions Devin",
+      "quote": "Goldman Sachs just started testing an autonomous AI software engineer (Devin AI) built by Cognition.",
+      "url": "https://www.linkedin.com/posts/sriram-maganti-4b8786193_standout-techcareers-softwareengineering-activity-7349464093545664512-CzE8",
+      "tier": 1,
+      "days_before_conversion": 278,
+      "meta": {}
+    },
+    {
+      "id": "552f60f38ea006f9",
+      "slug": "wayfair",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-26",
+      "title": "Abhillash Jadhav (Senior Manager, GenAI Product Management) mentions Devin",
+      "quote": "Devin.",
+      "url": "https://www.linkedin.com/posts/abhillashjadhav_productmanagement-genai-agenticai-activity-7456203653272694784-DbVI",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {}
+    },
+    {
+      "id": "014327f4e5d7916b",
+      "slug": "wayfair",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-26",
+      "title": "Abhillash Jadhav (Senior Manager, GenAI Product Management) mentions Devin",
+      "quote": "Criteria drift, verbosity bias, the Devin scandal, the Klarna walk-back.",
+      "url": "https://www.linkedin.com/posts/abhillashjadhav_productmanagement-genai-agenticai-activity-7458742917294346240-nG4E",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {}
+    },
+    {
+      "id": "23dcbbc2f75cc769",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "news",
+      "date": "2026-05-01",
+      "title": "Wayfair CTO on agentic AI for product discovery and stores",
+      "quote": "Wayfair CTO Fiona Tan says expectations for autonomous AI agents have shifted, with a focus now on product discoverability, research and engagement.\n\n[Picture of Joao-Pierre S. Ruth](https://www.informationweek.com/author/joao-pierre-s-ruth)\n\n[Joao-Pierre S. Ruth,](https://www.informationweek.com/au",
+      "url": "https://www.informationweek.com/machine-learning-ai/wayfair-cto-maps-agentic-path-across-digital-and-brick-and-mortar-commerce",
+      "tier": 3,
+      "days_before_conversion": 31,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "0c281c52eb3bf115",
+      "slug": "wayfair",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-05-18",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000119312526229012/d122682dex41.htm",
+      "tier": 1,
+      "days_before_conversion": 14,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "e531de86f019f05a",
+      "slug": "wayfair",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-11-07",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000119312525272454/d77661dex41.htm",
+      "tier": 1,
+      "days_before_conversion": 206,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "342a7b3037a9df22",
+      "slug": "wayfair",
+      "cls": "efficiency_pressure",
+      "source": "filings",
+      "date": "2026-02-19",
+      "title": "10-K mentions \"reduction in force\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000027/w-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "3b79a1f4d7ccca52",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-04-30",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000110/a2026-04x30ex991.htm",
+      "tier": 1,
+      "days_before_conversion": 32,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "6096ae80253622a9",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-19",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000024/a2026-02x19ex991.htm",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "0b0366c69979c53f",
+      "slug": "wayfair",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-19",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000027/w-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "form": "10-K"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Nick Hentschel",
+      "title": "Associate Director, Platform Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2015-06-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/nickhentschel"
+    },
+    {
+      "name": "Subhash G.",
+      "title": "Director Platform Engineering & SRE",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2018-03-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/subhashgada"
+    },
+    {
+      "name": "Maneesh Agrawal",
+      "title": "Platform Site Lead and Head of Cloud Platforms & Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-05-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/maneesh1978"
+    },
+    {
+      "name": "Gaurav Behl",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/gaurav-behl"
+    },
+    {
+      "name": "Michael Wrona",
+      "title": "Associate Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2019-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/michaelwrona"
+    },
+    {
+      "name": "Fiona Tan",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2022-03-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/fiona-tan-213648"
+    },
+    {
+      "name": "Harish Krishna",
+      "title": "Lead Creative AI Technologist, Office of the CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-09-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/harish--krishna"
+    },
+    {
+      "name": "Nitin Kapoor",
+      "title": "Vice President of Technology",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2022-01-01",
+      "role": "economic_buyer",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/nitink"
+    },
+    {
+      "name": "Rohit Kaila",
+      "title": "Head of Technology and site leader wayfair India TDC",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-11-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/rkaila"
+    },
+    {
+      "name": "James Emerson",
+      "title": "Associate Director, Cloud & AI Platforms",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-09-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/jamesemerson"
+    },
+    {
+      "name": "Rylie Graham",
+      "title": "Chief Engineer",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/rylie-graham-97271a2a1"
+    },
+    {
+      "name": "Niraj Shah",
+      "title": "CEO and Co-founder",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2002-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/nirajshah10"
+    },
+    {
+      "name": "Mike Simone",
+      "title": "Chief People Officer, Global Business and Enterprise",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/mike-simone-b970061"
+    },
+    {
+      "name": "Sharon C.",
+      "title": "Vice President Product and Tech",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/sharonchiarella"
+    },
+    {
+      "name": "Todd Whipple",
+      "title": "Chief Executive",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-05-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/todd-whipple-757a59259"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and circumstantial: date is a logo-page proxy, no case study, no confirmed champion. Best read: a DevEx/platform push ('developer velocity in an AI-first world' [8e55e7da93c1a8af], DevEx staff architect hire [887f01f25758dd98], DevEx leader post [36285468586fd0b2]) met cost pressure (10-K reduction in force [342a7b3037a9df22]) while filings tied AI to software development [0b0366c69979c53f][3b79a1f4d7ccca52]. Engineering headcount +28% [53427546570cb518] and SRE/observability hiring [cc3edcebde6e936f] suggest toil to automate. A new Head of Engineering [7ca7a2e29482f2d5] may have catalysed it. The Devin mentions are weak or negative ('Devin scandal' [014327f4e5d7916b]), and the CTO's agentic messaging [23dcbbc2f75cc769] is customer-facing, not coding-specific.",
+    "top_signal_event_ids": [
+      "8e55e7da93c1a8af",
+      "342a7b3037a9df22",
+      "0b0366c69979c53f",
+      "887f01f25758dd98",
+      "36285468586fd0b2",
+      "53427546570cb518",
+      "7ca7a2e29482f2d5",
+      "cc3edcebde6e936f"
+    ],
+    "buying_center_pattern": "Inferred, not observed. Likely champions: the Developer Experience / Platform Engineering directors (Associate Director, Developer Experience; Director Platform Engineering & SRE), with the newly hired Head of Engineering as a possible sponsor. Likely signer: the Chief Technology Officer (or Vice President of Technology). Possible blocker or skeptic: the Senior Manager, GenAI Product Management, who publicly referenced a 'Devin scandal' days before conversion. No direct evidence of who actually signed.",
+    "approach_order": [
+      "Associate Director, Developer Experience / Platform Engineering",
+      "Director Platform Engineering & SRE",
+      "Head of Engineering (new hire)",
+      "Vice President of Technology",
+      "Chief Technology Officer"
+    ],
+    "lookalike_hint": "A large e-commerce company with a named Developer Experience/platform org that talks publicly about AI-first developer velocity. Its filings cite AI in software development alongside a reduction in force or other efficiency language. Look for rapid engineering headcount growth plus SRE/observability hiring that signals operational toil, and a recent engineering leadership hire. Treat GenAI marketing about shopping agents as a weak proxy."
+  },
+  "credits": 3.5,
+  "errors": []
+}

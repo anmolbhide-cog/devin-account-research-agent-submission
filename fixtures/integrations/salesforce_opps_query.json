@@ -1,0 +1,52 @@
+{
+  "totalSize": 2,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "Opportunity"
+      },
+      "Id": "006xx1",
+      "Name": "Ford Platform Eng pilot",
+      "StageName": "Technical Validation",
+      "IsClosed": false,
+      "IsWon": false,
+      "Amount": 250000.0,
+      "CloseDate": "2026-12-15",
+      "CreatedDate": "2026-09-20T00:00:00.000+0000",
+      "NextStep": "Security review",
+      "OwnerId": "005Hs0000Jordan",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "jordan.lee@cognition.com"
+      },
+      "ContactId": null,
+      "Loss_Reason__c": null
+    },
+    {
+      "attributes": {
+        "type": "Opportunity"
+      },
+      "Id": "006xx2",
+      "Name": "Ford DevEx 2025",
+      "StageName": "Closed Lost",
+      "IsClosed": true,
+      "IsWon": false,
+      "Amount": 90000.0,
+      "CloseDate": "2025-11-30",
+      "CreatedDate": "2025-06-01T00:00:00.000+0000",
+      "NextStep": null,
+      "OwnerId": "005Hs0000Sam",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "sam.patel@cognition.com"
+      },
+      "ContactId": null,
+      "Loss_Reason__c": "budget"
+    }
+  ]
+}

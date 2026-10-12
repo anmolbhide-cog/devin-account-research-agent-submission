@@ -1,0 +1,336 @@
+{
+  "slug": "dena",
+  "name": "DeNA",
+  "domain": "dena.com",
+  "industry": "internet services",
+  "industry_crustdata": "Software Development",
+  "employee_range": "1001-5000",
+  "company_id": 789319,
+  "conversion_date": "2025-07-01",
+  "window_start": "2024-07-01",
+  "devin_first_mention": "2025-10-13",
+  "events": [
+    {
+      "id": "75282dcce4733826",
+      "slug": "dena",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-06-30",
+      "title": "Headcount 1468 -> 1464 (-0.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 1,
+      "meta": {
+        "pct": -0.3
+      }
+    },
+    {
+      "id": "fdacb8e997911a54",
+      "slug": "dena",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Information Technology headcount 99 -> 109 (+10.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 10.1
+      }
+    },
+    {
+      "id": "c9d208b658a45cb5",
+      "slug": "dena",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Engineering headcount 406 -> 410 (+1.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 1.0
+      }
+    },
+    {
+      "id": "1b1a4226570e0942",
+      "slug": "dena",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-07-01",
+      "title": "Kotaro Ito: Chief Technology Officer, Healthcare Business Unit",
+      "quote": "Chief Technology Officer, Healthcare Business Unit",
+      "url": "https://www.linkedin.com/in/kotaroito",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "18c9384e5c7b7f4b",
+      "slug": "dena",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Seiichiro Sumiyoshi: Head of AI Innovation Businesses Unit",
+      "quote": "Head of AI Innovation Businesses Unit",
+      "url": "https://www.linkedin.com/in/seiichiro-sumiyoshi-0a2711a0",
+      "tier": 2,
+      "days_before_conversion": 91,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Executive & C-Suite Leadership"
+      }
+    },
+    {
+      "id": "9243f6f0df16ebe9",
+      "slug": "dena",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2024-09-08",
+      "title": "employee post by Rama Adaikalavan (Strategic Advisor to DeNA America)",
+      "quote": "From privacy concerns to corporate preparedness to the promises of efficiency and high cost of implementation, GLG clients came away with a definitive understanding of where we are today.",
+      "url": "https://www.linkedin.com/posts/ramaadaikalavan_genai-ugcPost-7190714916469669888--QJA",
+      "tier": 1,
+      "days_before_conversion": 296,
+      "meta": {
+        "reactions": 220
+      }
+    },
+    {
+      "id": "f926d53e45a01cf8",
+      "slug": "dena",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-10-13",
+      "title": "DeNA () mentions Devin",
+      "quote": "\u300cDevin Enterprise\u300d\u5c0e\u5165\u306e\u88cf\u5074",
+      "url": "https://www.linkedin.com/posts/dena_dena-%E7%9A%84-devin-enterprise-%E5%B0%8E%E5%85%A5-8%E3%81%A4%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AD%E3%83%BC%E3%83%81-activity-7374632805403717633-KZyJ",
+      "tier": 1,
+      "days_before_conversion": -104,
+      "meta": {}
+    },
+    {
+      "id": "a516259554cc0c6c",
+      "slug": "dena",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-01-11",
+      "title": "DeNA () mentions Devin",
+      "quote": "\u2705 Devin\u00a0\u306b\u3088\u308b8\u5272\u306e\u5b9f\u88c5\u81ea\u5f8b\u5316",
+      "url": "https://www.linkedin.com/posts/dena_devin-ai-%E3%81%A7%E6%8C%91%E3%82%80-ai-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AB%E3%82%88%E3%82%8B%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC-api-%E7%A7%BB%E8%A1%8C-dena-activity-7407623910340358144-qN5Q",
+      "tier": 1,
+      "days_before_conversion": -194,
+      "meta": {}
+    },
+    {
+      "id": "70675afd3b36bd66",
+      "slug": "dena",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-12",
+      "title": "DeNA () mentions Devin",
+      "quote": "\u3010AI\u00d7Engineering\u3000Devin\u5c0e\u5165\u3067\u958b\u767a\u671f\u9593\u309283%\u524a\u6e1b\u3011",
+      "url": "https://www.linkedin.com/posts/dena_aiengineeringdevin%E5%B0%8E%E5%85%A5%E3%81%A7%E9%96%8B%E7%99%BA%E6%9C%9F%E9%96%93%E3%82%9283%E5%89%8A%E6%B8%9B-ai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88-activity-7428995885457477632-4dnV",
+      "tier": 1,
+      "days_before_conversion": -254,
+      "meta": {}
+    },
+    {
+      "id": "e1ffce20d6080bf3",
+      "slug": "dena",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-04-11",
+      "title": "DeNA () mentions Devin",
+      "quote": "\u2705 Devin \u00d7 Cursor \u306e\u5f79\u5272\u5206\u62c5",
+      "url": "https://www.linkedin.com/posts/dena_ai%E3%82%92%E5%80%8B%E4%BA%BA%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%82%82%E3%81%A3%E3%81%9F%E3%81%84%E3%81%AA%E3%81%84%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E6%96%87%E5%8C%96%E3%81%A8%E3%81%97%E3%81%A6%E6%A0%B9%E4%BB%98%E3%81%8B%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E4%BB%95%E7%B5%84-activity-7439138975237181440-m86K",
+      "tier": 1,
+      "days_before_conversion": -284,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "makoto Tsuyuki",
+      "title": "Engineer - CTO Office -",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-11-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tsuyukimakoto"
+    },
+    {
+      "name": "Kotaro Ito",
+      "title": "Chief Technology Officer, Healthcare Business Unit",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-07-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/kotaroito"
+    },
+    {
+      "name": "Jaysu Jeyachandran",
+      "title": "Vice President of Software Development, DeNA AI Link",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.67,
+      "url": "https://www.linkedin.com/in/sureshjeyachandran"
+    },
+    {
+      "name": "Hironori Bono",
+      "title": "Vice President (Software Engineering)",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2013-01-01",
+      "role": "champion",
+      "fit": 0.67,
+      "url": "https://www.linkedin.com/in/hironoribono"
+    },
+    {
+      "name": "makoto Haruta",
+      "title": "CFO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/makoto-haruta-2a857932"
+    },
+    {
+      "name": "Yun Luo",
+      "title": "VP",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/yun-luo-787aa575"
+    },
+    {
+      "name": "Marina Kanki",
+      "title": "YDB President's Office / F&B Strategy",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/marina-kanki-585b147b"
+    },
+    {
+      "name": "Kuniaki Miyake",
+      "title": "CHO\uff08Chief Health Officer)\u5ba4\u3000\u5ba4\u9577",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-10-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/kuniaki-miyake-55632318b"
+    },
+    {
+      "name": "Yuya Murai",
+      "title": "Chief professional",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/yuya-murai"
+    },
+    {
+      "name": "Seigen Huang",
+      "title": "Head of CEO OFFICE at Shanghai",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/seigenko"
+    },
+    {
+      "name": "Aki Sano",
+      "title": "CEO of DeNA America, Inc.",
+      "seniority": "CXO",
+      "sub_department": "General & Regional Management",
+      "start_date": "2018-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/aki-sano"
+    },
+    {
+      "name": "Kaz Izumi",
+      "title": "CPO at Pococha",
+      "seniority": "CXO",
+      "sub_department": "Corporate Legal Affairs",
+      "start_date": "2024-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/kazizumi"
+    },
+    {
+      "name": "Daisuke Tanaka",
+      "title": "SVP Medical",
+      "seniority": "Vice President",
+      "sub_department": "Clinical Research & Trials",
+      "start_date": "2024-03-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/daisuket"
+    },
+    {
+      "name": "Daisuke Shibata",
+      "title": "Corporate Officer, SVP, Head of HR Division",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2013-04-01",
+      "role": "champion",
+      "fit": 0.09,
+      "url": "https://www.linkedin.com/in/daisuke-shibata-2297b427"
+    },
+    {
+      "name": "Rocky Kako",
+      "title": "Chief Human Resources Officer (Head of Global Human Resources)",
+      "seniority": "CXO",
+      "sub_department": "HR Business Partnering & Generalist",
+      "start_date": "2025-04-01",
+      "role": "economic_buyer",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/rocky-kako-753a71"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin, and DeNA is a channel partner (DeNA AI Link resale), not a pure end buyer. Before July 2025 the data shows a Head of AI Innovation Businesses Unit hire 91 days out [18c9384e5c7b7f4b] and a BU CTO hire a year earlier [1b1a4226570e0942]. Total headcount was flat [75282dcce4733826] and engineering headcount was flat [c9d208b658a45cb5], while IT grew 10% [fdacb8e997911a54]. Together these suggest pressure to raise output without adding engineers. The efficiency post [9243f6f0df16ebe9] is generic advisory content and a weak signal. Later Devin posts about Enterprise rollout, 80% implementation autonomy, legacy API migration and an 83% dev-time cut [f926d53e45a01cf8][a516259554cc0c6c][70675afd3b36bd66] are outcomes, not causes.",
+    "top_signal_event_ids": [
+      "18c9384e5c7b7f4b",
+      "c9d208b658a45cb5",
+      "75282dcce4733826",
+      "1b1a4226570e0942",
+      "fdacb8e997911a54"
+    ],
+    "buying_center_pattern": "No champions are recorded, so this pattern is inferred. The likely champion is the Head of AI Innovation Businesses Unit, hired three months pre-deal, possibly with the VP of Software Development, DeNA AI Link, whose start date matches the partnership date. The likely signers are CTO-office executives: the Engineer in the CTO Office and the CTO, Healthcare Business Unit. There is no evidence of who blocked. The CFO appears in the buying center but with low fit, and has no recorded involvement.",
+    "approach_order": [
+      "Head of AI / AI innovation business unit leader",
+      "VP Software Development / Engineering",
+      "CTO office / business-unit CTO",
+      "CFO"
+    ],
+    "lookalike_hint": "A Japanese internet-services group that recently created an AI innovation business unit or hired an AI head, holds engineering headcount flat while overall headcount stalls, and has BU-level CTOs. It is a stronger fit if it also has a legacy API or migration backlog and interest in reselling AI tools to its own clients."
+  },
+  "credits": 5.89,
+  "errors": []
+}

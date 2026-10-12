@@ -1,0 +1,239 @@
+{
+  "slug": "curaihealth",
+  "name": "Curai Health",
+  "domain": "curaihealth.com",
+  "industry": "health tech",
+  "industry_crustdata": "Hospitals and Health Care",
+  "employee_range": "51-200",
+  "company_id": 634210,
+  "conversion_date": "2026-01-31",
+  "window_start": "2025-01-31",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "0c77e831a622f7b0",
+      "slug": "curaihealth",
+      "cls": "hiring_freeze_or_cut",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 123 -> 108 (-12.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": -12.2
+      }
+    },
+    {
+      "id": "f2cc36a5fefc51f6",
+      "slug": "curaihealth",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 5 -> 6 (+20.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 91,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 20.0
+      }
+    },
+    {
+      "id": "590b7cf9679cd6af",
+      "slug": "curaihealth",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 34 -> 30 (-11.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 91,
+      "meta": {
+        "function": "Engineering",
+        "pct": -11.8
+      }
+    },
+    {
+      "id": "c35163b758b7d907",
+      "slug": "curaihealth",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Curai Health ()",
+      "quote": "Generative AI is poised to transform member access and care delivery.",
+      "url": "https://www.linkedin.com/posts/curai_generative-ai-is-poised-to-transform-member-activity-7292181643878944768-KE-f",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 42
+      }
+    },
+    {
+      "id": "5b367c6de8dbffba",
+      "slug": "curaihealth",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-12",
+      "title": "company page post by Curai Health ()",
+      "quote": "Generative AI is poised to transform member access and care delivery.",
+      "url": "https://www.linkedin.com/posts/curai_generative-ai-is-poised-to-transform-member-activity-7267256283655819267-WFZQ",
+      "tier": 1,
+      "days_before_conversion": 141,
+      "meta": {
+        "reactions": 26
+      }
+    },
+    {
+      "id": "ff167e0d503f71b0",
+      "slug": "curaihealth",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "employee post by Davis Liu, M.D. (Chief Medical Officer)",
+      "quote": "Wrote this back in October 2010, before Top Gun: Maverick, DTC telehealth, the pandemic, and generative AI and LLMs.",
+      "url": "https://www.linkedin.com/posts/davisliumd_wrote-this-back-in-october-2010-before-top-activity-7324822960173633536-G5wN",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 15
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Melody Pereira",
+      "title": "Chief Information Security Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/melody-pereira-36ba55211"
+    },
+    {
+      "name": "Vignesh Venkataraman",
+      "title": "VP of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-06-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/viggyfresh"
+    },
+    {
+      "name": "Alan Levy",
+      "title": "Head of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/mralanlevy"
+    },
+    {
+      "name": "Sylvan M. Waller",
+      "title": "Chief Medical Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/sylvan-m-waller-md-173aa14"
+    },
+    {
+      "name": "Chris McCrary",
+      "title": "Chief Business Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/chris-mccrary-3a82a91"
+    },
+    {
+      "name": "Neal Khosla",
+      "title": "Cofounder&CEO",
+      "seniority": "CXO",
+      "sub_department": "Board Governance & Advisory",
+      "start_date": "2017-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/neal-khosla-32852a265"
+    },
+    {
+      "name": "Marc Adelson",
+      "title": "Chief Legal Officer",
+      "seniority": "CXO",
+      "sub_department": "Corporate Legal Affairs",
+      "start_date": "2025-10-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/marcadelson"
+    },
+    {
+      "name": "Davis Liu",
+      "title": "Chief Medical Officer",
+      "seniority": "CXO",
+      "sub_department": "Physician & Medical Practice",
+      "start_date": "2022-10-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/davisliumd"
+    },
+    {
+      "name": "Jennifer Close",
+      "title": "Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2024-10-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/jennifer-close-mn"
+    },
+    {
+      "name": "Kostas I. M.",
+      "title": "VP of Marketing",
+      "seniority": "Vice President",
+      "sub_department": "Marketing Strategy & Planning",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/kostasmcdade"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [],
+    "pains_before": [],
+    "outcomes": [],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://research.contrary.com/company/cognition"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and largely circumstantial. The conversion date is only a proxy from a third-party report, there is no case study, and no named champion. The strongest signal is efficiency pressure. Engineering headcount fell from 34 to 30 [590b7cf9679cd6af], and total headcount dropped 12.2% just before conversion [0c77e831a622f7b0]. That suggests a smaller team being asked to ship the same roadmap, which is a plausible driver for buying an AI engineer. A modest IT bump [f2cc36a5fefc51f6] may reflect tooling or security capacity. The generative AI posts [c35163b758b7d907][5b367c6de8dbffba] are about care delivery, not engineering, so they show cultural openness at most. The 2010 reflection [ff167e0d503f71b0] is weak signal.",
+    "top_signal_event_ids": [
+      "590b7cf9679cd6af",
+      "0c77e831a622f7b0",
+      "f2cc36a5fefc51f6",
+      "c35163b758b7d907"
+    ],
+    "buying_center_pattern": "Unconfirmed; no champion or signer is documented in the data. Inferred: the VP of Engineering (in seat since mid-2024, highest champion fit) likely championed, as the leader of a shrinking engineering org. The signer is unknown; candidates are the Cofounder & CEO or the COO, given company-wide cost cuts. The Chief Information Security Officer is the likely blocker, since this is a healthcare company handling PHI. The Chief Legal Officer may also review data handling. The Head of IT and VP of Marketing have start dates after the conversion proxy, so they could not have played a role.",
+    "approach_order": [
+      "VP of Engineering",
+      "Chief Information Security Officer",
+      "Chief Operating Officer",
+      "Cofounder & CEO",
+      "Chief Legal Officer"
+    ],
+    "lookalike_hint": "A venture-backed health tech company of about 100-150 people with an engineering team of about 30, showing 10%+ engineering and overall headcount reductions in the preceding quarter or two. Leadership would be publicly championing generative AI for the product. A security- and compliance-heavy exec team (CISO, CLO) would need early HIPAA/PHI reassurance. Treat this as a hypothesis, since the timing is only a proxy and there is no direct buying evidence."
+  },
+  "credits": 5.72,
+  "errors": []
+}

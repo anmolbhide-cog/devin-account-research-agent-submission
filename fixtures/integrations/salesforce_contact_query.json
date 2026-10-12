@@ -1,0 +1,42 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact",
+        "url": "/services/data/v68.0/sobjects/Contact/003Hs00000Limaye1"
+      },
+      "Id": "003Hs00000Limaye1",
+      "Name": "Parshuram Limaye",
+      "FirstName": "Parshuram",
+      "LastName": "Limaye",
+      "Email": "plimaye@ford.com",
+      "Title": "SVP Cloud Transformation",
+      "AccountId": "001Hs00000Ford01",
+      "Account": {
+        "attributes": {
+          "type": "Account"
+        },
+        "Website": "https://www.ford.com",
+        "Name": "Ford Motor Company"
+      },
+      "OwnerId": "005Hs0000Sam",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "sam.patel@cognition.com"
+      },
+      "HasOptedOutOfEmail": false,
+      "DoNotCall": false,
+      "LastActivityDate": "2026-10-02",
+      "CreatedDate": "2025-03-01T10:00:00.000+0000",
+      "LinkedIn_URL__c": "https://www.linkedin.com/in/parshuramlimaye",
+      "Product_User__c": false,
+      "Do_Not_Contact__c": false,
+      "Last_Reply_At__c": null,
+      "Last_Email_Sent__c": "2026-10-02"
+    }
+  ]
+}

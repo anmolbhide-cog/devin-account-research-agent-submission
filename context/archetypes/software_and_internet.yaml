@@ -1,0 +1,661 @@
+group: software_and_internet
+description: 'Software, internet and infrastructure companies. Bottom-up: engineers and the VP Engineering champion, the CTO
+  or CEO signs quickly; security review is the main gate.'
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 19
+n_synthetic_deals: 0
+weighted_sources: 19.0
+confidence: high
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- airbyte
+- cisco
+- citation
+- cloudflare
+- comarch
+- crossmint
+- dell
+- dena
+- exa
+- finch
+- litera
+- lumos
+- modal
+- mongodb
+- nvidia
+- openrouter
+- palantir
+- servicenow
+- visma
+synthetic_examples: []
+champion:
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 12.0
+  weight: 1.0
+  n_real: 12
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - cisco
+  - citation
+  - cloudflare
+  - dell
+  - exa
+  - litera
+- title: Applied AI / AI CoE lead
+  pattern: applied ai|ai (center|centre) of excellence|\bai coe\b|head of ai|ai engineering|generative ai|\bgenai\b|enterprise
+    ai|ai (platform|enablement|transformation|acceleration)
+  support: 9.0
+  weight: 0.75
+  n_real: 9
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - citation
+  - comarch
+  - dell
+  - dena
+  - mongodb
+  - nvidia
+- title: Engineers on the pilot team
+  pattern: (software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)
+  support: 7.0
+  weight: 0.58
+  n_real: 7
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - airbyte
+  - cisco
+  - cloudflare
+  - finch
+  - litera
+  - nvidia
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 4.0
+  weight: 0.33
+  n_real: 4
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - comarch
+  - mongodb
+  - palantir
+  - servicenow
+- title: Architecture lead
+  pattern: architect
+  support: 2.0
+  weight: 0.17
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - comarch
+  - palantir
+- title: CTO as hands-on champion (smaller org)
+  pattern: \bcto\b|chief technology officer
+  support: 2.0
+  weight: 0.17
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  - narrative
+  examples:
+  - dell
+  - litera
+- title: Developer Productivity / Engineering Effectiveness
+  pattern: developer productivity|engineering (productivity|effectiveness|excellence|enablement|operations)|developer (tools|tooling|platform)
+  support: 2.0
+  weight: 0.17
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - litera
+  - nvidia
+- title: Acting Director of Quality
+  pattern: acting.*quality
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - litera
+- title: Business Analyst, ERP XL
+  pattern: business.*analyst.*erp.*xl
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - comarch
+- title: Business Unit Director
+  pattern: business.*unit
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - comarch
+- title: Chief Product Officer for ERP Products
+  pattern: product.*erp.*products
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - comarch
+- title: GTM engineer
+  pattern: gtm.*engineer
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - modal
+- title: Head of Engineering Platforms
+  pattern: engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - dell
+- title: Head of Support Engineering
+  pattern: support.*engineering
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - modal
+- title: Modernization / legacy program lead
+  pattern: moderni[sz]ation|legacy (systems|platforms?)|mainframe|migration
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - visma
+- title: Quality / test engineering lead
+  pattern: quality engineering|\bqa\b|test automation|software quality
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  - narrative
+  examples:
+  - litera
+- title: Team Leader, ERP XL
+  pattern: team.*leader.*erp.*xl
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - comarch
+- title: VP of Enterprise, Cognition
+  pattern: enterprise.*cognition
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - visma
+- title: head of technical writing
+  pattern: technical.*writing
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - airbyte
+- title: maintainers of GOAT SDK
+  pattern: maintainers.*goat.*sdk
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - crossmint
+- title: member of technical staff
+  pattern: member.*technical.*staff
+  support: 1.0
+  weight: 0.08
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - modal
+economic_buyer:
+- title: CTO
+  pattern: chief technology officer|\bcto\b
+  support: 15.0
+  weight: 1.0
+  n_real: 15
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - case_study
+  - narrative
+  examples:
+  - airbyte
+  - cisco
+  - cloudflare
+  - comarch
+  - dell
+  - dena
+- title: CEO / founder
+  pattern: \bceo\b|founder|chief executive
+  support: 6.0
+  weight: 0.4
+  n_real: 6
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - crossmint
+  - exa
+  - finch
+  - lumos
+  - modal
+  - openrouter
+- title: Chief Architect
+  pattern: chief (software |enterprise |technology )?architect
+  support: 2.0
+  weight: 0.13
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - cisco
+  - nvidia
+- title: Divisional / Group CTO or CIO
+  pattern: (divisional|division|group|business unit|\bbu\b|regional|global)[\w ,]*\b(cto|cio)\b|\b(cto|cio)\b[\w ,]*(division|group|business
+    unit)
+  support: 2.0
+  weight: 0.13
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - dena
+  - nvidia
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 1.0
+  weight: 0.07
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - visma
+- title: Engineering leaders
+  pattern: engineering.*leaders
+  support: 1.0
+  weight: 0.07
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - citation
+- title: SVP/EVP Engineering or Technology
+  pattern: (svp|evp|senior vice president|executive vice president)[\w ,]*(engineering|technology|\bit\b|digital|software)
+  support: 1.0
+  weight: 0.07
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - mongodb
+- title: VP Engineering (signs in smaller orgs)
+  pattern: (vp|vice president)[, ]+(of )?(software )?engineering
+  support: 1.0
+  weight: 0.07
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - mongodb
+blocker:
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 10.0
+  weight: 1.0
+  n_real: 10
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - cisco
+  - cloudflare
+  - comarch
+  - dell
+  - mongodb
+  - nvidia
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 6.0
+  weight: 0.6
+  n_real: 6
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - cloudflare
+  - comarch
+  - finch
+  - litera
+  - mongodb
+  - servicenow
+- title: AI governance / model risk
+  pattern: ai governance|responsible ai|model risk|ai (risk|ethics|policy|compliance|assurance|safety)|trustworthy ai
+  support: 1.0
+  weight: 0.1
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - palantir
+- title: Data privacy / protection
+  pattern: privacy|data protection|\bdpo\b
+  support: 1.0
+  weight: 0.1
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - palantir
+sub_departments:
+- name: IT Leadership & Management
+  n: 41
+- name: Technology & Engineering Leadership
+  n: 15
+- name: Machine Learning & AI Engineering
+  n: 13
+- name: Cybersecurity & Security Engineering
+  n: 12
+- name: Cloud & DevOps Engineering
+  n: 9
+- name: Software Engineering
+  n: 3
+- name: Network & Telecoms Engineering
+  n: 3
+- name: IT Infrastructure & Support
+  n: 3
+approach_order:
+- Applied AI / AI CoE lead
+- VP / Head of Engineering
+- engineers on the pilot team
+- platform / DevEx / SRE leader
+- CEO / founder
+- CTO / CIO / Chief Software Officer
+- CISO / security / third-party risk
+approach_order_basis: evidence
+approach_order_method: consensus of 19 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: Open-source/SDK maintainers (staff or lead engineers)
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.0
+  basis: evidence
+- step: Sr. Director, Engineering
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.0
+  basis: evidence
+- step: Applied AI / AI CoE lead
+  n_real: 8
+  n_synthetic: 0
+  presence: 0.42
+  mean_position: 0.1
+  basis: evidence
+- step: VP / Head of Engineering
+  n_real: 10
+  n_synthetic: 0
+  presence: 0.53
+  mean_position: 0.24
+  basis: evidence
+- step: Head of Technical Writing / Docs lead
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.25
+  basis: evidence
+- step: engineers on the pilot team
+  n_real: 8
+  n_synthetic: 0
+  presence: 0.42
+  mean_position: 0.26
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 6
+  n_synthetic: 0
+  presence: 0.32
+  mean_position: 0.28
+  basis: evidence
+- step: CEO / founder
+  n_real: 5
+  n_synthetic: 0
+  presence: 0.26
+  mean_position: 0.5
+  basis: evidence
+- step: Engineering Director
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.5
+  basis: evidence
+- step: architecture / technical evaluation
+  n_real: 3
+  n_synthetic: 0
+  presence: 0.16
+  mean_position: 0.58
+  basis: evidence
+- step: GTM / DevRel engineer
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.67
+  basis: evidence
+- step: CTO / CIO / Chief Software Officer
+  n_real: 15
+  n_synthetic: 0
+  presence: 0.79
+  mean_position: 0.68
+  basis: evidence
+- step: business sponsor
+  n_real: 4
+  n_synthetic: 0
+  presence: 0.21
+  mean_position: 0.69
+  basis: evidence
+- step: AI governance / model risk
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 0.75
+  basis: evidence
+- step: CISO / security / third-party risk
+  n_real: 11
+  n_synthetic: 0
+  presence: 0.58
+  mean_position: 0.92
+  basis: evidence
+- step: customer support / solutions lead
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 1.0
+  basis: evidence
+- step: Head of IT
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 1.0
+  basis: evidence
+- step: Microsoft/Azure partner team (co-sell)
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.05
+  mean_position: 1.0
+  basis: evidence
+approach_order_default:
+- VP / Head of Engineering
+- engineers on the pilot team
+- CTO / CIO / Chief Software Officer
+- CISO / security / third-party risk
+lead_signals:
+- cls: ai_native_mandate
+  n_real: 17
+  n_synthetic: 0
+  support: 17.0
+  share_of_customers: 0.89
+- cls: eng_headcount_acceleration
+  n_real: 11
+  n_synthetic: 0
+  support: 11.0
+  share_of_customers: 0.58
+- cls: new_cto_cio
+  n_real: 11
+  n_synthetic: 0
+  support: 11.0
+  share_of_customers: 0.58
+- cls: new_leader_champion_role
+  n_real: 11
+  n_synthetic: 0
+  support: 11.0
+  share_of_customers: 0.58
+- cls: headcount_acceleration
+  n_real: 10
+  n_synthetic: 0
+  support: 10.0
+  share_of_customers: 0.53
+- cls: oncall_toil
+  n_real: 10
+  n_synthetic: 0
+  support: 10.0
+  share_of_customers: 0.53
+- cls: applied_ai_team
+  n_real: 9
+  n_synthetic: 0
+  support: 9.0
+  share_of_customers: 0.47
+- cls: efficiency_pressure
+  n_real: 8
+  n_synthetic: 0
+  support: 8.0
+  share_of_customers: 0.42
+- cls: new_blocker_role
+  n_real: 7
+  n_synthetic: 0
+  support: 7.0
+  share_of_customers: 0.37
+- cls: devex_platform_org
+  n_real: 6
+  n_synthetic: 0
+  support: 6.0
+  share_of_customers: 0.32
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

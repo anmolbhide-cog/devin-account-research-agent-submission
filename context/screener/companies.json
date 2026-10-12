@@ -1,0 +1,4917 @@
+{
+"3m.com": {
+"company_id": 791776,
+"name": "3M",
+"linkedin_url": "https://www.linkedin.com/company/3m"
+},
+"53.com": {
+"company_id": 681922,
+"name": "Fifth Third Bank",
+"linkedin_url": "https://www.linkedin.com/company/fifth-third-bank"
+},
+"aa.com": {
+"company_id": 681853,
+"name": "American Airlines",
+"linkedin_url": "https://www.linkedin.com/company/american-airlines"
+},
+"aam.com": {
+"company_id": 681463,
+"name": "AAM - American Axle & Manufacturing",
+"linkedin_url": "https://www.linkedin.com/company/americanaxle"
+},
+"abbott.com": {
+"company_id": 681344,
+"name": "Abbott",
+"linkedin_url": "https://www.linkedin.com/company/abbott-"
+},
+"abbvie.com": {
+"company_id": 681584,
+"name": "AbbVie",
+"linkedin_url": "https://www.linkedin.com/company/abbvie"
+},
+"abercrombie.com": {
+"company_id": 682319,
+"name": "Abercrombie & Fitch Co.",
+"linkedin_url": "https://www.linkedin.com/company/abercrombie-&-fitch"
+},
+"abm.com": {
+"company_id": 682716,
+"name": "ABM Industries",
+"linkedin_url": "https://www.linkedin.com/company/abm-industries"
+},
+"aboutcoupang.com": {
+"company_id": 6043268,
+"name": "Coupang",
+"linkedin_url": "https://www.linkedin.com/company/coupang"
+},
+"aboutschwab.com": {
+"company_id": 1291575,
+"name": "Charles Schwab",
+"linkedin_url": "https://www.linkedin.com/company/charles-schwab"
+},
+"academy.com": {
+"company_id": 1228636,
+"name": "Academy Sports + Outdoors",
+"linkedin_url": "https://www.linkedin.com/company/academy-sports-and-outdoors"
+},
+"acadiahealthcare.com": {
+"company_id": 6084087,
+"name": "Acadia Healthcare",
+"linkedin_url": "https://www.linkedin.com/company/acadia-healthcare"
+},
+"acuitybrands.com": {
+"company_id": 682325,
+"name": "Acuity",
+"linkedin_url": "https://www.linkedin.com/company/acuity"
+},
+"adamsresources.com": {
+"company_id": 684459,
+"name": "Adams Resources & Energy Inc",
+"linkedin_url": "https://www.linkedin.com/company/adams-resources-&-energy-inc"
+},
+"adapthealth.com": {
+"company_id": 634687,
+"name": "AdaptHealth",
+"linkedin_url": "https://www.linkedin.com/company/adapthealth"
+},
+"adm.com": {
+"company_id": 682536,
+"name": "ADM",
+"linkedin_url": "https://www.linkedin.com/company/adm"
+},
+"adobe.com": {
+"company_id": 681181,
+"name": "Adobe",
+"linkedin_url": "https://www.linkedin.com/company/adobe"
+},
+"adp.com": {
+"company_id": 681846,
+"name": "ADP",
+"linkedin_url": "https://www.linkedin.com/company/adp"
+},
+"adspipe.com": {
+"company_id": 681137,
+"name": "Advanced Drainage Systems, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/advanced-drainage-systems-inc-"
+},
+"adt.com": {
+"company_id": 717388,
+"name": "ADT",
+"linkedin_url": "https://www.linkedin.com/company/adt"
+},
+"advanceautoparts.com": {
+"company_id": 683118,
+"name": "Advance Auto Parts",
+"linkedin_url": "https://www.linkedin.com/company/advance-auto-parts"
+},
+"advantagesolutions.net": {
+"company_id": 3635281,
+"name": "Advantage Solutions",
+"linkedin_url": "https://www.linkedin.com/company/advantagesolutionsinc"
+},
+"aecom.com": {
+"company_id": 1064411,
+"name": "AECOM",
+"linkedin_url": "https://www.linkedin.com/company/aecom"
+},
+"aeo-inc.com": {
+"company_id": 1156297,
+"name": "American Eagle Outfitters Inc.",
+"linkedin_url": "https://www.linkedin.com/company/american-eagle-outfitters"
+},
+"aep.com": {
+"company_id": 683043,
+"name": "American Electric Power",
+"linkedin_url": "https://www.linkedin.com/company/american-electric-power"
+},
+"aes.com": {
+"company_id": 682454,
+"name": "The AES Corporation",
+"linkedin_url": "https://www.linkedin.com/company/aes"
+},
+"afginc.com": {
+"company_id": 1895285,
+"name": "American Financial Group",
+"linkedin_url": "https://www.linkedin.com/company/american-financial-group"
+},
+"aflac.com": {
+"company_id": 682177,
+"name": "Aflac",
+"linkedin_url": "https://www.linkedin.com/company/aflac"
+},
+"agcocorp.com": {
+"company_id": 682190,
+"name": "AGCO Corporation",
+"linkedin_url": "https://www.linkedin.com/company/agco-corporation"
+},
+"agilent.com": {
+"company_id": 681013,
+"name": "Agilent Technologies",
+"linkedin_url": "https://www.linkedin.com/company/agilent-technologies"
+},
+"agilonhealth.com": {
+"company_id": 682660,
+"name": "agilon health",
+"linkedin_url": "https://www.linkedin.com/company/agilonhealth"
+},
+"agnc.com": {
+"company_id": 638978,
+"name": "AGNC Investment Corp.",
+"linkedin_url": "https://www.linkedin.com/company/agnc-investment-corp"
+},
+"aig.com": {
+"company_id": 682269,
+"name": "AIG",
+"linkedin_url": "https://www.linkedin.com/company/aig"
+},
+"airbnb.com": {
+"company_id": 631480,
+"name": "Airbnb",
+"linkedin_url": "https://www.linkedin.com/company/airbnb"
+},
+"airleasecorp.com": {
+"company_id": 639679,
+"name": "Air Lease",
+"linkedin_url": "https://www.linkedin.com/company/air-lease-corporation"
+},
+"airproducts.com": {
+"company_id": 682916,
+"name": "Air Products",
+"linkedin_url": "https://www.linkedin.com/company/air-products"
+},
+"ajg.com": {
+"company_id": 6035967,
+"name": "Gallagher",
+"linkedin_url": "https://www.linkedin.com/company/gallagher-global"
+},
+"akamai.com": {
+"company_id": 682222,
+"name": "Akamai Technologies",
+"linkedin_url": "https://www.linkedin.com/company/akamai-technologies"
+},
+"alaskaair.com": {
+"company_id": 1297563,
+"name": "Alaska Airlines",
+"linkedin_url": "https://www.linkedin.com/company/alaska-airlines"
+},
+"albemarle.com": {
+"company_id": 682349,
+"name": "Albemarle Corporation",
+"linkedin_url": "https://www.linkedin.com/company/albemarlecorp"
+},
+"albertsonscompanies.com": {
+"company_id": 681243,
+"name": "Albertsons Companies",
+"linkedin_url": "https://www.linkedin.com/company/albertsons"
+},
+"alcoa.com": {
+"company_id": 681082,
+"name": "Alcoa",
+"linkedin_url": "https://www.linkedin.com/company/alcoa"
+},
+"alight.com": {
+"company_id": 632931,
+"name": "Alight Solutions",
+"linkedin_url": "https://www.linkedin.com/company/alightsolutions"
+},
+"aligntech.com": {
+"company_id": 684055,
+"name": "Align Technology",
+"linkedin_url": "https://www.linkedin.com/company/align-technology"
+},
+"allegiant.com": {
+"company_id": 867569,
+"name": "H2O Allegiant",
+"linkedin_url": "https://www.linkedin.com/company/h2o-allegiant"
+},
+"alliantenergy.com": {
+"company_id": 683128,
+"name": "Alliant Energy",
+"linkedin_url": "https://www.linkedin.com/company/alliant-energy"
+},
+"allisontransmission.com": {
+"company_id": 1296987,
+"name": "Allison Transmission",
+"linkedin_url": "https://www.linkedin.com/company/allison-transmission"
+},
+"allstate.com": {
+"company_id": 1299835,
+"name": "Allstate",
+"linkedin_url": "https://www.linkedin.com/company/allstate"
+},
+"ally.com": {
+"company_id": 912212,
+"name": "Ally",
+"linkedin_url": "https://www.linkedin.com/company/ally"
+},
+"alphametresources.com": {
+"company_id": 1126569,
+"name": "Alpha Metallurgical Resources",
+"linkedin_url": "https://www.linkedin.com/company/alpha-metallurgical-resources"
+},
+"alticeusa.com": {
+"company_id": 682328,
+"name": "Altice USA",
+"linkedin_url": "https://www.linkedin.com/company/altice-usa"
+},
+"altria.com": {
+"company_id": 681990,
+"name": "Altria",
+"linkedin_url": "https://www.linkedin.com/company/altria"
+},
+"amark.com": {
+"company_id": 1918172,
+"name": "Gold.com",
+"linkedin_url": "https://www.linkedin.com/company/goldcominc"
+},
+"amazon.com": {
+"company_id": 6034577,
+"name": "Amazon",
+"linkedin_url": "https://www.linkedin.com/company/amazon"
+},
+"amcnetworks.com": {
+"company_id": 682528,
+"name": "AMC Global Media",
+"linkedin_url": "https://www.linkedin.com/company/amc-global-media"
+},
+"amctheatres.com": {
+"company_id": 1063206,
+"name": "AMC Theatres",
+"linkedin_url": "https://www.linkedin.com/company/amc-theatres"
+},
+"amd.com": {
+"company_id": 1893062,
+"name": "AMD",
+"linkedin_url": "https://www.linkedin.com/company/amd"
+},
+"ameren.com": {
+"company_id": 683258,
+"name": "Ameren",
+"linkedin_url": "https://www.linkedin.com/company/ameren"
+},
+"american-equity.com": {
+"company_id": 1155186,
+"name": "American Equity",
+"linkedin_url": "https://www.linkedin.com/company/american-equity"
+},
+"americanexpress.com": {
+"company_id": 777637,
+"name": "American Express",
+"linkedin_url": "https://www.linkedin.com/company/american-express"
+},
+"americantower.com": {
+"company_id": 682857,
+"name": "American Tower",
+"linkedin_url": "https://www.linkedin.com/company/american-tower"
+},
+"americold.com": {
+"company_id": 1295424,
+"name": "Americold Logistics, LLC.",
+"linkedin_url": "https://www.linkedin.com/company/americold-logistics"
+},
+"ameriprise.com": {
+"company_id": 682257,
+"name": "Ameriprise Financial Services, LLC",
+"linkedin_url": "https://www.linkedin.com/company/ameriprise-financial-services-llc"
+},
+"ametek.com": {
+"company_id": 1135186,
+"name": "AMETEK",
+"linkedin_url": "https://www.linkedin.com/company/ametek"
+},
+"amfam.com": {
+"company_id": 1013216,
+"name": "American Family Insurance",
+"linkedin_url": "https://www.linkedin.com/company/american-family-insurance"
+},
+"amgen.com": {
+"company_id": 681645,
+"name": "Amgen",
+"linkedin_url": "https://www.linkedin.com/company/amgen"
+},
+"amica.com": {
+"company_id": 1342981,
+"name": "Amica Insurance",
+"linkedin_url": "https://www.linkedin.com/company/amica-mutual-insurance-co"
+},
+"amkor.com": {
+"company_id": 683277,
+"name": "Amkor Technology, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/amkor-technology"
+},
+"amnhealthcare.com": {
+"company_id": 682812,
+"name": "AMN Healthcare",
+"linkedin_url": "https://www.linkedin.com/company/amn-healthcare"
+},
+"amphenol.com": {
+"company_id": 6128806,
+"name": "Amphenol",
+"linkedin_url": "https://www.linkedin.com/company/amphenol"
+},
+"amwater.com": {
+"company_id": 1059476,
+"name": "American Water",
+"linkedin_url": "https://www.linkedin.com/company/american-water"
+},
+"analog.com": {
+"company_id": 682260,
+"name": "Analog Devices",
+"linkedin_url": "https://www.linkedin.com/company/analog-devices"
+},
+"andersonsinc.com": {
+"company_id": 683180,
+"name": "The Andersons, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/theandersonsinc"
+},
+"anteroresources.com": {
+"company_id": 681354,
+"name": "Antero Resources",
+"linkedin_url": "https://www.linkedin.com/company/antero-resources"
+},
+"anywhere.re": {
+"company_id": 910497,
+"name": "Anywhere Real Estate Inc.",
+"linkedin_url": "https://www.linkedin.com/company/anywhere-real-estate-inc"
+},
+"aosmith.com": {
+"company_id": 1155467,
+"name": "A. O. Smith Corporation",
+"linkedin_url": "https://www.linkedin.com/company/a-o-smith-corporation"
+},
+"apacorp.com": {
+"company_id": 3042399,
+"name": "Apache Corporation",
+"linkedin_url": "https://www.linkedin.com/company/apache-corporation"
+},
+"apollo.com": {
+"company_id": 681031,
+"name": "Apollo Global Management, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/apollo-global-management-inc"
+},
+"apple.com": {
+"company_id": 680979,
+"name": "Apple",
+"linkedin_url": "https://www.linkedin.com/company/apple"
+},
+"applied.com": {
+"company_id": 683096,
+"name": "Applied Industrial Technologies",
+"linkedin_url": "https://www.linkedin.com/company/appliedindustrialtechnologies-"
+},
+"appliedmaterials.com": {
+"company_id": 681081,
+"name": "Applied Materials",
+"linkedin_url": "https://www.linkedin.com/company/applied-materials"
+},
+"applovin.com": {
+"company_id": 631544,
+"name": "AppLovin",
+"linkedin_url": "https://www.linkedin.com/company/applovin"
+},
+"aptar.com": {
+"company_id": 1054779,
+"name": "Aptar",
+"linkedin_url": "https://www.linkedin.com/company/aptar"
+},
+"aramark.com": {
+"company_id": 682577,
+"name": "Aramark",
+"linkedin_url": "https://www.linkedin.com/company/aramark"
+},
+"arcb.com": {
+"company_id": 916686,
+"name": "ArcBest",
+"linkedin_url": "https://www.linkedin.com/company/arcbest"
+},
+"are.com": {
+"company_id": 1112000,
+"name": "Alexandria Real Estate Equities, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/alexandria-real-estate-equities-inc-"
+},
+"aresmgmt.com": {
+"company_id": 681669,
+"name": "Ares Management",
+"linkedin_url": "https://www.linkedin.com/company/ares-management"
+},
+"arista.com": {
+"company_id": 663093,
+"name": "Arista Networks",
+"linkedin_url": "https://www.linkedin.com/company/arista-networks-inc"
+},
+"arkocorp.com": {
+"company_id": 1545128,
+"name": "ARKO Corp. (NASDAQ: ARKO)",
+"linkedin_url": "https://www.linkedin.com/company/arko-corp-us"
+},
+"arlp.com": {
+"company_id": 685288,
+"name": "Alliance Resource Partners, L.P.",
+"linkedin_url": "https://www.linkedin.com/company/alliance-resource-partners-lp"
+},
+"arrow.com": {
+"company_id": 682223,
+"name": "Arrow Electronics",
+"linkedin_url": "https://www.linkedin.com/company/arrow-electronics"
+},
+"asburyauto.com": {
+"company_id": 683265,
+"name": "Asbury Automotive Group",
+"linkedin_url": "https://www.linkedin.com/company/asbury-automotive-group"
+},
+"asgn.com": {
+"company_id": 6391448,
+"name": "ASGN Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/asgn-incorporated"
+},
+"assurant.com": {
+"company_id": 682596,
+"name": "Assurant",
+"linkedin_url": "https://www.linkedin.com/company/assurant"
+},
+"atimaterials.com": {
+"company_id": 682371,
+"name": "ATI",
+"linkedin_url": "https://www.linkedin.com/company/atimaterials"
+},
+"atkore.com": {
+"company_id": 1190937,
+"name": "Atkore",
+"linkedin_url": "https://www.linkedin.com/company/atkore"
+},
+"atlassian.com": {
+"company_id": 653855,
+"name": "Atlassian",
+"linkedin_url": "https://www.linkedin.com/company/atlassian"
+},
+"atmosenergy.com": {
+"company_id": 6093784,
+"name": "Atmos Energy",
+"linkedin_url": "https://www.linkedin.com/company/atmos-energy"
+},
+"att.com": {
+"company_id": 681950,
+"name": "AT&T",
+"linkedin_url": "https://www.linkedin.com/company/att"
+},
+"auto-owners.com": {
+"company_id": 1130635,
+"name": "Auto-Owners Insurance",
+"linkedin_url": "https://www.linkedin.com/company/auto-owners-insurance"
+},
+"autodesk.com": {
+"company_id": 681230,
+"name": "Autodesk",
+"linkedin_url": "https://www.linkedin.com/company/autodesk"
+},
+"autoliv.com": {
+"company_id": 1063906,
+"name": "Autoliv",
+"linkedin_url": "https://www.linkedin.com/company/autoliv"
+},
+"autonation.com": {
+"company_id": 682752,
+"name": "AutoNation",
+"linkedin_url": "https://www.linkedin.com/company/autonation"
+},
+"autozone.com": {
+"company_id": 681904,
+"name": "AutoZone",
+"linkedin_url": "https://www.linkedin.com/company/autozone"
+},
+"avalonbay.com": {
+"company_id": 681723,
+"name": "AvalonBay Communities",
+"linkedin_url": "https://www.linkedin.com/company/avalonbay-communities"
+},
+"avantorsciences.com": {
+"company_id": 683156,
+"name": "Avantor",
+"linkedin_url": "https://www.linkedin.com/company/avantorinc"
+},
+"averydennison.com": {
+"company_id": 682276,
+"name": "Avery Dennison",
+"linkedin_url": "https://www.linkedin.com/company/avery-dennison"
+},
+"avient.com": {
+"company_id": 1066091,
+"name": "Avient Corporation",
+"linkedin_url": "https://www.linkedin.com/company/avient-corporation"
+},
+"avisbudgetgroup.com": {
+"company_id": 1125550,
+"name": "Avis Budget Group International",
+"linkedin_url": "https://www.linkedin.com/company/avis-budget-group-emea"
+},
+"avnet.com": {
+"company_id": 682163,
+"name": "Avnet",
+"linkedin_url": "https://www.linkedin.com/company/avnet"
+},
+"bakerhughes.com": {
+"company_id": 6033978,
+"name": "Baker Hughes",
+"linkedin_url": "https://www.linkedin.com/company/bakerhughes"
+},
+"ball.com": {
+"company_id": 681336,
+"name": "Ball Corporation",
+"linkedin_url": "https://www.linkedin.com/company/ballcorporation"
+},
+"bankofamerica.com": {
+"company_id": 680986,
+"name": "Bank of America",
+"linkedin_url": "https://www.linkedin.com/company/bank-of-america"
+},
+"baxter.com": {
+"company_id": 681028,
+"name": "Baxter International Inc.",
+"linkedin_url": "https://www.linkedin.com/company/baxter-healthcare"
+},
+"bbinsurance.com": {
+"company_id": 12769695,
+"name": "Webb Insurance (Missouri)",
+"linkedin_url": "https://www.linkedin.com/company/webb-insurance-agency"
+},
+"bbwinc.com": {
+"company_id": 722807,
+"name": "Bath & Body Works",
+"linkedin_url": "https://www.linkedin.com/company/bath-and-body-works"
+},
+"bc.com": {
+"company_id": 683126,
+"name": "Boise Cascade Company",
+"linkedin_url": "https://www.linkedin.com/company/boise-cascade"
+},
+"bd.com": {
+"company_id": 719568,
+"name": "BD",
+"linkedin_url": "https://www.linkedin.com/company/bd1"
+},
+"becn.com": {
+"company_id": 1370121,
+"name": "QXO",
+"linkedin_url": "https://www.linkedin.com/company/qxoinc"
+},
+"belden.com": {
+"company_id": 682992,
+"name": "Belden Inc.",
+"linkedin_url": "https://www.linkedin.com/company/beldeninc"
+},
+"bench.com": {
+"company_id": 683202,
+"name": "Benchmark",
+"linkedin_url": "https://www.linkedin.com/company/benchelec"
+},
+"berkley.com": {
+"company_id": 683073,
+"name": "W. R. Berkley Corporation",
+"linkedin_url": "https://www.linkedin.com/company/wrberkleycorporation"
+},
+"berkshirehathaway.com": {
+"company_id": 681015,
+"name": "Berkshire Hathaway",
+"linkedin_url": "https://www.linkedin.com/company/berkshire-hathaway"
+},
+"berryglobal.com": {
+"company_id": 682740,
+"name": "Berry Global, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/berryglobal"
+},
+"bestbuy.com": {
+"company_id": 681549,
+"name": "Best Buy",
+"linkedin_url": "https://www.linkedin.com/company/best-buy"
+},
+"biglots.com": {
+"company_id": 681236,
+"name": "Big Lots",
+"linkedin_url": "https://www.linkedin.com/company/big-lots"
+},
+"bio-rad.com": {
+"company_id": 681282,
+"name": "Bio-Rad Laboratories",
+"linkedin_url": "https://www.linkedin.com/company/bio-rad"
+},
+"biogen.com": {
+"company_id": 6035869,
+"name": "Biogen",
+"linkedin_url": "https://www.linkedin.com/company/biogen-"
+},
+"bjs.com": {
+"company_id": 1228697,
+"name": "BJ's Wholesale Club",
+"linkedin_url": "https://www.linkedin.com/company/bj%27s-wholesale-club"
+},
+"blackrock.com": {
+"company_id": 681097,
+"name": "BlackRock",
+"linkedin_url": "https://www.linkedin.com/company/blackrock"
+},
+"blackstone.com": {
+"company_id": 681931,
+"name": "Blackstone",
+"linkedin_url": "https://www.linkedin.com/company/blackstoneinc"
+},
+"bldr.com": {
+"company_id": 681398,
+"name": "Builders FirstSource",
+"linkedin_url": "https://www.linkedin.com/company/builders-firstsource"
+},
+"block.xyz": {
+"company_id": 710964,
+"name": "Block",
+"linkedin_url": "https://www.linkedin.com/company/joinblock"
+},
+"bloominbrands.com": {
+"company_id": 683600,
+"name": "Bloomin' Brands, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/bloomin%27%E2%80%8B-brands-inc"
+},
+"bluelinxco.com": {
+"company_id": 684007,
+"name": "BlueLinx Corporation",
+"linkedin_url": "https://www.linkedin.com/company/bluelinx-corporation"
+},
+"bms.com": {
+"company_id": 680983,
+"name": "Bristol Myers Squibb",
+"linkedin_url": "https://www.linkedin.com/company/bristol-myers-squibb"
+},
+"bnymellon.com": {
+"company_id": 1295913,
+"name": "BNY",
+"linkedin_url": "https://www.linkedin.com/company/bnyglobal"
+},
+"boeing.com": {
+"company_id": 681038,
+"name": "Boeing",
+"linkedin_url": "https://www.linkedin.com/company/boeing"
+},
+"bokf.com": {
+"company_id": 1142476,
+"name": "BOK Financial",
+"linkedin_url": "https://www.linkedin.com/company/bok-financial"
+},
+"bookingholdings.com": {
+"company_id": 681512,
+"name": "Booking Holdings (NASDAQ: BKNG)",
+"linkedin_url": "https://www.linkedin.com/company/bookingholdings"
+},
+"boozallen.com": {
+"company_id": 681069,
+"name": "Booz Allen Hamilton",
+"linkedin_url": "https://www.linkedin.com/company/booz-allen-hamilton"
+},
+"borgwarner.com": {
+"company_id": 681198,
+"name": "BorgWarner",
+"linkedin_url": "https://www.linkedin.com/company/borgwarner"
+},
+"bostonscientific.com": {
+"company_id": 719413,
+"name": "Boston Scientific",
+"linkedin_url": "https://www.linkedin.com/company/boston-scientific"
+},
+"boydgaming.com": {
+"company_id": 1740882,
+"name": "Boyd Gaming",
+"linkedin_url": "https://www.linkedin.com/company/boyd-gaming"
+},
+"breadfinancial.com": {
+"company_id": 3245039,
+"name": "Bread Financial",
+"linkedin_url": "https://www.linkedin.com/company/bread-financial"
+},
+"brighthousefinancial.com": {
+"company_id": 1130473,
+"name": "Brighthouse Financial",
+"linkedin_url": "https://www.linkedin.com/company/brighthouse-financial"
+},
+"brightview.com": {
+"company_id": 682958,
+"name": "BrightView Landscapes",
+"linkedin_url": "https://www.linkedin.com/company/brightview-landscape"
+},
+"brinker.com": {
+"company_id": 14134110,
+"name": "Hans Brinker Hostel",
+"linkedin_url": "https://www.linkedin.com/company/hans-brinker-hostel"
+},
+"brinks.com": {
+"company_id": 682767,
+"name": "Brink’s Inc",
+"linkedin_url": "https://www.linkedin.com/company/brinks"
+},
+"broadcom.com": {
+"company_id": 663357,
+"name": "Broadcom",
+"linkedin_url": "https://www.linkedin.com/company/broadcom"
+},
+"broadridge.com": {
+"company_id": 681021,
+"name": "Broadridge",
+"linkedin_url": "https://www.linkedin.com/company/broadridge-financial-solutions"
+},
+"brookdale.com": {
+"company_id": 681183,
+"name": "Brookdale",
+"linkedin_url": "https://www.linkedin.com/company/brookdale-senior-living"
+},
+"bruker.com": {
+"company_id": 682164,
+"name": "Bruker",
+"linkedin_url": "https://www.linkedin.com/company/bruker-corporation"
+},
+"brunswick.com": {
+"company_id": 682956,
+"name": "Brunswick Corporation",
+"linkedin_url": "https://www.linkedin.com/company/brunswick-corporation"
+},
+"bwxt.com": {
+"company_id": 681462,
+"name": "BWXT",
+"linkedin_url": "https://www.linkedin.com/company/bwx-technologies"
+},
+"bxp.com": {
+"company_id": 683153,
+"name": "BXP, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/bxp-inc"
+},
+"cabotcorp.com": {
+"company_id": 682871,
+"name": "Cabot Corporation",
+"linkedin_url": "https://www.linkedin.com/company/cabot-corporation"
+},
+"caci.com": {
+"company_id": 682912,
+"name": "CACI International Inc",
+"linkedin_url": "https://www.linkedin.com/company/caci-international-inc"
+},
+"cadence.com": {
+"company_id": 681789,
+"name": "Cadence",
+"linkedin_url": "https://www.linkedin.com/company/cadence"
+},
+"caesars.com": {
+"company_id": 1152173,
+"name": "Caesars Entertainment",
+"linkedin_url": "https://www.linkedin.com/company/caesars-entertainment-inc"
+},
+"caleres.com": {
+"company_id": 682799,
+"name": "Caleres, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/caleres"
+},
+"calmainefoods.com": {
+"company_id": 1224187,
+"name": "Cal-Maine Foods, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/calmainefoods"
+},
+"calumetspecialty.com": {
+"company_id": 22168568,
+"name": "Calumet Superior LLC",
+"linkedin_url": "https://www.linkedin.com/company/calumet-superior-llc"
+},
+"campbellsoupcompany.com": {
+"company_id": 682531,
+"name": "Sovos Brands",
+"linkedin_url": "https://www.linkedin.com/company/sovos-brands"
+},
+"campingworld.com": {
+"company_id": 682461,
+"name": "Camping World",
+"linkedin_url": "https://www.linkedin.com/company/campingworld"
+},
+"canohealth.com": {
+"company_id": 711265,
+"name": "Cano Health",
+"linkedin_url": "https://www.linkedin.com/company/canohealth"
+},
+"capitalone.com": {
+"company_id": 681508,
+"name": "Capital One",
+"linkedin_url": "https://www.linkedin.com/company/capital-one"
+},
+"cardinalhealth.com": {
+"company_id": 681607,
+"name": "Cardinal Health",
+"linkedin_url": "https://www.linkedin.com/company/cardinal-health"
+},
+"carlisle.com": {
+"company_id": 683183,
+"name": "Carlisle Companies Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/carlisle-companies"
+},
+"carlyle.com": {
+"company_id": 681087,
+"name": "The Carlyle Group",
+"linkedin_url": "https://www.linkedin.com/company/the-carlyle-group"
+},
+"carmax.com": {
+"company_id": 681046,
+"name": "CarMax",
+"linkedin_url": "https://www.linkedin.com/company/carmax"
+},
+"carpentertechnology.com": {
+"company_id": 682686,
+"name": "Carpenter Technology Corporation",
+"linkedin_url": "https://www.linkedin.com/company/carpenter-technology"
+},
+"carrier.com": {
+"company_id": 1003720,
+"name": "Carrier",
+"linkedin_url": "https://www.linkedin.com/company/carrier"
+},
+"carters.com": {
+"company_id": 683222,
+"name": "Carters Inc.",
+"linkedin_url": "https://www.linkedin.com/company/carter%27s-oshkosh-bgosh"
+},
+"carvana.com": {
+"company_id": 631418,
+"name": "Carvana",
+"linkedin_url": "https://www.linkedin.com/company/carvana"
+},
+"caseys.com": {
+"company_id": 1147565,
+"name": "Casey's",
+"linkedin_url": "https://www.linkedin.com/company/caseys"
+},
+"catalent.com": {
+"company_id": 635012,
+"name": "Catalent",
+"linkedin_url": "https://www.linkedin.com/company/catalent"
+},
+"caterpillar.com": {
+"company_id": 681626,
+"name": "Caterpillar Inc.",
+"linkedin_url": "https://www.linkedin.com/company/caterpillar-inc"
+},
+"cboe.com": {
+"company_id": 684242,
+"name": "Cboe Global Markets",
+"linkedin_url": "https://www.linkedin.com/company/cboe"
+},
+"cbrands.com": {
+"company_id": 681825,
+"name": "Constellation Brands",
+"linkedin_url": "https://www.linkedin.com/company/constellation-brands"
+},
+"cbre.com": {
+"company_id": 1240520,
+"name": "CBRE",
+"linkedin_url": "https://www.linkedin.com/company/cbre"
+},
+"cdw.com": {
+"company_id": 681234,
+"name": "CDW",
+"linkedin_url": "https://www.linkedin.com/company/cdw"
+},
+"celanese.com": {
+"company_id": 1064647,
+"name": "Celanese",
+"linkedin_url": "https://www.linkedin.com/company/celanese"
+},
+"cencora.com": {
+"company_id": 1060878,
+"name": "Cencora",
+"linkedin_url": "https://www.linkedin.com/company/cencoraglobal"
+},
+"centene.com": {
+"company_id": 681768,
+"name": "Centene Corporation",
+"linkedin_url": "https://www.linkedin.com/company/centene-corporation"
+},
+"centerpointenergy.com": {
+"company_id": 681306,
+"name": "CenterPoint Energy",
+"linkedin_url": "https://www.linkedin.com/company/centerpoint-energy"
+},
+"central.com": {
+"company_id": 682914,
+"name": "Central Garden & Pet",
+"linkedin_url": "https://www.linkedin.com/company/central-garden-and-pet"
+},
+"centurycommunities.com": {
+"company_id": 1154000,
+"name": "Century Communities, Inc. (NYSE:CCS)",
+"linkedin_url": "https://www.linkedin.com/company/century-communities"
+},
+"cfindustries.com": {
+"company_id": 682810,
+"name": "CF Industries",
+"linkedin_url": "https://www.linkedin.com/company/cf-industries"
+},
+"championx.com": {
+"company_id": 6113827,
+"name": "ChampionX",
+"linkedin_url": "https://www.linkedin.com/company/slb-we-are-championx"
+},
+"charter.com": {
+"company_id": 4096567,
+"name": "Colcharter & Ambulancias Aéreas de Colombia",
+"linkedin_url": "https://www.linkedin.com/company/colcharteraac-ips"
+},
+"chartindustries.com": {
+"company_id": 810086,
+"name": "Chart Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/chart-industries"
+},
+"chefswarehouse.com": {
+"company_id": 683334,
+"name": "The Chefs' Warehouse",
+"linkedin_url": "https://www.linkedin.com/company/the-chefs-warehouse"
+},
+"chemours.com": {
+"company_id": 683214,
+"name": "The Chemours Company",
+"linkedin_url": "https://www.linkedin.com/company/chemours"
+},
+"cheniere.com": {
+"company_id": 1070301,
+"name": "Cheniere Energy, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/cheniere-energy-inc"
+},
+"chevron.com": {
+"company_id": 681638,
+"name": "Chevron",
+"linkedin_url": "https://www.linkedin.com/company/chevron"
+},
+"chewy.com": {
+"company_id": 6037038,
+"name": "Chewy",
+"linkedin_url": "https://www.linkedin.com/company/chewy-com"
+},
+"chipotle.com": {
+"company_id": 681952,
+"name": "Chipotle Mexican Grill",
+"linkedin_url": "https://www.linkedin.com/company/chipotle-mexican-grill"
+},
+"chk.com": {
+"company_id": 682513,
+"name": "Chesapeake Energy",
+"linkedin_url": "https://www.linkedin.com/company/chesapeake-energy"
+},
+"chordenergy.com": {
+"company_id": 684320,
+"name": "Chord Energy",
+"linkedin_url": "https://www.linkedin.com/company/chordenergy"
+},
+"chrobinson.com": {
+"company_id": 682581,
+"name": "C.H. Robinson",
+"linkedin_url": "https://www.linkedin.com/company/c-h-robinson"
+},
+"chs.net": {
+"company_id": 682548,
+"name": "Community Health Systems",
+"linkedin_url": "https://www.linkedin.com/company/community-health-systems"
+},
+"chsinc.com": {
+"company_id": 683494,
+"name": "CHS Inc.",
+"linkedin_url": "https://www.linkedin.com/company/chs"
+},
+"churchdwight.com": {
+"company_id": 682306,
+"name": "Church & Dwight Co., Inc.",
+"linkedin_url": "https://www.linkedin.com/company/church-dwight-co-inc"
+},
+"ciena.com": {
+"company_id": 681829,
+"name": "Ciena",
+"linkedin_url": "https://www.linkedin.com/company/ciena"
+},
+"cinemark.com": {
+"company_id": 1263444,
+"name": "Cinemark",
+"linkedin_url": "https://www.linkedin.com/company/cinemark"
+},
+"cinfin.com": {
+"company_id": 1126947,
+"name": "The Cincinnati Insurance Companies",
+"linkedin_url": "https://www.linkedin.com/company/the-cincinnati-insurance-companies"
+},
+"cintas.com": {
+"company_id": 682338,
+"name": "Cintas",
+"linkedin_url": "https://www.linkedin.com/company/cintas"
+},
+"cisco.com": {
+"company_id": 1159125,
+"name": "Cisco",
+"linkedin_url": "https://www.linkedin.com/company/cisco"
+},
+"citigroup.com": {
+"company_id": 680980,
+"name": "Citi",
+"linkedin_url": "https://www.linkedin.com/company/citi"
+},
+"citizensbank.com": {
+"company_id": 682409,
+"name": "Citizens",
+"linkedin_url": "https://www.linkedin.com/company/citizens-bank"
+},
+"civitasresources.com": {
+"company_id": 1215974,
+"name": "Civitas Resources",
+"linkedin_url": "https://www.linkedin.com/company/civitasresources"
+},
+"cleanharbors.com": {
+"company_id": 681566,
+"name": "Clean Harbors",
+"linkedin_url": "https://www.linkedin.com/company/clean-harbors"
+},
+"clearchanneloutdoor.com": {
+"company_id": 682989,
+"name": "Clear Channel Outdoor",
+"linkedin_url": "https://www.linkedin.com/company/clear-channel-outdoor"
+},
+"clevelandcliffs.com": {
+"company_id": 681169,
+"name": "Cleveland-Cliffs",
+"linkedin_url": "https://www.linkedin.com/company/cleveland-cliffs"
+},
+"clr.com": {
+"company_id": 1084617,
+"name": "Continental Resources",
+"linkedin_url": "https://www.linkedin.com/company/continental-resources-2"
+},
+"cmc.com": {
+"company_id": 681205,
+"name": "CMC",
+"linkedin_url": "https://www.linkedin.com/company/inside-cmc"
+},
+"cmegroup.com": {
+"company_id": 1050821,
+"name": "CME Group",
+"linkedin_url": "https://www.linkedin.com/company/cme-group"
+},
+"cmsenergy.com": {
+"company_id": 683362,
+"name": "Craven County Wood Energy Limited Partnership",
+"linkedin_url": "https://www.linkedin.com/company/craven-county-wood-energy-limited-partnership"
+},
+"cnoinc.com": {
+"company_id": 682171,
+"name": "CNO Financial Group",
+"linkedin_url": "https://www.linkedin.com/company/cno-financial-group"
+},
+"cnx.com": {
+"company_id": 681499,
+"name": "CNX",
+"linkedin_url": "https://www.linkedin.com/company/cnxresourcescorp"
+},
+"coca-colacompany.com": {
+"company_id": 682221,
+"name": "The Coca-Cola Company",
+"linkedin_url": "https://www.linkedin.com/company/the-coca-cola-company"
+},
+"cognizant.com": {
+"company_id": 681049,
+"name": "Cognizant",
+"linkedin_url": "https://www.linkedin.com/company/cognizant"
+},
+"coherent.com": {
+"company_id": 6073581,
+"name": "Coherent Corp.",
+"linkedin_url": "https://www.linkedin.com/company/coherent-corp"
+},
+"coinbase.com": {
+"company_id": 629262,
+"name": "Coinbase",
+"linkedin_url": "https://www.linkedin.com/company/coinbase"
+},
+"cokeconsolidated.com": {
+"company_id": 683101,
+"name": "Coca-Cola Consolidated",
+"linkedin_url": "https://www.linkedin.com/company/cocacolaconsolidated"
+},
+"colgatepalmolive.com": {
+"company_id": 681112,
+"name": "Colgate-Palmolive",
+"linkedin_url": "https://www.linkedin.com/company/colgate-palmolive"
+},
+"columbia.com": {
+"company_id": 6065492,
+"name": "Columbia Sportswear Company",
+"linkedin_url": "https://www.linkedin.com/company/columbia-sportswear"
+},
+"comerica.com": {
+"company_id": 682779,
+"name": "Comerica Bank",
+"linkedin_url": "https://www.linkedin.com/company/comerica-bank"
+},
+"comfortsystemsusa.com": {
+"company_id": 683615,
+"name": "Comfort Systems USA",
+"linkedin_url": "https://www.linkedin.com/company/comfort-systems-usa"
+},
+"commscope.com": {
+"company_id": 682041,
+"name": "CommScope",
+"linkedin_url": "https://www.linkedin.com/company/commscope"
+},
+"compass.com": {
+"company_id": 3410127,
+"name": "Compass",
+"linkedin_url": "https://www.linkedin.com/company/compassinc"
+},
+"conagrabrands.com": {
+"company_id": 682254,
+"name": "Conagra Brands",
+"linkedin_url": "https://www.linkedin.com/company/conagra-brands"
+},
+"concentrix.com": {
+"company_id": 6036985,
+"name": "Concentrix",
+"linkedin_url": "https://www.linkedin.com/company/concentrix"
+},
+"conduent.com": {
+"company_id": 1097921,
+"name": "Conduent",
+"linkedin_url": "https://www.linkedin.com/company/conduent"
+},
+"conedison.com": {
+"company_id": 1093261,
+"name": null,
+"linkedin_url": null
+},
+"connection.com": {
+"company_id": 682814,
+"name": "Connection",
+"linkedin_url": "https://www.linkedin.com/company/connection-it"
+},
+"conocophillips.com": {
+"company_id": 682128,
+"name": "ConocoPhillips",
+"linkedin_url": "https://www.linkedin.com/company/conocophillips"
+},
+"consolenergy.com": {
+"company_id": 16118758,
+"name": "Consol LLC",
+"linkedin_url": "https://www.linkedin.com/company/consol-llc"
+},
+"constellationenergy.com": {
+"company_id": 738971,
+"name": "Constellation",
+"linkedin_url": "https://www.linkedin.com/company/constellation-energy"
+},
+"coopercos.com": {
+"company_id": 681301,
+"name": "CooperCompanies",
+"linkedin_url": "https://www.linkedin.com/company/coopercompanies"
+},
+"cooperstandard.com": {
+"company_id": 1245441,
+"name": "Cooper Standard",
+"linkedin_url": "https://www.linkedin.com/company/cooper-standard-automotive"
+},
+"copart.com": {
+"company_id": 682370,
+"name": "Copart",
+"linkedin_url": "https://www.linkedin.com/company/copart"
+},
+"coreandmain.com": {
+"company_id": 1077956,
+"name": "Core & Main",
+"linkedin_url": "https://www.linkedin.com/company/core-main"
+},
+"cornerstonebuildingbrands.com": {
+"company_id": 1231897,
+"name": "Cornerstone Building Brands",
+"linkedin_url": "https://www.linkedin.com/company/cornerstone-building-brands"
+},
+"corning.com": {
+"company_id": 681057,
+"name": "Corning Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/corning-incorporated"
+},
+"corteva.com": {
+"company_id": 812283,
+"name": "Corteva Agriscience",
+"linkedin_url": "https://www.linkedin.com/company/corteva"
+},
+"costco.com": {
+"company_id": 681442,
+"name": "Costco Wholesale",
+"linkedin_url": "https://www.linkedin.com/company/costco-wholesale"
+},
+"coterra.com": {
+"company_id": 683747,
+"name": "Coterra Energy",
+"linkedin_url": "https://www.linkedin.com/company/coterra-energy"
+},
+"coty.com": {
+"company_id": 681114,
+"name": "Coty",
+"linkedin_url": "https://www.linkedin.com/company/coty"
+},
+"countryfinancial.com": {
+"company_id": 1263260,
+"name": "COUNTRY Financial®",
+"linkedin_url": "https://www.linkedin.com/company/countryfinancial"
+},
+"crackerbarrel.com": {
+"company_id": 682941,
+"name": "Cracker Barrel",
+"linkedin_url": "https://www.linkedin.com/company/cracker-barrel"
+},
+"crc.com": {
+"company_id": 644732,
+"name": "California Resources Corporation",
+"linkedin_url": "https://www.linkedin.com/company/california-resources-corporation"
+},
+"criver.com": {
+"company_id": 6054298,
+"name": "Charles River Laboratories",
+"linkedin_url": "https://www.linkedin.com/company/charles-river-laboratories"
+},
+"crocs.com": {
+"company_id": 6133442,
+"name": "Crocs, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/crocsinc"
+},
+"crossamericapartners.com": {
+"company_id": 683720,
+"name": "CrossAmerica Partners LP",
+"linkedin_url": "https://www.linkedin.com/company/crossamerica-partners-lp"
+},
+"crowdstrike.com": {
+"company_id": 631329,
+"name": "CrowdStrike",
+"linkedin_url": "https://www.linkedin.com/company/crowdstrike"
+},
+"crowncastle.com": {
+"company_id": 682427,
+"name": "Crown Castle",
+"linkedin_url": "https://www.linkedin.com/company/crown-castle"
+},
+"crowncork.com": {
+"company_id": 682975,
+"name": "Crown Holdings, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/crown-holdings-inc-"
+},
+"csx.com": {
+"company_id": 682330,
+"name": "CSX",
+"linkedin_url": "https://www.linkedin.com/company/csx-transportation"
+},
+"cummins.com": {
+"company_id": 681079,
+"name": "Cummins Inc.",
+"linkedin_url": "https://www.linkedin.com/company/cummins-inc"
+},
+"cunamutual.com": {
+"company_id": 2110393,
+"name": "CUNA Mutual Group",
+"linkedin_url": "https://www.linkedin.com/company/cunamutualgroup"
+},
+"curtisswright.com": {
+"company_id": 682784,
+"name": "Curtiss-Wright Corporation",
+"linkedin_url": "https://www.linkedin.com/company/curtiss-wright-corporation"
+},
+"cvshealth.com": {
+"company_id": 681695,
+"name": "CVS Health",
+"linkedin_url": "https://www.linkedin.com/company/cvshealth"
+},
+"dana.com": {
+"company_id": 682813,
+"name": "Dana Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/dana-incorporated"
+},
+"danaher.com": {
+"company_id": 681850,
+"name": "Danaher",
+"linkedin_url": "https://www.linkedin.com/company/danaher"
+},
+"darden.com": {
+"company_id": 1132127,
+"name": "Darden",
+"linkedin_url": "https://www.linkedin.com/company/darden"
+},
+"darlingii.com": {
+"company_id": 3603023,
+"name": "Darling Ingredients",
+"linkedin_url": "https://www.linkedin.com/company/darling-ingredients"
+},
+"davita.com": {
+"company_id": 6041074,
+"name": "DaVita Kidney Care",
+"linkedin_url": "https://www.linkedin.com/company/davita"
+},
+"deckers.com": {
+"company_id": 682661,
+"name": "Deckers Brands",
+"linkedin_url": "https://www.linkedin.com/company/deckers-brands"
+},
+"deere.com": {
+"company_id": 681729,
+"name": "John Deere",
+"linkedin_url": "https://www.linkedin.com/company/john-deere"
+},
+"delekus.com": {
+"company_id": 1153647,
+"name": "Delek US",
+"linkedin_url": "https://www.linkedin.com/company/delek-us"
+},
+"delltechnologies.com": {
+"company_id": 1239024,
+"name": "Dell Technologies",
+"linkedin_url": "https://www.linkedin.com/company/delltechnologies"
+},
+"delta.com": {
+"company_id": 681753,
+"name": "Delta Air Lines",
+"linkedin_url": "https://www.linkedin.com/company/delta-air-lines"
+},
+"dentsplysirona.com": {
+"company_id": 771444,
+"name": "Dentsply Sirona",
+"linkedin_url": "https://www.linkedin.com/company/dentsplysirona"
+},
+"designerbrands.com": {
+"company_id": 1225797,
+"name": "Designer Brands",
+"linkedin_url": "https://www.linkedin.com/company/designer-brands-inc"
+},
+"devonenergy.com": {
+"company_id": 682838,
+"name": "Devon Energy",
+"linkedin_url": "https://www.linkedin.com/company/devon-energy"
+},
+"dexcom.com": {
+"company_id": 681039,
+"name": "Dexcom",
+"linkedin_url": "https://www.linkedin.com/company/dexcom"
+},
+"diamondbackenergy.com": {
+"company_id": 682853,
+"name": "Diamondback Energy",
+"linkedin_url": "https://www.linkedin.com/company/diamondbackenergy"
+},
+"dickssportinggoods.com": {
+"company_id": 2497196,
+"name": "truesearch",
+"linkedin_url": "https://www.linkedin.com/company/truesearch"
+},
+"dieboldnixdorf.com": {
+"company_id": 681129,
+"name": "Diebold Nixdorf",
+"linkedin_url": "https://www.linkedin.com/company/diebold"
+},
+"digitalrealty.com": {
+"company_id": 665943,
+"name": "Digital Realty",
+"linkedin_url": "https://www.linkedin.com/company/digitalrealty"
+},
+"dillards.com": {
+"company_id": 6078855,
+"name": "Dillard's",
+"linkedin_url": "https://www.linkedin.com/company/dillards"
+},
+"discover.com": {
+"company_id": 682162,
+"name": "Discover",
+"linkedin_url": "https://www.linkedin.com/company/discover"
+},
+"docusign.com": {
+"company_id": 662379,
+"name": "Docusign",
+"linkedin_url": "https://www.linkedin.com/company/docusign"
+},
+"dollargeneral.com": {
+"company_id": 1059729,
+"name": "Dollar General",
+"linkedin_url": "https://www.linkedin.com/company/dollar-general"
+},
+"dollartree.com": {
+"company_id": 681072,
+"name": "Dollar Tree Stores",
+"linkedin_url": "https://www.linkedin.com/company/dollar-tree-stores"
+},
+"dominionenergy.com": {
+"company_id": 1130176,
+"name": "Dominion Energy",
+"linkedin_url": "https://www.linkedin.com/company/dominionenergy"
+},
+"dominos.com": {
+"company_id": 6034498,
+"name": "Domino's",
+"linkedin_url": "https://www.linkedin.com/company/domino%27s-pizza"
+},
+"domtar.com": {
+"company_id": 1293838,
+"name": "Domtar",
+"linkedin_url": "https://www.linkedin.com/company/domtar"
+},
+"donaldson.com": {
+"company_id": 3582985,
+"name": "Donaldson",
+"linkedin_url": "https://www.linkedin.com/company/donaldson"
+},
+"doordash.com": {
+"company_id": 3206335,
+"name": "DoorDash",
+"linkedin_url": "https://www.linkedin.com/company/doordash"
+},
+"dovercorporation.com": {
+"company_id": 682762,
+"name": "Dover Corporation",
+"linkedin_url": "https://www.linkedin.com/company/dovercorp"
+},
+"dow.com": {
+"company_id": 682495,
+"name": "Dow",
+"linkedin_url": "https://www.linkedin.com/company/dow-chemical"
+},
+"draftkings.com": {
+"company_id": 631443,
+"name": "DraftKings Inc.",
+"linkedin_url": "https://www.linkedin.com/company/draftkings-inc-"
+},
+"dreamfindershomes.com": {
+"company_id": 641143,
+"name": "Dream Finders Homes",
+"linkedin_url": "https://www.linkedin.com/company/dream-finders-homes"
+},
+"drhorton.com": {
+"company_id": 2222293,
+"name": "D.R. Horton",
+"linkedin_url": "https://www.linkedin.com/company/dr-horton"
+},
+"dropbox.com": {
+"company_id": 634355,
+"name": "Dropbox",
+"linkedin_url": "https://www.linkedin.com/company/dropbox"
+},
+"dteenergy.com": {
+"company_id": 682765,
+"name": "DTE Energy",
+"linkedin_url": "https://www.linkedin.com/company/dte-energy"
+},
+"duke-energy.com": {
+"company_id": 682620,
+"name": "Duke Energy Corporation",
+"linkedin_url": "https://www.linkedin.com/company/duke-energy-corporation"
+},
+"dupont.com": {
+"company_id": 682108,
+"name": "DuPont",
+"linkedin_url": "https://www.linkedin.com/company/dupont"
+},
+"dxc.com": {
+"company_id": 682064,
+"name": "DXC Technology",
+"linkedin_url": "https://www.linkedin.com/company/dxctechnology"
+},
+"dycomind.com": {
+"company_id": 681417,
+"name": "Dycom Industries, Inc",
+"linkedin_url": "https://www.linkedin.com/company/dycom-industries"
+},
+"ea.com": {
+"company_id": 681892,
+"name": "Electronic Arts (EA)",
+"linkedin_url": "https://www.linkedin.com/company/electronic-arts"
+},
+"eastman.com": {
+"company_id": 682493,
+"name": "Eastman",
+"linkedin_url": "https://www.linkedin.com/company/eastman"
+},
+"eastwestbank.com": {
+"company_id": 682432,
+"name": "East West Bank",
+"linkedin_url": "https://www.linkedin.com/company/east-west-bank"
+},
+"ebay.com": {
+"company_id": 6056304,
+"name": "eBay for Business",
+"linkedin_url": "https://www.linkedin.com/company/ebay-for-business"
+},
+"echostar.com": {
+"company_id": 1127587,
+"name": "EchoStar Corporation",
+"linkedin_url": "https://www.linkedin.com/company/echostar-corporation"
+},
+"ecolab.com": {
+"company_id": 681874,
+"name": "Ecolab",
+"linkedin_url": "https://www.linkedin.com/company/ecolab"
+},
+"edwardjones.com": {
+"company_id": 1048814,
+"name": "Edward Jones",
+"linkedin_url": "https://www.linkedin.com/company/edward-jones"
+},
+"edwards.com": {
+"company_id": 682613,
+"name": "Edwards Lifesciences",
+"linkedin_url": "https://www.linkedin.com/company/edwards-lifesciences"
+},
+"elanco.com": {
+"company_id": 681335,
+"name": "Elanco",
+"linkedin_url": "https://www.linkedin.com/company/elanco"
+},
+"elcompanies.com": {
+"company_id": 682590,
+"name": "The Estée Lauder Companies Inc.",
+"linkedin_url": "https://www.linkedin.com/company/the-estee-lauder-companies-inc"
+},
+"elevancehealth.com": {
+"company_id": 681797,
+"name": "Elevance Health",
+"linkedin_url": "https://www.linkedin.com/company/elevance-health"
+},
+"emcorgroup.com": {
+"company_id": 682948,
+"name": "EMCOR Group, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/emcor-group-inc"
+},
+"emerson.com": {
+"company_id": 681689,
+"name": "Emerson",
+"linkedin_url": "https://www.linkedin.com/company/emerson"
+},
+"encompasshealth.com": {
+"company_id": 1142264,
+"name": "Encompass Health",
+"linkedin_url": "https://www.linkedin.com/company/encompasshealth"
+},
+"encorewire.com": {
+"company_id": 21696799,
+"name": "ENCORE SUPPLIES LIMITED",
+"linkedin_url": "https://www.linkedin.com/company/encore-supplies-limited"
+},
+"endeavorco.com": {
+"company_id": 682475,
+"name": "Endeavor",
+"linkedin_url": "https://www.linkedin.com/company/endeavor-co"
+},
+"energizerholdings.com": {
+"company_id": 681441,
+"name": "Energizer Holdings",
+"linkedin_url": "https://www.linkedin.com/company/energizer"
+},
+"energytransfer.com": {
+"company_id": 1126743,
+"name": "Energy Transfer",
+"linkedin_url": "https://www.linkedin.com/company/energy-transfer"
+},
+"enersys.com": {
+"company_id": 1060046,
+"name": "EnerSys",
+"linkedin_url": "https://www.linkedin.com/company/enersys"
+},
+"enlink.com": {
+"company_id": 2189753,
+"name": "EnLink Midstream",
+"linkedin_url": "https://www.linkedin.com/company/enlink-midstream"
+},
+"ensigngroup.net": {
+"company_id": 681655,
+"name": "ENSIGN GROUP INC",
+"linkedin_url": "https://www.linkedin.com/company/ensign-group-inc"
+},
+"entegris.com": {
+"company_id": 683165,
+"name": "Entegris",
+"linkedin_url": "https://www.linkedin.com/company/entegris"
+},
+"entergy.com": {
+"company_id": 6042955,
+"name": "Entergy",
+"linkedin_url": "https://www.linkedin.com/company/entergy"
+},
+"enterpriseproducts.com": {
+"company_id": 683042,
+"name": "Enterprise Products",
+"linkedin_url": "https://www.linkedin.com/company/enterprise-products"
+},
+"envistaco.com": {
+"company_id": 664850,
+"name": "Envista Holdings Corporation",
+"linkedin_url": "https://www.linkedin.com/company/envista-co"
+},
+"eogresources.com": {
+"company_id": 682345,
+"name": "EOG Resources",
+"linkedin_url": "https://www.linkedin.com/company/eog-resources"
+},
+"epam.com": {
+"company_id": 683478,
+"name": "EPAM Systems",
+"linkedin_url": "https://www.linkedin.com/company/epam-systems"
+},
+"eqt.com": {
+"company_id": 681556,
+"name": "EQT Corporation",
+"linkedin_url": "https://www.linkedin.com/company/eqt-corporation"
+},
+"equifax.com": {
+"company_id": 681844,
+"name": "Equifax",
+"linkedin_url": "https://www.linkedin.com/company/equifax"
+},
+"equinix.com": {
+"company_id": 681020,
+"name": "Equinix",
+"linkedin_url": "https://www.linkedin.com/company/equinix"
+},
+"equitableholdings.com": {
+"company_id": 683442,
+"name": "Equitable Holdings",
+"linkedin_url": "https://www.linkedin.com/company/equitable-holdings"
+},
+"equityapartments.com": {
+"company_id": 682734,
+"name": "Equity Residential",
+"linkedin_url": "https://www.linkedin.com/company/equity-residential"
+},
+"erieinsurance.com": {
+"company_id": 6079699,
+"name": "Erie Insurance Group",
+"linkedin_url": "https://www.linkedin.com/company/erie-insurance-group"
+},
+"esabcorporation.com": {
+"company_id": 1172206,
+"name": "ESAB Corporation",
+"linkedin_url": "https://www.linkedin.com/company/esabcorporation"
+},
+"etsy.com": {
+"company_id": 662415,
+"name": "Etsy",
+"linkedin_url": "https://www.linkedin.com/company/etsy"
+},
+"euronetworldwide.com": {
+"company_id": 682768,
+"name": "Euronet",
+"linkedin_url": "https://www.linkedin.com/company/euronet-worldwide"
+},
+"evergy.com": {
+"company_id": 1063850,
+"name": "Evergy",
+"linkedin_url": "https://www.linkedin.com/company/evergyco"
+},
+"eversource.com": {
+"company_id": 682860,
+"name": "Eversource Energy",
+"linkedin_url": "https://www.linkedin.com/company/eversourceenergy"
+},
+"exactsciences.com": {
+"company_id": 681054,
+"name": "Exact Sciences",
+"linkedin_url": "https://www.linkedin.com/company/exact-sciences"
+},
+"exeloncorp.com": {
+"company_id": 682423,
+"name": "Exelon",
+"linkedin_url": "https://www.linkedin.com/company/exelon"
+},
+"expediagroup.com": {
+"company_id": 823448,
+"name": "Expedia Group",
+"linkedin_url": "https://www.linkedin.com/company/expediagroup"
+},
+"expeditors.com": {
+"company_id": 682757,
+"name": "Expeditors",
+"linkedin_url": "https://www.linkedin.com/company/expeditors"
+},
+"expworldholdings.com": {
+"company_id": 682391,
+"name": "AGNT, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/agntinc"
+},
+"extraspace.com": {
+"company_id": 681258,
+"name": "Extra Space Storage",
+"linkedin_url": "https://www.linkedin.com/company/extraspace"
+},
+"exxonmobil.com": {
+"company_id": 6035922,
+"name": "ExxonMobil",
+"linkedin_url": "https://www.linkedin.com/company/exxonmobil"
+},
+"f5.com": {
+"company_id": 8446,
+"name": "F5",
+"linkedin_url": "https://www.linkedin.com/company/f5"
+},
+"fanniemae.com": {
+"company_id": 682065,
+"name": "Fannie Mae",
+"linkedin_url": "https://www.linkedin.com/company/fanniemae"
+},
+"farmers.com": {
+"company_id": 6047223,
+"name": "Farmers Insurance",
+"linkedin_url": "https://www.linkedin.com/company/farmers-insurance"
+},
+"fastenal.com": {
+"company_id": 682973,
+"name": "Fastenal",
+"linkedin_url": "https://www.linkedin.com/company/fastenal"
+},
+"fbin.com": {
+"company_id": 813713,
+"name": "Fortune Brands Innovations",
+"linkedin_url": "https://www.linkedin.com/company/fortune-brands-innovations"
+},
+"fcx.com": {
+"company_id": 1152268,
+"name": "Freeport-McMoRan",
+"linkedin_url": "https://www.linkedin.com/company/freeport-mcmoran-inc"
+},
+"federatedinsurance.com": {
+"company_id": 1689134,
+"name": "Federated Insurance",
+"linkedin_url": "https://www.linkedin.com/company/federated-insurance"
+},
+"fedex.com": {
+"company_id": 681197,
+"name": "FedEx",
+"linkedin_url": "https://www.linkedin.com/company/fedex"
+},
+"firstam.com": {
+"company_id": 682279,
+"name": "First American",
+"linkedin_url": "https://www.linkedin.com/company/first-american"
+},
+"firstcash.com": {
+"company_id": 683793,
+"name": "FirstCash",
+"linkedin_url": "https://www.linkedin.com/company/firstcash"
+},
+"firstcitizens.com": {
+"company_id": 681356,
+"name": "First Citizens Bank",
+"linkedin_url": "https://www.linkedin.com/company/first-citizens-bank"
+},
+"firstenergycorp.com": {
+"company_id": 681193,
+"name": "FirstEnergy",
+"linkedin_url": "https://www.linkedin.com/company/firstenergy-corp"
+},
+"firsthorizon.com": {
+"company_id": 1144462,
+"name": "First Horizon Bank",
+"linkedin_url": "https://www.linkedin.com/company/first-horizon-bank"
+},
+"firstsolar.com": {
+"company_id": 681070,
+"name": "First Solar",
+"linkedin_url": "https://www.linkedin.com/company/first-solar"
+},
+"fiserv.com": {
+"company_id": 681164,
+"name": "Fiserv",
+"linkedin_url": "https://www.linkedin.com/company/fiserv"
+},
+"fisglobal.com": {
+"company_id": 13560386,
+"name": "FIS",
+"linkedin_url": "https://www.linkedin.com/company/fis"
+},
+"fivebelow.com": {
+"company_id": 671091,
+"name": "Five Below",
+"linkedin_url": "https://www.linkedin.com/company/five-below"
+},
+"flooranddecor.com": {
+"company_id": 682888,
+"name": "Floor & Decor",
+"linkedin_url": "https://www.linkedin.com/company/flooranddecor"
+},
+"flowersfoods.com": {
+"company_id": 6195459,
+"name": "Flowers Foods & Subsidiaries",
+"linkedin_url": "https://www.linkedin.com/company/flowers-foods"
+},
+"flowserve.com": {
+"company_id": 6064404,
+"name": "Flowserve Corporation",
+"linkedin_url": "https://www.linkedin.com/company/flowserve"
+},
+"fluor.com": {
+"company_id": 681276,
+"name": "Fluor Corporation",
+"linkedin_url": "https://www.linkedin.com/company/fluor"
+},
+"flyfrontier.com": {
+"company_id": 1217944,
+"name": "Frontier Airlines",
+"linkedin_url": "https://www.linkedin.com/company/frontier-airlines"
+},
+"fmc.com": {
+"company_id": 681877,
+"name": "FMC Corporation",
+"linkedin_url": "https://www.linkedin.com/company/fmc-corporation"
+},
+"fmglobal.com": {
+"company_id": 1319558,
+"name": "Reliance FM",
+"linkedin_url": "https://www.linkedin.com/company/rfmglobal"
+},
+"fnf.com": {
+"company_id": 682735,
+"name": "Fidelity National Financial",
+"linkedin_url": "https://www.linkedin.com/company/fidelity-national-financial"
+},
+"fnni.com": {
+"company_id": 684553,
+"name": "First National of Nebraska Inc",
+"linkedin_url": "https://www.linkedin.com/company/first-national-of-nebraska-inc"
+},
+"footlocker.com": {
+"company_id": 1302887,
+"name": "Foot Locker EMEA",
+"linkedin_url": "https://www.linkedin.com/company/foot-locker-europe"
+},
+"ford.com": {
+"company_id": 681811,
+"name": "Ford Motor Company",
+"linkedin_url": "https://www.linkedin.com/company/ford-motor-company"
+},
+"fortinet.com": {
+"company_id": 682514,
+"name": "Fortinet",
+"linkedin_url": "https://www.linkedin.com/company/fortinet"
+},
+"fortive.com": {
+"company_id": 681155,
+"name": "Fortive",
+"linkedin_url": "https://www.linkedin.com/company/fortive"
+},
+"foxcorporation.com": {
+"company_id": 681268,
+"name": "Fox Corporation",
+"linkedin_url": "https://www.linkedin.com/company/fox-corporation"
+},
+"franklinresources.com": {
+"company_id": 682609,
+"name": "Franklin Templeton",
+"linkedin_url": "https://www.linkedin.com/company/franklin-templeton"
+},
+"freddiemac.com": {
+"company_id": 682238,
+"name": "Freddie Mac",
+"linkedin_url": "https://www.linkedin.com/company/freddie-mac"
+},
+"frontier.com": {
+"company_id": 682419,
+"name": "Frontier Internet",
+"linkedin_url": "https://www.linkedin.com/company/frontier-communications"
+},
+"frostbank.com": {
+"company_id": 1145386,
+"name": "Frost",
+"linkedin_url": "https://www.linkedin.com/company/frostbank"
+},
+"fticonsulting.com": {
+"company_id": 682412,
+"name": "FTI Consulting",
+"linkedin_url": "https://www.linkedin.com/company/fti-consulting"
+},
+"gamestop.com": {
+"company_id": 680985,
+"name": "GameStop",
+"linkedin_url": "https://www.linkedin.com/company/gamestop"
+},
+"gannett.com": {
+"company_id": 6051689,
+"name": "USA TODAY Co., Inc.",
+"linkedin_url": "https://www.linkedin.com/company/usatodayco"
+},
+"gapinc.com": {
+"company_id": 1193624,
+"name": "Gap Inc.",
+"linkedin_url": "https://www.linkedin.com/company/gap-inc-"
+},
+"garrettmotion.com": {
+"company_id": 674473,
+"name": "Garrett - Advancing Motion",
+"linkedin_url": "https://www.linkedin.com/company/garrettmotion"
+},
+"gartner.com": {
+"company_id": 1910110,
+"name": "Gartner",
+"linkedin_url": "https://www.linkedin.com/company/gartner"
+},
+"gbrx.com": {
+"company_id": 1670211,
+"name": "The Greenbrier Companies",
+"linkedin_url": "https://www.linkedin.com/company/the-greenbrier-companies"
+},
+"gd.com": {
+"company_id": 682569,
+"name": "General Dynamics",
+"linkedin_url": "https://www.linkedin.com/company/general-dynamics"
+},
+"ge.com": {
+"company_id": 680991,
+"name": "GE",
+"linkedin_url": "https://www.linkedin.com/company/ge"
+},
+"gehealthcare.com": {
+"company_id": 6033876,
+"name": "GE HealthCare",
+"linkedin_url": "https://www.linkedin.com/company/gehealthcare"
+},
+"gendigital.com": {
+"company_id": 729004,
+"name": "Gen",
+"linkedin_url": "https://www.linkedin.com/company/gendigitalinc"
+},
+"generac.com": {
+"company_id": 682736,
+"name": "Generac",
+"linkedin_url": "https://www.linkedin.com/company/generac-power-systems"
+},
+"generalmills.com": {
+"company_id": 681813,
+"name": "General Mills",
+"linkedin_url": "https://www.linkedin.com/company/general-mills"
+},
+"genesisenergy.com": {
+"company_id": 3217472,
+"name": "Genesis Energy, L.P.",
+"linkedin_url": "https://www.linkedin.com/company/genesis-energy-l.p."
+},
+"genpt.com": {
+"company_id": 1147208,
+"name": "NAPA Auto Parts",
+"linkedin_url": "https://www.linkedin.com/company/napa-auto-parts"
+},
+"genworth.com": {
+"company_id": 664620,
+"name": "Genworth",
+"linkedin_url": "https://www.linkedin.com/company/genworth-financial_2"
+},
+"ghco.com": {
+"company_id": 682321,
+"name": "Graham Holdings Company",
+"linkedin_url": "https://www.linkedin.com/company/graham-holdings-company"
+},
+"giii.com": {
+"company_id": 683017,
+"name": "G-III Apparel Group",
+"linkedin_url": "https://www.linkedin.com/company/g-iii-apparel-group"
+},
+"gilead.com": {
+"company_id": 681994,
+"name": "Gilead Sciences",
+"linkedin_url": "https://www.linkedin.com/company/gilead-sciences"
+},
+"globalp.com": {
+"company_id": 683438,
+"name": "Global Partners LP",
+"linkedin_url": "https://www.linkedin.com/company/global-companies-llc"
+},
+"globalpaymentsinc.com": {
+"company_id": 12558929,
+"name": "Global Payment Systems Llc",
+"linkedin_url": "https://www.linkedin.com/company/global-payment-systems-llc"
+},
+"globelifeinsurance.com": {
+"company_id": 811547,
+"name": "Globe Life",
+"linkedin_url": "https://www.linkedin.com/company/globelife"
+},
+"gm.com": {
+"company_id": 5722,
+"name": "General Motors",
+"linkedin_url": "https://www.linkedin.com/company/general-motors"
+},
+"gms.com": {
+"company_id": 1231855,
+"name": "Gypsum Management and Supply",
+"linkedin_url": "https://www.linkedin.com/company/gypsum-management-and-supply"
+},
+"godaddy.com": {
+"company_id": 680984,
+"name": "GoDaddy",
+"linkedin_url": "https://www.linkedin.com/company/godaddy"
+},
+"goldmansachs.com": {
+"company_id": 681157,
+"name": "Goldman Sachs",
+"linkedin_url": "https://www.linkedin.com/company/goldman-sachs"
+},
+"goodyear.com": {
+"company_id": 682939,
+"name": "The Goodyear Tire & Rubber Company",
+"linkedin_url": "https://www.linkedin.com/company/goodyear"
+},
+"google.com": {
+"company_id": 4926893,
+"name": "Google",
+"linkedin_url": "https://www.linkedin.com/company/google"
+},
+"gov2x.com": {
+"company_id": 1132369,
+"name": "V2X Inc",
+"linkedin_url": "https://www.linkedin.com/company/v2x-inc"
+},
+"gpreinc.com": {
+"company_id": 683994,
+"name": "Green Plains Inc.",
+"linkedin_url": "https://www.linkedin.com/company/green-plains-inc"
+},
+"grainger.com": {
+"company_id": 1062245,
+"name": "Grainger",
+"linkedin_url": "https://www.linkedin.com/company/w.w.-grainger"
+},
+"graniteconstruction.com": {
+"company_id": 683646,
+"name": "Granite Construction",
+"linkedin_url": "https://www.linkedin.com/company/granite-construction"
+},
+"graphicpkg.com": {
+"company_id": 681345,
+"name": "Graphic Packaging International",
+"linkedin_url": "https://www.linkedin.com/company/graphic-packaging-international"
+},
+"graybar.com": {
+"company_id": 1297795,
+"name": "Graybar",
+"linkedin_url": "https://www.linkedin.com/company/graybar"
+},
+"greif.com": {
+"company_id": 685565,
+"name": "Greif",
+"linkedin_url": "https://www.linkedin.com/company/greif"
+},
+"griffon.com": {
+"company_id": 683470,
+"name": "Griffon Corporation",
+"linkedin_url": "https://www.linkedin.com/company/griffon-corporation"
+},
+"groceryoutlet.com": {
+"company_id": 682997,
+"name": "Grocery Outlet",
+"linkedin_url": "https://www.linkedin.com/company/grocery-outlet"
+},
+"group1auto.com": {
+"company_id": 682462,
+"name": "Group 1 Automotive",
+"linkedin_url": "https://www.linkedin.com/company/group1automotive"
+},
+"guardianlife.com": {
+"company_id": 1050893,
+"name": "Guardian Life",
+"linkedin_url": "https://www.linkedin.com/company/the-guardian-life-insurance-company-of-america_164085"
+},
+"guess.com": {
+"company_id": 682863,
+"name": "Guess?, LLC.",
+"linkedin_url": "https://www.linkedin.com/company/guess-"
+},
+"gxo.com": {
+"company_id": 682093,
+"name": "GXO Logistics, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/gxologistics"
+},
+"halliburton.com": {
+"company_id": 682256,
+"name": "Halliburton",
+"linkedin_url": "https://www.linkedin.com/company/halliburton"
+},
+"hanes.com": {
+"company_id": 683123,
+"name": "Hanesbrands Inc.",
+"linkedin_url": "https://www.linkedin.com/company/hanesbrands-inc-"
+},
+"hanover.com": {
+"company_id": 682674,
+"name": "The Hanover Insurance Group",
+"linkedin_url": "https://www.linkedin.com/company/the-hanover-insurance-group"
+},
+"harley-davidson.com": {
+"company_id": 683018,
+"name": "Harley-Davidson Motor Company",
+"linkedin_url": "https://www.linkedin.com/company/harley-davidson-motor-company"
+},
+"hasbro.com": {
+"company_id": 682706,
+"name": "Hasbro",
+"linkedin_url": "https://www.linkedin.com/company/hasbro"
+},
+"hawaiianairlines.com": {
+"company_id": 682850,
+"name": "Hawaiian Airlines",
+"linkedin_url": "https://www.linkedin.com/company/hawaiian-airlines"
+},
+"hbfuller.com": {
+"company_id": 10618,
+"name": "H.B. Fuller",
+"linkedin_url": "https://www.linkedin.com/company/hb-fuller"
+},
+"hcahealthcare.com": {
+"company_id": 1125547,
+"name": "HCA Healthcare",
+"linkedin_url": "https://www.linkedin.com/company/hca"
+},
+"hei.com": {
+"company_id": 684176,
+"name": "HEI",
+"linkedin_url": "https://www.linkedin.com/company/hawaiianelectricindustries"
+},
+"heico.com": {
+"company_id": 683049,
+"name": "HEICO",
+"linkedin_url": "https://www.linkedin.com/company/heico-aerospace"
+},
+"henryschein.com": {
+"company_id": 6163834,
+"name": "Henry Schein",
+"linkedin_url": "https://www.linkedin.com/company/henry-schein"
+},
+"hercrentals.com": {
+"company_id": 1154116,
+"name": "Herc Rentals",
+"linkedin_url": "https://www.linkedin.com/company/hercrentalsinc"
+},
+"hertz.com": {
+"company_id": 1125557,
+"name": "Hertz",
+"linkedin_url": "https://www.linkedin.com/company/hertz"
+},
+"hess.com": {
+"company_id": 20379659,
+"name": "Hess Libya Exploration Limited",
+"linkedin_url": "https://www.linkedin.com/company/hess-libya-exploration-limited"
+},
+"hfsinclair.com": {
+"company_id": 1153650,
+"name": "HF Sinclair",
+"linkedin_url": "https://www.linkedin.com/company/hf-sinclair"
+},
+"hgv.com": {
+"company_id": 2603424,
+"name": "Hilton Grand Vacations",
+"linkedin_url": "https://www.linkedin.com/company/hilton-grand-vacations"
+},
+"hii.com": {
+"company_id": 1147007,
+"name": "HII",
+"linkedin_url": "https://www.linkedin.com/company/wearehii"
+},
+"hillenbrand.com": {
+"company_id": 682414,
+"name": "Hillenbrand",
+"linkedin_url": "https://www.linkedin.com/company/hillenbrand-inc"
+},
+"hilton.com": {
+"company_id": 6035976,
+"name": "Hilton",
+"linkedin_url": "https://www.linkedin.com/company/hilton"
+},
+"hioscar.com": {
+"company_id": 635454,
+"name": "Oscar Health",
+"linkedin_url": "https://www.linkedin.com/company/oscar-health"
+},
+"hologic.com": {
+"company_id": 3566987,
+"name": "Hologic, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/hologic"
+},
+"homedepot.com": {
+"company_id": 6035653,
+"name": "The Home Depot",
+"linkedin_url": "https://www.linkedin.com/company/the-home-depot"
+},
+"honeywell.com": {
+"company_id": 681325,
+"name": "Honeywell Technologies",
+"linkedin_url": "https://www.linkedin.com/company/honeywell"
+},
+"hormelfoods.com": {
+"company_id": 682358,
+"name": "Hormel Foods",
+"linkedin_url": "https://www.linkedin.com/company/hormel-foods"
+},
+"hosthotels.com": {
+"company_id": 681486,
+"name": "Host Hotels & Resorts",
+"linkedin_url": "https://www.linkedin.com/company/host-hotels-&-resorts"
+},
+"howmet.com": {
+"company_id": 932973,
+"name": "Howmet Aerospace",
+"linkedin_url": "https://www.linkedin.com/company/howmet-aerospace"
+},
+"hp.com": {
+"company_id": 680981,
+"name": "HP",
+"linkedin_url": "https://www.linkedin.com/company/hp"
+},
+"hpe.com": {
+"company_id": 681540,
+"name": "Hewlett Packard Enterprise",
+"linkedin_url": "https://www.linkedin.com/company/hewlett-packard-enterprise"
+},
+"hpinc.com": {
+"company_id": 3225596,
+"name": "H&P",
+"linkedin_url": "https://www.linkedin.com/company/h-p-inc"
+},
+"hrblock.com": {
+"company_id": 1045661,
+"name": "H&R Block",
+"linkedin_url": "https://www.linkedin.com/company/h&r-block"
+},
+"hubbell.com": {
+"company_id": 682901,
+"name": "Hubbell Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/hubbellincorporated"
+},
+"hubgroup.com": {
+"company_id": 1119582,
+"name": "Hub Group",
+"linkedin_url": "https://www.linkedin.com/company/hub-group"
+},
+"humana.com": {
+"company_id": 681003,
+"name": "Humana",
+"linkedin_url": "https://www.linkedin.com/company/humana"
+},
+"huntington.com": {
+"company_id": 683342,
+"name": "Huntington National Bank",
+"linkedin_url": "https://www.linkedin.com/company/huntington-national-bank"
+},
+"huntsman.com": {
+"company_id": 1145008,
+"name": "Huntsman Corporation",
+"linkedin_url": "https://www.linkedin.com/company/huntsman"
+},
+"hyatt.com": {
+"company_id": 682307,
+"name": "Hyatt",
+"linkedin_url": "https://www.linkedin.com/company/hyatt"
+},
+"hyster-yale.com": {
+"company_id": 683473,
+"name": "Hyster-Yale Materials Handling",
+"linkedin_url": "https://www.linkedin.com/company/hyster-yale-group"
+},
+"iac.com": {
+"company_id": 681866,
+"name": "IAC",
+"linkedin_url": "https://www.linkedin.com/company/iac"
+},
+"ibm.com": {
+"company_id": 681099,
+"name": "IBM",
+"linkedin_url": "https://www.linkedin.com/company/ibm"
+},
+"ice.com": {
+"company_id": 780843,
+"name": "ICE",
+"linkedin_url": "https://www.linkedin.com/company/icemarkets"
+},
+"idexcorp.com": {
+"company_id": 6216936,
+"name": "IDEX Corporation",
+"linkedin_url": "https://www.linkedin.com/company/idex-corporation"
+},
+"idexx.com": {
+"company_id": 682538,
+"name": "IDEXX",
+"linkedin_url": "https://www.linkedin.com/company/idexx-laboratories"
+},
+"ielp.com": {
+"company_id": 683007,
+"name": "Icahn Enterprises",
+"linkedin_url": "https://www.linkedin.com/company/icahn-enterprises"
+},
+"iff.com": {
+"company_id": 682926,
+"name": "IFF",
+"linkedin_url": "https://www.linkedin.com/company/iff"
+},
+"iheartmedia.com": {
+"company_id": 1894092,
+"name": "iHeartMedia",
+"linkedin_url": "https://www.linkedin.com/company/iheartmedia"
+},
+"illumina.com": {
+"company_id": 681285,
+"name": "Illumina",
+"linkedin_url": "https://www.linkedin.com/company/illumina"
+},
+"incyte.com": {
+"company_id": 682415,
+"name": "Incyte",
+"linkedin_url": "https://www.linkedin.com/company/incyte"
+},
+"ingles-markets.com": {
+"company_id": 683261,
+"name": "Ingels Inc",
+"linkedin_url": "https://www.linkedin.com/company/ingels-inc"
+},
+"ingredion.com": {
+"company_id": 682545,
+"name": "Ingredion Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/ingredion-incorporated"
+},
+"insight.com": {
+"company_id": 681862,
+"name": "Insight",
+"linkedin_url": "https://www.linkedin.com/company/insight"
+},
+"insperity.com": {
+"company_id": 682835,
+"name": "Insperity",
+"linkedin_url": "https://www.linkedin.com/company/insperity"
+},
+"instacart.com": {
+"company_id": 631849,
+"name": "Instacart",
+"linkedin_url": "https://www.linkedin.com/company/instacart"
+},
+"installedbuildingproducts.com": {
+"company_id": 681334,
+"name": "Installed Building Products",
+"linkedin_url": "https://www.linkedin.com/company/installed-building-products"
+},
+"intel.com": {
+"company_id": 680974,
+"name": "Intel",
+"linkedin_url": "https://www.linkedin.com/company/intel-corporation"
+},
+"interactivebrokers.com": {
+"company_id": 682361,
+"name": "Interactive Brokers",
+"linkedin_url": "https://www.linkedin.com/company/interactive-brokers"
+},
+"internationalpaper.com": {
+"company_id": 682713,
+"name": "International Paper",
+"linkedin_url": "https://www.linkedin.com/company/international-paper"
+},
+"interpublic.com": {
+"company_id": 682424,
+"name": "Interpublic Group (IPG)",
+"linkedin_url": "https://www.linkedin.com/company/ipg"
+},
+"intuit.com": {
+"company_id": 5750,
+"name": "Intuit",
+"linkedin_url": "https://www.linkedin.com/company/intuit"
+},
+"intuitive.com": {
+"company_id": 681946,
+"name": "Intuitive",
+"linkedin_url": "https://www.linkedin.com/company/intuitivesurgical"
+},
+"iqvia.com": {
+"company_id": 1032489,
+"name": "IQVIA",
+"linkedin_url": "https://www.linkedin.com/company/iqvia"
+},
+"irco.com": {
+"company_id": 6052045,
+"name": "Ingersoll Rand",
+"linkedin_url": "https://www.linkedin.com/company/ingersoll-rand"
+},
+"ironmountain.com": {
+"company_id": 681094,
+"name": "Iron Mountain",
+"linkedin_url": "https://www.linkedin.com/company/iron-mountain"
+},
+"itt.com": {
+"company_id": 683104,
+"name": "ITT Inc.",
+"linkedin_url": "https://www.linkedin.com/company/itt"
+},
+"itw.com": {
+"company_id": 13561670,
+"name": "ITW",
+"linkedin_url": "https://www.linkedin.com/company/illinoistoolworks"
+},
+"jabil.com": {
+"company_id": 682191,
+"name": "Jabil",
+"linkedin_url": "https://www.linkedin.com/company/jabil"
+},
+"jackson.com": {
+"company_id": 777402,
+"name": "Jackson",
+"linkedin_url": "https://www.linkedin.com/company/jackson"
+},
+"jacobs.com": {
+"company_id": 681991,
+"name": "Jacobs",
+"linkedin_url": "https://www.linkedin.com/company/jacobs"
+},
+"jbhunt.com": {
+"company_id": 682869,
+"name": "J.B. Hunt Transport Services, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/jb-hunt-transport-services-inc"
+},
+"jefferies.com": {
+"company_id": 1049893,
+"name": "Jefferies",
+"linkedin_url": "https://www.linkedin.com/company/jefferies"
+},
+"jeld-wen.com": {
+"company_id": 1072172,
+"name": "JELD-WEN, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/jeld-wen"
+},
+"jetblue.com": {
+"company_id": 682607,
+"name": "JetBlue",
+"linkedin_url": "https://www.linkedin.com/company/jetblue"
+},
+"jll.com": {
+"company_id": 6034235,
+"name": "JLL",
+"linkedin_url": "https://www.linkedin.com/company/jll"
+},
+"jmsmucker.com": {
+"company_id": 683009,
+"name": "The J.M. Smucker Co.",
+"linkedin_url": "https://www.linkedin.com/company/the-jm-smucker-co"
+},
+"jnj.com": {
+"company_id": 681546,
+"name": "Johnson & Johnson",
+"linkedin_url": "https://www.linkedin.com/company/johnson-&-johnson"
+},
+"jpmorganchase.com": {
+"company_id": 680999,
+"name": "JPMorganChase",
+"linkedin_url": "https://www.linkedin.com/company/jpmorganchase"
+},
+"juniper.net": {
+"company_id": 6046666,
+"name": "Juniper Networks",
+"linkedin_url": "https://www.linkedin.com/company/juniper-networks"
+},
+"kaiseraluminum.com": {
+"company_id": 683568,
+"name": "Kaiser Aluminum",
+"linkedin_url": "https://www.linkedin.com/company/kaiser-aluminum"
+},
+"kbhome.com": {
+"company_id": 681051,
+"name": "KB Home",
+"linkedin_url": "https://www.linkedin.com/company/kb-home"
+},
+"kbr.com": {
+"company_id": 682263,
+"name": "KBR, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/kbr-inc"
+},
+"kellanova.com": {
+"company_id": 1148441,
+"name": "Kellanova",
+"linkedin_url": "https://www.linkedin.com/company/kellanova"
+},
+"kellyservices.com": {
+"company_id": 1050094,
+"name": "Kelly",
+"linkedin_url": "https://www.linkedin.com/company/kellyservices"
+},
+"kemper.com": {
+"company_id": 681397,
+"name": "Kemper",
+"linkedin_url": "https://www.linkedin.com/company/kemperinsurance"
+},
+"keurig.com": {
+"company_id": 1166320,
+"name": "Keurig For Business",
+"linkedin_url": "https://www.linkedin.com/company/keurigforbusiness"
+},
+"key.com": {
+"company_id": 681109,
+"name": "KeyBank",
+"linkedin_url": "https://www.linkedin.com/company/keybank"
+},
+"keysight.com": {
+"company_id": 682258,
+"name": "Keysight Technologies",
+"linkedin_url": "https://www.linkedin.com/company/keysight-technologies"
+},
+"khov.com": {
+"company_id": 683211,
+"name": "K. Hovnanian® Homes",
+"linkedin_url": "https://www.linkedin.com/company/k--hovnanian-homes"
+},
+"kiewit.com": {
+"company_id": 1129380,
+"name": "Kiewit",
+"linkedin_url": "https://www.linkedin.com/company/kiewit"
+},
+"kimberly-clark.com": {
+"company_id": 1377503,
+"name": "Kimberly-Clark",
+"linkedin_url": "https://www.linkedin.com/company/kimberly-clark"
+},
+"kindermorgan.com": {
+"company_id": 683111,
+"name": "Kinder Morgan, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/kinder-morgan"
+},
+"kirbycorp.com": {
+"company_id": 1236200,
+"name": "Kirby",
+"linkedin_url": "https://www.linkedin.com/company/kirby"
+},
+"kkr.com": {
+"company_id": 681954,
+"name": "KKR",
+"linkedin_url": "https://www.linkedin.com/company/kkr"
+},
+"kla.com": {
+"company_id": 6046862,
+"name": "KLA",
+"linkedin_url": "https://www.linkedin.com/company/klacorp"
+},
+"kniferiver.com": {
+"company_id": 1072579,
+"name": "Knife River Corporation",
+"linkedin_url": "https://www.linkedin.com/company/knife-river-corporation"
+},
+"knight-swift.com": {
+"company_id": 6420854,
+"name": "KNX Logistics",
+"linkedin_url": "https://www.linkedin.com/company/knxlogistics"
+},
+"kohls.com": {
+"company_id": 682443,
+"name": "Kohl's",
+"linkedin_url": "https://www.linkedin.com/company/kohls-department-stores"
+},
+"kontoorbrands.com": {
+"company_id": 634808,
+"name": "Kontoor Brands, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/kontoor-brands"
+},
+"kornferry.com": {
+"company_id": 682216,
+"name": "Korn Ferry",
+"linkedin_url": "https://www.linkedin.com/company/kornferry"
+},
+"kraftheinzcompany.com": {
+"company_id": 632003,
+"name": "Kraft Heinz",
+"linkedin_url": "https://www.linkedin.com/company/the-kraft-heinz-company"
+},
+"kyndryl.com": {
+"company_id": 681907,
+"name": "Kyndryl",
+"linkedin_url": "https://www.linkedin.com/company/kyndryl"
+},
+"l3harris.com": {
+"company_id": 681900,
+"name": "L3Harris Technologies",
+"linkedin_url": "https://www.linkedin.com/company/l3harris-technologies"
+},
+"labcorp.com": {
+"company_id": 680995,
+"name": "Labcorp",
+"linkedin_url": "https://www.linkedin.com/company/labcorp"
+},
+"lambweston.com": {
+"company_id": 1225863,
+"name": "Lamb Weston",
+"linkedin_url": "https://www.linkedin.com/company/lamb-weston"
+},
+"lamresearch.com": {
+"company_id": 682098,
+"name": "Lam Research",
+"linkedin_url": "https://www.linkedin.com/company/lam-research"
+},
+"landolakesinc.com": {
+"company_id": 1135064,
+"name": "Land O'Lakes, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/landolakesinc"
+},
+"landstar.com": {
+"company_id": 683218,
+"name": "Landstar",
+"linkedin_url": "https://www.linkedin.com/company/landstar"
+},
+"lci1.com": {
+"company_id": 15293065,
+"name": "LCI Industries",
+"linkedin_url": "https://www.linkedin.com/company/lci-industries"
+},
+"lear.com": {
+"company_id": 682682,
+"name": "Lear Corporation",
+"linkedin_url": "https://www.linkedin.com/company/lear-corporation"
+},
+"leggett.com": {
+"company_id": 683145,
+"name": "Leggett & Platt",
+"linkedin_url": "https://www.linkedin.com/company/leggett-&-platt"
+},
+"leidos.com": {
+"company_id": 682684,
+"name": "Leidos",
+"linkedin_url": "https://www.linkedin.com/company/leidos"
+},
+"lennar.com": {
+"company_id": 681371,
+"name": "Lennar",
+"linkedin_url": "https://www.linkedin.com/company/lennar"
+},
+"lennox.com": {
+"company_id": 682460,
+"name": "Lennox",
+"linkedin_url": "https://www.linkedin.com/company/lennox"
+},
+"levistrauss.com": {
+"company_id": 681774,
+"name": "Levi Strauss & Co.",
+"linkedin_url": "https://www.linkedin.com/company/levi-strauss-&-co-"
+},
+"libertyenergy.com": {
+"company_id": 2217346,
+"name": "Liberty Energy",
+"linkedin_url": "https://www.linkedin.com/company/libertyenergy"
+},
+"libertymedia.com": {
+"company_id": 682421,
+"name": "Liberty Media",
+"linkedin_url": "https://www.linkedin.com/company/liberty-media"
+},
+"libertymutual.com": {
+"company_id": 913866,
+"name": "Liberty Mutual Insurance",
+"linkedin_url": "https://www.linkedin.com/company/liberty-mutual-insurance"
+},
+"lilly.com": {
+"company_id": 1080115,
+"name": "Eli Lilly and Company",
+"linkedin_url": "https://www.linkedin.com/company/eli-lilly-and-company"
+},
+"lincolnelectric.com": {
+"company_id": 683171,
+"name": "Lincoln Electric",
+"linkedin_url": "https://www.linkedin.com/company/lincoln-electric"
+},
+"lincolnfinancial.com": {
+"company_id": 1154696,
+"name": "Lincoln Financial",
+"linkedin_url": "https://www.linkedin.com/company/lincolnfinancial"
+},
+"lithia.com": {
+"company_id": 1283725,
+"name": "Keyes Automotive Group",
+"linkedin_url": "https://www.linkedin.com/company/keyes-automotive-group"
+},
+"livenationentertainment.com": {
+"company_id": 662374,
+"name": "Live Nation Entertainment",
+"linkedin_url": "https://www.linkedin.com/company/live-nation"
+},
+"lkqcorp.com": {
+"company_id": 683011,
+"name": "LKQ Corporation",
+"linkedin_url": "https://www.linkedin.com/company/lkq-corporation"
+},
+"lnw.com": {
+"company_id": 682680,
+"name": "Light & Wonder",
+"linkedin_url": "https://www.linkedin.com/company/lightnwonder"
+},
+"lockheedmartin.com": {
+"company_id": 681402,
+"name": "Lockheed Martin",
+"linkedin_url": "https://www.linkedin.com/company/lockheed-martin"
+},
+"loews.com": {
+"company_id": 683432,
+"name": "Loews Corporation",
+"linkedin_url": "https://www.linkedin.com/company/loews-corporation"
+},
+"lowes.com": {
+"company_id": 681040,
+"name": "Lowe's Companies, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/lowe%27s-home-improvement"
+},
+"lpcorp.com": {
+"company_id": 1155476,
+"name": "LP Building Solutions",
+"linkedin_url": "https://www.linkedin.com/company/lp-building-solutions"
+},
+"lpl.com": {
+"company_id": 682445,
+"name": "LPL Financial",
+"linkedin_url": "https://www.linkedin.com/company/lpl-financial"
+},
+"lululemon.com": {
+"company_id": 1042767,
+"name": "lululemon",
+"linkedin_url": "https://www.linkedin.com/company/lululemon"
+},
+"lumen.com": {
+"company_id": 4008471,
+"name": "Lumen Technologies",
+"linkedin_url": "https://www.linkedin.com/company/lumentechnologies"
+},
+"lyft.com": {
+"company_id": 633087,
+"name": "Lyft",
+"linkedin_url": "https://www.linkedin.com/company/lyft"
+},
+"macysinc.com": {
+"company_id": 1224677,
+"name": "Macy's Retail Holdings, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/macy%27s-retail-holdings-inc."
+},
+"manpowergroup.com": {
+"company_id": 682326,
+"name": "ManpowerGroup",
+"linkedin_url": "https://www.linkedin.com/company/manpowergroup"
+},
+"marathonoil.com": {
+"company_id": 683657,
+"name": "MARATHON OIL",
+"linkedin_url": "https://www.linkedin.com/company/marathon-oil"
+},
+"marathonpetroleum.com": {
+"company_id": 682270,
+"name": "Marathon Petroleum Corporation",
+"linkedin_url": "https://www.linkedin.com/company/marathon-petroleum-company"
+},
+"marriott.com": {
+"company_id": 1003669,
+"name": "Marriott International",
+"linkedin_url": "https://www.linkedin.com/company/marriott-international"
+},
+"marriottvacationsworldwide.com": {
+"company_id": 683543,
+"name": "Marriott Vacations Worldwide",
+"linkedin_url": "https://www.linkedin.com/company/marriottvacationsworldwide"
+},
+"marshmclennan.com": {
+"company_id": 1291085,
+"name": "Marsh McLennan",
+"linkedin_url": "https://www.linkedin.com/company/marshmclennan"
+},
+"martinmarietta.com": {
+"company_id": 683383,
+"name": "Martin Marietta",
+"linkedin_url": "https://www.linkedin.com/company/martinmarietta"
+},
+"marvell.com": {
+"company_id": 9435,
+"name": "Marvell Technology",
+"linkedin_url": "https://www.linkedin.com/company/marvell"
+},
+"masco.com": {
+"company_id": 1302189,
+"name": "Masco Corporation",
+"linkedin_url": "https://www.linkedin.com/company/masco-corporation"
+},
+"massmutual.com": {
+"company_id": 1146341,
+"name": "MassMutual",
+"linkedin_url": "https://www.linkedin.com/company/massmutual-financial-group"
+},
+"mastec.com": {
+"company_id": 681452,
+"name": "MasTec",
+"linkedin_url": "https://www.linkedin.com/company/mas-tec"
+},
+"masterbrand.com": {
+"company_id": 1343780,
+"name": "MasterBrand, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/masterbrand-cabinets"
+},
+"mastercard.com": {
+"company_id": 6033480,
+"name": "Mastercard",
+"linkedin_url": "https://www.linkedin.com/company/mastercard"
+},
+"matadorresources.com": {
+"company_id": 683341,
+"name": "Matador Resources Company",
+"linkedin_url": "https://www.linkedin.com/company/matador-resources-company"
+},
+"mativ.com": {
+"company_id": 1891355,
+"name": "Mativ",
+"linkedin_url": "https://www.linkedin.com/company/mativglobal"
+},
+"matson.com": {
+"company_id": 683227,
+"name": "Matson, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/matson-inc"
+},
+"mattel.com": {
+"company_id": 1135089,
+"name": "Mattel, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/mattel"
+},
+"maximus.com": {
+"company_id": 682386,
+"name": "Maximus",
+"linkedin_url": "https://www.linkedin.com/company/maximus"
+},
+"mccormickcorporation.com": {
+"company_id": 683060,
+"name": "McCormick & Company",
+"linkedin_url": "https://www.linkedin.com/company/mccormick"
+},
+"mcdonalds.com": {
+"company_id": 6114422,
+"name": "McDonald's",
+"linkedin_url": "https://www.linkedin.com/company/mcdonald%27s-corporation"
+},
+"mckesson.com": {
+"company_id": 1220089,
+"name": "McKesson",
+"linkedin_url": "https://www.linkedin.com/company/mckesson"
+},
+"mdu.com": {
+"company_id": 683710,
+"name": "MDU Resources Group, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/mdu-resources-group-inc."
+},
+"medmutual.com": {
+"company_id": 1142482,
+"name": "Medical Mutual",
+"linkedin_url": "https://www.linkedin.com/company/medical-mutual"
+},
+"merck.com": {
+"company_id": 6037636,
+"name": "Merck",
+"linkedin_url": "https://www.linkedin.com/company/merck"
+},
+"mercuryinsurance.com": {
+"company_id": 682518,
+"name": "Mercury Insurance",
+"linkedin_url": "https://www.linkedin.com/company/mercury-insurance"
+},
+"meritagehomes.com": {
+"company_id": 1136909,
+"name": "Meritage Homes",
+"linkedin_url": "https://www.linkedin.com/company/meritage-homes"
+},
+"meta.com": {
+"company_id": 6033736,
+"name": "Meta",
+"linkedin_url": "https://www.linkedin.com/company/meta"
+},
+"metlife.com": {
+"company_id": 8230,
+"name": "MetLife",
+"linkedin_url": "https://www.linkedin.com/company/metlife"
+},
+"mgmresorts.com": {
+"company_id": 1065668,
+"name": "MGM Resorts International",
+"linkedin_url": "https://www.linkedin.com/company/mgm-resorts-international"
+},
+"microchip.com": {
+"company_id": 681352,
+"name": "Microchip Technology Inc.",
+"linkedin_url": "https://www.linkedin.com/company/microchip-technology"
+},
+"micron.com": {
+"company_id": 680994,
+"name": "Micron Technology",
+"linkedin_url": "https://www.linkedin.com/company/micron-technology"
+},
+"microsoft.com": {
+"company_id": 2110301,
+"name": "Microsoft",
+"linkedin_url": "https://www.linkedin.com/company/microsoft"
+},
+"middleby.com": {
+"company_id": 6102252,
+"name": "The Middleby Corporation",
+"linkedin_url": "https://www.linkedin.com/company/middleby-corporation"
+},
+"mihomes.com": {
+"company_id": 682874,
+"name": "M/I Homes, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/mihomes"
+},
+"millerknoll.com": {
+"company_id": 1291755,
+"name": "MillerKnoll",
+"linkedin_url": "https://www.linkedin.com/company/millerknoll"
+},
+"mklgroup.com": {
+"company_id": 1628291,
+"name": "Markel Group",
+"linkedin_url": "https://www.linkedin.com/company/markel-group"
+},
+"mks.com": {
+"company_id": 1459888,
+"name": "MKS Inc.",
+"linkedin_url": "https://www.linkedin.com/company/mks-instruments"
+},
+"modernatx.com": {
+"company_id": 632103,
+"name": "Moderna",
+"linkedin_url": "https://www.linkedin.com/company/modernatx"
+},
+"modivcare.com": {
+"company_id": 1234317,
+"name": "Modivcare",
+"linkedin_url": "https://www.linkedin.com/company/modivcare"
+},
+"mohawkind.com": {
+"company_id": 9768,
+"name": "Mohawk Industries",
+"linkedin_url": "https://www.linkedin.com/company/mohawk-industries"
+},
+"molinahealthcare.com": {
+"company_id": 681067,
+"name": "Molina Healthcare",
+"linkedin_url": "https://www.linkedin.com/company/molina-healthcare"
+},
+"molsoncoors.com": {
+"company_id": 682760,
+"name": "Molson Coors Beverage Company",
+"linkedin_url": "https://www.linkedin.com/company/molson-coors"
+},
+"mondelezinternational.com": {
+"company_id": 682056,
+"name": "Mondelēz International",
+"linkedin_url": "https://www.linkedin.com/company/mondelezinternational"
+},
+"monsterbevcorp.com": {
+"company_id": 683184,
+"name": null,
+"linkedin_url": null
+},
+"moodys.com": {
+"company_id": 682637,
+"name": "Moody's Corporation",
+"linkedin_url": "https://www.linkedin.com/company/moodys-corporation"
+},
+"morganstanley.com": {
+"company_id": 6035736,
+"name": "Morgan Stanley",
+"linkedin_url": "https://www.linkedin.com/company/morgan-stanley"
+},
+"mosaicco.com": {
+"company_id": 1193887,
+"name": "The Mosaic Company",
+"linkedin_url": "https://www.linkedin.com/company/mosaiccompany"
+},
+"motorolasolutions.com": {
+"company_id": 3252072,
+"name": "Motorola Solutions",
+"linkedin_url": "https://www.linkedin.com/company/motorolasolutions"
+},
+"mrcglobal.com": {
+"company_id": 681170,
+"name": "MRC Global",
+"linkedin_url": "https://www.linkedin.com/company/mrc-global"
+},
+"mscdirect.com": {
+"company_id": 682459,
+"name": "MSC Industrial Supply Co.",
+"linkedin_url": "https://www.linkedin.com/company/msc-industrial-supply"
+},
+"msci.com": {
+"company_id": 682031,
+"name": "MSCI Inc.",
+"linkedin_url": "https://www.linkedin.com/company/msci-inc"
+},
+"mt.com": {
+"company_id": 1113187,
+"name": "Mettler-Toledo International, Inc",
+"linkedin_url": "https://www.linkedin.com/company/mettlertoledo"
+},
+"mtb.com": {
+"company_id": 682243,
+"name": "M&T Bank",
+"linkedin_url": "https://www.linkedin.com/company/m&t-bank"
+},
+"mtch.com": {
+"company_id": 681388,
+"name": "Match Group",
+"linkedin_url": "https://www.linkedin.com/company/matchgroup"
+},
+"muellerindustries.com": {
+"company_id": 683414,
+"name": "Mueller Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/mueller-industries"
+},
+"murphyoilcorp.com": {
+"company_id": 683533,
+"name": "Murphy Oil Corporation",
+"linkedin_url": "https://www.linkedin.com/company/murphy-oil"
+},
+"murphyusa.com": {
+"company_id": 1225839,
+"name": "Murphy USA",
+"linkedin_url": "https://www.linkedin.com/company/murphyusa"
+},
+"mutualofomaha.com": {
+"company_id": 1220853,
+"name": "Mutual of Omaha",
+"linkedin_url": "https://www.linkedin.com/company/mutual-of-omaha"
+},
+"mynycb.com": {
+"company_id": 682880,
+"name": "New York Community Bank (NYCB)",
+"linkedin_url": "https://www.linkedin.com/company/nycb"
+},
+"myrgroup.com": {
+"company_id": 683399,
+"name": "MYR Group",
+"linkedin_url": "https://www.linkedin.com/company/myr-group"
+},
+"nasdaq.com": {
+"company_id": 681526,
+"name": "Nasdaq",
+"linkedin_url": "https://www.linkedin.com/company/nasdaq"
+},
+"nationallife.com": {
+"company_id": 1033912,
+"name": "National Life Group",
+"linkedin_url": "https://www.linkedin.com/company/national-life-group"
+},
+"nationwide.com": {
+"company_id": 906791,
+"name": "Nationwide",
+"linkedin_url": "https://www.linkedin.com/company/nationwide"
+},
+"navient.com": {
+"company_id": 682898,
+"name": "Navient",
+"linkedin_url": "https://www.linkedin.com/company/navient"
+},
+"ncratleos.com": {
+"company_id": 1008470,
+"name": "NCR Atleos",
+"linkedin_url": "https://www.linkedin.com/company/ncratleos"
+},
+"ncrvoyix.com": {
+"company_id": 3181779,
+"name": "NCR Voyix",
+"linkedin_url": "https://www.linkedin.com/company/ncrvoyix"
+},
+"netapp.com": {
+"company_id": 681664,
+"name": "NetApp",
+"linkedin_url": "https://www.linkedin.com/company/netapp"
+},
+"netflix.com": {
+"company_id": 6052055,
+"name": "Netflix",
+"linkedin_url": "https://www.linkedin.com/company/netflix"
+},
+"neuehealth.com": {
+"company_id": 1246135,
+"name": "NeueHealth",
+"linkedin_url": "https://www.linkedin.com/company/neuehealth"
+},
+"newellbrands.com": {
+"company_id": 682663,
+"name": "Newell Brands",
+"linkedin_url": "https://www.linkedin.com/company/newellbrands"
+},
+"newmarket.com": {
+"company_id": 683620,
+"name": "NewMarket Corporation",
+"linkedin_url": "https://www.linkedin.com/company/newmarket-corporation"
+},
+"newmont.com": {
+"company_id": 683304,
+"name": "Newmont Corporation",
+"linkedin_url": "https://www.linkedin.com/company/newmont"
+},
+"newscorp.com": {
+"company_id": 649098,
+"name": "News Corp",
+"linkedin_url": "https://www.linkedin.com/company/newscorp"
+},
+"newyorklife.com": {
+"company_id": 1692298,
+"name": "New York Life",
+"linkedin_url": "https://www.linkedin.com/company/newyorklife"
+},
+"nexstar.tv": {
+"company_id": 681232,
+"name": "Nexstar Media Group, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/nexstar-media-group-inc"
+},
+"nexteraenergy.com": {
+"company_id": 681256,
+"name": "NextEra Energy, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/nextera-energy-inc"
+},
+"nglenergypartners.com": {
+"company_id": 643928,
+"name": "NGL Energy Partners LP",
+"linkedin_url": "https://www.linkedin.com/company/ngl-energy-partners-lp"
+},
+"nike.com": {
+"company_id": 681360,
+"name": "Nike",
+"linkedin_url": "https://www.linkedin.com/company/nike"
+},
+"nisource.com": {
+"company_id": 681196,
+"name": "NiSource",
+"linkedin_url": "https://www.linkedin.com/company/nisource"
+},
+"nordson.com": {
+"company_id": 682654,
+"name": "Nordson Corporation",
+"linkedin_url": "https://www.linkedin.com/company/nordson-corporation"
+},
+"nordstrom.com": {
+"company_id": 681017,
+"name": "Nordstrom",
+"linkedin_url": "https://www.linkedin.com/company/nordstrom"
+},
+"norfolksouthern.com": {
+"company_id": 2144650,
+"name": "Norfolk Southern",
+"linkedin_url": "https://www.linkedin.com/company/norfolk-southern"
+},
+"northerntrust.com": {
+"company_id": 682106,
+"name": "Northern Trust",
+"linkedin_url": "https://www.linkedin.com/company/northern-trust"
+},
+"northropgrumman.com": {
+"company_id": 681001,
+"name": "Northrop Grumman",
+"linkedin_url": "https://www.linkedin.com/company/northrop-grumman-corporation"
+},
+"northwesternmutual.com": {
+"company_id": 1047144,
+"name": "Northwestern Mutual",
+"linkedin_url": "https://www.linkedin.com/company/northwestern-mutual"
+},
+"nov.com": {
+"company_id": 682742,
+"name": "NOV",
+"linkedin_url": "https://www.linkedin.com/company/novglobal"
+},
+"nrg.com": {
+"company_id": 1127601,
+"name": "NRG Energy",
+"linkedin_url": "https://www.linkedin.com/company/nrgenergy"
+},
+"nucor.com": {
+"company_id": 3520311,
+"name": "Nucor Corporation",
+"linkedin_url": "https://www.linkedin.com/company/nucor-corporation"
+},
+"nvidia.com": {
+"company_id": 6034612,
+"name": "NVIDIA",
+"linkedin_url": "https://www.linkedin.com/company/nvidia"
+},
+"nvrinc.com": {
+"company_id": 682942,
+"name": "NVR, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/nvr-inc-"
+},
+"o-i.com": {
+"company_id": 681524,
+"name": "O-I",
+"linkedin_url": "https://www.linkedin.com/company/o-i"
+},
+"odfl.com": {
+"company_id": 683209,
+"name": "Old Dominion Freight Line",
+"linkedin_url": "https://www.linkedin.com/company/old-dominion-freight-line"
+},
+"ogeenergy.com": {
+"company_id": 73488123,
+"name": "OG&E Energy",
+"linkedin_url": "https://www.linkedin.com/company/og&e-energy"
+},
+"oldnational.com": {
+"company_id": 3957704,
+"name": "Old National Bank",
+"linkedin_url": "https://www.linkedin.com/company/old-national-bank"
+},
+"oldrepublic.com": {
+"company_id": 6035415,
+"name": "Old Republic",
+"linkedin_url": "https://www.linkedin.com/company/old-republic-specialty-insurance-group"
+},
+"olin.com": {
+"company_id": 683424,
+"name": "Olin",
+"linkedin_url": "https://www.linkedin.com/company/olin-corporation"
+},
+"omnicomgroup.com": {
+"company_id": 681092,
+"name": "Omnicom",
+"linkedin_url": "https://www.linkedin.com/company/omnicom"
+},
+"onemainfinancial.com": {
+"company_id": 1215593,
+"name": "OneMain Financial",
+"linkedin_url": "https://www.linkedin.com/company/onemain"
+},
+"oneok.com": {
+"company_id": 682745,
+"name": "ONEOK",
+"linkedin_url": "https://www.linkedin.com/company/oneok"
+},
+"onepeloton.com": {
+"company_id": 631950,
+"name": "Peloton Interactive",
+"linkedin_url": "https://www.linkedin.com/company/peloton-interactive-"
+},
+"onewabash.com": {
+"company_id": 683459,
+"name": "Wabash",
+"linkedin_url": "https://www.linkedin.com/company/wabash"
+},
+"onsemi.com": {
+"company_id": 682957,
+"name": "onsemi",
+"linkedin_url": "https://www.linkedin.com/company/onsemi"
+},
+"opendoor.com": {
+"company_id": 635776,
+"name": "Opendoor",
+"linkedin_url": "https://www.linkedin.com/company/opendoor-com"
+},
+"optioncarehealth.com": {
+"company_id": 681466,
+"name": "Option Care Health",
+"linkedin_url": "https://www.linkedin.com/company/optioncarehealth"
+},
+"oracle.com": {
+"company_id": 681042,
+"name": "Oracle",
+"linkedin_url": "https://www.linkedin.com/company/oracle"
+},
+"oreillyauto.com": {
+"company_id": 682618,
+"name": "O'Reilly Auto Parts",
+"linkedin_url": "https://www.linkedin.com/company/o%27reilly-auto-parts"
+},
+"organon.com": {
+"company_id": 1158328,
+"name": "Organon",
+"linkedin_url": "https://www.linkedin.com/company/organon"
+},
+"oshkoshcorp.com": {
+"company_id": 682363,
+"name": "Oshkosh Corporation",
+"linkedin_url": "https://www.linkedin.com/company/oshkosh-corporation"
+},
+"otis.com": {
+"company_id": 682315,
+"name": "Otis Elevator Co.",
+"linkedin_url": "https://www.linkedin.com/company/otis_elevators"
+},
+"ovintiv.com": {
+"company_id": 683530,
+"name": "Ovintiv",
+"linkedin_url": "https://www.linkedin.com/company/ovintiv"
+},
+"owens-minor.com": {
+"company_id": 681309,
+"name": "Owens & Minor",
+"linkedin_url": "https://www.linkedin.com/company/owens-minor"
+},
+"owenscorning.com": {
+"company_id": 682203,
+"name": "Owens Corning",
+"linkedin_url": "https://www.linkedin.com/company/owens-corning"
+},
+"oxy.com": {
+"company_id": 681037,
+"name": "Oxy",
+"linkedin_url": "https://www.linkedin.com/company/oxy"
+},
+"paccar.com": {
+"company_id": 682781,
+"name": "PACCAR",
+"linkedin_url": "https://www.linkedin.com/company/paccar"
+},
+"pacificlife.com": {
+"company_id": 1107736,
+"name": "Pacific Life",
+"linkedin_url": "https://www.linkedin.com/company/pacific-life"
+},
+"packagingcorp.com": {
+"company_id": 683003,
+"name": "Packaging Corporation of America",
+"linkedin_url": "https://www.linkedin.com/company/pca"
+},
+"pacs.com": {
+"company_id": 1296474,
+"name": "PACS",
+"linkedin_url": "https://www.linkedin.com/company/pacsutah"
+},
+"paloaltonetworks.com": {
+"company_id": 664726,
+"name": "Palo Alto Networks",
+"linkedin_url": "https://www.linkedin.com/company/palo-alto-networks"
+},
+"paramount.com": {
+"company_id": 6035989,
+"name": "Paramount",
+"linkedin_url": "https://www.linkedin.com/company/paramountco"
+},
+"parpacific.com": {
+"company_id": 782520,
+"name": "Par Pacific Holdings, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/par-pacific"
+},
+"parsons.com": {
+"company_id": 682446,
+"name": "Parsons Corporation",
+"linkedin_url": "https://www.linkedin.com/company/parsons"
+},
+"patenergy.com": {
+"company_id": 1129779,
+"name": "Patterson-UTI",
+"linkedin_url": "https://www.linkedin.com/company/patterson-uti"
+},
+"patrickind.com": {
+"company_id": 6126075,
+"name": "Patrick Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/patrickindustries"
+},
+"pattersoncompanies.com": {
+"company_id": 682886,
+"name": "Patterson Companies, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/patterson-companies-inc"
+},
+"paychex.com": {
+"company_id": 681838,
+"name": "Paychex",
+"linkedin_url": "https://www.linkedin.com/company/paychex"
+},
+"paypal.com": {
+"company_id": 780316,
+"name": "PayPal",
+"linkedin_url": "https://www.linkedin.com/company/paypal"
+},
+"pbfenergy.com": {
+"company_id": 681539,
+"name": "PBF Energy",
+"linkedin_url": "https://www.linkedin.com/company/pbf-energy"
+},
+"peabodyenergy.com": {
+"company_id": 681496,
+"name": "Peabody Energy",
+"linkedin_url": "https://www.linkedin.com/company/peabody-energy"
+},
+"pennentertainment.com": {
+"company_id": 681138,
+"name": "PENN Entertainment, Inc",
+"linkedin_url": "https://www.linkedin.com/company/pennentertainment"
+},
+"pennmutual.com": {
+"company_id": 1263102,
+"name": "Penn Mutual",
+"linkedin_url": "https://www.linkedin.com/company/penn-mutual"
+},
+"penskeautomotive.com": {
+"company_id": 683106,
+"name": "Penske Automotive Group",
+"linkedin_url": "https://www.linkedin.com/company/penskeautomotive"
+},
+"pepsico.com": {
+"company_id": 682105,
+"name": "PepsiCo",
+"linkedin_url": "https://www.linkedin.com/company/pepsico"
+},
+"permianres.com": {
+"company_id": 889356,
+"name": "Permian Resources",
+"linkedin_url": "https://www.linkedin.com/company/permianres"
+},
+"petco.com": {
+"company_id": 1060249,
+"name": "Petco",
+"linkedin_url": "https://www.linkedin.com/company/petco-animal-supplies-inc-"
+},
+"pfgc.com": {
+"company_id": 1228190,
+"name": "Performance Food Group",
+"linkedin_url": "https://www.linkedin.com/company/performancefoodgroup"
+},
+"pfholdingscorp.com": {
+"company_id": 1129780,
+"name": "PF Holdings",
+"linkedin_url": "https://www.linkedin.com/company/pf-holdings"
+},
+"pfizer.com": {
+"company_id": 1128863,
+"name": "Pfizer",
+"linkedin_url": "https://www.linkedin.com/company/pfizer"
+},
+"pginvestor.com": {
+"company_id": 60715564,
+"name": "P G INVEST",
+"linkedin_url": "https://www.linkedin.com/company/p-g-invest"
+},
+"phillips66.com": {
+"company_id": 682364,
+"name": "Phillips 66",
+"linkedin_url": "https://www.linkedin.com/company/phillips66co"
+},
+"phstock.com": {
+"company_id": 30237511,
+"name": "Glyphstock",
+"linkedin_url": "https://www.linkedin.com/company/glyphstock"
+},
+"pinnaclewest.com": {
+"company_id": 681755,
+"name": "Pinnacle West Capital Corporation",
+"linkedin_url": "https://www.linkedin.com/company/pinnacle-west-capital-corp"
+},
+"pinterest.com": {
+"company_id": 631972,
+"name": "Pinterest",
+"linkedin_url": "https://www.linkedin.com/company/pinterest"
+},
+"pitneybowes.com": {
+"company_id": 682252,
+"name": "Pitney Bowes",
+"linkedin_url": "https://www.linkedin.com/company/pitney-bowes"
+},
+"pkhotelsandresorts.com": {
+"company_id": 683924,
+"name": "Park Hotels & Resorts",
+"linkedin_url": "https://www.linkedin.com/company/park-hotels-and-resorts"
+},
+"plains.com": {
+"company_id": 1290492,
+"name": "Plains",
+"linkedin_url": "https://www.linkedin.com/company/plains-all-american"
+},
+"playtika.com": {
+"company_id": 821388,
+"name": "Playtika",
+"linkedin_url": "https://www.linkedin.com/company/playtika"
+},
+"plexus.com": {
+"company_id": 683124,
+"name": "Plexus Corp.",
+"linkedin_url": "https://www.linkedin.com/company/plexus"
+},
+"pmi.com": {
+"company_id": 682300,
+"name": "Philip Morris International",
+"linkedin_url": "https://www.linkedin.com/company/insidepmi"
+},
+"pnc.com": {
+"company_id": 681575,
+"name": "PNC",
+"linkedin_url": "https://www.linkedin.com/company/pnc-bank"
+},
+"polaris.com": {
+"company_id": 683064,
+"name": "Polaris Inc.",
+"linkedin_url": "https://www.linkedin.com/company/polarisinc"
+},
+"poolcorp.com": {
+"company_id": 682819,
+"name": "POOLCORP",
+"linkedin_url": "https://www.linkedin.com/company/poolcorp"
+},
+"popular.com": {
+"company_id": 1135682,
+"name": "Popular",
+"linkedin_url": "https://www.linkedin.com/company/banco-popular-de-puerto-rico"
+},
+"portlandgeneral.com": {
+"company_id": 1073601,
+"name": "Portland General Electric",
+"linkedin_url": "https://www.linkedin.com/company/portland-general-electric"
+},
+"postholdings.com": {
+"company_id": 681264,
+"name": "Post Holdings",
+"linkedin_url": "https://www.linkedin.com/company/postholdings"
+},
+"ppg.com": {
+"company_id": 2347585,
+"name": "PPG",
+"linkedin_url": "https://www.linkedin.com/company/ppg"
+},
+"pplweb.com": {
+"company_id": 1181132,
+"name": "PPL Corporation",
+"linkedin_url": "https://www.linkedin.com/company/pplcorporation"
+},
+"pricesmart.com": {
+"company_id": 683187,
+"name": "PriceSmart",
+"linkedin_url": "https://www.linkedin.com/company/pricesmart"
+},
+"prim.com": {
+"company_id": 682570,
+"name": "Primoris Services Corporation",
+"linkedin_url": "https://www.linkedin.com/company/primoris-services-corporation"
+},
+"primerica.com": {
+"company_id": 1356053,
+"name": "Primerica",
+"linkedin_url": "https://www.linkedin.com/company/primerica"
+},
+"principal.com": {
+"company_id": 682488,
+"name": "Principal Financial Group",
+"linkedin_url": "https://www.linkedin.com/company/principalfinancialgroup"
+},
+"progressive.com": {
+"company_id": 682935,
+"name": "Progressive Insurance",
+"linkedin_url": "https://www.linkedin.com/company/progressive-insurance"
+},
+"prologis.com": {
+"company_id": 681785,
+"name": "Prologis",
+"linkedin_url": "https://www.linkedin.com/company/prologis"
+},
+"prudential.com": {
+"company_id": 682228,
+"name": "Prudential Financial",
+"linkedin_url": "https://www.linkedin.com/company/prudential-financial"
+},
+"pseg.com": {
+"company_id": 683144,
+"name": "PSEG",
+"linkedin_url": "https://www.linkedin.com/company/pseg"
+},
+"publicstorage.com": {
+"company_id": 682821,
+"name": "Public Storage",
+"linkedin_url": "https://www.linkedin.com/company/public-storage"
+},
+"publix.com": {
+"company_id": 924776,
+"name": "Publix Super Markets",
+"linkedin_url": "https://www.linkedin.com/company/publix-super-markets"
+},
+"pultegroupinc.com": {
+"company_id": 3172363,
+"name": "PulteGroup",
+"linkedin_url": "https://www.linkedin.com/company/pultegroup"
+},
+"purestorage.com": {
+"company_id": 631824,
+"name": "Pure Storage",
+"linkedin_url": "https://www.linkedin.com/company/purestorage"
+},
+"pvh.com": {
+"company_id": 683993,
+"name": "PVH Corp.",
+"linkedin_url": "https://www.linkedin.com/company/pvh"
+},
+"pxd.com": {
+"company_id": 682793,
+"name": "Pioneer Natural Resources Company",
+"linkedin_url": "https://www.linkedin.com/company/pioneer-natural-resources-company"
+},
+"qorvo.com": {
+"company_id": 633262,
+"name": "Qorvo, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/qorvo"
+},
+"quad.com": {
+"company_id": 2370890,
+"name": "Quad",
+"linkedin_url": "https://www.linkedin.com/company/quadgraphics"
+},
+"qualcomm.com": {
+"company_id": 6050,
+"name": "Qualcomm",
+"linkedin_url": "https://www.linkedin.com/company/qualcomm"
+},
+"quantaservices.com": {
+"company_id": 682707,
+"name": "Quanta Services, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/quanta-services"
+},
+"questdiagnostics.com": {
+"company_id": 682110,
+"name": "Quest Diagnostics",
+"linkedin_url": "https://www.linkedin.com/company/quest-diagnostics"
+},
+"quidelortho.com": {
+"company_id": 1155565,
+"name": "QuidelOrtho",
+"linkedin_url": "https://www.linkedin.com/company/quidelortho"
+},
+"rackspace.com": {
+"company_id": 1341002,
+"name": "Rackspace Technology",
+"linkedin_url": "https://www.linkedin.com/company/rackspace-technology"
+},
+"radiusrecycling.com": {
+"company_id": 1817912,
+"name": "Radius Recycling",
+"linkedin_url": "https://www.linkedin.com/company/radius-recycling"
+},
+"ralphlauren.com": {
+"company_id": 682741,
+"name": "Ralph Lauren",
+"linkedin_url": "https://www.linkedin.com/company/ralph-lauren"
+},
+"rangeresources.com": {
+"company_id": 682711,
+"name": "Range Resources",
+"linkedin_url": "https://www.linkedin.com/company/range-resources"
+},
+"raymondjames.com": {
+"company_id": 681777,
+"name": "Raymond James",
+"linkedin_url": "https://www.linkedin.com/company/raymond-james-financial-inc-"
+},
+"realtyincome.com": {
+"company_id": 681412,
+"name": "Realty Income Corporation",
+"linkedin_url": "https://www.linkedin.com/company/realty-income-corporation"
+},
+"regalrexnord.com": {
+"company_id": 1196413,
+"name": "Regal Rexnord",
+"linkedin_url": "https://www.linkedin.com/company/regal-rexnord"
+},
+"regeneron.com": {
+"company_id": 681098,
+"name": "Regeneron",
+"linkedin_url": "https://www.linkedin.com/company/regeneron-pharmaceuticals"
+},
+"regions.com": {
+"company_id": 682055,
+"name": "Regions Bank",
+"linkedin_url": "https://www.linkedin.com/company/regions-financial-corporation"
+},
+"reliance.com": {
+"company_id": 1482512,
+"name": "Reliance, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/reliance-rs"
+},
+"republicservices.com": {
+"company_id": 682431,
+"name": "Republic Services",
+"linkedin_url": "https://www.linkedin.com/company/republic-services-inc"
+},
+"resideo.com": {
+"company_id": 6034206,
+"name": "Resideo",
+"linkedin_url": "https://www.linkedin.com/company/resideo1"
+},
+"resmed.com": {
+"company_id": 681005,
+"name": "Resmed",
+"linkedin_url": "https://www.linkedin.com/company/resmed"
+},
+"revgroup.com": {
+"company_id": 640766,
+"name": "REV Group, Inc",
+"linkedin_url": "https://www.linkedin.com/company/rev-group-inc"
+},
+"revvity.com": {
+"company_id": 1126106,
+"name": "Revvity",
+"linkedin_url": "https://www.linkedin.com/company/revvity"
+},
+"rgare.com": {
+"company_id": 683203,
+"name": "Reinsurance Group of America, Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/rga-reinsurance-group-of-america-incorporated"
+},
+"rh.com": {
+"company_id": 681403,
+"name": "RH",
+"linkedin_url": "https://www.linkedin.com/company/rh1"
+},
+"riteaid.com": {
+"company_id": 1228646,
+"name": "RITE AID",
+"linkedin_url": "https://www.linkedin.com/company/riteaid"
+},
+"rithmcap.com": {
+"company_id": 1061811,
+"name": "Rithm Capital",
+"linkedin_url": "https://www.linkedin.com/company/rithm-capital-corp"
+},
+"rivian.com": {
+"company_id": 631519,
+"name": "Rivian",
+"linkedin_url": "https://www.linkedin.com/company/rivian"
+},
+"roberthalf.com": {
+"company_id": 682420,
+"name": "Robert Half",
+"linkedin_url": "https://www.linkedin.com/company/robert-half-international"
+},
+"roblox.com": {
+"company_id": 662432,
+"name": "Roblox",
+"linkedin_url": "https://www.linkedin.com/company/roblox"
+},
+"rocketcompanies.com": {
+"company_id": 2189512,
+"name": "Woodward Capital Management",
+"linkedin_url": "https://www.linkedin.com/company/woodward-capital-management"
+},
+"rockwellautomation.com": {
+"company_id": 681915,
+"name": "Rockwell Automation",
+"linkedin_url": "https://www.linkedin.com/company/rockwell-automation"
+},
+"roku.com": {
+"company_id": 662362,
+"name": "Roku",
+"linkedin_url": "https://www.linkedin.com/company/roku"
+},
+"rollins.com": {
+"company_id": 683307,
+"name": "Rollins, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/rollins-inc."
+},
+"ropertech.com": {
+"company_id": 681993,
+"name": "Roper Technologies, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/roper-industries"
+},
+"rossstores.com": {
+"company_id": 682778,
+"name": "Ross Stores, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/ross-stores"
+},
+"rpminc.com": {
+"company_id": 682994,
+"name": "RPM International Inc.",
+"linkedin_url": "https://www.linkedin.com/company/rpm-international-inc."
+},
+"rtx.com": {
+"company_id": 1110501,
+"name": "RTX",
+"linkedin_url": "https://www.linkedin.com/company/rtx"
+},
+"rushenterprises.com": {
+"company_id": 683393,
+"name": "Rush Enterprises, Inc",
+"linkedin_url": "https://www.linkedin.com/company/rush-enterprises-inc"
+},
+"rxo.com": {
+"company_id": 1151268,
+"name": "RXO, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/rxoinc"
+},
+"ryder.com": {
+"company_id": 6073233,
+"name": "Ryder System, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/ryder-system-inc"
+},
+"ryerson.com": {
+"company_id": 683195,
+"name": "Ryerson",
+"linkedin_url": "https://www.linkedin.com/company/ryerson"
+},
+"sabre.com": {
+"company_id": 906359,
+"name": "Sabre",
+"linkedin_url": "https://www.linkedin.com/company/sabre-corporation"
+},
+"saia.com": {
+"company_id": 1301498,
+"name": "Saia Inc.",
+"linkedin_url": "https://www.linkedin.com/company/saia-inc"
+},
+"saic.com": {
+"company_id": 682210,
+"name": "SAIC",
+"linkedin_url": "https://www.linkedin.com/company/saicinc"
+},
+"salesforce.com": {
+"company_id": 681759,
+"name": "Salesforce",
+"linkedin_url": "https://www.linkedin.com/company/salesforce"
+},
+"salliemae.com": {
+"company_id": 683063,
+"name": "Sallie Mae",
+"linkedin_url": "https://www.linkedin.com/company/salliemae"
+},
+"sallybeautyholdings.com": {
+"company_id": 1943697,
+"name": "Sally Beauty",
+"linkedin_url": "https://www.linkedin.com/company/sally-beauty"
+},
+"sands.com": {
+"company_id": 682644,
+"name": "Las Vegas Sands Corp.",
+"linkedin_url": "https://www.linkedin.com/company/las-vegas-sands-corporation"
+},
+"sanmina.com": {
+"company_id": 682967,
+"name": "Sanmina",
+"linkedin_url": "https://www.linkedin.com/company/sanmina"
+},
+"sbasite.com": {
+"company_id": 682659,
+"name": "SBA Communications",
+"linkedin_url": "https://www.linkedin.com/company/sba-communications"
+},
+"sbgi.net": {
+"company_id": 682594,
+"name": "Sinclair Inc.",
+"linkedin_url": "https://www.linkedin.com/company/sinclair-inc."
+},
+"scansource.com": {
+"company_id": 6227578,
+"name": "ScanSource",
+"linkedin_url": "https://www.linkedin.com/company/scansource"
+},
+"schneider.com": {
+"company_id": 681752,
+"name": "Schneider",
+"linkedin_url": "https://www.linkedin.com/company/schneider"
+},
+"sci-corp.com": {
+"company_id": 681367,
+"name": "Service Corporation International",
+"linkedin_url": "https://www.linkedin.com/company/scicorp"
+},
+"scotts.com": {
+"company_id": 865421,
+"name": "getBlossom",
+"linkedin_url": "https://www.linkedin.com/company/getblossom"
+},
+"seaboardcorp.com": {
+"company_id": 683545,
+"name": "Seaboard Corporation",
+"linkedin_url": "https://www.linkedin.com/company/seaboard-corporation"
+},
+"sealedair.com": {
+"company_id": 683013,
+"name": "Sealed Air Corporation",
+"linkedin_url": "https://www.linkedin.com/company/sealed-air-corporation"
+},
+"securian.com": {
+"company_id": 1613190,
+"name": "Securian Financial",
+"linkedin_url": "https://www.linkedin.com/company/securian-financial"
+},
+"selective.com": {
+"company_id": 683178,
+"name": "Selective Insurance",
+"linkedin_url": "https://www.linkedin.com/company/selective-insurance"
+},
+"selectmedicalholdings.com": {
+"company_id": 11864428,
+"name": "Select Medical Holdings",
+"linkedin_url": "https://www.linkedin.com/company/select-medical-holdings"
+},
+"sempra.com": {
+"company_id": 682885,
+"name": "Sempra",
+"linkedin_url": "https://www.linkedin.com/company/sempra"
+},
+"sentry.com": {
+"company_id": 1100709,
+"name": "Sentry",
+"linkedin_url": "https://www.linkedin.com/company/sentryinsurance"
+},
+"servicenow.com": {
+"company_id": 662500,
+"name": "ServiceNow",
+"linkedin_url": "https://www.linkedin.com/company/servicenow"
+},
+"sherwin.com": {
+"company_id": 682249,
+"name": "Sherwin-Williams",
+"linkedin_url": "https://www.linkedin.com/company/sherwin-williams"
+},
+"shift4.com": {
+"company_id": 681265,
+"name": "Shift4",
+"linkedin_url": "https://www.linkedin.com/company/shift4"
+},
+"silganholdings.com": {
+"company_id": 1357828,
+"name": "Silgan Holdings Inc.",
+"linkedin_url": "https://www.linkedin.com/company/silgan"
+},
+"simon.com": {
+"company_id": 3024794,
+"name": "Simon Property Group",
+"linkedin_url": "https://www.linkedin.com/company/simon-property-group"
+},
+"siteone.com": {
+"company_id": 1295597,
+"name": "SiteOne Landscape Supply",
+"linkedin_url": "https://www.linkedin.com/company/siteone-landscape-supply"
+},
+"skechers.com": {
+"company_id": 681361,
+"name": "Skechers",
+"linkedin_url": "https://www.linkedin.com/company/skechers"
+},
+"skylinechampion.com": {
+"company_id": 2004363,
+"name": "Skyline Champion Corporation",
+"linkedin_url": "https://www.linkedin.com/company/skyline-champion-corporation"
+},
+"skywest.com": {
+"company_id": 1279900,
+"name": "Skywest Airlines",
+"linkedin_url": "https://www.linkedin.com/company/skywest"
+},
+"skyworksinc.com": {
+"company_id": 682189,
+"name": "Skyworks Solutions, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/skyworks-solutions-inc"
+},
+"snap.com": {
+"company_id": 832950,
+"name": "Snap Inc.",
+"linkedin_url": "https://www.linkedin.com/company/snap-inc-co"
+},
+"snapon.com": {
+"company_id": 683036,
+"name": "Snap-on",
+"linkedin_url": "https://www.linkedin.com/company/snap-on"
+},
+"snowflake.com": {
+"company_id": 631625,
+"name": "Snowflake",
+"linkedin_url": "https://www.linkedin.com/company/snowflake-computing"
+},
+"sonicautomotive.com": {
+"company_id": 683181,
+"name": "Sonic Automotive",
+"linkedin_url": "https://www.linkedin.com/company/sonic-automotive"
+},
+"sonoco.com": {
+"company_id": 682667,
+"name": "Sonoco",
+"linkedin_url": "https://www.linkedin.com/company/sonoco"
+},
+"southerncompany.com": {
+"company_id": 682662,
+"name": "Southern Company",
+"linkedin_url": "https://www.linkedin.com/company/southern-company"
+},
+"southwest.com": {
+"company_id": 682209,
+"name": "Southwest Airlines",
+"linkedin_url": "https://www.linkedin.com/company/southwest-airlines"
+},
+"spartannash.com": {
+"company_id": 682301,
+"name": "SpartanNash",
+"linkedin_url": "https://www.linkedin.com/company/spartannash"
+},
+"spectrumbrands.com": {
+"company_id": 711935,
+"name": "Spectrum Brands, Inc",
+"linkedin_url": "https://www.linkedin.com/company/spectrum-brands"
+},
+"spglobal.com": {
+"company_id": 681210,
+"name": "S&P Global",
+"linkedin_url": "https://www.linkedin.com/company/spglobal"
+},
+"spireenergy.com": {
+"company_id": 681146,
+"name": "Spire",
+"linkedin_url": "https://www.linkedin.com/company/spireenergy"
+},
+"spirit.com": {
+"company_id": 1059555,
+"name": "Spirit Airlines",
+"linkedin_url": "https://www.linkedin.com/company/spirit-airlines"
+},
+"spiritaero.com": {
+"company_id": 711075,
+"name": "Spirit AeroSystems",
+"linkedin_url": "https://www.linkedin.com/company/spiritaero"
+},
+"splunk.com": {
+"company_id": 663214,
+"name": "Splunk",
+"linkedin_url": "https://www.linkedin.com/company/splunk"
+},
+"sprouts.com": {
+"company_id": 1228566,
+"name": "Sprouts Farmers Market",
+"linkedin_url": "https://www.linkedin.com/company/sprouts-farmers-market"
+},
+"ssctech.com": {
+"company_id": 822333,
+"name": "SS&C Technologies",
+"linkedin_url": "https://www.linkedin.com/company/ss-c-technologies"
+},
+"stagwellglobal.com": {
+"company_id": 1213339,
+"name": "Stagwell",
+"linkedin_url": "https://www.linkedin.com/company/stagwell"
+},
+"stanleyblackanddecker.com": {
+"company_id": 681962,
+"name": "Stanley Black & Decker, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/stanley-black-decker-inc"
+},
+"starbucks.com": {
+"company_id": 681121,
+"name": "Starbucks",
+"linkedin_url": "https://www.linkedin.com/company/starbucks"
+},
+"statefarm.com": {
+"company_id": 1135353,
+"name": "State Farm",
+"linkedin_url": "https://www.linkedin.com/company/state_farm"
+},
+"statestreet.com": {
+"company_id": 1035252,
+"name": "State Street",
+"linkedin_url": "https://www.linkedin.com/company/state-street"
+},
+"steelcase.com": {
+"company_id": 682645,
+"name": "Steelcase",
+"linkedin_url": "https://www.linkedin.com/company/steelcase"
+},
+"steeldynamics.com": {
+"company_id": 682895,
+"name": "Steel Dynamics, Inc",
+"linkedin_url": "https://www.linkedin.com/company/steel-dynamics-inc"
+},
+"stericycle.com": {
+"company_id": 1313962,
+"name": "Stericycle",
+"linkedin_url": "https://www.linkedin.com/company/stericycle"
+},
+"stifel.com": {
+"company_id": 682502,
+"name": "Stifel Financial Corp.",
+"linkedin_url": "https://www.linkedin.com/company/stifel-financial-corp-"
+},
+"stonex.com": {
+"company_id": 1767815,
+"name": "StoneX Group Inc.",
+"linkedin_url": "https://www.linkedin.com/company/stonex-group-inc"
+},
+"stryker.com": {
+"company_id": 681848,
+"name": "Stryker",
+"linkedin_url": "https://www.linkedin.com/company/stryker"
+},
+"summit-materials.com": {
+"company_id": 643052,
+"name": "Summit Materials",
+"linkedin_url": "https://www.linkedin.com/company/summit-materials"
+},
+"suninc.com": {
+"company_id": 1128460,
+"name": "Sun Communities & Sun Outdoors",
+"linkedin_url": "https://www.linkedin.com/company/suncomm"
+},
+"supermicro.com": {
+"company_id": 684026,
+"name": "Supermicro",
+"linkedin_url": "https://www.linkedin.com/company/supermicro"
+},
+"surgerypartners.com": {
+"company_id": 681514,
+"name": "Surgery Partners, Inc",
+"linkedin_url": "https://www.linkedin.com/company/surgery-partners-inc"
+},
+"swgasholdings.com": {
+"company_id": 681933,
+"name": "Southwest Gas Holdings Inc",
+"linkedin_url": "https://www.linkedin.com/company/southwest-gas-holdings-inc"
+},
+"swn.com": {
+"company_id": 682669,
+"name": "Southwestern Energy",
+"linkedin_url": "https://www.linkedin.com/company/southwestern-energy"
+},
+"sylvamo.com": {
+"company_id": 1115816,
+"name": "Sylvamo",
+"linkedin_url": "https://www.linkedin.com/company/sylvamoco"
+},
+"synchrony.com": {
+"company_id": 682643,
+"name": "Synchrony",
+"linkedin_url": "https://www.linkedin.com/company/synchrony-financial"
+},
+"synopsys.com": {
+"company_id": 7161,
+"name": "Synopsys Inc",
+"linkedin_url": "https://www.linkedin.com/company/synopsys"
+},
+"synovus.com": {
+"company_id": 682598,
+"name": "Synovus",
+"linkedin_url": "https://www.linkedin.com/company/synovus"
+},
+"sysco.com": {
+"company_id": 682333,
+"name": "Sysco",
+"linkedin_url": "https://www.linkedin.com/company/sysco"
+},
+"take2games.com": {
+"company_id": 681061,
+"name": "Take-Two Interactive",
+"linkedin_url": "https://www.linkedin.com/company/take-2-interactive-software-inc-"
+},
+"talenenergy.com": {
+"company_id": 780294,
+"name": "Talen Energy",
+"linkedin_url": "https://www.linkedin.com/company/talenenergy"
+},
+"tapestry.com": {
+"company_id": 1053161,
+"name": "Tapestry",
+"linkedin_url": "https://www.linkedin.com/company/tapestryinc"
+},
+"targaresources.com": {
+"company_id": 782004,
+"name": "Targa Resources",
+"linkedin_url": "https://www.linkedin.com/company/targa-resources"
+},
+"target.com": {
+"company_id": 681166,
+"name": "Target",
+"linkedin_url": "https://www.linkedin.com/company/target"
+},
+"taylormorrison.com": {
+"company_id": 683008,
+"name": "Taylor Morrison",
+"linkedin_url": "https://www.linkedin.com/company/taylor-morrison"
+},
+"tdsinc.com": {
+"company_id": 6052092,
+"name": "TDS®",
+"linkedin_url": "https://www.linkedin.com/company/-tds-"
+},
+"tdsynnex.com": {
+"company_id": 1115037,
+"name": "TD SYNNEX",
+"linkedin_url": "https://www.linkedin.com/company/tdsynnex"
+},
+"tegna.com": {
+"company_id": 1227574,
+"name": "TEGNA",
+"linkedin_url": "https://www.linkedin.com/company/tegna"
+},
+"teladochealth.com": {
+"company_id": 681364,
+"name": "Teladoc Health",
+"linkedin_url": "https://www.linkedin.com/company/teladoc-health"
+},
+"teledyne.com": {
+"company_id": 682688,
+"name": "Teledyne Technologies Incorporated",
+"linkedin_url": "https://www.linkedin.com/company/teledyne-technologies-incorporated"
+},
+"teleflex.com": {
+"company_id": 681206,
+"name": "Teleflex",
+"linkedin_url": "https://www.linkedin.com/company/teleflex"
+},
+"televisaunivision.com": {
+"company_id": 1232703,
+"name": "TelevisaUnivision",
+"linkedin_url": "https://www.linkedin.com/company/televisaunivision"
+},
+"tempursealy.com": {
+"company_id": 681297,
+"name": "Tempur Sealy International",
+"linkedin_url": "https://www.linkedin.com/company/tempur-pedic"
+},
+"tenethealth.com": {
+"company_id": 681211,
+"name": "Tenet Healthcare",
+"linkedin_url": "https://www.linkedin.com/company/tenet-healthcare"
+},
+"teradyne.com": {
+"company_id": 682697,
+"name": "Teradyne",
+"linkedin_url": "https://www.linkedin.com/company/teradyne"
+},
+"terex.com": {
+"company_id": 681221,
+"name": "Terex Corporation",
+"linkedin_url": "https://www.linkedin.com/company/terex"
+},
+"tesla.com": {
+"company_id": 662349,
+"name": "Tesla",
+"linkedin_url": "https://www.linkedin.com/company/tesla-motors"
+},
+"tetratech.com": {
+"company_id": 682248,
+"name": "Tetra Tech",
+"linkedin_url": "https://www.linkedin.com/company/tetra-tech"
+},
+"texasroadhouse.com": {
+"company_id": 682981,
+"name": "Texas Roadhouse",
+"linkedin_url": "https://www.linkedin.com/company/texas-roadhouse"
+},
+"textron.com": {
+"company_id": 682800,
+"name": "Textron",
+"linkedin_url": "https://www.linkedin.com/company/textron"
+},
+"thecheesecakefactory.com": {
+"company_id": 72112537,
+"name": "Abby's Cheesecake Factory",
+"linkedin_url": "https://www.linkedin.com/company/abby-s-cheesecake-factory"
+},
+"thecignagroup.com": {
+"company_id": 1045988,
+"name": "The Cigna Group",
+"linkedin_url": "https://www.linkedin.com/company/the-cigna-group"
+},
+"thecloroxcompany.com": {
+"company_id": 682763,
+"name": "The Clorox Company",
+"linkedin_url": "https://www.linkedin.com/company/the-clorox-company"
+},
+"thehartford.com": {
+"company_id": 682722,
+"name": "The Hartford",
+"linkedin_url": "https://www.linkedin.com/company/the-hartford"
+},
+"thehersheycompany.com": {
+"company_id": 682837,
+"name": "The Hershey Company",
+"linkedin_url": "https://www.linkedin.com/company/the-hershey-company"
+},
+"thekrogerco.com": {
+"company_id": 680989,
+"name": "Kroger",
+"linkedin_url": "https://www.linkedin.com/company/kroger"
+},
+"theodpcorp.com": {
+"company_id": 1219868,
+"name": "Office Depot Group",
+"linkedin_url": "https://www.linkedin.com/company/office-depot-group"
+},
+"thermofisher.com": {
+"company_id": 6038778,
+"name": "Thermo Fisher Scientific",
+"linkedin_url": "https://www.linkedin.com/company/thermo-fisher-scientific"
+},
+"thetorocompany.com": {
+"company_id": 922863,
+"name": "The Toro Company",
+"linkedin_url": "https://www.linkedin.com/company/the-toro-company"
+},
+"thewaltdisneycompany.com": {
+"company_id": 680975,
+"name": "The Walt Disney Company",
+"linkedin_url": "https://www.linkedin.com/company/the-walt-disney-company"
+},
+"thorindustries.com": {
+"company_id": 681050,
+"name": "THOR Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/thor-industries"
+},
+"thrivent.com": {
+"company_id": 894146,
+"name": "Thrivent",
+"linkedin_url": "https://www.linkedin.com/company/thrivent"
+},
+"ti.com": {
+"company_id": 681052,
+"name": "Texas Instruments",
+"linkedin_url": "https://www.linkedin.com/company/texas-instruments"
+},
+"tiaa.org": {
+"company_id": 691728,
+"name": "TIAA",
+"linkedin_url": "https://www.linkedin.com/company/tiaa"
+},
+"timken.com": {
+"company_id": 683275,
+"name": "The Timken Company",
+"linkedin_url": "https://www.linkedin.com/company/the-timken-company"
+},
+"titanmachinery.com": {
+"company_id": 683127,
+"name": "Titan Machinery",
+"linkedin_url": "https://www.linkedin.com/company/titan-machinery"
+},
+"tjx.com": {
+"company_id": 682555,
+"name": "The TJX Companies, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/tjx"
+},
+"toasttab.com": {
+"company_id": 627920,
+"name": "Toast",
+"linkedin_url": "https://www.linkedin.com/company/toast-inc"
+},
+"tollbrothers.com": {
+"company_id": 3734405,
+"name": "Toll Brothers",
+"linkedin_url": "https://www.linkedin.com/company/toll-brothers"
+},
+"topbuild.com": {
+"company_id": 683110,
+"name": "TopBuild",
+"linkedin_url": "https://www.linkedin.com/company/topbuild"
+},
+"topgolfcallawaybrands.com": {
+"company_id": 1246129,
+"name": "Topgolf Callaway Brands",
+"linkedin_url": "https://www.linkedin.com/company/topgolf-callaway-brands"
+},
+"tractorsupply.com": {
+"company_id": 682747,
+"name": "Tractor Supply Company",
+"linkedin_url": "https://www.linkedin.com/company/tractor-supply-company"
+},
+"transdigm.com": {
+"company_id": 1118468,
+"name": "TransDigm Group Inc.",
+"linkedin_url": "https://www.linkedin.com/company/transdigmgrp"
+},
+"transunion.com": {
+"company_id": 1068730,
+"name": "TransUnion",
+"linkedin_url": "https://www.linkedin.com/company/transunion"
+},
+"travelandleisureco.com": {
+"company_id": 6039797,
+"name": "Travel + Leisure Co.",
+"linkedin_url": "https://www.linkedin.com/company/travelleisureco"
+},
+"travelers.com": {
+"company_id": 682537,
+"name": "Travelers",
+"linkedin_url": "https://www.linkedin.com/company/travelers"
+},
+"treehousefoods.com": {
+"company_id": 682881,
+"name": "TreeHouse Foods",
+"linkedin_url": "https://www.linkedin.com/company/treehouse-foods"
+},
+"trimble.com": {
+"company_id": 681934,
+"name": "Trimble Inc.",
+"linkedin_url": "https://www.linkedin.com/company/trimble"
+},
+"trin.net": {
+"company_id": 682497,
+"name": "Trinity Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/trinity-industries"
+},
+"trinet.com": {
+"company_id": 1119393,
+"name": "TriNet",
+"linkedin_url": "https://www.linkedin.com/company/trinet"
+},
+"tripointehomes.com": {
+"company_id": 684080,
+"name": "Tri Pointe Homes",
+"linkedin_url": "https://www.linkedin.com/company/tri-pointe-homes"
+},
+"troweprice.com": {
+"company_id": 681567,
+"name": "T. Rowe Price",
+"linkedin_url": "https://www.linkedin.com/company/t--rowe-price"
+},
+"truist.com": {
+"company_id": 791189,
+"name": "Truist",
+"linkedin_url": "https://www.linkedin.com/company/truistfinancialcorporation"
+},
+"tutorperini.com": {
+"company_id": 1242292,
+"name": "Tutor Perini Corporation",
+"linkedin_url": "https://www.linkedin.com/company/tutor-perini-corporation"
+},
+"twilio.com": {
+"company_id": 631277,
+"name": "Twilio",
+"linkedin_url": "https://www.linkedin.com/company/twilio-inc-"
+},
+"tysonfoods.com": {
+"company_id": 681443,
+"name": "Tyson Foods",
+"linkedin_url": "https://www.linkedin.com/company/tyson-foods"
+},
+"uber.com": {
+"company_id": 5714,
+"name": "Uber",
+"linkedin_url": "https://www.linkedin.com/company/uber-com"
+},
+"ufpi.com": {
+"company_id": 683251,
+"name": "UFP Industries",
+"linkedin_url": "https://www.linkedin.com/company/ufp-industries"
+},
+"ugicorp.com": {
+"company_id": 683648,
+"name": "UGI Corporation",
+"linkedin_url": "https://www.linkedin.com/company/ugi-corporation"
+},
+"uhaul.com": {
+"company_id": 1190334,
+"name": "U-Haul",
+"linkedin_url": "https://www.linkedin.com/company/u-haul-international-inc-"
+},
+"uhs.com": {
+"company_id": 682617,
+"name": "UHS",
+"linkedin_url": "https://www.linkedin.com/company/uhs"
+},
+"ul.com": {
+"company_id": 895702,
+"name": "UL Solutions",
+"linkedin_url": "https://www.linkedin.com/company/ulsolutions"
+},
+"ulta.com": {
+"company_id": 681587,
+"name": "Ulta Beauty",
+"linkedin_url": "https://www.linkedin.com/company/ulta"
+},
+"underarmour.com": {
+"company_id": 682557,
+"name": "Under Armour",
+"linkedin_url": "https://www.linkedin.com/company/under-armour"
+},
+"unfi.com": {
+"company_id": 1228183,
+"name": "UNFI",
+"linkedin_url": "https://www.linkedin.com/company/unfi"
+},
+"united.com": {
+"company_id": 682039,
+"name": "United Airlines",
+"linkedin_url": "https://www.linkedin.com/company/united-airlines"
+},
+"unitedhealthgroup.com": {
+"company_id": 681479,
+"name": "UnitedHealth Group",
+"linkedin_url": "https://www.linkedin.com/company/unitedhealth-group"
+},
+"unitedrentals.com": {
+"company_id": 682681,
+"name": "United Rentals",
+"linkedin_url": "https://www.linkedin.com/company/united-rentals"
+},
+"universalcorp.com": {
+"company_id": 17012646,
+"name": "Universal Corporation",
+"linkedin_url": "https://www.linkedin.com/company/universalcorp"
+},
+"unum.com": {
+"company_id": 682482,
+"name": "Unum",
+"linkedin_url": "https://www.linkedin.com/company/unum"
+},
+"up.com": {
+"company_id": 683468,
+"name": "Union Pacific Railroad",
+"linkedin_url": "https://www.linkedin.com/company/unionpacific"
+},
+"upbound.com": {
+"company_id": 1293062,
+"name": "Upbound Group",
+"linkedin_url": "https://www.linkedin.com/company/upboundgroup"
+},
+"ups.com": {
+"company_id": 682036,
+"name": "UPS",
+"linkedin_url": "https://www.linkedin.com/company/ups"
+},
+"urbn.com": {
+"company_id": 1225696,
+"name": "URBN (Urban Outfitters, Anthropologie Group, Free People & Nuuly)",
+"linkedin_url": "https://www.linkedin.com/company/urban-outfitters-inc"
+},
+"usaa.com": {
+"company_id": 1480438,
+"name": "USAA",
+"linkedin_url": "https://www.linkedin.com/company/usaa"
+},
+"usbank.com": {
+"company_id": 682178,
+"name": "U.S. Bank",
+"linkedin_url": "https://www.linkedin.com/company/us-bank"
+},
+"usfoods.com": {
+"company_id": 681255,
+"name": "US Foods",
+"linkedin_url": "https://www.linkedin.com/company/usfoods"
+},
+"ussteel.com": {
+"company_id": 682963,
+"name": "United States Steel Corporation",
+"linkedin_url": "https://www.linkedin.com/company/u-s-steel"
+},
+"valero.com": {
+"company_id": 1128843,
+"name": "Valero",
+"linkedin_url": "https://www.linkedin.com/company/valero-energy"
+},
+"valley.com": {
+"company_id": 1144746,
+"name": "Valley Bank",
+"linkedin_url": "https://www.linkedin.com/company/valleybank"
+},
+"valmont.com": {
+"company_id": 683074,
+"name": "Valmont Industries, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/valmontindustriesinc"
+},
+"valvoline.com": {
+"company_id": 5379996,
+"name": "胜牌(上海)化学有限公司",
+"linkedin_url": "https://www.linkedin.com/company/%E8%83%9C%E7%89%8C-%E4%B8%8A%E6%B5%B7-%E5%8C%96%E5%AD%A6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+},
+"ventasreit.com": {
+"company_id": 683555,
+"name": "Ventas, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/ventas-inc."
+},
+"verisk.com": {
+"company_id": 808275,
+"name": "Verisk",
+"linkedin_url": "https://www.linkedin.com/company/verisk-analytics"
+},
+"verizon.com": {
+"company_id": 680987,
+"name": "Verizon",
+"linkedin_url": "https://www.linkedin.com/company/verizon"
+},
+"vertexenergy.com": {
+"company_id": 681661,
+"name": "Vertex Energy Inc.",
+"linkedin_url": "https://www.linkedin.com/company/vertexenergyinc"
+},
+"vertiv.com": {
+"company_id": 635084,
+"name": "Vertiv",
+"linkedin_url": "https://www.linkedin.com/company/vertiv"
+},
+"vfc.com": {
+"company_id": 682156,
+"name": "VF Corporation",
+"linkedin_url": "https://www.linkedin.com/company/vf-corporation"
+},
+"viasat.com": {
+"company_id": 3219526,
+"name": "Viasat",
+"linkedin_url": "https://www.linkedin.com/company/viasat"
+},
+"viatris.com": {
+"company_id": 682936,
+"name": "Viatris",
+"linkedin_url": "https://www.linkedin.com/company/viatris"
+},
+"viciproperties.com": {
+"company_id": 639814,
+"name": "VICI Properties Inc.",
+"linkedin_url": "https://www.linkedin.com/company/vici-properties-inc"
+},
+"victoriassecretandco.com": {
+"company_id": 73254165,
+"name": "Mii Brand Import  Llc",
+"linkedin_url": "https://www.linkedin.com/company/mii-brand-import-llc"
+},
+"visa.com": {
+"company_id": 6047212,
+"name": "Visa",
+"linkedin_url": "https://www.linkedin.com/company/visa"
+},
+"vishay.com": {
+"company_id": 683076,
+"name": "Vishay Intertechnology, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/vishay-intertechnology-inc-"
+},
+"vistaoutdoor.com": {
+"company_id": 681666,
+"name": "Vista Outdoor Inc.",
+"linkedin_url": "https://www.linkedin.com/company/vistaoutdoorinc"
+},
+"visteon.com": {
+"company_id": 682656,
+"name": "Visteon Corporation",
+"linkedin_url": "https://www.linkedin.com/company/visteon"
+},
+"vistracorp.com": {
+"company_id": 923896,
+"name": "Vistra Corp.",
+"linkedin_url": "https://www.linkedin.com/company/vistra-energy"
+},
+"vontier.com": {
+"company_id": 683108,
+"name": "Vontier",
+"linkedin_url": "https://www.linkedin.com/company/vontier"
+},
+"voya.com": {
+"company_id": 1126193,
+"name": "Voya Financial",
+"linkedin_url": "https://www.linkedin.com/company/voya"
+},
+"vrtx.com": {
+"company_id": 681006,
+"name": "Vertex Pharmaceuticals",
+"linkedin_url": "https://www.linkedin.com/company/vertex-pharmaceuticals"
+},
+"vulcanmaterials.com": {
+"company_id": 682920,
+"name": "Vulcan Materials Company",
+"linkedin_url": "https://www.linkedin.com/company/vulcan-materials-company"
+},
+"wabteccorp.com": {
+"company_id": 1193918,
+"name": "Wabtec Corporation",
+"linkedin_url": "https://www.linkedin.com/company/wabtec-corporation"
+},
+"walgreensbootsalliance.com": {
+"company_id": 721639,
+"name": "Walgreens",
+"linkedin_url": "https://www.linkedin.com/company/walgreens"
+},
+"walmart.com": {
+"company_id": 681009,
+"name": "Walmart",
+"linkedin_url": "https://www.linkedin.com/company/walmart"
+},
+"waters.com": {
+"company_id": 682546,
+"name": "Waters Corporation",
+"linkedin_url": "https://www.linkedin.com/company/waters"
+},
+"watsco.com": {
+"company_id": 682453,
+"name": "Watsco, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/watsco"
+},
+"wayfair.com": {
+"company_id": 6035304,
+"name": "Wayfair",
+"linkedin_url": "https://www.linkedin.com/company/wayfair"
+},
+"wbd.com": {
+"company_id": 6034799,
+"name": "Warner Bros. Discovery",
+"linkedin_url": "https://www.linkedin.com/company/warner-bros-discovery"
+},
+"websterbank.com": {
+"company_id": 6058850,
+"name": "Webster Bank",
+"linkedin_url": "https://www.linkedin.com/company/webster-bank"
+},
+"wecenergygroup.com": {
+"company_id": 683550,
+"name": "WEC Energy Group",
+"linkedin_url": "https://www.linkedin.com/company/wec-energy-group"
+},
+"weismarkets.com": {
+"company_id": 683989,
+"name": "Weis Markets",
+"linkedin_url": "https://www.linkedin.com/company/weis-markets"
+},
+"wellsfargo.com": {
+"company_id": 681467,
+"name": "Wells Fargo",
+"linkedin_url": "https://www.linkedin.com/company/wellsfargo"
+},
+"welltower.com": {
+"company_id": 681261,
+"name": "WelltowerTM Inc. (NYSE:WELL)",
+"linkedin_url": "https://www.linkedin.com/company/welltower"
+},
+"werner.com": {
+"company_id": 6229591,
+"name": "Werner Enterprises",
+"linkedin_url": "https://www.linkedin.com/company/werner-enterprises"
+},
+"wesco.com": {
+"company_id": 6055263,
+"name": "Wesco",
+"linkedin_url": "https://www.linkedin.com/company/wesco"
+},
+"westernalliancebancorporation.com": {
+"company_id": 682437,
+"name": "Western Alliance Bank",
+"linkedin_url": "https://www.linkedin.com/company/western-alliance-bank"
+},
+"westerndigital.com": {
+"company_id": 681939,
+"name": "WD",
+"linkedin_url": "https://www.linkedin.com/company/western-digital"
+},
+"westernmidstream.com": {
+"company_id": 1126744,
+"name": "Western Midstream",
+"linkedin_url": "https://www.linkedin.com/company/western-midstream"
+},
+"westernsouthern.com": {
+"company_id": 1145837,
+"name": "Western & Southern Financial Group",
+"linkedin_url": "https://www.linkedin.com/company/western-&-southern-financial-group"
+},
+"westernunion.com": {
+"company_id": 682000,
+"name": "Western Union",
+"linkedin_url": "https://www.linkedin.com/company/western-union"
+},
+"westlake.com": {
+"company_id": 683039,
+"name": "Westlake",
+"linkedin_url": "https://www.linkedin.com/company/westlake-corporation"
+},
+"westpharma.com": {
+"company_id": 683273,
+"name": "West Pharmaceutical Services",
+"linkedin_url": "https://www.linkedin.com/company/west-pharmaceutical-services"
+},
+"westrock.com": {
+"company_id": 1712440,
+"name": "Smurfit Westrock",
+"linkedin_url": "https://www.linkedin.com/company/smurfit-westrock"
+},
+"wexinc.com": {
+"company_id": 681116,
+"name": "WEX",
+"linkedin_url": "https://www.linkedin.com/company/wexinc"
+},
+"weyerhaeuser.com": {
+"company_id": 682523,
+"name": "Weyerhaeuser",
+"linkedin_url": "https://www.linkedin.com/company/weyerhaeuser"
+},
+"whirlpoolcorp.com": {
+"company_id": 681968,
+"name": "Whirlpool Corporation",
+"linkedin_url": "https://www.linkedin.com/company/whirlpool-corporation"
+},
+"williams-sonomainc.com": {
+"company_id": 681355,
+"name": "Williams-Sonoma, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/williams-sonoma-inc-"
+},
+"williams.com": {
+"company_id": 1052997,
+"name": "Williams",
+"linkedin_url": "https://www.linkedin.com/company/williams-company"
+},
+"winnebagoind.com": {
+"company_id": 682804,
+"name": "Winnebago Industries",
+"linkedin_url": "https://www.linkedin.com/company/winnebago-industries"
+},
+"wintrust.com": {
+"company_id": 681263,
+"name": "Wintrust Financial Corporation",
+"linkedin_url": "https://www.linkedin.com/company/wintrust-financial-corporation"
+},
+"wm.com": {
+"company_id": 682120,
+"name": "WM",
+"linkedin_url": "https://www.linkedin.com/company/waste-management"
+},
+"wmg.com": {
+"company_id": 1064785,
+"name": "Warner Music Group",
+"linkedin_url": "https://www.linkedin.com/company/warner-music-group"
+},
+"woodward.com": {
+"company_id": 681500,
+"name": "Woodward, Inc.",
+"linkedin_url": "https://www.linkedin.com/company/woodwardinc"
+},
+"workday.com": {
+"company_id": 1119129,
+"name": "Workday",
+"linkedin_url": "https://www.linkedin.com/company/workday"
+},
+"world-kinect.com": {
+"company_id": 1923226,
+"name": "World Kinect",
+"linkedin_url": "https://www.linkedin.com/company/world-kinect"
+},
+"worthingtonenterprises.com": {
+"company_id": 1484634,
+"name": "Worthington Enterprises",
+"linkedin_url": "https://www.linkedin.com/company/worthingtonenterprises"
+},
+"wynnresorts.com": {
+"company_id": 682339,
+"name": "Wynn Resorts",
+"linkedin_url": "https://www.linkedin.com/company/wynnresorts"
+},
+"xcelenergy.com": {
+"company_id": 682522,
+"name": "Xcel Energy",
+"linkedin_url": "https://www.linkedin.com/company/xcel-energy"
+},
+"xerox.com": {
+"company_id": 797896,
+"name": "Xerox",
+"linkedin_url": "https://www.linkedin.com/company/xerox"
+},
+"xpo.com": {
+"company_id": 682022,
+"name": "XPO",
+"linkedin_url": "https://www.linkedin.com/company/xpologistics"
+},
+"xylem.com": {
+"company_id": 682530,
+"name": "Xylem",
+"linkedin_url": "https://www.linkedin.com/company/xylem"
+},
+"yum.com": {
+"company_id": 52473,
+"name": "Yum! Brands",
+"linkedin_url": "https://www.linkedin.com/company/yum-brands"
+},
+"yumchina.com": {
+"company_id": 1470129,
+"name": "Yum China",
+"linkedin_url": "https://www.linkedin.com/company/yum-china"
+},
+"zebra.com": {
+"company_id": 681048,
+"name": "Zebra Technologies",
+"linkedin_url": "https://www.linkedin.com/company/zebra-technologies"
+},
+"zimmerbiomet.com": {
+"company_id": 681093,
+"name": "Zimmer Biomet",
+"linkedin_url": "https://www.linkedin.com/company/zimmerbiomet"
+},
+"zionsbancorporation.com": {
+"company_id": 681604,
+"name": "Zions Bancorporation",
+"linkedin_url": "https://www.linkedin.com/company/zions-bancorporation"
+},
+"zoetis.com": {
+"company_id": 7992,
+"name": "Zoetis",
+"linkedin_url": "https://www.linkedin.com/company/zoetis"
+},
+"zoom.com": {
+"company_id": 2247234,
+"name": "Zoom",
+"linkedin_url": "https://www.linkedin.com/company/zoom"
+}
+}

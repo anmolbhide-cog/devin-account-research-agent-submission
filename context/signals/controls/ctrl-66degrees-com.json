@@ -1,0 +1,535 @@
+{
+  "slug": "ctrl-66degrees-com",
+  "name": "66degrees",
+  "domain": "66degrees.com",
+  "is_customer": false,
+  "paired_with": "litera",
+  "industry": "Artificial Intelligence",
+  "industry_crustdata": "Artificial Intelligence",
+  "employee_range": "501-1000",
+  "company_id": 1105720,
+  "conversion_date": "2025-11-01",
+  "window_start": "2024-11-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "80d24236bf72bbf0",
+      "slug": "ctrl-66degrees-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-27",
+      "title": "Headcount 687 -> 856 (+24.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 24.6
+      }
+    },
+    {
+      "id": "3478a169bf196336",
+      "slug": "ctrl-66degrees-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 167 -> 234 (+40.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 40.1
+      }
+    },
+    {
+      "id": "288ba870e15e609c",
+      "slug": "ctrl-66degrees-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 73 -> 108 (+47.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 47.9
+      }
+    },
+    {
+      "id": "2e45ba9f3a510372",
+      "slug": "ctrl-66degrees-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "JJ Dziedzic: Managing Director, Strategic Pursuits AI GTM",
+      "quote": "Managing Director, Strategic Pursuits AI GTM",
+      "url": "https://www.linkedin.com/in/johndziedzic",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "a255bb2805c9fc7d",
+      "slug": "ctrl-66degrees-com",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Alex Voorhees: SVP Cloud and Software Engineering",
+      "quote": "SVP Cloud and Software Engineering",
+      "url": "https://www.linkedin.com/in/alexvoorhees",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "b0d5968b42b7a68a",
+      "slug": "ctrl-66degrees-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Brian Gregory: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/bgregory",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "39389850f1fa8d69",
+      "slug": "ctrl-66degrees-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Steven Piscatelli: VP of AI/ML",
+      "quote": "VP of AI/ML",
+      "url": "https://www.linkedin.com/in/stevenpiscatelli",
+      "tier": 2,
+      "days_before_conversion": -151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "9e359dedc0493921",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-03-24",
+      "title": "Job post: Enterprise Data Architect",
+      "quote": "MUST, has used Google products on data side; multi-cloud expertise is a plusProven track record of designing and implementing large-scale, complex systemsFamiliarity with modern data tools, such as dbt, Snowflake, and Kafka, as well as proficiency in SQL and Python.Excellent communication skills, with the ability to convey complex technical concepts to both technical and non-technical audiencesStrong leadership and mentoring skills",
+      "url": "https://www.linkedin.com/jobs/view/4187782997",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "aaa932de98135fa7",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-02",
+      "title": "Job post: AI/ML Engineer",
+      "quote": "Experience in the following tools: Vertex AI, Document AI, Cloud Run, Cloud Functions, BigQuery, Pub/Sub, Cloud Storage.Kubernetes, Looker, Graph Data Science experience is a plus.Ability to communicate complex, technical processes to non-technical business stakeholders.Ability to track changing business requirements and deliver quality solutions both independently and with teams of varying skill sets.Bachelor\u2019s degree in Data Science, Computer Science or similar.",
+      "url": "https://www.linkedin.com/jobs/view/4195690256",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "4c7fe60ad9890b1d",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-02",
+      "title": "Job post: Data Analytics Architect (Looker)",
+      "quote": "Experience working with dbt or dataform is a plus.Strong problem-solving skills and the ability to translate business requirements into technical solutions.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.Google Cloud certifications and any analytics platform certifications are a plus.A desire to stay ahead of the curve and continuously learn new technologies and techniques.",
+      "url": "https://www.linkedin.com/jobs/view/4196095024",
+      "tier": 1,
+      "days_before_conversion": 213,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "7c863cdefacbc049",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-22",
+      "title": "Job post: Data Analytics/Business Intelligence/BI Architect (Looker)",
+      "quote": "Experience working with dbt or dataform is a plus.Strong problem-solving skills and the ability to translate business requirements into technical solutions.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.Google Cloud certifications and any analytics platform certifications are a plus.A desire to stay ahead of the curve and continuously learn new technologies and techniques.",
+      "url": "https://www.linkedin.com/jobs/view/4213315895",
+      "tier": 1,
+      "days_before_conversion": 193,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "5818ed7e9faaa7bc",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-24",
+      "title": "Job post: Data Analytics Architect (Looker), Contract",
+      "quote": "Experience working with dbt or dataform is a plus.Strong problem-solving skills and the ability to translate business requirements into technical solutions.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.Google Cloud certifications and any analytics platform certifications are a plus.A desire to stay ahead of the curve and continuously learn new technologies and techniques.",
+      "url": "https://www.linkedin.com/jobs/view/4216377162",
+      "tier": 1,
+      "days_before_conversion": 191,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "734e3d9f9d71e9ee",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-28",
+      "title": "Job post: Data Architect",
+      "quote": "Governance: Understanding of data quality, security, compliance, and metadata management.Programming: Proficiency in SQL, Python, and DBT (Data Build Tool).Problem-Solving: Strong analytical and problem-solving skills.Communication: Excellent written and verbal communication skills.A Bachelor\u2019s degree in Computer Science, Computer Engineering, Data or related or equivalent work experience required.GCP Professional Data Engineer or Cloud Architect certification is a plus.66degrees is an Equal Opportunity employer.",
+      "url": "https://www.linkedin.com/jobs/view/4215599341",
+      "tier": 1,
+      "days_before_conversion": 187,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "c33334f5982ae31f",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: ML Architect",
+      "quote": "to have, Agentic AI is a plus to have.Knowledge of Data Warehouses (Snowflake, BigQuery, Redshift, Synapse).Experience with version control systems, such as Git/Github.Big Data processing framework experience (eg Spark/Pyspark, Dask, Hive).Experience developing Machine Learning models and using Deep Learning frameworks like Tensorflow, Keras, PyTorch.Ability to communicate complex, technical processes to non-technical business stakeholders.Experience developing and maintaining solution design standards and",
+      "url": "https://www.linkedin.com/jobs/view/4238488887",
+      "tier": 1,
+      "days_before_conversion": 155,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "424a31f910395773",
+      "slug": "ctrl-66degrees-com",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: ML Architect",
+      "quote": "or all of Prompt Engineering, RAG, Fine-tuning is a must to have, Agentic AI is a plus to have.Knowledge of Data Warehouses (Snowflake, BigQuery, Redshift, Synapse).Experience with version control systems, such as Git/Github.Big Data processing framework experience (eg Spark/Pyspark, Dask, Hive).Experience developing Machine Learning models and using Deep Learning frameworks like Tensorflow, Keras, PyTorch.Ability to communicate complex, technical processes to",
+      "url": "https://www.linkedin.com/jobs/view/4238488887",
+      "tier": 1,
+      "days_before_conversion": 155,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "ce5a1654489a1cda",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-06-16",
+      "title": "Job post: Data Architect \u2013 Google Cloud Platform (GCP)",
+      "quote": "Governance: Understanding of data quality, security, compliance, and metadata management.Programming: Proficiency in SQL, Python, and DBT (Data Build Tool).Problem-Solving: Strong analytical and problem-solving skills.Communication: Excellent written and verbal communication skills.A Bachelor\u2019s degree in Computer Science, Computer Engineering, Data or related or equivalent work experience required.GCP Professional Data Engineer or Cloud Architect certification is a plus.66degrees is an Equal Opportunity employer.",
+      "url": "https://www.linkedin.com/jobs/view/4250160553",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "dc154d8ecfb9e25a",
+      "slug": "ctrl-66degrees-com",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-16",
+      "title": "Job post: Delivery Manager",
+      "quote": "2+ years of experience as a Scrum Master, with a deep understanding of Scrum methodologies and practices.Proven track record of successfully delivering software projects on time and within budget.Excellent communication, interpersonal, and leadership skills.Strong analytical and problem-solving abilities.Experience with agile project management tools (e.g., Jira, Azure DevOps).Relevant certifications (e.g., Certified Scrum Master (CSM), Professional Scrum Master (PSM)) are highly desirable.",
+      "url": "https://www.linkedin.com/jobs/view/4250505451",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "0a39eddd1cd3dc41",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-06-16",
+      "title": "Job post: Solution Architect, AI/ML",
+      "quote": "AI/ML solutions leveraging GCP's AI and ML services like Vertex AI or BigQuery ML.Develop compelling proposals and Statements of Work (SOWs) that clearly define project scope and implementation plans.Build strong relationships with key stakeholders and clients, acting as a trusted advisor throughout the customer journey.Lead the team in strategizing, designing, and architecting scalable AI/ML solutions on GCP.Stay up-to-date on the",
+      "url": "https://www.linkedin.com/jobs/view/4250578922",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "872044c623a69ca4",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-07-20",
+      "title": "Job post: Data Architect (Remote)",
+      "quote": "Guide development of data pipelines using Azure Data Factory, Synapse Pipelines, dbt, ensuring orchestration, monitoring and CI/CD via Azure DevOps.",
+      "url": "https://www.linkedin.com/jobs/view/4270033654",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "defdb17bbcc68b72",
+      "slug": "ctrl-66degrees-com",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-07-20",
+      "title": "Job post: Data Architect (Remote)",
+      "quote": "Guide development of data pipelines using Azure Data Factory, Synapse Pipelines, dbt, ensuring orchestration, monitoring and CI/CD via Azure DevOps.",
+      "url": "https://www.linkedin.com/jobs/view/4270033654",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "78771c243e3a04c4",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-07-22",
+      "title": "Job post: Data Analytics Architect (Power BI), Contract",
+      "quote": "Experience working with dbt or dataform is a plus.Strong problem-solving skills and the ability to translate business requirements into technical solutions.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.Microsoft Power BI certifications and any other cloud or analytics platform certifications are a plus.A desire to stay ahead of the curve and continuously learn",
+      "url": "https://www.linkedin.com/jobs/view/4270760264",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "1b9661de64c014e0",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-08-05",
+      "title": "Job post: Conversational Architect, Contract",
+      "quote": "with programming languages such as PythonFamiliarity with data analytics and reporting tools (e.g., Looker, Tableau, BigQuery) to define and track solution performance.Up-to-date knowledge of web, mobile, and cloud technologies, with a thorough understanding of interface design, usability standards, and production lifecycle management for AI solutions.Prior experience in pre-sales support, technical consulting, or a similar client-facing strategic role is highly desirable.",
+      "url": "https://www.linkedin.com/jobs/view/4280355008",
+      "tier": 1,
+      "days_before_conversion": 88,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "48feb19211479582",
+      "slug": "ctrl-66degrees-com",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-08-05",
+      "title": "Job post: Conversational Architect, Contract",
+      "quote": "quality across projects.Stay at the forefront of industry trends, emerging technologies (including agentic frameworks and advanced AI/ML capabilities), and best practices in conversational AI, applying this knowledge to enhance client solutions and internal capabilities.Facilitate client workshops for requirements gathering, solution validation, and user acceptance testing (UAT) oversight, ensuring solutions meet defined success criteria.Manage technical escalations and proactively identify risks and",
+      "url": "https://www.linkedin.com/jobs/view/4280355008",
+      "tier": 1,
+      "days_before_conversion": 88,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "57a37e4da10e560d",
+      "slug": "ctrl-66degrees-com",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-08-11",
+      "title": "Job post: Senior Automation Engineer, Contract",
+      "quote": "necessary test data setup.Collaborate with development and QA teams to understand application requirements and provide feedback on design and usability.Troubleshoot and resolve issues related to automation scripts and test environments.Stay up-to-date with the latest industry trends and best practices in test automation.Contribute to the improvement of QA processes and methodologies.Document automation frameworks, test scripts, and test results clearly and concisely",
+      "url": "https://www.linkedin.com/jobs/view/4283023398",
+      "tier": 1,
+      "days_before_conversion": 82,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "82d44ed20962c5bf",
+      "slug": "ctrl-66degrees-com",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-08-11",
+      "title": "Job post: Senior Automation Engineer, Contract",
+      "quote": "defects effectively.Integrate automation scripts with Continuous Integration/Continuous Delivery (CI/CD) pipelines (e.g., Jenkins, GitLab CI).Work with SQL databases to validate data integrity and perform necessary test data setup.Collaborate with development and QA teams to understand application requirements and provide feedback on design and usability.Troubleshoot and resolve issues related to automation scripts and test environments.Stay up-to-date with the latest industry trends and",
+      "url": "https://www.linkedin.com/jobs/view/4283023398",
+      "tier": 1,
+      "days_before_conversion": 82,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "5c799892eec30e0d",
+      "slug": "ctrl-66degrees-com",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-08-26",
+      "title": "Job post: Data Architect",
+      "quote": "Guide development of data pipelines using Azure Data Factory, Synapse Pipelines, dbt, ensuring orchestration, monitoring and CI/CD via Azure DevOps.",
+      "url": "https://www.linkedin.com/jobs/view/4291096724",
+      "tier": 1,
+      "days_before_conversion": 67,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "b571035ff6b5da7b",
+      "slug": "ctrl-66degrees-com",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-08-28",
+      "title": "Job post: Mobile Developer, Contract",
+      "quote": "Must be familiar with AngularJS & Capacitor Troubleshoot, test, and deliver working code quickly in a high-paced environment.",
+      "url": "https://www.linkedin.com/jobs/view/4291977096",
+      "tier": 1,
+      "days_before_conversion": 65,
+      "meta": {
+        "keyword": "AngularJS"
+      }
+    },
+    {
+      "id": "36366cbcd520b568",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-08-29",
+      "title": "Job post: Data and Analytics Architect (Power BI and Looker)",
+      "quote": "Experience working with dbt or dataform is a plus.Strong problem-solving skills and the ability to translate business requirements into technical solutions.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.Microsoft Power BI certifications and any other cloud or analytics platform certifications are a plus.A desire to stay ahead of the curve and continuously learn",
+      "url": "https://www.linkedin.com/jobs/view/4292651340",
+      "tier": 1,
+      "days_before_conversion": 64,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "afcf2ff4e0a35664",
+      "slug": "ctrl-66degrees-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-09-05",
+      "title": "Job post: Site Reliability Engineer, Contract",
+      "quote": "Our SREs work with cutting-edge Google Cloud technologies like Google Kubernetes Engine (GKE), Anthos, BigQuery and data pipelines, as well as leading 3rd party tools like Prometheus, Datadog, and many others.",
+      "url": "https://www.linkedin.com/jobs/view/4296068202",
+      "tier": 1,
+      "days_before_conversion": 57,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "49785ef2bae985d2",
+      "slug": "ctrl-66degrees-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-09-05",
+      "title": "Job post: Site Reliability Engineer, Contract",
+      "quote": "provisioning and configuration skills using TerraformExperience with 24x7x365 monitoring, incident response, and on-call support.Experience in troubleshooting that spans systems, network, and codeExperience determining & negotiating Error budgets, SLIs, SLOs, and SLAs with product ownersDemonstrate the ability to work independently and as a member of a greater team, including cross-team activitiesExperience working in Agile Scrum, Kanban methodologies in SDLCProven experience balancing",
+      "url": "https://www.linkedin.com/jobs/view/4296068202",
+      "tier": 1,
+      "days_before_conversion": 57,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "c51414de50caa03e",
+      "slug": "ctrl-66degrees-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-09-08",
+      "title": "Job post: Information Security Engineer, Contract",
+      "quote": "This position will contribute to a team focusing on the included, but not limited to, incident response, playbook development and execution, operational engineering, tooling maintenance, as well as being a key participant within Information security programs.",
+      "url": "https://www.linkedin.com/jobs/view/4297313007",
+      "tier": 1,
+      "days_before_conversion": 54,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "78cc65f0f3de9de8",
+      "slug": "ctrl-66degrees-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-10",
+      "title": "company page post by 66degrees ()",
+      "quote": "Come learn why 66degrees is your go to partner for building the agentic enterprise on Google Cloud.",
+      "url": "https://www.linkedin.com/posts/66degrees_66degrees-next25-ugcPost-7315790435061301248-TYxW",
+      "tier": 1,
+      "days_before_conversion": 52,
+      "meta": {
+        "reactions": 191
+      }
+    },
+    {
+      "id": "6713545d175c614c",
+      "slug": "ctrl-66degrees-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-18",
+      "title": "company page post by 66degrees ()",
+      "quote": "Attendees got hands-on with AI-powered analytics, explored Natural Language Processing labs, and experienced AI Agents in action with Google Cloud\u2019s Application Development Kit.",
+      "url": "https://www.linkedin.com/posts/66degrees_analytics-ai-bigquery-ugcPost-7364534590243295233-NVv6",
+      "tier": 1,
+      "days_before_conversion": 44,
+      "meta": {
+        "reactions": 156
+      }
+    },
+    {
+      "id": "2b75b057d1d94805",
+      "slug": "ctrl-66degrees-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "company page post by 66degrees ()",
+      "quote": "Our team had an incredible time engaging with\u00a0industry leaders\u00a0across sectors, participating in\u00a0insightful conversations around Agentspace,\u00a0enterprise-scale transformation, and the evolving role of\u00a0agentic AI\u00a0in driving innovation.",
+      "url": "https://www.linkedin.com/posts/66degrees_machinecon2025-66degrees-successispredictable-ugcPost-7341827712904257536-DZ08",
+      "tier": 1,
+      "days_before_conversion": 87,
+      "meta": {
+        "reactions": 153
+      }
+    }
+  ],
+  "credits": 6.98,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

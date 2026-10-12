@@ -1,0 +1,1259 @@
+{
+  "slug": "servicenow",
+  "name": "ServiceNow",
+  "domain": "servicenow.com",
+  "industry": "enterprise software",
+  "industry_crustdata": "Software Development",
+  "employee_range": "10001+",
+  "company_id": 662500,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": "2025-07-31",
+  "events": [
+    {
+      "id": "a5f7f491c6abe1c6",
+      "slug": "servicenow",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 31993 -> 35496 (+10.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 10.9
+      }
+    },
+    {
+      "id": "375236bd2906d9af",
+      "slug": "servicenow",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 3697 -> 3959 (+7.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 7.1
+      }
+    },
+    {
+      "id": "043c8380b8ec56e3",
+      "slug": "servicenow",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 8554 -> 9110 (+6.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 6.5
+      }
+    },
+    {
+      "id": "6b2af716f78aa246",
+      "slug": "servicenow",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-04-17",
+      "title": "Funding: post_ipo_debt (4083703892.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 45,
+      "meta": {}
+    },
+    {
+      "id": "1e2ce57b0024180f",
+      "slug": "servicenow",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Tarun Thakur: GVP & GM, Cybersecurity, Identity Security, Risk",
+      "quote": "GVP & GM, Cybersecurity, Identity Security, Risk",
+      "url": "https://www.linkedin.com/in/tarunthakur",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "fd68e2842843afd9",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Bryon Jacob: Senior Director of Software Engineering",
+      "quote": "Senior Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/bryon",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "1b544556d1611260",
+      "slug": "servicenow",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Yevgeny Dibrov: SVP / GM Cybersecurity & Risk, ServiceNow",
+      "quote": "SVP / GM Cybersecurity & Risk, ServiceNow",
+      "url": "https://www.linkedin.com/in/yevgenydibrov",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "9cbface22deb9415",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Mike Bimonte: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/mike-bimonte-a6b865",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "67085d9a02f5068e",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Wei Huang: VP Engineering, AI Control Tower",
+      "quote": "VP Engineering, AI Control Tower",
+      "url": "https://www.linkedin.com/in/wei-huang-64aa171",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1354b2b927bbe809",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Gal Kleinman: Director of Machine Learning Engineering",
+      "quote": "Director of Machine Learning Engineering",
+      "url": "https://www.linkedin.com/in/gal-kleinman-16898384",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "41bac0d9546bf31e",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Nir Gazit: Director of Product - AI Control Tower",
+      "quote": "Director of Product - AI Control Tower",
+      "url": "https://www.linkedin.com/in/nirga",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "c2abb6c26b2f1d4b",
+      "slug": "servicenow",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Ravi Varanasi: Head of Engineering, Platform Security Core & Agentic AI Security",
+      "quote": "Head of Engineering, Platform Security Core & Agentic AI Security",
+      "url": "https://www.linkedin.com/in/ravi-varanasi",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "63b12597575c5bfb",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Nigel Page: Director, Solution Consulting Architects",
+      "quote": "Director, Solution Consulting Architects",
+      "url": "https://www.linkedin.com/in/nigel-page1",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "545129a08165ae5e",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Nikhil Sukhtankar: Sr Director, Product Management, Agentic AI & Autonomous Systems",
+      "quote": "Sr Director, Product Management, Agentic AI & Autonomous Systems",
+      "url": "https://www.linkedin.com/in/nikhilds",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "38f215b613c3ff3c",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Mohammad Waqas: CTO, Healthcare - Armis",
+      "quote": "CTO, Healthcare - Armis",
+      "url": "https://www.linkedin.com/in/mohammad-waqas",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Clinical Laboratory Sciences"
+      }
+    },
+    {
+      "id": "69317fd6afa5ab99",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Ramazan Demir: Director, Product Management, AI and Search",
+      "quote": "Director, Product Management, AI and Search",
+      "url": "https://www.linkedin.com/in/ramazan-demir-mit",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "e34e9bf14890ee17",
+      "slug": "servicenow",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Matthew Iacoviello: Vice President of GTM Infrastructure and Automation",
+      "quote": "Vice President of GTM Infrastructure and Automation",
+      "url": "https://www.linkedin.com/in/matthew-iacoviello-b46627",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "ff4e2e0d9a206567",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Jyoti Chawla: CTO",
+      "quote": "CTO",
+      "url": "https://www.linkedin.com/in/jyotijchawla",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "382c6c1e8e40e6f4",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Zeshan Memon: Senior Director, Product - AI & Analytics",
+      "quote": "Senior Director, Product - AI & Analytics",
+      "url": "https://www.linkedin.com/in/zeshanmemon",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "06dd880c238c88b7",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Aaron Berger: Sr Executive Enterprise Architect- Field CTO",
+      "quote": "Sr Executive Enterprise Architect- Field CTO",
+      "url": "https://www.linkedin.com/in/abthesuperea",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "9a89c3cb9dabdab2",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Anthony Doherty: Senior Director, Global Head CIO Autonomous IT Sales GTM",
+      "quote": "Senior Director, Global Head CIO Autonomous IT Sales GTM",
+      "url": "https://www.linkedin.com/in/anthony-p-doherty",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "5851ded395999411",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Andrej Todosic: VP Emerging Tech and AI Ventures",
+      "quote": "VP Emerging Tech and AI Ventures",
+      "url": "https://www.linkedin.com/in/andrejtodosic",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "4488181c2349d111",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Rotimi Olumide: Head of CIO Solutions Sales & GTM, Regulated Industries",
+      "quote": "Head of CIO Solutions Sales & GTM, Regulated Industries",
+      "url": "https://www.linkedin.com/in/rotimiolumide",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d4b568e5739e1ccc",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Amit Saxena: GM & GVP of RaptorDB and Workflow Data Fabric",
+      "quote": "GM & GVP of RaptorDB and Workflow Data Fabric",
+      "url": "https://www.linkedin.com/in/amitsaxenaprofile",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Database Administration"
+      }
+    },
+    {
+      "id": "1d0604e54a5e96b2",
+      "slug": "servicenow",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-06-01",
+      "title": "Stephen Clark: Director Cloud Alliances",
+      "quote": "Director Cloud Alliances",
+      "url": "https://www.linkedin.com/in/stephen-clark-7a01264",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "c0901f42aa46f45c",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Courtney Deinert: Senior Director, Industry Product Marketing and AI Innovation",
+      "quote": "Senior Director, Industry Product Marketing and AI Innovation",
+      "url": "https://www.linkedin.com/in/courtney-deinert-90465911",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "a50e845e2f83ba05",
+      "slug": "servicenow",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Bill Burtis: Senior Vice President, Legal | Chief Ethics and Compliance Officer",
+      "quote": "Senior Vice President, Legal | Chief Ethics and Compliance Officer",
+      "url": "https://www.linkedin.com/in/billburtis",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Corporate Legal Affairs"
+      }
+    },
+    {
+      "id": "aa1341eb5c7a3b88",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Claudia Behrens: Head of Enterprise Industry - Industrial Systems and Suppliers Germany | ServiceNow",
+      "quote": "Head of Enterprise Industry - Industrial Systems and Suppliers Germany | ServiceNow",
+      "url": "https://www.linkedin.com/in/claudiabehrens",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "672e2ebb7d344c14",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Peter Mudd: Vice President Global Data Center Engineering",
+      "quote": "Vice President Global Data Center Engineering",
+      "url": "https://www.linkedin.com/in/peter-mudd-414a3938",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "debef1184321e53a",
+      "slug": "servicenow",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Campbell Webb: Executive Vice President, Cloud Engineering and Support",
+      "quote": "Executive Vice President, Cloud Engineering and Support",
+      "url": "https://www.linkedin.com/in/campbellwebb",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "90fc256388af7d52",
+      "slug": "servicenow",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Rob McFeaters: Field CTO, Financial Services",
+      "quote": "Field CTO, Financial Services",
+      "url": "https://www.linkedin.com/in/mcfeaters",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "ca207dfc54b20f44",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Ranga Prasad Chenna: Senior Director, Machine Learning Engineering",
+      "quote": "Senior Director, Machine Learning Engineering",
+      "url": "https://www.linkedin.com/in/ranga-prasad-chenna",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "bee4baeb581f020b",
+      "slug": "servicenow",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Nirankush Panchbhai: SVP and GM, AI Application Platform and Runtime, Creator and App Engine",
+      "quote": "SVP and GM, AI Application Platform and Runtime, Creator and App Engine",
+      "url": "https://www.linkedin.com/in/panchbhai",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1d6e5e157edd9b88",
+      "slug": "servicenow",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Neeraj Jain: Sr. Director of Product Management, Cloud Platforms & Regulated Markets",
+      "quote": "Sr. Director of Product Management, Cloud Platforms & Regulated Markets",
+      "url": "https://www.linkedin.com/in/neeraj27",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "6d1a7290488dfd4d",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Bhaskar Gandhavadi: Senior Director, ServiceNow University - India Lead",
+      "quote": "Senior Director, ServiceNow University - India Lead",
+      "url": "https://www.linkedin.com/in/bhaskar-gandhavadi-05a3bbba",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "42b02eb5c780b072",
+      "slug": "servicenow",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jeff Blanchard: Area Vice President, Enterprise Architecture & AI Solution Architecture (US, Canada, LATAM)",
+      "quote": "Area Vice President, Enterprise Architecture & AI Solution Architecture (US, Canada, LATAM)",
+      "url": "https://www.linkedin.com/in/jeffblanchard",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "fe14d061c05d7bbe",
+      "slug": "servicenow",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-06-01",
+      "title": "Job post: Staff Software Engineer",
+      "quote": "owners to understand detailed requirements and own your code from design, implementation, test automation and delivery of high-quality product to our users.Design software that is simple to use to allow customers to extend and customize the functionality to meet their specific needsContribute to the design and implementation of new products and features while also enhancing the existing product suiteBe a",
+      "url": "https://www.linkedin.com/jobs/view/4241791013",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "5bc171da0162b8a8",
+      "slug": "servicenow",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-06-02",
+      "title": "Job post: Subscription and Compliance Analytics Manager",
+      "quote": "Experience in compliance, audit and/or usage verification roleExperience with BI tools (such as Tableau, Power BI, CQual, Snowflake, SAP Hana, etc.)Certification in Project Management methodologiesWorkflow design, project management, and/or Agile SDLC experiencePrior experience using the ServiceNow platformPrior experience as a user or administrator of cloud-based License Entitlement, CRM and/or PRM solutions",
+      "url": "https://www.linkedin.com/jobs/view/4242818175",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "b249ea9a37158c10",
+      "slug": "servicenow",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-02",
+      "title": "Job post: Senior Site Reliability Engineer - Federal \u2013 1st Shift",
+      "quote": "The ServiceNow SRE team is a group of highly technical engineers who are tasked with maintaining and developing the reliability, scalability and performance of the ServiceNow cloud infrastructure.",
+      "url": "https://www.linkedin.com/jobs/view/4243024693",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "694e7b0dd4ebdcaa",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by ServiceNow ()",
+      "quote": "A new standard of agentic AI is coming.",
+      "url": "https://www.linkedin.com/posts/servicenow_a-new-standard-of-agentic-ai-is-coming-we-activity-7304852322084405248-jKv3",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 3604
+      }
+    },
+    {
+      "id": "41b85e6fe4fac893",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-13",
+      "title": "company page post by ServiceNow ()",
+      "quote": "ServiceNow Build Agent\u00a0now\u00a0uses Claude to help developers of all skill levels build and deploy agentic\u00a0workflows\u00a0that reason, act, and execute autonomously.",
+      "url": "https://www.linkedin.com/posts/servicenow_servicenow-anthropic-werepartnering-activity-7422385779458449408-FTfQ",
+      "tier": 1,
+      "days_before_conversion": 108,
+      "meta": {
+        "reactions": 3094
+      }
+    },
+    {
+      "id": "81e2f9648c61432b",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-29",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Our CEO Bill McDermott joined CNBC Squawk on the Street to make the case for why the agentic era needs more than AI\u2014it needs a system of action that puts AI to work for people.",
+      "url": "https://www.linkedin.com/posts/servicenow_ai-is-great-advice-workflow-is-where-the-ugcPost-7438271581782708224-3jzG",
+      "tier": 1,
+      "days_before_conversion": 64,
+      "meta": {
+        "reactions": 3062
+      }
+    },
+    {
+      "id": "2224fea023e13441",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Put ServiceNow AI Agents to work for people.",
+      "url": "https://www.linkedin.com/posts/servicenow_putaitoworkforpeople-ugcPost-7282443794526912513-sJya",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 2433
+      }
+    },
+    {
+      "id": "312baff9bb2a49aa",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-30",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Our combined strengths in agentic AI, intelligent workflows, and enterprise search deliver the world\u2019s most advanced AI platform for work and create an AI-native front door for employee engagement.",
+      "url": "https://www.linkedin.com/posts/servicenow_were-thrilled-to-announce-that-weve-completed-activity-7406442935422029824-7qHZ",
+      "tier": 1,
+      "days_before_conversion": 153,
+      "meta": {
+        "reactions": 2423
+      }
+    },
+    {
+      "id": "d56511542645751e",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by ServiceNow ()",
+      "quote": "By integrating our GenAI technologies, ServiceNow Now Assist and Zoom AI Companion, we\u2019re bringing customers advanced workflow automation for tasks and activities to keep projects moving forward.",
+      "url": "https://www.linkedin.com/posts/servicenow_zoomtopia-putaitoworkforpeople-activity-7249827670908112896-SpqW",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 2308
+      }
+    },
+    {
+      "id": "618d26e998cfcec1",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Our new connector enables seamless use of multimodal models developed and trained on Amazon Bedrock for GenAI-powered workflows in the Now Platform.",
+      "url": "https://www.linkedin.com/posts/servicenow_putaitoworkforpeople-activity-7269713021516578816-gAHp",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 1989
+      }
+    },
+    {
+      "id": "fd3a9b9bb8538203",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by ServiceNow ()",
+      "quote": "\u201cServiceNow has formed itself as the control tower for AI transformation across all other platforms in the enterprise.\u201d Our Chairman and CEO Bill McDermott joined CNBC\u2019s \u2018Closing Bell Overtime\u2019 to talk AI Agents, what\u2019s ahead for 2025, and more.",
+      "url": "https://www.linkedin.com/posts/servicenow_putaitoworkforpeople-ugcPost-7270876882865119233-6aS4",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 1927
+      }
+    },
+    {
+      "id": "1b1b509d55d2cd21",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by ServiceNow ()",
+      "quote": "By transforming data into actionable insights across systems,\u00a0Cuein will enhance our AI Agents to streamline operations and accelerate smarter decision making.",
+      "url": "https://www.linkedin.com/posts/servicenow_putaitoworkforpeople-activity-7286012396010110977-UDHS",
+      "tier": 1,
+      "days_before_conversion": 294,
+      "meta": {
+        "reactions": 1881
+      }
+    },
+    {
+      "id": "303ead6c3042bcd5",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-29",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Bill McDermott and NVIDIA\u2019s Jensen Huang joined CNBC live from Knowledge 2026 to talk about the next iteration of our seven-year partnership\u2014Project Arc\u2014the future of agentic AI, and why businesses need an action layer for the agentic era.",
+      "url": "https://www.linkedin.com/posts/servicenow_bill-mcdermott-and-nvidias-jensen-huang-ugcPost-7457904603536388098-IeaM",
+      "tier": 1,
+      "days_before_conversion": 3,
+      "meta": {
+        "reactions": 1685
+      }
+    },
+    {
+      "id": "88e6833a72e4a049",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "company page post by ServiceNow ()",
+      "quote": "\u2747\ufe0f Faster multi-agentic AI development",
+      "url": "https://www.linkedin.com/posts/servicenow_its-official-our-zurich-platform-release-activity-7371528405357584384-MhKv",
+      "tier": 1,
+      "days_before_conversion": 258,
+      "meta": {
+        "reactions": 1678
+      }
+    },
+    {
+      "id": "369064cd8250d680",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-15",
+      "title": "company page post by ServiceNow ()",
+      "quote": "Hear from NVIDIA CEO Jensen Huang on why companies like ServiceNow have a built-in AI advantage \u2014 the software ServiceNow builds become the tools that customers' AI agents run on.",
+      "url": "https://www.linkedin.com/posts/servicenow_hear-from-nvidia-ceo-jensen-huang-on-why-activity-7432907860742742016-IU9e",
+      "tier": 1,
+      "days_before_conversion": 78,
+      "meta": {
+        "reactions": 1639
+      }
+    },
+    {
+      "id": "47d6f4d504778496",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Bhavin Shah (SVP & GM, Moveworks & AI)",
+      "quote": "Together we will bring agentic AI to every corner of the enterprise at a pace that wouldn\u2019t be possible on our own.",
+      "url": "https://www.linkedin.com/posts/bhavinnicholasshah_this-morning-servicenow-announced-that-it-activity-7304987841384636418-Adzo",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 5739
+      }
+    },
+    {
+      "id": "7e1153665d528857",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-29",
+      "title": "employee post by Bill McDermott (Chairman and CEO)",
+      "quote": "\u26a1Expanded partnerships with NVIDIA\u00a0to build out of the box, turn-key AI Agents leveraging their NIM Agents Blueprint.",
+      "url": "https://www.linkedin.com/posts/billrmcdermott_just-landed-in-santa-clara-after-an-incredible-ugcPost-7255647272971988992-VJ0Q",
+      "tier": 1,
+      "days_before_conversion": 307,
+      "meta": {
+        "reactions": 5077
+      }
+    },
+    {
+      "id": "43de849dfff2d726",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Amit Zavery (President, Chief Product Officer, and Chief Operating Officer)",
+      "quote": "Following closing, together with\u00a0Moveworks, ServiceNow \u2013 with thousands of AI agents already deployed \u2013 will continue to drive use of its agentic AI ServiceNow Platform to accelerate enterprise adoption and innovation across key growth areas including CRM.",
+      "url": "https://www.linkedin.com/posts/amitzavery_servicenow-to-acquire-moveworks-servicenow-activity-7304850671948705792-20bW",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 4070
+      }
+    },
+    {
+      "id": "629a1a17d8e98c58",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-14",
+      "title": "employee post by Kriti Jaiswal (Software Engineer)",
+      "quote": "- Core CS, GenAI, full stack, all structured so nothing is left as a gap",
+      "url": "https://www.linkedin.com/posts/kriti-jaiswal1-_in-that-interview-room-at-amazon-%F0%9D%99%A9%F0%9D%99%9D%F0%9D%99%9A-activity-7444221605188382720-oQU2",
+      "tier": 1,
+      "days_before_conversion": 48,
+      "meta": {
+        "reactions": 3742
+      }
+    },
+    {
+      "id": "a074113b1dc33dc2",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-03",
+      "title": "employee post by Kriti Jaiswal (Software Engineer)",
+      "quote": "1000+ students are doing the same thing right now through the DSA + Dev + GenAI Placement System and the results keep looking like this.",
+      "url": "https://www.linkedin.com/posts/kriti-jaiswal1-_your-junior-got-a-26-lpa-offer-last-month-activity-7450020075392360448-PAoU",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 3681
+      }
+    },
+    {
+      "id": "799075463bd1d610",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-26",
+      "title": "employee post by Bill McDermott (Chairman and CEO)",
+      "quote": "Read more on how with CRM + AI Agents ServiceNow is One of One:\u00a0https://lnkd.in/euknaUYj",
+      "url": "https://www.linkedin.com/posts/billrmcdermott_servicenows-latest-move-even-salesforce-activity-7296326115315335169-d_De",
+      "tier": 1,
+      "days_before_conversion": 310,
+      "meta": {
+        "reactions": 3615
+      }
+    },
+    {
+      "id": "67fb5f8f0caf654b",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-07",
+      "title": "employee post by Kriti Jaiswal (Software Engineer)",
+      "quote": "If you\u2019re not ready yet, you can also explore their structured programs (Full Stack, Data Analytics, GenAI):",
+      "url": "https://www.linkedin.com/posts/kriti-jaiswal1-_acciojob-acciojobreview-acciojobscam-activity-7455461182548856832-Lnnv",
+      "tier": 1,
+      "days_before_conversion": 25,
+      "meta": {
+        "reactions": 3403
+      }
+    },
+    {
+      "id": "fb5c346b630aa3a2",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Bill McDermott (Chairman and CEO)",
+      "quote": "We\u2019re entering into a new paradigm of Enterprise Computing with Xanadu\u00a0ServiceNow's\u00a0BIGGEST GenAI release of all time\u00a0\ud83d\udc4f\ud83d\udc4f\u00a0Let\u2019s #PutAIToWorkForPeople\u00a0\ud83d\ude80",
+      "url": "https://www.linkedin.com/posts/billrmcdermott_putaitoworkforpeople-ugcPost-7241508446926249984-WdPQ",
+      "tier": 1,
+      "days_before_conversion": 309,
+      "meta": {
+        "reactions": 3210
+      }
+    },
+    {
+      "id": "016f152da73a525c",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-16",
+      "title": "employee post by Amit Zavery (President, Chief Product Officer, and Chief Operating Officer)",
+      "quote": "Together, ServiceNow and Moveworks will redefine the value of agentic AI at work, delivering a unified AI experience that empowers every employee and transforms every workflow.",
+      "url": "https://www.linkedin.com/posts/amitzavery_agenticai-businesstransformation-putaitoworkforpeople-activity-7406443228415270913-yC4d",
+      "tier": 1,
+      "days_before_conversion": 136,
+      "meta": {
+        "reactions": 3086
+      }
+    },
+    {
+      "id": "23c990d90162809a",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Bill McDermott (Chairman and CEO)",
+      "quote": "We can all have AI Agents on our side solving problems before we even know they exist \u2013 making the world work better for everyone.",
+      "url": "https://www.linkedin.com/posts/billrmcdermott_putaitoworkforpeople-ugcPost-7282468739692806144-6MJc",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 2796
+      }
+    },
+    {
+      "id": "3079676ba8add331",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-14",
+      "title": "employee post by Bill McDermott (Chairman and CEO)",
+      "quote": "In this agentic era the winners are the ones putting AI to work.",
+      "url": "https://www.linkedin.com/posts/billrmcdermott_know26-ugcPost-7455383136122716161-JsJj",
+      "tier": 1,
+      "days_before_conversion": 18,
+      "meta": {
+        "reactions": 2709
+      }
+    },
+    {
+      "id": "ad87c7a20e674898",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-12",
+      "title": "employee post by Amit Zavery (President, Chief Product Officer, and Chief Operating Officer)",
+      "quote": "This means we can create and deliver the future of agentic AI for the enterprise - faster, at greater scale, and with more intuitive experiences.",
+      "url": "https://www.linkedin.com/posts/amitzavery_enterpriseai-digitaltransformation-partnership-activity-7419377658305724416-oPX6",
+      "tier": 1,
+      "days_before_conversion": 109,
+      "meta": {
+        "reactions": 2582
+      }
+    },
+    {
+      "id": "0217d09c7cd449a3",
+      "slug": "servicenow",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-07-31",
+      "title": "Nir Gazit (Director of Product - AI Control Tower) mentions Devin",
+      "quote": "Remember Devin?",
+      "url": "https://www.linkedin.com/posts/nirga_everybody-is-talking-about-manus-ai-agent-ugcPost-7307394073760264193-Bi2L",
+      "tier": 1,
+      "days_before_conversion": 305,
+      "meta": {}
+    },
+    {
+      "id": "a362cfb64ec295d4",
+      "slug": "servicenow",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2026-05-06",
+      "title": "\n\tServiceNow Investor Relations \u2014 ServiceNow and Accenture launch forward deployed engineering program to scale agentic AI across the enterprise\n",
+      "quote": "* [### Skill Your Team Upskill your teams with scalable, role-based training designed to help you reach your digital transformation goals faster.](https://www.servicenow.com/university/skill-your-team.html)\n* [### Skilling Programs Explore skilling programs at ServiceNow University, including RiseUp",
+      "url": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-and-Accenture-launch-forward-deployed-engineering-program-to-scale-agentic-AI-across-the-enterprise/default.aspx",
+      "tier": 3,
+      "days_before_conversion": 26,
+      "meta": {
+        "si": "Accenture"
+      }
+    },
+    {
+      "id": "b9f3deab03431593",
+      "slug": "servicenow",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2026-02-22",
+      "title": "TCS and ServiceNow partner to accelerate large-scale AI adoption for enterprises ",
+      "quote": "* [Newsroom](https://www.tcs.com/who-we-are/newsroom)\n* Press Release\n\n# TCS and ServiceNow partner to accelerate large-scale AI adoption for enterprises\n\nTCS and ServiceNow partner to accelerate large-scale AI adoption for enterprises\n\nYou have these already downloaded\n\nWe have sent you a copy of t",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-servicenow-partner-accelerate-large-scale-ai-adoption-enterprises",
+      "tier": 3,
+      "days_before_conversion": 99,
+      "meta": {
+        "si": "TCS"
+      }
+    },
+    {
+      "id": "2188fb6e2a859f91",
+      "slug": "servicenow",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-10-29",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000305/erq3fy25.htm",
+      "tier": 1,
+      "days_before_conversion": 215,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "acb1c99f4f51a16c",
+      "slug": "servicenow",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-01-29",
+      "title": "10-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 123,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "e9ec43509c2e6a0e",
+      "slug": "servicenow",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-01-29",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 123,
+      "meta": {
+        "form": "10-K"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Amanda Grady",
+      "title": "Group Vice President & GM, AI Platform Security & AI Platform Foundations",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/amandagrady1"
+    },
+    {
+      "name": "Gal Kleinman",
+      "title": "Director of Machine Learning Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/gal-kleinman-16898384"
+    },
+    {
+      "name": "Campbell Webb",
+      "title": "Executive Vice President, Cloud Engineering and Support",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/campbellwebb"
+    },
+    {
+      "name": "Ranga Prasad Chenna",
+      "title": "Senior Director, Machine Learning Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-03-01",
+      "role": "technical_evaluator",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/ranga-prasad-chenna"
+    },
+    {
+      "name": "Ramon N.",
+      "title": "Field CTO | Enterprise AI Architect | Enabling End-to-End Business Transformation with ServiceNow",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2023-01-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/ramonneal"
+    },
+    {
+      "name": "Pat Casey",
+      "title": "Chief Technology Officer & EVP of DevOps",
+      "seniority": "CXO",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2020-08-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/pat-casey-535a661"
+    },
+    {
+      "name": "Bryon Jacob",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/bryon"
+    },
+    {
+      "name": "Wei Huang",
+      "title": "VP Engineering, AI Control Tower",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/wei-huang-64aa171"
+    },
+    {
+      "name": "Paul Wang",
+      "title": "Director Of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2012-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/paulwangseattle"
+    },
+    {
+      "name": "Josh Tyler",
+      "title": "VP, Engineering - Platform UX and AI",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/joshuatyler"
+    },
+    {
+      "name": "Alberto Alvarado",
+      "title": "Sr Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/axy108"
+    },
+    {
+      "name": "Mike Bimonte",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/mike-bimonte-a6b865"
+    },
+    {
+      "name": "Ashish Lahoti",
+      "title": "CTO | Chief Transformation Officer",
+      "seniority": "CXO",
+      "sub_department": "Organizational Change Management",
+      "start_date": "2024-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/ashish-lahoti-3914b31"
+    },
+    {
+      "name": "Yevgeny Dibrov",
+      "title": "SVP / GM Cybersecurity & Risk, ServiceNow",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "blocker",
+      "fit": 0.85,
+      "url": "https://www.linkedin.com/in/yevgenydibrov"
+    },
+    {
+      "name": "Ravi Varanasi",
+      "title": "Head of Engineering, Platform Security Core & Agentic AI Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/ravi-varanasi"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin: logo-page only, approximate date, no case study, no confirmed champion. The plausible story is a top-down agentic-AI mandate [fb5c346b630aa3a2][43de849dfff2d726] that pushed AI into software development, as the 10-K language shows [e9ec43509c2e6a0e]. ServiceNow already shipped a coding agent externally [41b85e6fe4fac893]. Engineering headcount still grew about 6.5% [043c8380b8ec56e3], so this looks like augmentation rather than replacement. The only direct Devin signal is a dismissive 'Remember Devin?' from the Director of Product, AI Control Tower [0217d09c7cd449a3]. New engineering and cloud leaders [fd68e2842843afd9][debef1184321e53a] are likely sponsors. Expect review from agentic-AI security heads [c2abb6c26b2f1d4b][1b544556d1611260]. Most posts are marketing noise.",
+    "top_signal_event_ids": [
+      "e9ec43509c2e6a0e",
+      "0217d09c7cd449a3",
+      "41b85e6fe4fac893",
+      "fd68e2842843afd9",
+      "debef1184321e53a",
+      "c2abb6c26b2f1d4b",
+      "043c8380b8ec56e3",
+      "fe14d061c05d7bbe"
+    ],
+    "buying_center_pattern": "Inferred only; none of this is confirmed. Likely champions are the Senior Director of Software Engineering and the EVP Cloud Engineering and Support, with the VP Engineering, AI Control Tower team aware of Devin. The likely signer is the CTO & EVP of DevOps. Technical evaluators would be the ML Engineering directors. Likely blockers are the Head of Engineering, Platform Security Core & Agentic AI Security; the SVP/GM Cybersecurity & Risk; and the Chief Ethics and Compliance Officer. Discount the GVP AI Platform Security role: its start date (2026-08) postdates conversion. Also discount the Field CTO and CIO-sales hires, which are customer-facing go-to-market roles, not internal buyers.",
+    "approach_order": [
+      "Senior Director of Software Engineering",
+      "EVP Cloud Engineering and Support",
+      "Director of Machine Learning Engineering",
+      "Head of Agentic AI Security",
+      "CTO & EVP of DevOps"
+    ],
+    "lookalike_hint": "A large enterprise software vendor would show several precursors: a CEO-driven agentic-AI narrative, and its own coding or build agent shipped to customers. Its filings would pair AI with software development, and engineering headcount would still grow mid-single digits. Expect a cluster of new AI/ML engineering directors and a dedicated agentic-AI security leader hired within about 12 months, plus test-automation and SRE toil language in job posts."
+  },
+  "credits": 4.0,
+  "errors": []
+}

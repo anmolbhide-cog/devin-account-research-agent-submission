@@ -1,0 +1,674 @@
+{
+ "outreach_id": "33a0e6ff0d68",
+ "domain": "ford.com",
+ "account": {
+  "name": "Ford Motor Company",
+  "domain": "ford.com"
+ },
+ "rep": "admin",
+ "channel": "linkedin",
+ "mode": "dry_run",
+ "requested_dry_run": true,
+ "guard": {
+  "ok": false,
+  "reason": "HEYREACH_API_KEY is not set"
+ },
+ "created_at": "2026-10-10T20:14:28.634854Z",
+ "updated_at": "2026-10-10T20:14:30+00:00",
+ "run_id": "93f680695c09a855",
+ "research_source": "store",
+ "plan_generated_at": "2026-10-10T19:41:58+00:00",
+ "summary": "Ford is actively replacing legacy mainframe systems: COSMOS is moving six mainframe inventory applications to Java on GCP, and a new Principal AI Architect role is scoped to make legacy and mainframe systems ready for agentic change. Devin can do the translation and parity testing work inside that program. Start by asking Priya for an intro to Hadi and Suresh, and Elena for Madhu and Kishore; hold on Parshuram until Sam Patel confirms his sequence status.",
+ "why_now": [
+  {
+   "text": "Modernization program: Job post 'Software Engineering Manager' mentions mainframe. Named program COSMOS 'replaces six legacy mainframe applications with a cloud-native solution built on Java and GCP', specific, current migration.",
+   "url": "https://in.indeed.com/viewjob?jk=05570818674eb432",
+   "date": "2026-09-30"
+  },
+  {
+   "text": "Developer experience or platform org: Parshuram Limaye is SVP - Global Head of Cloud Transformation, SRE and Developer Experience (started 2023-09-01). \"SVP - Global Head of Cloud Transformation, SRE and Developer Experience\" is a named DevEx leader who also owns cloud migration.",
+   "url": "https://www.linkedin.com/in/parshuramlimaye",
+   "date": "2023-09-01"
+  },
+  {
+   "text": "AI coding tools required in jobs: Job post 'Platform Engineering Engineer 3' mentions Cursor. Platform engineering post expects 'AI coding assistants (Claude Code, Copilot, Cursor) integrated into IaC/pipeline workflows'.",
+   "url": "https://in.indeed.com/viewjob?jk=b12d78338f47c571",
+   "date": "2026-10-05"
+  }
+ ],
+ "signals": [
+  {
+   "cls": "modernization_program",
+   "claim": "Modernization program: Job post 'Software Engineering Manager' mentions mainframe. Named program COSMOS 'replaces six legacy mainframe applications with a cloud-native solution built on Java and GCP'—specific, current migration.",
+   "url": "https://in.indeed.com/viewjob?jk=05570818674eb432"
+  },
+  {
+   "cls": "devex_platform_org",
+   "claim": "Developer experience or platform org: Parshuram Limaye is SVP - Global Head of Cloud Transformation, SRE and Developer Experience (started 2023-09-01). \"SVP - Global Head of Cloud Transformation, SRE and Developer Experience\" is a named DevEx leader who also owns cloud migration.",
+   "url": "https://www.linkedin.com/in/parshuramlimaye"
+  },
+  {
+   "cls": "modernization_program",
+   "claim": "Modernization program: Job post 'Principal AI Architect' mentions mainframe. Role guides 'modernization of legacy, mainframe, on-premises' systems to support 'AI-assisted and agentic change safely'—explicit agentic modernization intent.",
+   "url": "https://www.indeed.com/viewjob?jk=88e6c38248b39ab6"
+  }
+ ],
+ "contacts": [
+  {
+   "contact_id": "2266543",
+   "name": "Hadi Saab",
+   "title": "Sr. Director, Enterprise AI Transformation Management",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/hadisaab",
+   "email": "hsaab3@ford.com",
+   "photo": "/faces/0712603fc1240b20.jpg",
+   "route": {
+    "type": "warm",
+    "strength": "medium",
+    "via_name": "Priya Raghunathan",
+    "via_linkedin": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+    "through_rep": {
+     "rep": "anmol",
+     "name": "Anmol"
+    }
+   },
+   "next_step": "No outreach on record yet (only internal notes). Ask Priya for the intro first, then email Hadi if it stalls.",
+   "signal_cls": "modernization_program",
+   "message": "Hi Hadi, Ford's AI Architect posting talks about making mainframe systems ready for agentic change, and COSMOS is moving six mainframe apps to Java on GCP. I'm at Cognition, which makes Devin. Devin translates legacy logic into Java and writes parity tests. Open to comparing notes?",
+   "note": "Hi Hadi, Ford's AI Architect posting talks about making mainframe systems ready for agentic change, and COSMOS is moving six mainframe apps to Java on GCP. I'm at Cognition, which makes Devin. Devin translates legacy logic into Java and writes parity tests. Open to comparing notes?",
+   "draft_id": "2a462e5b4d0c6903",
+   "checks": {
+    "no_em_dash": {
+     "passed": true,
+     "detail": ""
+    },
+    "banned_words": {
+     "passed": true,
+     "detail": ""
+    },
+    "length_by_format": {
+     "passed": true,
+     "detail": "46 words, 4 sentences, 282 chars"
+    },
+    "subject_rules": {
+     "passed": true,
+     "detail": "n/a for linkedin_message"
+    },
+    "one_question_max": {
+     "passed": true,
+     "detail": "1 question(s)"
+    },
+    "no_meeting_ask_first_touch": {
+     "passed": true,
+     "detail": ""
+    },
+    "citation_coverage": {
+     "passed": true,
+     "detail": "no claims recorded"
+    },
+    "no_customer_outside_kb": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_banned_claims": {
+     "passed": true,
+     "detail": ""
+    },
+    "offer_present": {
+     "passed": false,
+     "detail": "offer not mentioned in body"
+    },
+    "no_extra_links": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_pitch_in_note": {
+     "passed": true,
+     "detail": "n/a"
+    },
+    "voice_distance": {
+     "passed": true,
+     "detail": "no rep profile"
+    },
+    "genericity_judge": {
+     "passed": true,
+     "detail": "Cites Ford-specific details (the AI Architect posting, the COSMOS program moving six mainframe apps to Java on GCP), so swapping in another automaker would break the message."
+    }
+   },
+   "checks_passed": true,
+   "status": "dry_run",
+   "reason": "forced dry run",
+   "heyreach_lead_id": null,
+   "heyreach_list_id": null,
+   "sent_at": null,
+   "reply": null,
+   "replied_at": null,
+   "meeting_at": null,
+   "crm_proposal": null
+  },
+  {
+   "contact_id": "156625",
+   "name": "Suresh Kandula",
+   "title": "Chief Technology Officer, Integrated Services",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/nsk",
+   "email": "nkandula@ford.com",
+   "photo": "/faces/24c22dc8449e02bd.jpg",
+   "route": {
+    "type": "warm",
+    "strength": "medium",
+    "via_name": "Priya Raghunathan",
+    "via_linkedin": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+    "through_rep": {
+     "rep": "anmol",
+     "name": "Anmol"
+    }
+   },
+   "next_step": "No outreach on record yet. Ask Priya for the intro first, then email Suresh if it stalls.",
+   "signal_cls": "modernization_program",
+   "message": "Hi Suresh,\n\nCOSMOS replaces six mainframe inventory apps with Java on GCP. I work at Cognition. We built Devin, an autonomous AI engineer. Devin converts legacy logic into Java services. He also creates parity tests for engineers to review. Glad to connect.\n\nBest,\nAdmin",
+   "note": "Hi Suresh, COSMOS replaces six mainframe inventory apps with Java on GCP. I work at Cognition. We built Devin, an autonomous AI engineer. Devin converts legacy logic into Java services. He also creates parity tests for engineers to review. Glad to connect. Best, Admin",
+   "draft_id": "a9a4f5f8de71ff37",
+   "checks": {
+    "no_em_dash": {
+     "passed": true,
+     "detail": ""
+    },
+    "banned_words": {
+     "passed": true,
+     "detail": ""
+    },
+    "length_by_format": {
+     "passed": true,
+     "detail": "44 words, 6 sentences, 270 chars"
+    },
+    "subject_rules": {
+     "passed": true,
+     "detail": "n/a for linkedin_message"
+    },
+    "one_question_max": {
+     "passed": true,
+     "detail": "0 question(s)"
+    },
+    "no_meeting_ask_first_touch": {
+     "passed": true,
+     "detail": ""
+    },
+    "citation_coverage": {
+     "passed": true,
+     "detail": "no claims recorded"
+    },
+    "no_customer_outside_kb": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_banned_claims": {
+     "passed": true,
+     "detail": ""
+    },
+    "offer_present": {
+     "passed": false,
+     "detail": "offer not mentioned in body"
+    },
+    "no_extra_links": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_pitch_in_note": {
+     "passed": true,
+     "detail": "n/a"
+    },
+    "voice_distance": {
+     "passed": true,
+     "detail": "no rep profile"
+    },
+    "genericity_judge": {
+     "passed": true,
+     "detail": "The message names a specific Ford program (COSMOS replacing six mainframe inventory apps with Java on GCP), so swapping in another automaker would break it."
+    }
+   },
+   "checks_passed": true,
+   "status": "dry_run",
+   "reason": "forced dry run",
+   "heyreach_lead_id": null,
+   "heyreach_list_id": null,
+   "sent_at": null,
+   "reply": null,
+   "replied_at": null,
+   "meeting_at": null,
+   "crm_proposal": null
+  },
+  {
+   "contact_id": "15154851",
+   "name": "Parshuram Limaye",
+   "title": "SVP - Global Head of Cloud Transformation, SRE and Developer Experience",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/parshuramlimaye",
+   "email": "plimaye1@ford.com",
+   "photo": "/faces/63e60da65fb5e4a2.jpg",
+   "route": {
+    "type": "warm",
+    "strength": "medium",
+    "via_name": "Marcus Oyelaran",
+    "via_linkedin": "https://www.linkedin.com/in/marcus-oyelaran/",
+    "through_rep": {
+     "rep": "anmol",
+     "name": "Anmol"
+    }
+   },
+   "next_step": "Parshuram is in Sam Patel's sequence \"Q4 DevEx Leaders\" since 2026-10-02; check with Sam before you add a touch.",
+   "signal_cls": "modernization_program",
+   "message": null,
+   "note": null,
+   "draft_id": null,
+   "checks": {},
+   "checks_passed": null,
+   "status": "skipped",
+   "reason": "in Sam Patel's active sequence; check with them first",
+   "heyreach_lead_id": null,
+   "heyreach_list_id": null,
+   "sent_at": null,
+   "reply": null,
+   "replied_at": null,
+   "meeting_at": null,
+   "crm_proposal": null
+  },
+  {
+   "contact_id": "177266375",
+   "name": "Madhu Lokanath",
+   "title": "Director of AI Engineering",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/madhulokanath",
+   "email": "mlokanat@ford.com",
+   "photo": "/faces/aad3b8010ee4c3ad.jpg",
+   "route": {
+    "type": "warm",
+    "strength": "medium",
+    "via_name": "Elena Vasquez-Toro",
+    "via_linkedin": "https://www.linkedin.com/in/elenavasqueztoro/",
+    "through_rep": {
+     "rep": "anmol",
+     "name": "Anmol"
+    }
+   },
+   "next_step": "No outreach on record yet. Ask Elena for the intro first, then email Madhu if it stalls.",
+   "signal_cls": "modernization_program",
+   "message": "Hi Madhu, Ford's AI Architect posting talks about making mainframe systems safe for agentic change. I am at Cognition. Devin, our autonomous AI engineer, translates legacy logic to Java with parity tests and engineers review the PRs. Would like to connect. Regards, Admin",
+   "note": "Hi Madhu, Ford's AI Architect posting talks about making mainframe systems safe for agentic change. I am at Cognition. Devin, our autonomous AI engineer, translates legacy logic to Java with parity tests and engineers review the PRs. Would like to connect. Regards, Admin",
+   "draft_id": "ce1469c9655211cb",
+   "checks": {
+    "no_em_dash": {
+     "passed": true,
+     "detail": ""
+    },
+    "banned_words": {
+     "passed": true,
+     "detail": ""
+    },
+    "length_by_format": {
+     "passed": true,
+     "detail": "43 words, 4 sentences, 271 chars"
+    },
+    "subject_rules": {
+     "passed": true,
+     "detail": "n/a for linkedin_message"
+    },
+    "one_question_max": {
+     "passed": true,
+     "detail": "0 question(s)"
+    },
+    "no_meeting_ask_first_touch": {
+     "passed": true,
+     "detail": ""
+    },
+    "citation_coverage": {
+     "passed": true,
+     "detail": "no claims recorded"
+    },
+    "no_customer_outside_kb": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_banned_claims": {
+     "passed": true,
+     "detail": ""
+    },
+    "offer_present": {
+     "passed": false,
+     "detail": "offer not mentioned in body"
+    },
+    "no_extra_links": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_pitch_in_note": {
+     "passed": true,
+     "detail": "n/a"
+    },
+    "voice_distance": {
+     "passed": true,
+     "detail": "no rep profile"
+    },
+    "genericity_judge": {
+     "passed": true,
+     "detail": "The message cites Ford's specific AI Architect posting and names the recipient Madhu, so swapping in another automaker would break its meaning."
+    }
+   },
+   "checks_passed": true,
+   "status": "dry_run",
+   "reason": "forced dry run",
+   "heyreach_lead_id": null,
+   "heyreach_list_id": null,
+   "sent_at": null,
+   "reply": null,
+   "replied_at": null,
+   "meeting_at": null,
+   "crm_proposal": null
+  },
+  {
+   "contact_id": "15155257",
+   "name": "Kishore Sayee",
+   "title": "Director - Enterprise Cloud Architecture",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/kishoresayee",
+   "email": "ksayee@ford.com",
+   "photo": "/faces/de84372145193acc.jpg",
+   "route": {
+    "type": "warm",
+    "strength": "medium",
+    "via_name": "Elena Vasquez-Toro",
+    "via_linkedin": "https://www.linkedin.com/in/elenavasqueztoro/",
+    "through_rep": {
+     "rep": "anmol",
+     "name": "Anmol"
+    }
+   },
+   "next_step": "Emailed 2 times and called 1 time in Aug, no reply. Go through Elena for a warm intro instead of another cold email.",
+   "signal_cls": "modernization_program",
+   "message": "Hi Kishore,\n\nCOSMOS is moving six mainframe apps to Java on GCP. I’m at Cognition. Devin, our autonomous AI engineer, translates legacy logic into Java services and adds parity tests that architects can check against the target design.\n\nBest,\nAdmin",
+   "note": "Hi Kishore, COSMOS is moving six mainframe apps to Java on GCP. I’m at Cognition. Devin, our autonomous AI engineer, translates legacy logic into Java services and adds parity tests that architects can check against the target design. Best, Admin",
+   "draft_id": "d54bbb3e4b76269e",
+   "checks": {
+    "no_em_dash": {
+     "passed": true,
+     "detail": ""
+    },
+    "banned_words": {
+     "passed": true,
+     "detail": ""
+    },
+    "length_by_format": {
+     "passed": true,
+     "detail": "40 words, 3 sentences, 248 chars"
+    },
+    "subject_rules": {
+     "passed": true,
+     "detail": "n/a for linkedin_message"
+    },
+    "one_question_max": {
+     "passed": true,
+     "detail": "0 question(s)"
+    },
+    "no_meeting_ask_first_touch": {
+     "passed": true,
+     "detail": ""
+    },
+    "citation_coverage": {
+     "passed": true,
+     "detail": "no claims recorded"
+    },
+    "no_customer_outside_kb": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_banned_claims": {
+     "passed": true,
+     "detail": ""
+    },
+    "offer_present": {
+     "passed": false,
+     "detail": "offer not mentioned in body"
+    },
+    "no_extra_links": {
+     "passed": true,
+     "detail": ""
+    },
+    "no_pitch_in_note": {
+     "passed": true,
+     "detail": "n/a"
+    },
+    "voice_distance": {
+     "passed": true,
+     "detail": "no rep profile"
+    },
+    "genericity_judge": {
+     "passed": true,
+     "detail": "Names specific details like the COSMOS program, six mainframe apps, and a Java on GCP migration, so swapping in another automaker would not fit."
+    }
+   },
+   "checks_passed": true,
+   "status": "dry_run",
+   "reason": "forced dry run",
+   "heyreach_lead_id": null,
+   "heyreach_list_id": null,
+   "sent_at": null,
+   "reply": null,
+   "replied_at": null,
+   "meeting_at": null,
+   "crm_proposal": null
+  }
+ ],
+ "todos": [
+  {
+   "contact_id": "2266543",
+   "for": "Hadi Saab",
+   "via_name": "Priya Raghunathan",
+   "via_linkedin": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+   "through_rep": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "kind": "intro_request",
+   "body": "Hi Priya,\nI am Admin at Cognition, a colleague of Anmol.\nWould you be open to introducing me to Hadi Saab?\nHere is a blurb you could forward:\n\nAdmin at Cognition works with teams on mainframe-to-cloud migrations like COSMOS.\nDevin, their autonomous AI engineer, translates legacy logic into Java and writes parity tests.\n\nThanks either way.\nAdmin",
+   "ask": "Ask Anmol to connect you with Priya, then ask Priya for a short intro to Hadi Saab (Sr. Director, Enterprise AI Transformation Management).",
+   "status": "todo",
+   "why": "intro requests go to the rep, never to the connector automatically"
+  },
+  {
+   "contact_id": "156625",
+   "for": "Suresh Kandula",
+   "via_name": "Priya Raghunathan",
+   "via_linkedin": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+   "through_rep": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "kind": "intro_request",
+   "body": "Hi Priya, Admin here from Cognition. I work with Anmol. Could you introduce me to Suresh Kandula? Here's a blurb you could forward:\n\nAdmin at Cognition helps teams move mainframe applications to Java on cloud, as COSMOS is doing.\nDevin, their autonomous AI engineer, handles translation and parity testing for engineers to review.\n\nThanks.\nAdmin",
+   "ask": "Ask Anmol to connect you with Priya, then ask Priya for a short intro to Suresh Kandula (Chief Technology Officer, Integrated Services).",
+   "status": "todo",
+   "why": "intro requests go to the rep, never to the connector automatically"
+  },
+  {
+   "contact_id": "15154851",
+   "for": "Parshuram Limaye",
+   "via_name": "Marcus Oyelaran",
+   "via_linkedin": "https://www.linkedin.com/in/marcus-oyelaran/",
+   "through_rep": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "kind": "intro_request",
+   "body": "Hi Marcus,\n\nI am Admin at Cognition, a colleague of Anmol. Would you be open to introducing me to Parshuram Limaye? Here is a short blurb to forward:\n\nI am Admin at Cognition. I work with cloud and DevEx teams on mainframe-to-Java migrations. Devin is our autonomous AI engineer. He opens migration PRs and adds parity tests for review.\n\nThanks.\nAdmin",
+   "ask": "Ask Anmol to connect you with Marcus, then ask Marcus for a short intro to Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience).",
+   "status": "todo",
+   "why": "intro requests go to the rep, never to the connector automatically"
+  },
+  {
+   "contact_id": "177266375",
+   "for": "Madhu Lokanath",
+   "via_name": "Elena Vasquez-Toro",
+   "via_linkedin": "https://www.linkedin.com/in/elenavasqueztoro/",
+   "through_rep": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "kind": "intro_request",
+   "body": "Hi Elena,\n\nI am Admin at Cognition. I work with Anmol. Would you be open to introducing me to Madhu Lokanath? Here is a short blurb you can forward:\n\nAdmin at Cognition helps engineering teams modernize legacy and mainframe code. Devin, the autonomous AI engineer, writes migration PRs and parity tests for review.\n\nThanks,\nAdmin",
+   "ask": "Ask Anmol to connect you with Elena, then ask Elena for a short intro to Madhu Lokanath (Director of AI Engineering).",
+   "status": "todo",
+   "why": "intro requests go to the rep, never to the connector automatically"
+  },
+  {
+   "contact_id": "15155257",
+   "for": "Kishore Sayee",
+   "via_name": "Elena Vasquez-Toro",
+   "via_linkedin": "https://www.linkedin.com/in/elenavasqueztoro/",
+   "through_rep": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "kind": "intro_request",
+   "body": "Hi Elena, I'm Admin at Cognition, a colleague of Anmol's. Would you consider introducing me to Kishore Sayee? A blurb to forward:\n\nAdmin at Cognition works with cloud architecture teams on mainframe-to-GCP migrations like COSMOS.\nDevin, their autonomous AI engineer, translates legacy logic into Java and writes parity tests.\n\nThank you.\nAdmin",
+   "ask": "Ask Anmol to connect you with Elena, then ask Elena for a short intro to Kishore Sayee (Director - Enterprise Cloud Architecture).",
+   "status": "todo",
+   "why": "intro requests go to the rep, never to the connector automatically"
+  }
+ ],
+ "heyreach": {
+  "calls": [
+   {
+    "path": "/list/CreateEmptyList",
+    "dry_run": true,
+    "payload": {
+     "name": "ARA Ford Motor Company admin 2026-10-10",
+     "type": "USER_LIST"
+    },
+    "reason": "forced dry run"
+   },
+   {
+    "path": "/list/AddLeadsToListV2",
+    "dry_run": true,
+    "payload": {
+     "listId": "<new list id>",
+     "leads": [
+      {
+       "firstName": "Hadi",
+       "lastName": "Saab",
+       "profileUrl": "https://www.linkedin.com/in/hadisaab",
+       "emailAddress": "hsaab3@ford.com",
+       "companyName": "Ford Motor Company",
+       "position": "Sr. Director, Enterprise AI Transformation Management",
+       "customUserFields": [
+        {
+         "name": "ara_message",
+         "value": "Hi Hadi, Ford's AI Architect posting talks about making mainframe systems ready for agentic change, and COSMOS is moving six mainframe apps to Java on GCP. I'm at Cognition, which makes Devin. Devin translates legacy logic into Java and writes parity tests. Open to comparing notes?"
+        },
+        {
+         "name": "ara_note",
+         "value": "Hi Hadi, Ford's AI Architect posting talks about making mainframe systems ready for agentic change, and COSMOS is moving six mainframe apps to Java on GCP. I'm at Cognition, which makes Devin. Devin translates legacy logic into Java and writes parity tests. Open to comparing notes?"
+        },
+        {
+         "name": "ara_outreach_id",
+         "value": "33a0e6ff0d68"
+        },
+        {
+         "name": "ara_contact_id",
+         "value": "2266543"
+        }
+       ]
+      },
+      {
+       "firstName": "Suresh",
+       "lastName": "Kandula",
+       "profileUrl": "https://www.linkedin.com/in/nsk",
+       "emailAddress": "nkandula@ford.com",
+       "companyName": "Ford Motor Company",
+       "position": "Chief Technology Officer, Integrated Services",
+       "customUserFields": [
+        {
+         "name": "ara_message",
+         "value": "Hi Suresh,\n\nCOSMOS replaces six mainframe inventory apps with Java on GCP. I work at Cognition. We built Devin, an autonomous AI engineer. Devin converts legacy logic into Java services. He also creates parity tests for engineers to review. Glad to connect.\n\nBest,\nAdmin"
+        },
+        {
+         "name": "ara_note",
+         "value": "Hi Suresh, COSMOS replaces six mainframe inventory apps with Java on GCP. I work at Cognition. We built Devin, an autonomous AI engineer. Devin converts legacy logic into Java services. He also creates parity tests for engineers to review. Glad to connect. Best, Admin"
+        },
+        {
+         "name": "ara_outreach_id",
+         "value": "33a0e6ff0d68"
+        },
+        {
+         "name": "ara_contact_id",
+         "value": "156625"
+        }
+       ]
+      },
+      {
+       "firstName": "Madhu",
+       "lastName": "Lokanath",
+       "profileUrl": "https://www.linkedin.com/in/madhulokanath",
+       "emailAddress": "mlokanat@ford.com",
+       "companyName": "Ford Motor Company",
+       "position": "Director of AI Engineering",
+       "customUserFields": [
+        {
+         "name": "ara_message",
+         "value": "Hi Madhu, Ford's AI Architect posting talks about making mainframe systems safe for agentic change. I am at Cognition. Devin, our autonomous AI engineer, translates legacy logic to Java with parity tests and engineers review the PRs. Would like to connect. Regards, Admin"
+        },
+        {
+         "name": "ara_note",
+         "value": "Hi Madhu, Ford's AI Architect posting talks about making mainframe systems safe for agentic change. I am at Cognition. Devin, our autonomous AI engineer, translates legacy logic to Java with parity tests and engineers review the PRs. Would like to connect. Regards, Admin"
+        },
+        {
+         "name": "ara_outreach_id",
+         "value": "33a0e6ff0d68"
+        },
+        {
+         "name": "ara_contact_id",
+         "value": "177266375"
+        }
+       ]
+      },
+      {
+       "firstName": "Kishore",
+       "lastName": "Sayee",
+       "profileUrl": "https://www.linkedin.com/in/kishoresayee",
+       "emailAddress": "ksayee@ford.com",
+       "companyName": "Ford Motor Company",
+       "position": "Director - Enterprise Cloud Architecture",
+       "customUserFields": [
+        {
+         "name": "ara_message",
+         "value": "Hi Kishore,\n\nCOSMOS is moving six mainframe apps to Java on GCP. I’m at Cognition. Devin, our autonomous AI engineer, translates legacy logic into Java services and adds parity tests that architects can check against the target design.\n\nBest,\nAdmin"
+        },
+        {
+         "name": "ara_note",
+         "value": "Hi Kishore, COSMOS is moving six mainframe apps to Java on GCP. I’m at Cognition. Devin, our autonomous AI engineer, translates legacy logic into Java services and adds parity tests that architects can check against the target design. Best, Admin"
+        },
+        {
+         "name": "ara_outreach_id",
+         "value": "33a0e6ff0d68"
+        },
+        {
+         "name": "ara_contact_id",
+         "value": "15155257"
+        }
+       ]
+      }
+     ]
+    },
+    "reason": "forced dry run"
+   }
+  ],
+  "list_id": null,
+  "campaign_id": null,
+  "linkedin_account_id": null,
+  "note": "no campaign id: leads are in the list; attach the list to a running campaign in HeyReach"
+ },
+ "counts": {
+  "targets": 5,
+  "dry_run": 4,
+  "skipped": 1
+ }
+}

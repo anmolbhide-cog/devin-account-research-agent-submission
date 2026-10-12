@@ -1,0 +1,936 @@
+{
+  "slug": "wpp",
+  "name": "WPP Enterprise Solutions",
+  "domain": "wpp.com",
+  "industry": "professional services",
+  "industry_crustdata": "Advertising Services",
+  "employee_range": "10001+",
+  "company_id": 1074763,
+  "conversion_date": "2026-05-01",
+  "window_start": "2025-05-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "b565ba9daacb3797",
+      "slug": "wpp",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-04-27",
+      "title": "Headcount 54894 -> 58150 (+5.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 4,
+      "meta": {
+        "pct": 5.9
+      }
+    },
+    {
+      "id": "56ace792ae17567a",
+      "slug": "wpp",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 315 -> 461 (+46.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "function": "Engineering",
+        "pct": 46.3
+      }
+    },
+    {
+      "id": "74cd43e29c07fc13",
+      "slug": "wpp",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 718 -> 771 (+7.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 181,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 7.4
+      }
+    },
+    {
+      "id": "de38508606a5fe7d",
+      "slug": "wpp",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Alistair Bastian: CTO, Data and Technology Solutions",
+      "quote": "CTO, Data and Technology Solutions",
+      "url": "https://www.linkedin.com/in/ajbastian",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Data Engineering & Operations"
+      }
+    },
+    {
+      "id": "e43987be98110259",
+      "slug": "wpp",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Sheetal Thaker: Ai Delivery Director (WPP Open)",
+      "quote": "Ai Delivery Director (WPP Open)",
+      "url": "https://www.linkedin.com/in/sheetal-thaker",
+      "tier": 2,
+      "days_before_conversion": 30,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "eb1500e9a55b9ba8",
+      "slug": "wpp",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Daniel Watkins: CIO Business Platforms and Corporate",
+      "quote": "CIO Business Platforms and Corporate",
+      "url": "https://www.linkedin.com/in/danieljwatkins",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "7d453c646d9c58fc",
+      "slug": "wpp",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Anthony Hamelle: Global Chief AI Officer WPP | Ford",
+      "quote": "Global Chief AI Officer WPP | Ford",
+      "url": "https://www.linkedin.com/in/anthonyhamelle",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "9776f013cae6870e",
+      "slug": "wpp",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Mike Weiss: Interim Transformation Director, Technology Finance",
+      "quote": "Interim Transformation Director, Technology Finance",
+      "url": "https://www.linkedin.com/in/mike-weiss-a2259327",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3e6ad552042af1d2",
+      "slug": "wpp",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Alex Steer: Chief Data Officer, WPP Data & Technology Solutions",
+      "quote": "Chief Data Officer, WPP Data & Technology Solutions",
+      "url": "https://www.linkedin.com/in/alexsteer",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Data Engineering & Operations"
+      }
+    },
+    {
+      "id": "0262bb2c384a9d9f",
+      "slug": "wpp",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Chris Fry: Deputy CIO, Technology Operations",
+      "quote": "Deputy CIO, Technology Operations",
+      "url": "https://www.linkedin.com/in/chrishfry",
+      "tier": 2,
+      "days_before_conversion": 89,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "51b4840d39441478",
+      "slug": "wpp",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Olivia Zhang: Global Enterprise AI Programme Director",
+      "quote": "Global Enterprise AI Programme Director",
+      "url": "https://www.linkedin.com/in/olivia-zhang-aca",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "4074cfb3f28bf223",
+      "slug": "wpp",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Joel Blackmore: Product Director - WPP Open (AI Marketing Platform)",
+      "quote": "Product Director - WPP Open (AI Marketing Platform)",
+      "url": "https://www.linkedin.com/in/joelblackmore",
+      "tier": 2,
+      "days_before_conversion": 334,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "df02238081769dae",
+      "slug": "wpp",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Adrian Jackson: Chief Procurement, Real Estate and Workplace Services Officer",
+      "quote": "Chief Procurement, Real Estate and Workplace Services Officer",
+      "url": "https://www.linkedin.com/in/adrian-jackson-8063b88",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "727a2efb7dcf09a1",
+      "slug": "wpp",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-05-10",
+      "title": "Job post: Automation QA Engineer(Playwright)",
+      "quote": "of complex web applications Knowledge of Playwright + JavaScript/TypeScript Experience in implementing and maintaining test automation frameworks Knowledge of CI/CD tooling, such as Gitlab CI Knowledge and experience in API testing (Postman or any other similar tool) Ability to lead testing activities during Sprint/ Release Strong analytical and problem-solving skills Detail-oriented with a keen eye for identifying issues and inconsistencies.",
+      "url": "https://www.linkedin.com/jobs/view/4225408466",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "4479c4ea3856aaff",
+      "slug": "wpp",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-05-10",
+      "title": "Job post: Automation QA Engineer(Playwright)",
+      "quote": "of complex web applications Knowledge of Playwright + JavaScript/TypeScript Experience in implementing and maintaining test automation frameworks Knowledge of CI/CD tooling, such as Gitlab CI Knowledge and experience in API testing (Postman or any other similar tool) Ability to lead testing activities during Sprint/ Release Strong analytical and problem-solving skills Detail-oriented with a keen eye for identifying issues and inconsistencies.",
+      "url": "https://www.linkedin.com/jobs/view/4225408466",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "9b000a759834b974",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-05-28",
+      "title": "Job post: Sr Manager - Finance Operations (P2P/O2C)- India",
+      "quote": "We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company \u2013 powered by exceptional talent and our agentic marketing platform, WPP Open, to help our clients navigate change, capture opportunity and deliver transformational growth.",
+      "url": "https://job-boards.greenhouse.io/wpp/jobs/7717464002",
+      "tier": 1,
+      "days_before_conversion": 338,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "765b950577602d5d",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-15",
+      "title": "company page post by WPP ()",
+      "quote": "With WPP Open Pro, you work directly with AI agents to get instant insights into your audience, competitors and market.",
+      "url": "https://www.linkedin.com/posts/wpp_wpp-open-pro-empowering-brands-to-plan-ugcPost-7393663755617972225-1VPq",
+      "tier": 1,
+      "days_before_conversion": 167,
+      "meta": {
+        "reactions": 622
+      }
+    },
+    {
+      "id": "b583c7c52ac8e799",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-14",
+      "title": "company page post by WPP ()",
+      "quote": "Powered by exceptional talent and\u202fWPP Open,\u00a0our pioneering\u00a0agentic marketing platform, we operationalise AI at scale to help clients navigate change and optimise their marketing investment.",
+      "url": "https://www.linkedin.com/posts/wpp_wpp-is-the-trusted-growth-partner-for-the-ugcPost-7432710404486713344-BAFE",
+      "tier": 1,
+      "days_before_conversion": 48,
+      "meta": {
+        "reactions": 428
+      }
+    },
+    {
+      "id": "54e655945a8e3f33",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-13",
+      "title": "company page post by WPP ()",
+      "quote": "WPP\u2019s Amelia Gandar and her team are behind some the agentic solutions that encode the best of WPP's domain expertise \u2013 now curated as Super Agents in the new Agent Hub, available company\u2011wide.",
+      "url": "https://www.linkedin.com/posts/wpp_agent-hub-was-made-possible-by-agent-builder-ugcPost-7415384859092983809-p7UE",
+      "tier": 1,
+      "days_before_conversion": 108,
+      "meta": {
+        "reactions": 393
+      }
+    },
+    {
+      "id": "8f0c872f66b22d4c",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by WPP ()",
+      "quote": "\ud83d\udd39 Designing AI agents with David Bartram - Shaw \u2192 https://lnkd.in/e9KfmGwg",
+      "url": "https://www.linkedin.com/posts/wpp_googlecloudnext-googlecloudnext-ugcPost-7315786038143062017-Kvse",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "reactions": 358
+      }
+    },
+    {
+      "id": "9e5978de1c4be2ce",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by WPP ()",
+      "quote": "Peter highlighted how integrating tools like Google's Generative AI models into WPP Open, our AI-enabled marketing platform, is unlocking unprecedented creative potential.",
+      "url": "https://www.linkedin.com/posts/wpp_londonsummit2025-googlecloud-wpp-activity-7350917739617656834-l8hf",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 345
+      }
+    },
+    {
+      "id": "86e43b1bb5ffec0a",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by WPP ()",
+      "quote": "This week at NVIDIA GTC, Boston Dynamics presented our research into how their latest-generation Atlas robot could be used to transform the future of content production, while also exploring how NVIDIA Cosmos\u2122, a generative AI platform for robotic systems, enables synthetic training data to help robots navigate production shoots.",
+      "url": "https://www.linkedin.com/posts/wpp_gtc25-ugcPost-7308864801374433280-8ZQR",
+      "tier": 1,
+      "days_before_conversion": 262,
+      "meta": {
+        "reactions": 280
+      }
+    },
+    {
+      "id": "c5cded2e153220a1",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-13",
+      "title": "company page post by WPP ()",
+      "quote": "At WPP, our AI agents are built to remove friction and unlock new possibilities.",
+      "url": "https://www.linkedin.com/posts/wpp_wpp-launches-agent-hub-on-wpp-open-ugcPost-7419775824611975168-e0O9",
+      "tier": 1,
+      "days_before_conversion": 77,
+      "meta": {
+        "reactions": 280
+      }
+    },
+    {
+      "id": "135b77d114121791",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-13",
+      "title": "company page post by WPP ()",
+      "quote": "Stephan Pretorius explains why, in the \u201cYear of Agentic Marketing,\u201d rigorous verification on WPP Open\u2019s Agent Hub is essential.",
+      "url": "https://www.linkedin.com/posts/wpp_weve-moved-from-prompting-ai-for-content-ugcPost-7427315425853538304-cQT0",
+      "tier": 1,
+      "days_before_conversion": 49,
+      "meta": {
+        "reactions": 209
+      }
+    },
+    {
+      "id": "cd9fc4e87b9beb39",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-05",
+      "title": "company page post by WPP ()",
+      "quote": "He also explores the importance of responsible deployment and the effective management of AI agents at scale.",
+      "url": "https://www.linkedin.com/posts/wpp_wpps-chief-ai-officer-daniel-hulme-sits-activity-7318281703087591424-hGu1",
+      "tier": 1,
+      "days_before_conversion": 238,
+      "meta": {
+        "reactions": 183
+      }
+    },
+    {
+      "id": "e9d03f9f4f024eca",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-04",
+      "title": "company page post by WPP ()",
+      "quote": "What does the 'agentic agency' mean for your business?",
+      "url": "https://www.linkedin.com/posts/wpp_wpp-cto-stephan-pretorius-on-the-agentic-activity-7419384496480755712-IEn5",
+      "tier": 1,
+      "days_before_conversion": 86,
+      "meta": {
+        "reactions": 182
+      }
+    },
+    {
+      "id": "221f168b54a39d98",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-16",
+      "title": "company page post by WPP ()",
+      "quote": "WPP Open lets our people build agentic teams that multiply their impact.",
+      "url": "https://www.linkedin.com/posts/wpp_ai-in-the-life-matt-kissane-ugcPost-7382050504228491264-4Sm4",
+      "tier": 1,
+      "days_before_conversion": 197,
+      "meta": {
+        "reactions": 158
+      }
+    },
+    {
+      "id": "c9346fc6391ab39b",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "company page post by WPP ()",
+      "quote": "Peter Gordon, Global Chief Innovation Officer, WPP Open, will join senior Google Cloud and DeepMind executives to share how WPP is leveraging Google\u2019s GenAI models through Creative Studio and Canvas on WPP Open as an application layer.",
+      "url": "https://www.linkedin.com/posts/wpp_londonsummit2025-activity-7348640182297939968-FXdN",
+      "tier": 1,
+      "days_before_conversion": 270,
+      "meta": {
+        "reactions": 155
+      }
+    },
+    {
+      "id": "1da4c94ca67b7bd6",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-14",
+      "title": "employee post by Cindy Rose OBE (Chief Executive Officer)",
+      "quote": "We\u2019re becoming one company, organised into four operating units across four regions, all powered by WPP Open, our pioneering agentic marketing platform.",
+      "url": "https://www.linkedin.com/posts/cindy-rose_wpp-leadership-ai-ugcPost-7432833123643691008-DU6Z",
+      "tier": 1,
+      "days_before_conversion": 48,
+      "meta": {
+        "reactions": 2598
+      }
+    },
+    {
+      "id": "a3cddb18a68efc9b",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-17",
+      "title": "employee post by Cindy Rose OBE (Chief Executive Officer)",
+      "quote": "It means agentic AI workflows that streamline everything from content creation with Adobe Firefly Foundry to media activation, ensuring every campaign is not only on-brand but also delivering maximum impact.",
+      "url": "https://www.linkedin.com/posts/cindy-rose_wpp-adobe-ugcPost-7432079836355117056-W4V5",
+      "tier": 1,
+      "days_before_conversion": 45,
+      "meta": {
+        "reactions": 2154
+      }
+    },
+    {
+      "id": "616ee223525035e8",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Stephan Pretorius (Chief Technology Officer)",
+      "quote": "#WPPOpen #WPPAI #agents #agentic #transforminghowwecreate",
+      "url": "https://www.linkedin.com/posts/stephanpretorius_wppopen-wppopen-wppai-activity-7338151652832468993-AHKc",
+      "tier": 1,
+      "days_before_conversion": 263,
+      "meta": {
+        "reactions": 1290
+      }
+    },
+    {
+      "id": "13ea207874413dba",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Stephan Pretorius (Chief Technology Officer)",
+      "quote": "#WPP #AI #GenAI #TransformingHowWeCreate",
+      "url": "https://www.linkedin.com/posts/stephanpretorius_wpp-ai-genai-ugcPost-7302832193905549312-bjND",
+      "tier": 1,
+      "days_before_conversion": 263,
+      "meta": {
+        "reactions": 1285
+      }
+    },
+    {
+      "id": "366efb2c83039a6d",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-16",
+      "title": "employee post by Cindy Rose OBE (Chief Executive Officer)",
+      "quote": "Our pioneering agentic marketing platform WPP\u00a0Open brings together all of our capabilities into one integrated, end-to-end ecosystem.",
+      "url": "https://www.linkedin.com/posts/cindy-rose_our-pioneering-agentic-marketing-platform-ugcPost-7444305346501890048-_11J",
+      "tier": 1,
+      "days_before_conversion": 15,
+      "meta": {
+        "reactions": 839
+      }
+    },
+    {
+      "id": "9ac01708bd5ac0e3",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-16",
+      "title": "employee post by Cindy Rose OBE (Chief Executive Officer)",
+      "quote": "Agent Hub translates decades of WPP\u2019s world-class expertise, from brand strategy to behavioural science, into powerful AI agents that work alongside our teams to drive better results.",
+      "url": "https://www.linkedin.com/posts/cindy-rose_wpp-ai-clientobsessed-activity-7414020990789341185-AKJV",
+      "tier": 1,
+      "days_before_conversion": 105,
+      "meta": {
+        "reactions": 758
+      }
+    },
+    {
+      "id": "16f3f174b7b2537a",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Baiju Shah (Group Chief Strategy Officer)",
+      "quote": "Aaru is an AI-powered, #agentic prediction engine that has the potential to redefine how businesses anticipate customer behavior.",
+      "url": "https://www.linkedin.com/posts/baiju_agentic-creative-newproductdevelopment-activity-7302696519030165504-0HTY",
+      "tier": 1,
+      "days_before_conversion": 261,
+      "meta": {
+        "reactions": 706
+      }
+    },
+    {
+      "id": "72cda81dbff056cd",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Dominic Shine (Chief Information Officer)",
+      "quote": "-\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Experimentation with Agentic workflows to transform business process",
+      "url": "https://www.linkedin.com/posts/dominicshine_wpp-technology-leadership-activity-7346526587200172033-yOje",
+      "tier": 1,
+      "days_before_conversion": 270,
+      "meta": {
+        "reactions": 575
+      }
+    },
+    {
+      "id": "6c924e4d1a3f0294",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-08",
+      "title": "employee post by Lauren Wetzel (Global President, Data and Technology Solutions)",
+      "quote": "At the heart of this transformation is WPP Open, our pioneering agentic marketing platform, and Open Intelligence, our privacy\u2011first intelligence layer built on InfoSum.",
+      "url": "https://www.linkedin.com/posts/laurenfwetzel_wpp-dataandtech-wppopen-ugcPost-7432778542410645505-aXvs",
+      "tier": 1,
+      "days_before_conversion": 54,
+      "meta": {
+        "reactions": 436
+      }
+    },
+    {
+      "id": "afc3dbba6c353990",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Dominic Shine (Chief Information Officer)",
+      "quote": "Dr Chris Brauer from Goldsmiths University shared key research findings, highlighting that 90% of leaders expect AI agents to deliver significant value across their operations.",
+      "url": "https://www.linkedin.com/posts/dominicshine_ai-microsoftcopilot-innovation-activity-7303383412755578881-NLkv",
+      "tier": 1,
+      "days_before_conversion": 260,
+      "meta": {
+        "reactions": 420
+      }
+    },
+    {
+      "id": "7c066241ced17bff",
+      "slug": "wpp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-17",
+      "title": "employee post by Devika Bulchandani (Chief Operating Officer)",
+      "quote": "By weaving WPP Open with Adobe's generative AI, we're building one super-smart marketing engine, designed to clear the path and spark new possibilities.",
+      "url": "https://www.linkedin.com/posts/devikabulchandani_wpp-and-adobe-expand-partnership-to-drive-activity-7432086050325512193-3GzI",
+      "tier": 1,
+      "days_before_conversion": 45,
+      "meta": {
+        "reactions": 350
+      }
+    },
+    {
+      "id": "5e08c19be71db59e",
+      "slug": "wpp",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Giving engineers that choice is huge.",
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5e08c19be71db59e",
+      "slug": "wpp",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "With new clients it's always AI-assisted software delivery, never tool-first.",
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "322fecaa87b77cf3",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Rebuild of Halfords e-commerce platform on headless Salesforce Commerce Cloud",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9b7974b63ba20114",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Test-framework migration for a global beverages brand",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a1c676586709109e",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Reverse-engineering a legacy platform and generating technical documents and test cases for a global sportswear brand",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "59ad46bd329c8f9d",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Migration of legacy Selenium test suite to Playwright at Halfords",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fe21601a8668f030",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Requirements-to-user-stories, NFRs, and architecture diagrams as code for business analysts and architects",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2f078e8596266775",
+      "slug": "wpp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-01",
+      "title": "Use case: Code generation, test creation, refactoring, and legacy code analysis across client engagements",
+      "quote": null,
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Olivia Zhang",
+      "title": "Global Enterprise AI Programme Director",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-05-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/olivia-zhang-aca"
+    },
+    {
+      "name": "Glendon Sabio",
+      "title": "Global Director, Enterprise & Solutions Architecture",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2021-06-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/glendon-sabio-859a4241"
+    },
+    {
+      "name": "Joe Paul, MBA, CISSP, CRISC, CISA, CGEIT, CBCP, CAISP",
+      "title": "Senior Director - Cybersecurity Compliance",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-01-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/joepaul"
+    },
+    {
+      "name": "Daniel Watkins",
+      "title": "CIO Business Platforms and Corporate",
+      "seniority": "CXO",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/danieljwatkins"
+    },
+    {
+      "name": "Callum Anderson",
+      "title": "Head of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/callum-anderson-86031210"
+    },
+    {
+      "name": "Lee Powell",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-09-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/leepowell1"
+    },
+    {
+      "name": "Jon Galgey",
+      "title": "Chief Cyber, Risk & Compliance Officer",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-02-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/jongalgey"
+    },
+    {
+      "name": "Alistair Bastian",
+      "title": "CTO, Data and Technology Solutions",
+      "seniority": "CXO",
+      "sub_department": "Data Engineering & Operations",
+      "start_date": "2026-03-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/ajbastian"
+    },
+    {
+      "name": "Daniel Hulme",
+      "title": "Global Chief AI Officer",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2021-08-01",
+      "role": "adjacent",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/danielhulme"
+    },
+    {
+      "name": "Toby Rees",
+      "title": "Global, Group Director Digital Resilience and Cybersecurity Practice Leader",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2023-03-01",
+      "role": "blocker",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/tjrees"
+    },
+    {
+      "name": "Jolyon W.",
+      "title": "Head of Principal Engineering",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2024-08-01",
+      "role": "technical_evaluator",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/jolysoft"
+    },
+    {
+      "name": "Rich Rothstein",
+      "title": "Senior Vice President Engineering, Data Products",
+      "seniority": "Vice President",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2018-05-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/richrothstein"
+    },
+    {
+      "name": "Aishwarya Bhat",
+      "title": "Head of Core Infrastructure, Technology Strategy and Architecture",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-05-01",
+      "role": "technical_evaluator",
+      "fit": 0.69,
+      "url": "https://www.linkedin.com/in/aishwarya-bhat-816a6563"
+    },
+    {
+      "name": "Jiri Maly",
+      "title": "Head of Engineering, Production WPP Open",
+      "seniority": "Director",
+      "sub_department": "Industrial & Process Engineering",
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/jirimaly"
+    },
+    {
+      "name": "Paul Marobella",
+      "title": "Global CEO, WPP Studio X for The Coca-Cola Co.",
+      "seniority": "CXO",
+      "sub_department": "Software Engineering",
+      "start_date": "2023-07-01",
+      "role": "economic_buyer",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/marobella"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Chief Engineering Officer"
+    ],
+    "economic_buyer_titles": [
+      "Delivery Director"
+    ],
+    "use_cases": [
+      "Rebuild of Halfords e-commerce platform on headless Salesforce Commerce Cloud",
+      "Test-framework migration for a global beverages brand",
+      "Reverse-engineering a legacy platform and generating technical documents and test cases for a global sportswear brand",
+      "Migration of legacy Selenium test suite to Playwright at Halfords",
+      "Requirements-to-user-stories, NFRs, and architecture diagrams as code for business analysts and architects",
+      "Code generation, test creation, refactoring, and legacy code analysis across client engagements"
+    ],
+    "pains_before": [
+      "Prior AI coding assistant rolled out to 500 engineers did not improve any tracked delivery metrics",
+      "Clients demanded faster delivery at lower cost",
+      "Competition from offshore providers put pressure on every renewal",
+      "Facing a competitive renewal against a low-cost provider at Halfords",
+      "Prior test coverage on sportswear engagement was effectively nil, with fragmented Cypress snippets"
+    ],
+    "outcomes": [
+      "110% of contracted scope delivered in 25% less time on Halfords rebuild",
+      "Unit test coverage rose from 80% to 99%",
+      "Efficiency gains averaged 32% across the lifecycle",
+      "Three-year renewal secured with a baseline delivery velocity per sprint",
+      "Smaller team delivers 20-35% more output per sprint than initially contracted, eight months in",
+      "Automated test coverage maintained near 100% with no post-delivery work required",
+      "Rebuilt platform ran at 99.97% uptime through Halfords' busiest trading period",
+      "Test-framework migration reduced from 80 person-days to 8 (10x efficiency gain)",
+      "332 test cases and 40+ technical documents produced in four weeks versus roughly 10 weeks traditionally",
+      "4x growth in weekly active engineers on Devin at WPP in nine months"
+    ],
+    "why_quotes": [
+      "Giving engineers that choice is huge.",
+      "With new clients it's always AI-assisted software delivery, never tool-first."
+    ],
+    "prior_tools_tried": [
+      "AI coding assistant rolled out to 500 engineers (no improvement in tracked delivery metrics)",
+      "Side-by-side evaluations of different leading AI platforms before choosing Devin Desktop"
+    ],
+    "stated_timeline": "Halfords rebuild was a twelve-week fixed-price project; Halfords engagement has run eight months, and the three-year renewal commits to baseline delivery velocity",
+    "url": "https://devin.ai/customers/wpp-enterprise-solutions"
+  },
+  "narrative": {
+    "why_they_bought": "The case study points to commercial pain in client delivery, not corporate AI hype. A prior AI coding assistant rolled out to 500 engineers moved no tracked delivery metrics. Clients wanted faster, cheaper delivery, and offshore rivals pressured renewals, especially a competitive Halfords renewal. Devin was used on that rebuild and its Selenium-to-Playwright migration [322fecaa87b77cf3][59ad46bd329c8f9d], plus test and legacy work for other clients [9b7974b63ba20114][a1c676586709109e]. A Playwright/GitLab QA hire hints at the test focus [727a2efb7dcf09a1]. Heavy group-level agentic messaging [9ac01708bd5ac0e3][a3cddb18a68efc9b] is ambient context, not proof of causation. The quote 'giving engineers that choice' [5e08c19be71db59e] suggests a bottom-up, multi-tool selection.",
+    "top_signal_event_ids": [
+      "322fecaa87b77cf3",
+      "59ad46bd329c8f9d",
+      "9b7974b63ba20114",
+      "a1c676586709109e",
+      "5e08c19be71db59e",
+      "727a2efb7dcf09a1",
+      "56ace792ae17567a",
+      "72cda81dbff056cd"
+    ],
+    "buying_center_pattern": "Champion: Chief Engineering Officer of the Enterprise Solutions delivery unit, per the case study. Signer: Delivery Director, who owned the fixed-price and renewal economics. Blockers are not documented in the case study. The current graph lists security and compliance roles as likely gatekeepers: Chief Cyber, Risk & Compliance Officer and Senior Director - Cybersecurity Compliance. Group-level CTO and CIO roles and recent CXO hires [de38508606a5fe7d][7d453c646d9c58fc] land at or after conversion, so their role in the deal is unproven. Treat the current-graph titles (Global Enterprise AI Programme Director, Head of Engineering) as expansion targets, not original buyers.",
+    "approach_order": [
+      "Chief Engineering Officer / Head of Engineering of the client-delivery unit",
+      "Delivery Director (P&L owner on fixed-price engagements)",
+      "Enterprise & Solutions Architecture lead (technical evaluation)",
+      "Cybersecurity / Risk & Compliance leadership (clearance)",
+      "Group CTO/CIO or Enterprise AI Programme Director (scale-out)"
+    ],
+    "lookalike_hint": "A services or agency firm with a client-delivery engineering arm and these traits: fixed-price engagements under offshore price pressure, a competitive renewal coming up, and a generic AI assistant already deployed without measurable delivery gains. Expect QA-automation hiring with Selenium/Cypress-to-Playwright migration needs, an engineering headcount jump (here +46% [56ace792ae17567a]), and public 'agentic' positioning from leadership. The leadership messaging is weak evidence on its own."
+  },
+  "credits": 0.0,
+  "errors": []
+}

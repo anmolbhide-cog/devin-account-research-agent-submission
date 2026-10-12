@@ -1,0 +1,103 @@
+# Weekly efficiency pressure watchlist over the Fortune 1000 (ara/watcher/, context/watchlist/README.md).
+# Runs the refresh with the repository secrets, then opens a pull request with the new latest.json, a dated snapshot
+# and the static console copy (web/public/data/watchlist.json). A person merges it; nothing is sent anywhere.
+# Spend: ~230 Crustdata credits per run with a Parallel key (~530 on the Crustdata web fallback); stage 2 stops at
+# ARA_WATCH_CREDIT_BUDGET.
+name: watchlist
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"  # Mondays 11:00 UTC
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: only the top N of the Fortune list (blank = all 1,000)
+        required: false
+        default: ""
+      dry_run:
+        description: print the planned calls and estimated credits; spend nothing, open no PR
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: watchlist
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CRUSTDATA_API_KEY: ${{ secrets.CRUSTDATA_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PARALLEL_API_KEY: ${{ secrets.PARALLEL_API_KEY }}
+      ARA_WATCH_CREDIT_BUDGET: "1200"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install
+        run: |
+          uv venv .venv --python 3.12
+          uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Restore API cache (replays are free)
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ara-cache-${{ github.run_id }}
+          restore-keys: |
+            ara-cache-
+
+      - name: Plan (dry run)
+        run: |
+          LIMIT="${{ inputs.limit }}"
+          .venv/bin/ara watch refresh --dry-run ${LIMIT:+--limit "$LIMIT"}
+
+      - name: Refresh
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          LIMIT="${{ inputs.limit }}"
+          .venv/bin/ara watch refresh ${LIMIT:+--limit "$LIMIT"} -v
+
+      - name: Static console copy
+        if: ${{ inputs.dry_run != true }}
+        run: .venv/bin/python -c "from ara.export_static import export_watchlist; print(export_watchlist())"
+
+      - name: Summarise
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          {
+            echo "## Watchlist"
+            .venv/bin/python -c "import json; d=json.load(open('context/watchlist/latest.json')); r=d.get('run', {}); print(f\"refreshed {d['refreshed_at']}, {d['count']} companies, {d['credits_used']} credits, tiers {r.get('tiers')}\")"
+            echo
+            .venv/bin/ara watch list --limit 20 --tier hot || true
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open pull request with the refreshed watchlist
+        if: ${{ inputs.dry_run != true }}
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/watchlist
+          delete-branch: true
+          commit-message: "watchlist: weekly efficiency pressure refresh"
+          title: "Watchlist: weekly efficiency pressure refresh (Fortune 1000)"
+          body: |
+            Automated by `.github/workflows/watchlist.yml`.
+
+            Review `context/watchlist/latest.json` before merging: every news and filing item carries a URL, a date and a
+            verified verbatim quote; scores and tiers are computed in `ara/watcher/scoring.py`. The run block in latest.json
+            records the Crustdata credits spent. Merging updates what `GET /watchlist` and the static console show.
+          labels: context, watchlist
+          add-paths: |
+            context/watchlist/latest.json
+            context/watchlist/snapshots/
+            web/public/data/watchlist.json

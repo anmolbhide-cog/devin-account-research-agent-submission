@@ -1,0 +1,342 @@
+group: insurance
+description: Carriers, insurtech, health insurers. Platform or claims/policy engineering leaders champion; the CIO or a divisional
+  CTO signs; model risk, the CISO and procurement gate.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 2
+n_synthetic_deals: 2
+weighted_sources: 3.0
+confidence: medium
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- elevance
+- hippo
+synthetic_examples:
+- SYN-INS-001
+- SYN-INS-002
+champion:
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 2.5
+  weight: 1.0
+  n_real: 2
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - elevance
+  - hippo
+  - synthetic:SYN-INS-001
+- title: Head of Engineering Platforms
+  pattern: engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms
+  support: 2.0
+  weight: 0.8
+  n_real: 1
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - elevance
+  - synthetic:SYN-INS-001
+  - synthetic:SYN-INS-002
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 1.5
+  weight: 0.6
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - synthetic
+  examples:
+  - elevance
+  - synthetic:SYN-INS-001
+- title: Applied AI / AI CoE lead
+  pattern: applied ai|ai (center|centre) of excellence|\bai coe\b|head of ai|ai engineering|generative ai|\bgenai\b|enterprise
+    ai|ai (platform|enablement|transformation|acceleration)
+  support: 1.0
+  weight: 0.4
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - elevance
+- title: Architecture lead
+  pattern: architect
+  support: 1.0
+  weight: 0.4
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - elevance
+economic_buyer:
+- title: CTO
+  pattern: chief technology officer|\bcto\b
+  support: 2.5
+  weight: 1.0
+  n_real: 2
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - elevance
+  - hippo
+  - synthetic:SYN-INS-002
+- title: CEO / founder
+  pattern: \bceo\b|founder|chief executive
+  support: 1.0
+  weight: 0.4
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - hippo
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 0.5
+  weight: 0.2
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-INS-001
+- title: Divisional / Group CTO or CIO
+  pattern: (divisional|division|group|business unit|\bbu\b|regional|global)[\w ,]*\b(cto|cio)\b|\b(cto|cio)\b[\w ,]*(division|group|business
+    unit)
+  support: 0.5
+  weight: 0.2
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-INS-002
+blocker:
+- title: AI governance / model risk
+  pattern: ai governance|responsible ai|model risk|ai (risk|ethics|policy|compliance|assurance|safety)|trustworthy ai
+  support: 2.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - narrative
+  - synthetic
+  examples:
+  - elevance
+  - synthetic:SYN-INS-001
+  - synthetic:SYN-INS-002
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 2.0
+  weight: 1.0
+  n_real: 1
+  n_synthetic: 2
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - elevance
+  - synthetic:SYN-INS-001
+  - synthetic:SYN-INS-002
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 1.0
+  weight: 0.5
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - hippo
+- title: Regulatory / validation (GxP, export control)
+  pattern: \bgxp\b|validation|quality assurance|regulatory|export control
+  support: 1.0
+  weight: 0.5
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - hippo
+- title: Procurement / sourcing
+  pattern: procurement|sourcing|purchasing
+  support: 1.0
+  weight: 0.5
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-INS-001
+  - synthetic:SYN-INS-002
+sub_departments:
+- name: IT Leadership & Management
+  n: 4
+- name: Cybersecurity & Security Engineering
+  n: 2
+- name: Cloud & DevOps Engineering
+  n: 2
+- name: Machine Learning & AI Engineering
+  n: 2
+- name: Technology & Engineering Leadership
+  n: 2
+- name: Software Engineering
+  n: 1
+approach_order:
+- Applied AI / AI CoE lead
+- VP / Head of Engineering
+- platform / DevEx / SRE leader
+- AI governance / model risk
+- CTO / CIO / Chief Software Officer
+- CEO / founder
+- CISO / security / third-party risk
+approach_order_basis: evidence+seed
+approach_order_method: consensus of 4 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: Applied AI / AI CoE lead
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.0
+  basis: evidence
+- step: VP / Head of Engineering
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.0
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.33
+  mean_position: 0.0
+  basis: seed
+- step: AI governance / model risk
+  n_real: 1
+  n_synthetic: 2
+  presence: 0.67
+  mean_position: 0.42
+  basis: evidence+seed
+- step: CTO / CIO / Chief Software Officer
+  n_real: 2
+  n_synthetic: 2
+  presence: 1.0
+  mean_position: 0.53
+  basis: evidence+seed
+- step: CEO / founder
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 0.67
+  basis: evidence
+- step: CISO / security / third-party risk
+  n_real: 1
+  n_synthetic: 2
+  presence: 0.67
+  mean_position: 0.71
+  basis: evidence+seed
+- step: architecture / technical evaluation
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.33
+  mean_position: 1.0
+  basis: evidence
+- step: procurement / sourcing
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.33
+  mean_position: 1.0
+  basis: seed
+approach_order_default:
+- platform / DevEx / SRE leader
+- VP / Head of Engineering
+- CTO / CIO / Chief Software Officer
+- AI governance / model risk
+- CISO / security / third-party risk
+- procurement / sourcing
+lead_signals:
+- cls: ai_native_mandate
+  n_real: 2
+  n_synthetic: 1
+  support: 2.5
+  share_of_customers: 1.0
+- cls: modernization_program
+  n_real: 1
+  n_synthetic: 2
+  support: 2.0
+  share_of_customers: 0.5
+- cls: new_leader_champion_role
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 1.0
+- cls: devex_platform_org
+  n_real: 1
+  n_synthetic: 1
+  support: 1.5
+  share_of_customers: 0.5
+- cls: applied_ai_team
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: data_platform_migration
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: earnings_tech_forward
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: eng_headcount_acceleration
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: new_blocker_role
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+- cls: new_cto_cio
+  n_real: 1
+  n_synthetic: 0
+  support: 1.0
+  share_of_customers: 0.5
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

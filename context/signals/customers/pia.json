@@ -1,0 +1,194 @@
+{
+  "slug": "pia",
+  "name": "Pia",
+  "domain": "pia.jp",
+  "industry": "ticketing",
+  "industry_crustdata": "Entertainment Providers",
+  "employee_range": "501-1000",
+  "company_id": 10350197,
+  "conversion_date": "2025-03-01",
+  "window_start": "2024-03-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "02a812955bac75bd",
+      "slug": "pia",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-02-24",
+      "title": "Headcount 13 -> 15 (+15.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 15.4
+      }
+    },
+    {
+      "id": "f4a26b1f5a7739da",
+      "slug": "pia",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2024-06-10",
+      "title": "Channel Chief Tim Coach Leaves Pia: Exclusive",
+      "quote": "# Channel Chief Tim Coach Leaves Pia: Exclusive\n\n_\u2018I\u2019m very proud [that we took] leading-edge technology and brought it to the forefront of the MSPs so that they had something that actually helped them,\u2019 Tim Coach tells CRN in an exclusive interview._\n\nChannel chief [Tim Coach has left Pia](https://",
+      "url": "https://www.crn.com/news/channel-news/2024/channel-chief-tim-coach-out-at-pia",
+      "tier": 3,
+      "days_before_conversion": 264,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "35212677a39a1458",
+      "slug": "pia",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-01-03",
+      "title": "Pia CEO Out; Company Now Led By Executive Group - CRN",
+      "quote": "New! **CRN Answers:** AI-Powered Search for Trusted Tech & Channel Insights [Try Now!](https://www.crn.com/crn-answers?utm_source=crn&utm_medium=ribbon&utm_campaign=launch) \u00d7\n\n* CloseUps\n  \n    + [CyberPower](https://closeup.crn.com/cyberpower/)\n    + [Schneider Electric](https://closeup.crn.com/sch",
+      "url": "https://www.crn.com/news/ai/2025/pia-ceo-out-as-executive-group-takes-over-top-job",
+      "tier": 3,
+      "days_before_conversion": 57,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "150a38e2cc4eecfd",
+      "slug": "pia",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\u751f\u6210AI\u306e\u6d3b\u7528\u306f\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u306b\u304a\u3044\u3066\u4eca\u5f8c\u30b9\u30bf\u30f3\u30c0\u30fc\u30c9\u306b\u306a\u308b\u3053\u3068\u304c\u60f3\u5b9a\u3055\u308c\u3001\u5185\u88fd\u958b\u767a\u3092\u63a8\u9032\u3057\u30d3\u30b8\u30cd\u30b9\u30a2\u30b8\u30ea\u30c6\u30a3\u306e\u5411\u4e0a\u3092\u56f3\u308b\u305f\u3081\u306b\u3082\u3001\u65e9\u671f\u306b\u53d6\u308a\u7d44\u3080\u3079\u304d\u91cd\u8981\u306a\u30c6\u30fc\u30de\u3068\u8003\u3048\u3066\u3044\u307e\u3057\u305f\u3002\u305d\u306e\u305f\u3081\u3001\u4eca\u56de\u306e\u30a6\u30eb\u30b7\u30b9\u30c6\u30e0\u30ba\u306e\u63d0\u6848\u306f\u79c1\u9054\u306b\u3068\u3063\u3066\u6b53\u8fce\u3059\u3079\u304d\u3082\u306e\u3067\u3057\u305f\u3002",
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b1939cfb1eb57b04",
+      "slug": "pia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Use case: \u5358\u4f53\u30c6\u30b9\u30c8\u30b3\u30fc\u30c9\u751f\u6210\u304a\u3088\u3073UI\u4fee\u6b63\u5f8c\u306e\u30d6\u30e9\u30a6\u30b6\u306b\u3088\u308b\u30c6\u30b9\u30c8",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b8cd7eb7f6fed7f3",
+      "slug": "pia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Use case: \u4ed5\u69d8\u306e\u660e\u78ba\u5316\u3092\u76ee\u7684\u3068\u3057\u305f\u65e2\u5b58\u30b5\u30fc\u30d3\u30b9\u306e\u30ea\u30d0\u30fc\u30b9\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e408aa53ac3fd014",
+      "slug": "pia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Use case: \u958b\u767a\u306b\u95a2\u308f\u308b\u5404\u7a2e\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u306e\u5b9a\u671f\u7684\u306a\u30e1\u30f3\u30c6\u30ca\u30f3\u30b9",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "70976d1e825288a4",
+      "slug": "pia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Use case: Devin Wiki\u306b\u3088\u308b\u65e2\u5b58\u30bd\u30fc\u30b9\u30b3\u30fc\u30c9\u8cc7\u7523\u306e\u5168\u4f53\u50cf\u628a\u63e1",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bf16a1ce1ef9e2b5",
+      "slug": "pia",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-03-01",
+      "title": "Use case: \u65e2\u5b58\u6a5f\u80fd\u306b\u985e\u4f3c\u3057\u305f\u65b0\u6a5f\u80fd\u306e\u30bd\u30fc\u30b9\u30b3\u30fc\u30c9\u4f5c\u6210",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "\u5c0f\u6797 \u899a",
+      "title": "President\u2019s office director",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2011-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/\u5c0f\u6797-\u899a-18080036"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "IT\u5171\u5275\u958b\u767a\u90e8 \u5185\u88fd\u63a8\u9032\u7d71\u62ec"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "\u5358\u4f53\u30c6\u30b9\u30c8\u30b3\u30fc\u30c9\u751f\u6210\u304a\u3088\u3073UI\u4fee\u6b63\u5f8c\u306e\u30d6\u30e9\u30a6\u30b6\u306b\u3088\u308b\u30c6\u30b9\u30c8",
+      "\u4ed5\u69d8\u306e\u660e\u78ba\u5316\u3092\u76ee\u7684\u3068\u3057\u305f\u65e2\u5b58\u30b5\u30fc\u30d3\u30b9\u306e\u30ea\u30d0\u30fc\u30b9\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0",
+      "\u958b\u767a\u306b\u95a2\u308f\u308b\u5404\u7a2e\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u306e\u5b9a\u671f\u7684\u306a\u30e1\u30f3\u30c6\u30ca\u30f3\u30b9",
+      "Devin Wiki\u306b\u3088\u308b\u65e2\u5b58\u30bd\u30fc\u30b9\u30b3\u30fc\u30c9\u8cc7\u7523\u306e\u5168\u4f53\u50cf\u628a\u63e1",
+      "\u65e2\u5b58\u6a5f\u80fd\u306b\u985e\u4f3c\u3057\u305f\u65b0\u6a5f\u80fd\u306e\u30bd\u30fc\u30b9\u30b3\u30fc\u30c9\u4f5c\u6210"
+    ],
+    "pains_before": [
+      "\u5c11\u4eba\u6570\u3067\u3082\u9ad8\u54c1\u8cea\u306a\u30b7\u30b9\u30c6\u30e0\u3092\u8fc5\u901f\u306b\u63d0\u4f9b\u3059\u308b\u5fc5\u8981\u304c\u3042\u3063\u305f",
+      "\u30d3\u30b8\u30cd\u30b9\u3068\u30c7\u30b8\u30bf\u30eb\u306e\u878d\u5408\u3068\u30d3\u30b8\u30cd\u30b9\u306e\u30b9\u30d4\u30fc\u30c9\u30a2\u30c3\u30d7\u306e\u305f\u3081\u306b\u30b7\u30b9\u30c6\u30e0\u306e\u5185\u88fd\u5316\u3092\u9032\u3081\u308b\u5fc5\u8981\u304c\u3042\u3063\u305f"
+    ],
+    "outcomes": [
+      "\u5229\u7528\u958b\u59cb\u304b\u30892\u30ab\u6708\u6642\u70b9\u3067\u751f\u7523\u6027\u5411\u4e0a\u3092\u5b9f\u611f",
+      "\u4eca\u5f8c\u306f\u5185\u88fd\u958b\u767a\u5168\u822c\u306bDevin\u3092\u7d44\u307f\u5165\u308c\u308b\u4e88\u5b9a"
+    ],
+    "why_quotes": [
+      "\u751f\u6210AI\u306e\u6d3b\u7528\u306f\u30b7\u30b9\u30c6\u30e0\u958b\u767a\u306b\u304a\u3044\u3066\u4eca\u5f8c\u30b9\u30bf\u30f3\u30c0\u30fc\u30c9\u306b\u306a\u308b\u3053\u3068\u304c\u60f3\u5b9a\u3055\u308c\u3001\u5185\u88fd\u958b\u767a\u3092\u63a8\u9032\u3057\u30d3\u30b8\u30cd\u30b9\u30a2\u30b8\u30ea\u30c6\u30a3\u306e\u5411\u4e0a\u3092\u56f3\u308b\u305f\u3081\u306b\u3082\u3001\u65e9\u671f\u306b\u53d6\u308a\u7d44\u3080\u3079\u304d\u91cd\u8981\u306a\u30c6\u30fc\u30de\u3068\u8003\u3048\u3066\u3044\u307e\u3057\u305f\u3002\u305d\u306e\u305f\u3081\u3001\u4eca\u56de\u306e\u30a6\u30eb\u30b7\u30b9\u30c6\u30e0\u30ba\u306e\u63d0\u6848\u306f\u79c1\u9054\u306b\u3068\u3063\u3066\u6b53\u8fce\u3059\u3079\u304d\u3082\u306e\u3067\u3057\u305f\u3002"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "2025\u5e743\u6708\u3088\u308aDevin\u306e\u5229\u7528\u3092\u958b\u59cb",
+    "url": "https://prtimes.jp/main/html/rd/p/000000032.000116275.html"
+  },
+  "narrative": {
+    "why_they_bought": "Thin evidence: one partner-issued press release. Pia's IT co-creation development team was insourcing systems and needed a small team to ship quality software fast. Its in-house development lead called generative AI an inevitable standard and welcomed an unsolicited proposal from SI partner ULS Systems [150a38e2cc4eecfd]. Initial scope was legacy-heavy: reverse-engineering existing services to clarify specs [b8cd7eb7f6fed7f3], Devin Wiki for codebase overview [70976d1e825288a4], unit and browser tests [b1939cfb1eb57b04], doc upkeep [e408aa53ac3fd014], and cloning similar features [bf16a1ce1ef9e2b5]. The CRN items [f4a26b1f5a7739da][35212677a39a1458] concern a different US company named Pia, and the 13\u219215 headcount [02a812955bac75bd] likely does too. Disregard all three.",
+    "top_signal_event_ids": [
+      "150a38e2cc4eecfd",
+      "b8cd7eb7f6fed7f3",
+      "70976d1e825288a4",
+      "b1939cfb1eb57b04"
+    ],
+    "buying_center_pattern": "Championed by the Head of In-house Development Promotion in the IT Co-creation Development Dept. The deal was partner-sourced, with ULS Systems proposing and implementing it. No signer or economic buyer is named, and no blocker is recorded. The current-graph 'President's office director' is a weak match (fit 0.31) and is not confirmed as involved.",
+    "approach_order": [
+      "SI/consulting partner already embedded in the account",
+      "Head of in-house development / insourcing lead",
+      "IT/digital department head (presumed budget owner, unverified)"
+    ],
+    "lookalike_hint": "A large Japanese consumer or ticketing firm that is publicly moving from outsourced to in-house development. It would have a newly formed small 'co-creation' or insourcing dev team, inherited legacy services with poor specs or docs, and a trusted SI partner capable of bringing an AI-agent proposal. Expect a partner-led pilot first, then talk of expanding across all in-house development about two months in."
+  },
+  "credits": 3.71,
+  "errors": []
+}

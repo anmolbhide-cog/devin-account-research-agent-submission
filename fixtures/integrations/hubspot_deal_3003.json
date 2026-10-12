@@ -1,0 +1,16 @@
+{
+  "id": "3003",
+  "properties": {
+    "dealname": "Acme Sample rollout"
+  },
+  "associations": {
+    "companies": {
+      "results": [
+        {
+          "id": "2002",
+          "type": "deal_to_company"
+        }
+      ]
+    }
+  }
+}

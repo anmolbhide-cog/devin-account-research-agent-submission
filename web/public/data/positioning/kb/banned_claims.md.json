@@ -1,0 +1,4 @@
+{
+ "name": "banned_claims.md",
+ "content": "# Banned claims (never in a draft)\n\nThe loader turns every bullet below into KB.banned_claims. checks.no_banned_claims matches the patterns in code.\n\n- Nasdaq as a customer (no evidence)\n- Citi \"40,000 developers\" (vendor page only)\n- any per-ACU dollar price\n- \"1 ACU = 15 minutes\"\n- Windsurf acquisition price\n- headcount of Cognition\n- any ROI number not in proof.md or roi.md\n- \"Windsurf\" as a current product name (it is Devin Desktop)\n- naming a competitor in a first-touch message\n- \"reports to\" or any stated reporting line (reporting lines are inferred)\n- pricing quoted in outreach unless the prospect asked\n"
+}

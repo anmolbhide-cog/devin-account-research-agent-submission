@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "paging": {
+      "per_page": 5,
+      "current_page": 1
+    }
+  },
+  "data": [
+    {
+      "id": 40001,
+      "email_address": "plimaye@ford.com",
+      "first_name": "Parshuram",
+      "last_name": "Limaye",
+      "person_company_website": "https://www.ford.com",
+      "do_not_contact": false,
+      "owner": {
+        "id": 77,
+        "_href": "https://api.salesloft.com/v2/users/77"
+      }
+    }
+  ]
+}

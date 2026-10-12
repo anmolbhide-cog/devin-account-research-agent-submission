@@ -1,0 +1,393 @@
+{
+  "slug": "openrouter",
+  "name": "OpenRouter",
+  "domain": "openrouter.ai",
+  "industry": "AI infrastructure",
+  "industry_crustdata": "Software Development",
+  "employee_range": "11-50",
+  "company_id": 2262569,
+  "conversion_date": "2026-05-27",
+  "window_start": "2025-05-27",
+  "devin_first_mention": "2026-01-30",
+  "events": [
+    {
+      "id": "27696acaa747c0ad",
+      "slug": "openrouter",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-05-25",
+      "title": "Headcount 20 -> 75 (+275.0%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 275.0
+      }
+    },
+    {
+      "id": "de306620290d5fb3",
+      "slug": "openrouter",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 7 -> 16 (+128.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "function": "Engineering",
+        "pct": 128.6
+      }
+    },
+    {
+      "id": "1b3353cfb1299381",
+      "slug": "openrouter",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2026-05-26",
+      "title": "Funding: series_b (153000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 1,
+      "meta": {}
+    },
+    {
+      "id": "e43ce79dbaf2d243",
+      "slug": "openrouter",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Christopher Smith: Head of IT & Security",
+      "quote": "Head of IT & Security",
+      "url": "https://www.linkedin.com/in/chris-smith-leads",
+      "tier": 2,
+      "days_before_conversion": 56,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "ad39c729a6e29b1b",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2026-04-23",
+      "title": "Job post: Software Engineer, Platform",
+      "quote": "You use coding agents, MCPs, and LLMs heavily and have opinions about what works.",
+      "url": "https://jobs.ashbyhq.com/openrouter/47c2bcd2-f71c-47a6-831f-a4130d607a7b",
+      "tier": 1,
+      "days_before_conversion": 34,
+      "meta": {
+        "keyword": "coding agents"
+      }
+    },
+    {
+      "id": "267388df5a0b82fd",
+      "slug": "openrouter",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2026-04-23",
+      "title": "Job post: Software Engineer, Platform",
+      "quote": "Set the bar and playbook for how we run infrastructure and operations as the team grows \u2014 tooling, observability, on-call, and the patterns other engineers build against.",
+      "url": "https://jobs.ashbyhq.com/openrouter/47c2bcd2-f71c-47a6-831f-a4130d607a7b",
+      "tier": 1,
+      "days_before_conversion": 34,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "c1b7c0015c4c9caf",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2026-04-23",
+      "title": "Job post: Software Engineer, Enterprise",
+      "quote": "You use coding agents often, found interesting ways to automate your work, and have opinions about what works and what doesn\u2019t Comfortable in a small, fast-moving environment where boundaries between teams are intentionally fluid.",
+      "url": "https://jobs.ashbyhq.com/openrouter/0c6bbb7f-ea09-45b6-b185-8a17a8de214d",
+      "tier": 1,
+      "days_before_conversion": 34,
+      "meta": {
+        "keyword": "coding agents"
+      }
+    },
+    {
+      "id": "1ca4f8d3f2fef38b",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2026-05-27",
+      "title": "Job post: Trust and Safety Lead",
+      "quote": "OpenRouter is the AI routing and infrastructure layer that AI builders, AI-native startups, and enterprises use to access, manage, and optimize their AI usage all through a unified API, billing interface, and analytics platform.",
+      "url": "https://www.linkedin.com/jobs/view/4419574767",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "7c233fd92c58bc99",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-17",
+      "title": "company page post by Foluke T. (Creative Lead, YouTube Solutions)",
+      "quote": "Creative Technologist (GenAI) - Reddit via Blair Siegler: https://lnkd.in/g9Z6jUmu",
+      "url": "https://www.linkedin.com/posts/folukefiasco_hiring-activity-7408974659154546688-smCH",
+      "tier": 1,
+      "days_before_conversion": 130,
+      "meta": {
+        "reactions": 121
+      }
+    },
+    {
+      "id": "9de0df9191df34a0",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-12",
+      "title": "company page post by OpenRouter ()",
+      "quote": "It is a 400B total 13B active model with powerful agentic performance, free in @openclaw for the first 5 days!",
+      "url": "https://www.linkedin.com/posts/openrouter_arcees-latest-model-trinity-large-thinking-activity-7445135560148525056-WvGT",
+      "tier": 1,
+      "days_before_conversion": 45,
+      "meta": {
+        "reactions": 75
+      }
+    },
+    {
+      "id": "da5e47e6e84007bd",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-04",
+      "title": "company page post by OpenRouter ()",
+      "quote": "@Kimi_Moonshot's new model is a long-horizon coding model built for sustained agentic work.",
+      "url": "https://www.linkedin.com/posts/openrouter_kimi-k26-is-live-on-openrouter-kimimoonshots-activity-7452025305457704960-MjZL",
+      "tier": 1,
+      "days_before_conversion": 23,
+      "meta": {
+        "reactions": 74
+      }
+    },
+    {
+      "id": "3c17bfc6dbdcfc3b",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-01",
+      "title": "employee post by Alex Atallah (CEO, Co-Founder)",
+      "quote": "- Agentic inference takes center stage in 2025, with reasoning models claiming >50% of tokens, steady growth in tool calls, and average prompt lengths exploding to 6,000 tokens for complex, multi-step workflows.",
+      "url": "https://www.linkedin.com/posts/alexatallah_openrouter-activity-7403825798505189376-VIhF",
+      "tier": 1,
+      "days_before_conversion": 146,
+      "meta": {
+        "reactions": 284
+      }
+    },
+    {
+      "id": "1a4edc814de3daa5",
+      "slug": "openrouter",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-30",
+      "title": "employee post by Alex Atallah (CEO, Co-Founder)",
+      "quote": "The OpenRouter SDK is the first agentic SDK native to the new Open Responses spec.",
+      "url": "https://www.linkedin.com/posts/alexatallah_the-openrouter-sdk-is-the-first-agentic-sdk-activity-7417973678396604416-u1MI",
+      "tier": 1,
+      "days_before_conversion": 117,
+      "meta": {
+        "reactions": 95
+      }
+    },
+    {
+      "id": "d2b1033769d1e8cc",
+      "slug": "openrouter",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-01-30",
+      "title": "Katy Hammond \ud83d\udc9a (Founding Account Executive) mentions Devin",
+      "quote": "We made a playbook on Devin to prepare our customer engineers for a high volume of high value sales calls.",
+      "url": "https://www.linkedin.com/posts/katy-hammond-%F0%9F%92%9A-04698660_we-made-a-playbook-on-devin-to-prepare-our-activity-7417048984793407488-u_EQ",
+      "tier": 1,
+      "days_before_conversion": 117,
+      "meta": {}
+    },
+    {
+      "id": "e24074d264d737d6",
+      "slug": "openrouter",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-04-21",
+      "title": "State of AI Engineering | Datadog",
+      "quote": "By running a model gateway and maintaining an operationalized evaluation framework, teams can [pick the right model](https://openrouter.ai/rankings) for each of their use cases according to output quality, cost, and latency. Particularly, using [online evaluations](https://docs.datadoghq.com/llm_obs",
+      "url": "https://www.datadoghq.com/state-of-ai-engineering/",
+      "tier": 3,
+      "days_before_conversion": 36,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "79d13ec1f731bded",
+      "slug": "openrouter",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Legacy modernization",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b88e9b5ec2261af2",
+      "slug": "openrouter",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Software development lifecycle automation",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "3bf7ccc901ec217b",
+      "slug": "openrouter",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Security vulnerability remediation",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a24a40c809ab0581",
+      "slug": "openrouter",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-27",
+      "title": "Use case: Systems integrator project delivery",
+      "quote": null,
+      "url": "https://cognition.com/blog/series-d",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Christopher Smith",
+      "title": "Head of IT & Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-04-01",
+      "role": "blocker",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/chris-smith-leads"
+    },
+    {
+      "name": "Chris Clark",
+      "title": "Co-founder & Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-10-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/chriswclark"
+    },
+    {
+      "name": "Alex Atallah",
+      "title": "CEO, Co-Founder",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/alexatallah"
+    },
+    {
+      "name": "Sunil Joseph",
+      "title": "Vice President, Customer Success & Support",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/joesunil"
+    },
+    {
+      "name": "Jake Randall",
+      "title": "SVP, GTM",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/randall-jake"
+    },
+    {
+      "name": "Ronald Shepherd",
+      "title": "Vice President, GTM",
+      "seniority": "Vice President",
+      "sub_department": "Marketing Strategy & Planning",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/ronaldshepherd"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Legacy modernization",
+      "Software development lifecycle automation",
+      "Security vulnerability remediation",
+      "Systems integrator project delivery"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Mercedes-Benz cut an eight-month legacy modernization project down to eight days",
+      "Ita\u00fa fixes 70% of security vulnerabilities automatically with Devin",
+      "Systems integrators Infosys and Cognizant have embedded Devin to ship projects faster"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/series-d"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. The only proof of conversion is Cognition's Series D post naming OpenRouter. Its use cases [79d13ec1f731bded][b88e9b5ec2261af2] are Cognition-wide and not specific to OpenRouter, and the mention could reflect a partnership rather than a purchase. Plausible drivers: engineering doubled from 7 to 16 [de306620290d5fb3] while headcount grew from 20 to 75 [27696acaa747c0ad]. Job posts require heavy coding-agent use [ad39c729a6e29b1b][c1b7c0015c4c9caf], and the platform team needs to systematize on-call and tooling [267388df5a0b82fd]. The CEO posts publicly about agentic workflows [1a4edc814de3daa5], and the company had fresh funding [1b3353cfb1299381]. The Devin mention [d2b1033769d1e8cc] appears to come from a Cognition seller, not from OpenRouter.",
+    "top_signal_event_ids": [
+      "de306620290d5fb3",
+      "ad39c729a6e29b1b",
+      "c1b7c0015c4c9caf",
+      "267388df5a0b82fd",
+      "27696acaa747c0ad",
+      "1b3353cfb1299381",
+      "1a4edc814de3daa5"
+    ],
+    "buying_center_pattern": "No champion is confirmed in the data; the case study lists no champion or buyer titles. At this company size, the economic buyer was likely the CEO, Co-Founder or the Co-founder & COO. The graph tags the VP Customer Success & Support and the VP GTM as champions, but fit is low (0.28-0.31) and nothing ties them to engineering tooling. The SVP, GTM started after the conversion date, so cannot have championed it. The Head of IT & Security joined 56 days before conversion [e43ce79dbaf2d243] and was the likely security reviewer or gatekeeper, not a confirmed blocker. No engineering leader appears in the buying center, which is a gap.",
+    "approach_order": [
+      "CEO / Co-Founder (technical, agentic-first founder)",
+      "Engineering lead or hiring manager for Platform/Enterprise roles",
+      "Head of IT & Security (security review)",
+      "Co-founder & COO (budget sign-off)"
+    ],
+    "lookalike_hint": "A small AI-infra startup (under 100 people) after a funding round, with engineering headcount roughly doubling within a year. Its job posts explicitly demand daily coding-agent and MCP use. Platform roles describe building on-call and observability playbooks from scratch. Founders post publicly about agentic workloads. A first dedicated security or IT hire is appearing shortly before purchase. Treat these as weak proxies, because the conversion signal for this account is a press mention rather than a documented deal."
+  },
+  "credits": 7.95,
+  "errors": []
+}

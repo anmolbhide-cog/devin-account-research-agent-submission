@@ -1,0 +1,32 @@
+{
+  "deal_id": "SYN-FS-001",
+  "company": "Carrowmore Bank (fictional)",
+  "industry_group": "financial_services",
+  "closed_at": "2025-11-10",
+  "champion_title": "Head of Engineering Platforms",
+  "economic_buyer_title": "Chief Information Officer, Retail Banking",
+  "blocker_titles": [
+    "Chief Information Security Officer",
+    "Head of Model Risk Management",
+    "Director, Third-Party Risk",
+    "Technology Counsel"
+  ],
+  "first_meeting_role": "Head of Engineering Platforms",
+  "meeting_sequence": [
+    "Head of Engineering Platforms",
+    "Head of AI Governance",
+    "Chief Information Security Officer",
+    "Chief Information Security Officer",
+    "Chief Information Officer, Retail Banking",
+    "Director, Third-Party Risk",
+    "Technology Counsel"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "applied_ai_team",
+    "security_backlog",
+    "earnings_tech_forward"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

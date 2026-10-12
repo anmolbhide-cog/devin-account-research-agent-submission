@@ -1,0 +1,580 @@
+{
+  "slug": "ripple",
+  "name": "Ripple",
+  "domain": "ripple.com",
+  "industry": "fintech",
+  "industry_crustdata": "Technology, Information and Internet",
+  "employee_range": "1001-5000",
+  "company_id": 629266,
+  "conversion_date": "2025-10-01",
+  "window_start": "2024-10-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "18f558c4a6ccb591",
+      "slug": "ripple",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-29",
+      "title": "Headcount 1639 -> 1821 (+11.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 11.1
+      }
+    },
+    {
+      "id": "6311e3031e795a18",
+      "slug": "ripple",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Engineering headcount 313 -> 356 (+13.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 13.7
+      }
+    },
+    {
+      "id": "5d1ef959112bb5dc",
+      "slug": "ripple",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Information Technology headcount 89 -> 93 (+4.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 4.5
+      }
+    },
+    {
+      "id": "6984c761f07067a9",
+      "slug": "ripple",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "David Vignola: Chief Compliance Officer & MLRO, APAC and Singapore, Ripple Prime",
+      "quote": "Chief Compliance Officer & MLRO, APAC and Singapore, Ripple Prime",
+      "url": "https://www.linkedin.com/in/david-vignola-b50386",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Regulatory & Environmental Compliance"
+      }
+    },
+    {
+      "id": "d136876bfdd78c68",
+      "slug": "ripple",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Akshay Wattal: Head of Information Security & CISO Ripple Markets & SCTC",
+      "quote": "Head of Information Security & CISO Ripple Markets & SCTC",
+      "url": "https://www.linkedin.com/in/akshaywattal",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "4667986e0baf3b57",
+      "slug": "ripple",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "S\u00e9bastien Robyr: Director Software Engineering",
+      "quote": "Director Software Engineering",
+      "url": "https://www.linkedin.com/in/srobyr",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e1411e2fc4040446",
+      "slug": "ripple",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Andrew Rosenberg: Head of Financial Crimes Compliance",
+      "quote": "Head of Financial Crimes Compliance",
+      "url": "https://www.linkedin.com/in/andrew-rosenberg-6351532a",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Financial Crimes & Investigations"
+      }
+    },
+    {
+      "id": "3d46b15676572bb8",
+      "slug": "ripple",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Gary Distell: Chief Compliance Officer - BD",
+      "quote": "Chief Compliance Officer - BD",
+      "url": "https://www.linkedin.com/in/gary-distell-68a4ab8",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "882265983cf7eba2",
+      "slug": "ripple",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-10-09",
+      "title": "Job post: Senior Manager, Software Engineering",
+      "quote": "Familiarity with platforms like Databricks, Bigquery, Redshift, Athena or Presto are ideal.",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-software-engineering-at-ripple-4010584169",
+      "tier": 1,
+      "days_before_conversion": 357,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "e2e25b41292fef04",
+      "slug": "ripple",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-10-09",
+      "title": "Job post: Senior Staff Technical Program Manager",
+      "quote": "Responsible for on-time delivery of multiple initiatives related to site reliability, internal developer experience and infrastructure efficiencyMeasure efficiency of resolving customer requestsUse a data driven approach to measuring the team\u2019s efficiency and outputInfluence effectiveness of Operation Excellence processesPartner with program managers, product managers, and engineering managers to understand development priorities and drive alignment across multiple partners with competing prioritiesProactively identify",
+      "url": "https://www.linkedin.com/jobs/view/senior-staff-technical-program-manager-at-ripple-4028865313",
+      "tier": 1,
+      "days_before_conversion": 357,
+      "meta": {
+        "keyword": "site reliability"
+      }
+    },
+    {
+      "id": "24ab4a3e71d494a9",
+      "slug": "ripple",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-10-15",
+      "title": "Job post: Senior Site Reliability Engineer",
+      "quote": "Be on a PagerDuty rotation to respond to availability incidents and provide support for service engineers with customer incidents,.",
+      "url": "https://sg.linkedin.com/jobs/view/senior-site-reliability-engineer-at-ripple-4015921962",
+      "tier": 1,
+      "days_before_conversion": 351,
+      "meta": {
+        "keyword": "PagerDuty"
+      }
+    },
+    {
+      "id": "31735cdac5398d23",
+      "slug": "ripple",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-10-24",
+      "title": "Job post: Director of Security Operations",
+      "quote": "In this leadership role, you'll drive the SOC's evolution by streamlining incident response, minimizing false alarms, and strengthening threat detection.Maintain a continuous loop of monitoring and evaluation for security operations, investigations, automation, threat hunting, eDiscovery, legal holds, and forensic technologies.Lead the collaboration with Security and Software Engineering teams to implement robust monitoring and detection for Ripple's product and service portfolio.Forge",
+      "url": "https://www.linkedin.com/jobs/view/director-of-security-operations-at-ripple-3987312641",
+      "tier": 1,
+      "days_before_conversion": 342,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "458e6fe89a8743e3",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Manav U. (Software Engineer)",
+      "quote": "NLX for generative AI chat interactions, Google Cloud for serveless endpoint to call fine-tuned Gemini-1.5-flash, Anthropic Claude-3.5-Sonnet for pre-screening and early diagnostics systems, MongoDB as database, and lastly ReactJS for frontend.",
+      "url": "https://www.linkedin.com/posts/manav-ukani_hackathon-innovation-ai-activity-7258085383421222912-uvhi",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 185
+      }
+    },
+    {
+      "id": "74ef8ca9522543b9",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Apun Hiran (Data @Ripple)",
+      "quote": "Insights with \u2744\ufe0f Cortex Analyst and Slack, at 03:00 PM\u00a0|\u00a0Room 160 (Moscone South, Upper Mezzanine) to learn more about how the Slack Data & Insights team is building insightful, agentic data products, utilizing Snowflake Cortex Analyst and Slack to delight data practitioners and business leaders alike with actionable insights, meeting them right in the flow of their work.",
+      "url": "https://www.linkedin.com/posts/apunhiran_snowflakesummit-activity-7335434702608023552-KMSA",
+      "tier": 1,
+      "days_before_conversion": 56,
+      "meta": {
+        "reactions": 121
+      }
+    },
+    {
+      "id": "31142a8241aa881d",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Manav U. (Software Engineer)",
+      "quote": "Adobe\u2019s innovation in generative AI features has me especially excited for what\u2019s ahead!",
+      "url": "https://www.linkedin.com/posts/manav-ukani_madeinexpress-adobestudentrep-adobecampuslife-activity-7265064252703469569-eYc1",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 112
+      }
+    },
+    {
+      "id": "0618bf19c1f4acc6",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "employee post by Chien-Chih Chen (Research Analyst)",
+      "quote": "If you're exploring AI agents or decentralized systems, happy to connect.",
+      "url": "https://www.linkedin.com/posts/chien-chih-chen-tw_ai-llm-agents-activity-7356752921591472128-qUFl",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 31
+      }
+    },
+    {
+      "id": "4fb05ced4c687f93",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-10",
+      "title": "employee post by Kruthika Pai (Senior Engineer, Data)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Generative AI Solution Development from Uplimit!",
+      "url": "https://www.linkedin.com/posts/kruthika-s-pai_im-happy-to-share-that-ive-obtained-a-new-activity-7338687473947971585-sCS-",
+      "tier": 1,
+      "days_before_conversion": 52,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "a5b3bd60371e72b3",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-05",
+      "title": "employee post by Brian Beck (Director of Developer Relations)",
+      "quote": "#Kaggle #Google #Gemini #GenAI #Agent #MLOps #SecLM",
+      "url": "https://www.linkedin.com/posts/bcbeck_5-day-gen-ai-intensive-course-with-google-activity-7322722305673957378-AC1y",
+      "tier": 1,
+      "days_before_conversion": 26,
+      "meta": {
+        "reactions": 26
+      }
+    },
+    {
+      "id": "a9b97146f1dfc179",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by G\u00f6khan Nazenin (Head of Commercials DACH & CEE)",
+      "quote": "If you want to understand how to handle those challenges with the right set of #tools, then we should definitly have a virtual coffee and I'll give some great insights about existing tools wich are already using #agentic #AI to make you life in #Treasury easier than it is",
+      "url": "https://www.linkedin.com/posts/g%C3%B6khan-nazenin-86aa365b_bnpl-b2b-creditline-activity-7332656296090861569-97Ux",
+      "tier": 1,
+      "days_before_conversion": 59,
+      "meta": {
+        "reactions": 20
+      }
+    },
+    {
+      "id": "d4ff562644080154",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-26",
+      "title": "employee post by Shota Natenadze (Product Manger II)",
+      "quote": "If you share an interest in the application of #AI agents to #crypto compliance (specifically #MiCA) - let\u2019s chat!",
+      "url": "https://www.linkedin.com/posts/shota-natenadz3_london-blockchain-summit-activity-7285070322008018944-5fOP",
+      "tier": 1,
+      "days_before_conversion": 36,
+      "meta": {
+        "reactions": 15
+      }
+    },
+    {
+      "id": "9c79f2972233e7b0",
+      "slug": "ripple",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "employee post by Chien-Chih Chen (Research Analyst)",
+      "quote": "For me, it was a rare and valuable opportunity to explore both theory and real-world applications at the frontier of agentic AI.",
+      "url": "https://www.linkedin.com/posts/chien-chih-chen-tw_advanced-large-language-model-agents-mooc-activity-7334687629969424384-nWWQ",
+      "tier": 1,
+      "days_before_conversion": 29,
+      "meta": {
+        "reactions": 14
+      }
+    },
+    {
+      "id": "e30a5f285bc19045",
+      "slug": "ripple",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Automated bug triage using Devin playbooks and a four-agent workflow (Guardians 2.0)",
+      "quote": null,
+      "url": "https://devin.ai/customers/ripple",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fce5ec3326e03908",
+      "slug": "ripple",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Reproducing, fixing, and verifying customer-reported bugs in a Windows environment (Woz agent)",
+      "quote": null,
+      "url": "https://devin.ai/customers/ripple",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a57000f9331486c8",
+      "slug": "ripple",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: Customer-facing support, implementation, and solutions teams answering technical questions about the codebase with Devin",
+      "quote": null,
+      "url": "https://devin.ai/customers/ripple",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Vijay Khanna Raviraj",
+      "title": "Director of Engineering, RippleX",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vijay-khanna-raviraj"
+    },
+    {
+      "name": "Kunal Ahluwalia",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/kunal-ahluwalia-b9041510"
+    },
+    {
+      "name": "Prashanth Koppula",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/prashanthkoppula"
+    },
+    {
+      "name": "S\u00e9bastien Robyr",
+      "title": "Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/srobyr"
+    },
+    {
+      "name": "Antonio Kaplan",
+      "title": "Senior Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/antoniokaplan"
+    },
+    {
+      "name": "Menna B.",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mennabadr"
+    },
+    {
+      "name": "Akshay Wattal",
+      "title": "Head of Information Security & CISO Ripple Markets & SCTC",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2024-12-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/akshaywattal"
+    },
+    {
+      "name": "David Schwartz",
+      "title": "CTO Emeritus",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/sjoelkatz"
+    },
+    {
+      "name": "Jas Takhar",
+      "title": "VP of Engineering - Stablecoin & Custody Engineering",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2021-06-01",
+      "role": "champion",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/jas-takhar-5359764"
+    },
+    {
+      "name": "Kris Srinivasan",
+      "title": "Vice President of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2022-10-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/krissrini"
+    },
+    {
+      "name": "Dennis Jarosch",
+      "title": "Senior Vice President of Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/dennis-jarosch-43704641"
+    },
+    {
+      "name": "Jack McDonald",
+      "title": "SVP, Stablecoins",
+      "seniority": "Vice President",
+      "sub_department": "Software Engineering",
+      "start_date": "2024-06-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/jack-mcdonald-2314011"
+    },
+    {
+      "name": "Brad Garlinghouse",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2017-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/bradgarlinghouse"
+    },
+    {
+      "name": "Sulaiman Rahman",
+      "title": "Vice President, Strategic Initiatives",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/sulaimanrahman"
+    },
+    {
+      "name": "Chris Larsen",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2012-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/chris-larsen-535a5a2b"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Leads the team that builds the financial instruments side of the Ripple Treasury product (no formal title stated)"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Automated bug triage using Devin playbooks and a four-agent workflow (Guardians 2.0)",
+      "Reproducing, fixing, and verifying customer-reported bugs in a Windows environment (Woz agent)",
+      "Customer-facing support, implementation, and solutions teams answering technical questions about the codebase with Devin"
+    ],
+    "pains_before": [
+      "Customer-reported issues awaiting technical triage grew faster than the team could work through them",
+      "Manual refinement consumed increasing senior engineering time",
+      "Engineering leadership had to investigate, find root causes, and document reproduction steps for each bug before work could start",
+      "Twice-weekly triage meetings cut into senior engineers' roadmap time",
+      "Codebase questions took hours or days of manual investigation",
+      "Many customer-facing technical questions eventually reached an engineer"
+    ],
+    "outcomes": [
+      "75% reduction in untriaged bug backlog",
+      "Bugs fixed per day increased from roughly 0.5 to 1.5 (3x)",
+      "Twice-weekly triage meetings eliminated, giving senior engineers more roadmap time",
+      "Technical questions answered with Devin grew from 447 to 822 per month (March to August)",
+      "Over 70 team members outside engineering use Devin for technical questions",
+      "4,600+ technical questions answered to date, with an estimated 2,300 engineering hours saved (assuming 30 minutes per question)"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/ripple"
+  },
+  "narrative": {
+    "why_they_bought": "The case study states the pain: customer-reported bugs outran triage, and senior engineers spent twice-weekly meetings reproducing issues instead of roadmap work [e30a5f285bc19045][fce5ec3326e03908]. Codebase questions from support and solutions staff kept reaching engineers [a57000f9331486c8]. Older job posts fit this: a TPM role measuring the efficiency of resolving customer requests [e2e25b41292fef04] and SRE PagerDuty duty [24ab4a3e71d494a9]. Engineering headcount grew 13.7% [6311e3031e795a18]. Caveat: the date is the case study's publish date, and usage metrics start in March 2025, so adoption predates most signals. The AI posts are noisy and largely post-adoption, and some appear unrelated to Ripple [74ef8ca9522543b9][458e6fe89a8743e3]. Pre-purchase evidence is thin.",
+    "top_signal_event_ids": [
+      "e30a5f285bc19045",
+      "fce5ec3326e03908",
+      "a57000f9331486c8",
+      "e2e25b41292fef04",
+      "24ab4a3e71d494a9",
+      "6311e3031e795a18"
+    ],
+    "buying_center_pattern": "Champion: the team lead for the financial-instruments side of Ripple Treasury. The case study gives this person no formal title. The new Director Software Engineering (Dec 2024) [4667986e0baf3b57] is a plausible but unconfirmed sponsor. Signer: unknown; the case study names no economic buyer. Blocker: none is documented. In a regulated fintech, likely reviewers are the Head of Information Security & CISO, Ripple Markets [d136876bfdd78c68], and the compliance leadership hires [6984c761f07067a9][e1411e2fc4040446]. Several buying_center_now roles start in 2026, after conversion, so they are irrelevant to this purchase.",
+    "approach_order": [
+      "Engineering team lead owning a customer-facing product with a growing bug backlog",
+      "Director of Software Engineering",
+      "CISO / Head of Information Security (security review)",
+      "VP of Engineering (budget sign-off)",
+      "Support/solutions leadership (expansion to non-engineers)"
+    ],
+    "lookalike_hint": "A fintech with a customer-facing B2B product such as treasury software would show these signs before buying: 1) a growing backlog of customer-reported bugs; 2) senior engineers pulled into recurring triage meetings; 3) TPM or SRE postings about the efficiency of resolving customer requests and on-call load; 4) double-digit engineering headcount growth. Expect security and compliance review to gate the deal. A good expansion wedge is non-engineering teams that keep escalating codebase questions."
+  },
+  "credits": 0.0,
+  "errors": []
+}

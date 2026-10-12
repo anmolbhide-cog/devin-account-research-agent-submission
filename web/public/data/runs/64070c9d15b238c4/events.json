@@ -1,0 +1,634 @@
+[
+ {
+  "id": 143,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:04+00:00",
+  "stage": "resolve",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 144,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "resolve",
+  "kind": "info",
+  "detail": "Bank of America (bankofamerica.com) crustdata_id=680986 conf=0.95"
+ },
+ {
+  "id": 145,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "resolve",
+  "kind": "done",
+  "detail": "{\"seconds\": 3.6, \"cost\": {\"crustdata_credits\": 4.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 2, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 146,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "company",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 147,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "org",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 148,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "sumble",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 149,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "sumble",
+  "kind": "info",
+  "detail": "{\"facts\": 0, \"sumble_credits\": 1.0, \"credits_remaining\": 27, \"gated\": {}}"
+ },
+ {
+  "id": 150,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:45:08+00:00",
+  "stage": "sumble",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.4, \"cost\": {\"crustdata_credits\": 3.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 1, \"cache_hits\": 1}, \"counts\": {\"facts\": 0}}"
+ },
+ {
+  "id": 151,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:46:04+00:00",
+  "stage": "company",
+  "kind": "done",
+  "detail": "{\"seconds\": 56.6, \"cost\": {\"crustdata_credits\": 11.64, \"anthropic_usd\": 0.07036, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 22, \"cache_hits\": 3}, \"counts\": {\"facts\": 31}}"
+ },
+ {
+  "id": 154,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:48:37+00:00",
+  "stage": "org",
+  "kind": "done",
+  "detail": "{\"seconds\": 209.0, \"cost\": {\"crustdata_credits\": 308.29, \"anthropic_usd\": 0.07189, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 64, \"cache_hits\": 6}, \"counts\": {\"contacts\": 256}}"
+ },
+ {
+  "id": 155,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:48:37+00:00",
+  "stage": "signals",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 166,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:52:32+00:00",
+  "stage": "signals",
+  "kind": "done",
+  "detail": "{\"seconds\": 235.0, \"cost\": {\"crustdata_credits\": 36.99, \"anthropic_usd\": 0.38417, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 61, \"cache_hits\": 3}, \"counts\": {\"signals\": 12}}"
+ },
+ {
+  "id": 167,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:52:32+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 168,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:52:32+00:00",
+  "stage": "warm_paths",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 169,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:52:32+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 1}, \"counts\": {\"touches\": 256}}"
+ },
+ {
+  "id": 170,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "warm_paths",
+  "kind": "done",
+  "detail": "{\"seconds\": 49.1, \"cost\": {\"crustdata_credits\": 127.8, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 14, \"cache_hits\": 28}, \"counts\": {\"warm_paths\": 156, \"relationships\": 1751}}"
+ },
+ {
+  "id": 171,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 172,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 173,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 174,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 175,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:53:21+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"touches\": 256}}"
+ },
+ {
+  "id": 177,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:55:14+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Felix G.: 6 drafts cleared every check"
+ },
+ {
+  "id": 178,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:55:19+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Miguel Alvarado: 6 drafts cleared every check"
+ },
+ {
+  "id": 182,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:57:04+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Dhruv Agnihotri: 7 drafts cleared every check"
+ },
+ {
+  "id": 183,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:57:41+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Gazal Chawla: 6 drafts cleared every check"
+ },
+ {
+  "id": 191,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Byas Bhatta: 7 drafts cleared every check"
+ },
+ {
+  "id": 192,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 379.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 3.05552, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 74, \"cache_hits\": 0}, \"counts\": {\"drafts\": 32}}"
+ },
+ {
+  "id": 193,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 194,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 195,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 196,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.2, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 197,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T20:59:40+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 200,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:01:33+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Felix G.: 6 drafts cleared every check"
+ },
+ {
+  "id": 201,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:01:38+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Miguel Alvarado: 6 drafts cleared every check"
+ },
+ {
+  "id": 209,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:03:17+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Gazal Chawla: 6 drafts cleared every check"
+ },
+ {
+  "id": 210,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:03:47+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Dhruv Agnihotri: 7 drafts cleared every check"
+ },
+ {
+  "id": 211,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:05:27+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Byas Bhatta: 6 drafts cleared every check"
+ },
+ {
+  "id": 212,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:05:27+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 346.4, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 2.78041, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 68, \"cache_hits\": 0}, \"counts\": {\"drafts\": 31}}"
+ },
+ {
+  "id": 213,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:05:27+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 214,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:05:27+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.2, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 215,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:05:27+00:00",
+  "stage": "run",
+  "kind": "done",
+  "detail": "{\"crustdata_credits\": 477.08, \"anthropic_usd\": 6.292, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 283, \"cache_hits\": 37}"
+ },
+ {
+  "id": 216,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:11+00:00",
+  "stage": "deep",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 217,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:11+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "budget 300 credits; reading a year of posts for 12 anchors"
+ },
+ {
+  "id": 218,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:12+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 posts from the index (0.0 credits so far); 0 have incomplete engager lists"
+ },
+ {
+  "id": 219,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:12+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 posts re-read live for their engagers (0.0 credits)"
+ },
+ {
+  "id": 220,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:12+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 engaging colleagues found, 0 added as contacts"
+ },
+ {
+  "id": 221,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:14+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 colleague edges, 1390 pairs, 18 two-way, 70 strong"
+ },
+ {
+  "id": 222,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:14+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "reporting lines: 54 of 256 contacts placed"
+ },
+ {
+  "id": 223,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:14+00:00",
+  "stage": "deep",
+  "kind": "done",
+  "detail": "{\"seconds\": 2.9, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 1, \"cache_hits\": 0}, \"counts\": {\"contacts\": 256, \"relationships\": 1751, \"notes\": 1}}"
+ },
+ {
+  "id": 224,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:14+00:00",
+  "stage": "photos",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 225,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:40:17+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "1579 people; 131 never seen by Crustdata; 300 credits left of the deep budget"
+ },
+ {
+  "id": 226,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:44:36+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "383 faces local (131.0 credits); patched 193 contacts, 457 edges, 131 routes"
+ },
+ {
+  "id": 227,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:44:36+00:00",
+  "stage": "photos",
+  "kind": "done",
+  "detail": "{\"seconds\": 261.9, \"cost\": {\"crustdata_credits\": 131.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 6, \"cache_hits\": 0}, \"counts\": {\"contacts\": 256, \"relationships\": 1751, \"warm_paths\": 156, \"notes\": 1}}"
+ },
+ {
+  "id": 228,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:34+00:00",
+  "stage": "deep",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 229,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:34+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "budget 300 credits; reading a year of posts for 12 anchors"
+ },
+ {
+  "id": 230,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:34+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 posts from the index (0.0 credits so far); 0 have incomplete engager lists"
+ },
+ {
+  "id": 231,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:34+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 posts re-read live for their engagers (0.0 credits)"
+ },
+ {
+  "id": 232,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:34+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 engaging colleagues found, 0 added as contacts"
+ },
+ {
+  "id": 233,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:36+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 colleague edges, 1390 pairs, 18 two-way, 70 strong"
+ },
+ {
+  "id": 234,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:36+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "reporting lines: 54 of 256 contacts placed"
+ },
+ {
+  "id": 235,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:36+00:00",
+  "stage": "deep",
+  "kind": "done",
+  "detail": "{\"seconds\": 2.4, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 1}, \"counts\": {\"contacts\": 256, \"relationships\": 1751, \"notes\": 1}}"
+ },
+ {
+  "id": 236,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:36+00:00",
+  "stage": "photos",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 237,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:47:39+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "1579 people; 0 never seen by Crustdata; 300 credits left of the deep budget"
+ },
+ {
+  "id": 238,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:49:01+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "383 faces local (0.0 credits); patched 0 contacts, 0 edges, 0 routes"
+ },
+ {
+  "id": 239,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T21:49:01+00:00",
+  "stage": "photos",
+  "kind": "done",
+  "detail": "{\"seconds\": 84.6, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"contacts\": 256, \"relationships\": 1751, \"warm_paths\": 156, \"notes\": 1}}"
+ },
+ {
+  "id": 315,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T22:59:49+00:00",
+  "stage": "deep",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 316,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T22:59:49+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "budget 300 credits; reading a year of posts for 12 anchors"
+ },
+ {
+  "id": 317,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T22:59:49+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "0 posts from the index (0.0 credits so far); 0 have incomplete engager lists"
+ },
+ {
+  "id": 318,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:00:44+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "posts read live for 8 anchors the index had nothing for (28 posts, 200.0 credits so far)"
+ },
+ {
+  "id": 320,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:52+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "10 posts re-read live for their engagers (100.0 credits)"
+ },
+ {
+  "id": 321,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:52+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "budget reached: 5 engaging colleagues left unenriched"
+ },
+ {
+  "id": 322,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:52+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "5 engaging colleagues found, 0 added as contacts"
+ },
+ {
+  "id": 323,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:54+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "38 colleague edges, 1425 pairs, 19 two-way, 71 strong"
+ },
+ {
+  "id": 324,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:54+00:00",
+  "stage": "deep",
+  "kind": "info",
+  "detail": "reporting lines: 54 of 256 contacts placed"
+ },
+ {
+  "id": 325,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:54+00:00",
+  "stage": "deep",
+  "kind": "done",
+  "detail": "{\"seconds\": 184.9, \"cost\": {\"crustdata_credits\": 300.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 19, \"cache_hits\": 1}, \"counts\": {\"contacts\": 256, \"relationships\": 1789, \"notes\": 1}}"
+ },
+ {
+  "id": 326,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:54+00:00",
+  "stage": "photos",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 327,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:02:57+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "1612 people; 0 never seen by Crustdata; 0 credits left of the deep budget"
+ },
+ {
+  "id": 328,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:04:21+00:00",
+  "stage": "photos",
+  "kind": "info",
+  "detail": "410 faces local (0.0 credits); patched 1 contacts, 114 edges, 0 routes"
+ },
+ {
+  "id": 329,
+  "run_id": "64070c9d15b238c4",
+  "at": "2026-10-10T23:04:21+00:00",
+  "stage": "photos",
+  "kind": "done",
+  "detail": "{\"seconds\": 87.2, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"contacts\": 256, \"relationships\": 1789, \"warm_paths\": 156, \"notes\": 1}}"
+ }
+]

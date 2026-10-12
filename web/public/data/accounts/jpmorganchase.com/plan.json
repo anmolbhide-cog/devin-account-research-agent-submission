@@ -1,0 +1,1266 @@
+{
+ "domain": "jpmorganchase.com",
+ "account": {
+  "name": "JPMorganChase",
+  "domain": "jpmorganchase.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:18:26+00:00",
+ "summary": "JPMorganChase runs a large GitLab estate with COBOL and mainframe code still in place, and Devin can take on migration and maintenance tickets alongside the coding tools teams already use. Start with Julia through Aman and Danial through Sam, since both connectors are Cognition colleagues who used to work there, then reach Don, Ture and Alex through their connectors.",
+ "why_now": [],
+ "targets": [
+  {
+   "contact_id": "1104563",
+   "name": "Don Vu",
+   "title": "Managing Director, Head of Applied AI, Global Banking & Payments",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/dondvu",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/95ffdb34308b0df790911c41ce66542fb811073172eba9c88111edb34a8b0792.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Russell Agustin",
+    "via_title": "Business Banking Relationship Manager",
+    "via_company": "JPMorganChase",
+    "via_linkedin": "https://www.linkedin.com/in/russell-agustin/",
+    "relationship": "Russell Agustin works at JPMorganChase as Business Banking Relationship Manager; you have been connected on LinkedIn since Jan 2024. Likely to know Don: Business Banking Relationship Manager there; 18 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Russell for a short intro to Don Vu (Managing Director, Head of Applied AI, Global Banking & Payments); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Russell for the intro first, then email Don if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Applied AI and Devin",
+     "body": "Hi Don,\n\nYou lead Applied AI for Global Banking & Payments, so you likely see a steady stream of requests to put AI to work on real engineering backlogs. Devin is an autonomous AI software engineer that takes tickets, works in the repo and opens merge requests for your engineers to review. Teams tend to start with migration work, test coverage and dependency upgrades.\n\nWould it be useful to compare notes on where agent work fits next to the tools your engineers already use?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Don, I work at Cognition, makers of Devin, an autonomous AI software engineer that picks up tickets and opens merge requests for review. Given your Applied AI remit in Global Banking & Payments, I'd value comparing notes on where agent work fits for your engineering teams. Open to connecting?"
+    },
+    "intro_request": {
+     "body": "Hi Russell, hope things are good on the Business Banking side. Would you be open to introducing me to Don Vu, who heads Applied AI for Global Banking & Payments? Happy for you to pass on this blurb:\n\nAnmol at Cognition works with Devin, an autonomous AI software engineer that takes tickets and opens merge requests for review.\nHe'd like to compare notes on where agent work fits in Applied AI's engineering plans.\n\nThanks either way,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "1145363",
+   "name": "Julia Ashworth",
+   "title": "Managing Director, AI Transformation and Operations Strategy",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/julia-l-ashworth",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/551ce0a1dc976c8ec1f00f45d61405a974acd3c6dfaea38df83bca64f06bff41.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Aman Thind",
+    "via_title": "Field CTO, Financial Services, Cognition; ex-JPMorganChase",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/aman-thind-a916058",
+    "relationship": "Aman Thind is your colleague at Cognition and used to work at JPMorganChase.",
+    "strength": "medium",
+    "ask": "Ask Aman whether they still know Julia Ashworth (Managing Director, AI Transformation and Operations Strategy), or who is closest to them at JPMorganChase, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Aman for the intro first, then email Julia if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "AI engineering operations",
+     "body": "Hi Julia,\n\nYour role covers AI transformation and operations strategy, which usually means deciding where AI does real work rather than just assisting. Devin is an autonomous AI software engineer: it takes a ticket, works in the codebase and opens a merge request for an engineer to review. Banks often point it at COBOL and mainframe migration, test backlogs and upgrades.\n\nWhich engineering backlog is getting the most attention in your transformation plans this year?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Julia, I'm at Cognition, makers of Devin, an autonomous AI software engineer that takes tickets and opens merge requests for review. Your AI transformation and operations work seems close to where teams decide which engineering backlogs agents should own. Would be glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Aman, could you introduce me to Julia Ashworth, MD for AI Transformation and Operations Strategy at JPMorganChase? You know the place far better than I do. Blurb to forward:\n\nAnmol at Cognition helps engineering orgs put Devin, an autonomous AI software engineer, on real backlogs like migrations and tests.\nHe'd like to hear how Julia's team is choosing where AI does engineering work.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "393233",
+   "name": "Ture Armas",
+   "title": "CTO, Head of Commercial Bank Lending Technology",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/ture-armas-b3b63b",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/60d1f068544f86d146aca0ae61fe81c45bfc5f4fa9682d5a6becff6c5ac02205.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Archita Sahijpal",
+    "via_title": "Software Engineer",
+    "via_company": "Salesforce",
+    "via_linkedin": "https://www.linkedin.com/in/archita-sahijpal/",
+    "relationship": "Archita Sahijpal worked at JPMorganChase as Software Engineer until 2025-07; you have been connected on LinkedIn since Aug 2019. Likely to know Ture: Software Engineer there; 48 months; left 2025-07; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Archita whether they still know Ture Armas (CTO, Head of Commercial Bank Lending Technology), or who is closest to them at JPMorganChase, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Archita for the intro first, then email Ture if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Lending tech backlog",
+     "body": "Hi Ture,\n\nCommercial Bank lending systems tend to carry long lived code and a backlog of upgrades and migrations that never quite reaches the top. Devin is an autonomous AI software engineer that takes those tickets, works in the repo and opens merge requests in GitLab for your engineers to review, so the team keeps control of what ships.\n\nIs there a piece of lending technology modernization your team keeps pushing to next quarter?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Ture, I'm at Cognition, makers of Devin, an autonomous AI software engineer that takes tickets and opens merge requests for review. Lending platforms often carry migration and upgrade work that stalls behind feature requests, and that's where Devin tends to help. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Archita, hope Salesforce is treating you well. Since you worked in JPMorganChase technology for a while, would you be open to introducing me to Ture Armas, CTO for Commercial Bank Lending Technology? Blurb:\n\nAnmol at Cognition works with Devin, an autonomous AI software engineer that takes tickets and opens merge requests for review.\nHe'd like to hear which lending modernization work keeps slipping.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "1530181",
+   "name": "Danial R.",
+   "title": "Senior Director, Engineering & Product - Network Automation & SRE",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/danialrila",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6fe0a227072a5bcfebc52b45b3148c918e89f8c024adc36a1dd66329605af896.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Sam Leighton",
+    "via_title": "Forward Deployed Engineer, Cognition; ex-JPMorganChase",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/samleighton",
+    "relationship": "Sam Leighton is your colleague at Cognition and used to work at JPMorganChase.",
+    "strength": "medium",
+    "ask": "Ask Sam whether they still know Danial R. (Senior Director, Engineering & Product - Network Automation & SRE), or who is closest to them at JPMorganChase, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Sam for the intro first, then email Danial if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Network automation tickets",
+     "body": "Hi Danial,\n\nNetwork automation and SRE teams usually carry a long tail of tooling fixes, runbook scripts and config changes that compete with incident work. Devin is an autonomous AI software engineer that picks up those tickets, works in your repos and opens merge requests for an engineer to review.\n\nWhat kind of automation work does your team most often defer because on-call comes first?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Danial, I'm at Cognition, makers of Devin, an autonomous AI software engineer. Network automation and SRE teams often use it for tooling fixes and scripts that get pushed aside by incidents, with merge requests for review. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Sam, could you introduce me to Danial R., Senior Director for Network Automation & SRE at JPMorganChase? Your time there would make this much warmer. Blurb:\n\nAnmol at Cognition works with Devin, an autonomous AI software engineer that clears tooling and automation tickets via reviewed merge requests.\nHe'd like to hear what Danial's team defers because on-call comes first.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "3074621",
+   "name": "Alex Dyer",
+   "title": "Executive Director Snr Principal Architect Digital Workflows",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/alexgdyer",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/fd432f92c985ff6671d0db72b041be3491e7ec273647159adb1271876b273eae.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Yohann Calpu",
+    "via_title": "Ambassador, Cognition; ex-JPMorganChase",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/yohanncalpu",
+    "relationship": "Yohann Calpu is your colleague at Cognition and used to work at JPMorganChase.",
+    "strength": "medium",
+    "ask": "Ask Yohann whether they still know Alex Dyer (Executive Director Snr Principal Architect Digital Workflows), or who is closest to them at JPMorganChase, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Yohann for the intro first, then email Alex if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Digital workflows architecture",
+     "body": "Hi Alex,\n\nAs a principal architect on digital workflows, you probably care how any AI agent fits into review, permissions and the GitLab flow your teams already run. Devin is an autonomous AI software engineer that works tickets in a sandbox and opens merge requests, so humans approve every change.\n\nWhen you assess AI coding tools, what is the first architectural concern you check?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Alex, I'm at Cognition, makers of Devin, an autonomous AI software engineer that works in a sandbox and opens merge requests for human review. Curious how architects on digital workflows evaluate agents like this. Glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Yohann, would you introduce me to Alex Dyer, Executive Director and Senior Principal Architect for Digital Workflows at JPMorganChase? Blurb to forward:\n\nAnmol at Cognition works with Devin, an autonomous AI software engineer that works in a sandbox and opens merge requests for review.\nHe'd like Alex's view on how architects evaluate agents in their workflow.\n\nThanks,\nAnmol"
+    },
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Send Russell the intro request for Don (Managing Director, Head of Applied AI, Global Banking & Payments)",
+   "target_contact_id": "1104563"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Send Aman the intro request for Julia (Managing Director, AI Transformation and Operations Strategy)",
+   "target_contact_id": "1145363"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on JPMorganChase's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Send Archita the intro request for Ture (CTO, Head of Commercial Bank Lending Technology)",
+   "target_contact_id": "393233"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Send Sam the intro request for Danial (Senior Director, Engineering & Product - Network Automation & SRE)",
+   "target_contact_id": "1530181"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "If Russell has not replied, nudge once; if the intro stalls, email Don directly",
+   "target_contact_id": "1104563"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "If Aman has not replied, nudge once; if the intro stalls, email Julia directly",
+   "target_contact_id": "1145363"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Send Yohann the intro request for Alex (Executive Director Snr Principal Architect Digital Workflows)",
+   "target_contact_id": "3074621"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "If Archita has not replied, nudge once; if the intro stalls, email Ture directly",
+   "target_contact_id": "393233"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "If Sam has not replied, nudge once; if the intro stalls, email Danial directly",
+   "target_contact_id": "1530181"
+  }
+ ],
+ "stack": {
+  "source": "sumble",
+  "url": "https://sumble.com/l/org/FAu8TQDAWO8",
+  "highlights": [
+   "Source control Devin plugs into: GitLab (1168 job posts), GitHub Enterprise (6 job posts).",
+   "Also on Perforce: plan a mirror for those repos.",
+   "AI coding tools already named in job posts: GitHub Copilot (321), Claude Code (167), Cursor (39). Displacement or expansion angle.",
+   "Existing Devin/Windsurf footprint: Windsurf (55 job posts)."
+  ],
+  "groups": [
+   {
+    "key": "scm",
+    "label": "Source control",
+    "items": [
+     {
+      "name": "GitLab",
+      "jobs": 1168,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Enterprise",
+      "jobs": 6,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "Perforce",
+      "jobs": 6,
+      "integrates": false,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "ai_coding",
+    "label": "AI coding tools",
+    "items": [
+     {
+      "name": "GitHub Copilot",
+      "jobs": 321,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Claude Code",
+      "jobs": 167,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Windsurf",
+      "jobs": 55,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Cursor",
+      "jobs": 39,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "legacy",
+    "label": "Legacy and mainframe",
+    "items": [
+     {
+      "name": "COBOL",
+      "jobs": 504,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Mainframe",
+      "jobs": 237,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   }
+  ],
+  "retrieved_at": "2026-10-10"
+ },
+ "people": {
+  "1104563": {
+   "name": "Don Vu",
+   "title": "Managing Director, Head of Applied AI, Global Banking & Payments",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/dondvu",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/95ffdb34308b0df790911c41ce66542fb811073172eba9c88111edb34a8b0792.jpg",
+   "kind": "target",
+   "contact_id": "1104563",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Don on LinkedIn yet; Don is Managing Director, Head of Applied AI, Global Banking & Payments at JPMorganChase.",
+   "why_relevant": "Don is Managing Director, Head of Applied AI, Global Banking & Payments at JPMorganChase, the champion this plan targets; the way in is through Russell Agustin.",
+   "relations": [
+    {
+     "to": "in/russell-agustin",
+     "kind": "works_with",
+     "text": "Works at JPMorganChase with Russell Agustin, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Esteban Tobón comment on Don Vu's post: So happy to be a part of this! Let’s keep building and scaling. 🤝",
+     "url": "https://www.linkedin.com/posts/jpmorganchase_were-honored-to-be-ranked-1-on-this-year-activity-7514361538627969025-ZsTt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADc63pQB2M3bTCG3XiZ7OzpJ3gF_dKOWDfo",
+     "date": "2026-10-10",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Managing Director, Head of Applied AI, Global Banking & Payments at JPMorganChase since 2026-08-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bge",
+     "url": "https://www.linkedin.com/in/dondvu",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Applied AI / AI CoE lead' /applied ai|ai (center|centre) of excellence|\\bai coe\\b|head of ai|ai engineering|generative ai|\\bgenai\\b|enterprise ai|ai (platform|enablement|transformation|acceleratio",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/russell-agustin": {
+   "name": "Russell Agustin",
+   "title": "Business Banking Relationship Manager",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/russell-agustin/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/08ffdd51760b3fa49876028ba17e23c6a1b4ccb82e1ff0748ec3d68bd8e0ef77.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2024-01",
+   "how_known": "You have been connected on LinkedIn since Jan 2024; Russell is Business Banking Relationship Manager at JPMorganChase.",
+   "why_relevant": "Russell works at JPMorganChase as Business Banking Relationship Manager and can introduce you to Don.",
+   "relations": [
+    {
+     "to": "1104563",
+     "kind": "works_with",
+     "text": "Works at JPMorganChase with Don (Managing Director, Head of Applied AI, Global Banking & Payments)",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Business Banking Relationship Manager at JPMorganChase, connected 02 Jan 2024",
+     "url": "https://www.linkedin.com/in/russell-agustin/",
+     "date": "2024-01-02",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "1145363": {
+   "name": "Julia Ashworth",
+   "title": "Managing Director, AI Transformation and Operations Strategy",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/julia-l-ashworth",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/551ce0a1dc976c8ec1f00f45d61405a974acd3c6dfaea38df83bca64f06bff41.jpg",
+   "kind": "target",
+   "contact_id": "1145363",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Julia on LinkedIn yet; Julia is Managing Director, AI Transformation and Operations Strategy at JPMorganChase.",
+   "why_relevant": "Julia is Managing Director, AI Transformation and Operations Strategy at JPMorganChase, the champion this plan targets; the way in is through Aman Thind.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Brett Carpenter comment on Julia Ashworth's post: Missed ya this year!",
+     "url": "https://www.linkedin.com/posts/julia-l-ashworth_jpmorganchasecorporatechallenge-philadelphia-activity-7514330161471860736-5ese?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+     "date": "2026-10-09",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Managing Director, AI Transformation and Operations Strategy at JPMorganChase since 2026-07-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bgenai\\",
+     "url": "https://www.linkedin.com/in/julia-l-ashworth",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Applied AI / AI CoE lead' /applied ai|ai (center|centre) of excellence|\\bai coe\\b|head of ai|ai engineering|generative ai|\\bgenai\\b|enterprise ai|ai (platform|enablement|transformation|acceleratio",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/aman-thind-a916058": {
+   "name": "Aman Thind",
+   "title": "Field CTO, Financial Services, Cognition; ex-JPMorganChase",
+   "company": "Cognition",
+   "linkedin": "https://www.linkedin.com/in/aman-thind-a916058",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/63126a03ca60728754164d339e224f895855444dcf8d32017633a982e55750c6.jpg",
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Aman Thind is your colleague at Cognition.",
+   "why_relevant": "Aman used to work at JPMorganChase and can say who still owes them a favour there.",
+   "relations": [
+    {
+     "to": "1145363",
+     "kind": "former_colleague",
+     "text": "Used to work at JPMorganChase, where Julia is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Aman Thind: Field CTO, Financial Services at Cognition; previously Global Head of Technology Strategy & Enterprise Architecture at JPMorganChase",
+     "url": "https://www.linkedin.com/in/aman-thind-a916058",
+     "date": "2026-06-01",
+     "source": "crustdata.person_search"
+    }
+   ]
+  },
+  "393233": {
+   "name": "Ture Armas",
+   "title": "CTO, Head of Commercial Bank Lending Technology",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/ture-armas-b3b63b",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/60d1f068544f86d146aca0ae61fe81c45bfc5f4fa9682d5a6becff6c5ac02205.jpg",
+   "kind": "target",
+   "contact_id": "393233",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Ture on LinkedIn yet; Ture is CTO, Head of Commercial Bank Lending Technology at JPMorganChase.",
+   "why_relevant": "Ture is CTO, Head of Commercial Bank Lending Technology at JPMorganChase, the economic buyer this plan targets; the way in is through Archita Sahijpal.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "CTO, Head of Commercial Bank Lending Technology at JPMorganChase since 2024-05-01 | persona keyword: /chief technology officer|\\bcto\\b/",
+     "url": "https://www.linkedin.com/in/ture-armas-b3b63b",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "economic_buyer title pattern 'CTO' /chief technology officer|\\bcto\\b/ weight 1.00 (evidence+seed; 12 customers, 3 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/archita-sahijpal": {
+   "name": "Archita Sahijpal",
+   "title": "Software Engineer",
+   "company": "Salesforce",
+   "linkedin": "https://www.linkedin.com/in/archita-sahijpal/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/0651eaed21fe1b853fc0041d0a951d8f3a370b81ef07c2e4540ca28cd30bca36.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2019-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2019; Archita is Software Engineer at Salesforce.",
+   "why_relevant": "Archita used to work at JPMorganChase and may still know who is close to Ture there.",
+   "relations": [
+    {
+     "to": "393233",
+     "kind": "former_colleague",
+     "text": "Used to work at JPMorganChase, where Ture is now",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/andrewfoong",
+     "kind": "same_school",
+     "text": "Both went to California Polytechnic State University-San Luis Obispo: Andrew",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Software Engineer at Salesforce, connected 05 Aug 2019",
+     "url": "https://www.linkedin.com/in/archita-sahijpal/",
+     "date": "2019-08-05",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "1530181": {
+   "name": "Danial R.",
+   "title": "Senior Director, Engineering & Product - Network Automation & SRE",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/danialrila",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6fe0a227072a5bcfebc52b45b3148c918e89f8c024adc36a1dd66329605af896.jpg",
+   "kind": "target",
+   "contact_id": "1530181",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Danial on LinkedIn yet; Danial is Senior Director, Engineering & Product - Network Automation & SRE at JPMorganChase.",
+   "why_relevant": "Danial is Senior Director, Engineering & Product - Network Automation & SRE at JPMorganChase, the champion this plan targets; the way in is through Sam Leighton.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Senior Director, Engineering & Product - Network Automation & SRE at JPMorganChase since 2026-06-01 | persona keyword: /site reliability|\\bsre\\b|\\bdevops\\b|reliability engineering/",
+     "url": "https://www.linkedin.com/in/danialrila",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP / Head of Engineering' /(vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head of (software|technology)/ weight 1.00 (evi",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "in/samleighton": {
+   "name": "Sam Leighton",
+   "title": "Forward Deployed Engineer, Cognition; ex-JPMorganChase",
+   "company": "Cognition",
+   "linkedin": "https://www.linkedin.com/in/samleighton",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b0b560c73b7b0aea99fce9524df1f5fcca379d5d0b33780bd2b190e71da75936.jpg",
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Sam Leighton is your colleague at Cognition.",
+   "why_relevant": "Sam used to work at JPMorganChase and can say who still owes them a favour there.",
+   "relations": [
+    {
+     "to": "1530181",
+     "kind": "former_colleague",
+     "text": "Used to work at JPMorganChase, where Danial is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Sam Leighton: Forward Deployed Engineer at Cognition; previously Associate Software Engineer at JPMorganChase",
+     "url": "https://www.linkedin.com/in/samleighton",
+     "date": "2020-09-01",
+     "source": "crustdata.person_search"
+    }
+   ]
+  },
+  "3074621": {
+   "name": "Alex Dyer",
+   "title": "Executive Director Snr Principal Architect Digital Workflows",
+   "company": "JPMorganChase",
+   "linkedin": "https://www.linkedin.com/in/alexgdyer",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/fd432f92c985ff6671d0db72b041be3491e7ec273647159adb1271876b273eae.jpg",
+   "kind": "target",
+   "contact_id": "3074621",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Alex on LinkedIn yet; Alex is Executive Director Snr Principal Architect Digital Workflows at JPMorganChase.",
+   "why_relevant": "Alex is Executive Director Snr Principal Architect Digital Workflows at JPMorganChase, the technical evaluator this plan targets; the way in is through Yohann Calpu.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Executive Director Snr Principal Architect Digital Workflows at JPMorganChase since 2026-02-01 | persona keyword: /chief software architect|chief architect|enterprise architect|solutions? architect|software architect|pri",
+     "url": "https://www.linkedin.com/in/alexgdyer",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "I’m happy to share that I’m starting a new position as Executive Director Snr Principal Architect Digital Workflows at JPMorganChase!",
+     "url": "https://www.linkedin.com/posts/alexgdyer_im-happy-to-share-that-im-starting-a-new-activity-7435735962275647488-1KoN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABCQK5MB1cBeXmCo0T2LK0_kjjQ4TYH_Qzo",
+     "date": "2026-03-14",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "in/yohanncalpu": {
+   "name": "Yohann Calpu",
+   "title": "Ambassador, Cognition; ex-JPMorganChase",
+   "company": "Cognition",
+   "linkedin": "https://www.linkedin.com/in/yohanncalpu",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ec2a8ed196ba020f2614835ef6bfdd9f89386e73e8dba8688f994d029ba6b9c3.jpg",
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Yohann Calpu is your colleague at Cognition.",
+   "why_relevant": "Yohann used to work at JPMorganChase and can say who still owes them a favour there.",
+   "relations": [
+    {
+     "to": "3074621",
+     "kind": "former_colleague",
+     "text": "Used to work at JPMorganChase, where Alex is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Yohann Calpu: Ambassador at Cognition; previously Associate VP - Cybersecurity and Technology Controls / DevOps Lead at JPMorganChase",
+     "url": "https://www.linkedin.com/in/yohanncalpu",
+     "date": "2018-09-01",
+     "source": "crustdata.person_search"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "https://media.licdn.com/dms/image/v2/C5603AQGv1jyUoktRcA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1550720257619?e=1792022400&v=beta&t=XauMzbDGFdwayWfiC3KxvYW3S7krBKmK6eI4pAjAJKw",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on JPMorganChase's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    },
+    {
+     "to": "in/archita-sahijpal",
+     "kind": "same_school",
+     "text": "Both went to California Polytechnic State University-San Luis Obispo: Archita",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Archita Sahijpal",
+   "key": "in/archita-sahijpal"
+  },
+  {
+   "text": "Russell Agustin",
+   "key": "in/russell-agustin"
+  },
+  {
+   "text": "Julia Ashworth",
+   "key": "1145363"
+  },
+  {
+   "text": "Sam Leighton",
+   "key": "in/samleighton"
+  },
+  {
+   "text": "Yohann Calpu",
+   "key": "in/yohanncalpu"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Aman Thind",
+   "key": "in/aman-thind-a916058"
+  },
+  {
+   "text": "Ture Armas",
+   "key": "393233"
+  },
+  {
+   "text": "Danial R.",
+   "key": "1530181"
+  },
+  {
+   "text": "Alex Dyer",
+   "key": "3074621"
+  },
+  {
+   "text": "Russell",
+   "key": "in/russell-agustin"
+  },
+  {
+   "text": "Archita",
+   "key": "in/archita-sahijpal"
+  },
+  {
+   "text": "Don Vu",
+   "key": "1104563"
+  },
+  {
+   "text": "Danial",
+   "key": "1530181"
+  },
+  {
+   "text": "Yohann",
+   "key": "in/yohanncalpu"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Julia",
+   "key": "1145363"
+  },
+  {
+   "text": "Aman",
+   "key": "in/aman-thind-a916058"
+  },
+  {
+   "text": "Ture",
+   "key": "393233"
+  },
+  {
+   "text": "Alex",
+   "key": "3074621"
+  },
+  {
+   "text": "Don",
+   "key": "1104563"
+  },
+  {
+   "text": "Sam",
+   "key": "in/samleighton"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Russell Agustin",
+     "title": "Business Banking Relationship Manager",
+     "linkedin": "https://www.linkedin.com/in/russell-agustin/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/08ffdd51760b3fa49876028ba17e23c6a1b4ccb82e1ff0748ec3d68bd8e0ef77.jpg",
+     "connected_since": "2024-01",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.68,
+     "vouch_reason": "Business Banking Relationship Manager there; 18 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "1104563",
+      "name": "Don Vu",
+      "title": "Managing Director, Head of Applied AI, Global Banking & Payments"
+     }
+    },
+    {
+     "name": "Keerthana Vinay",
+     "title": "Global Technology Strategy Associate",
+     "linkedin": "https://www.linkedin.com/in/keerthanavinay/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/bbc50d8d11d763af0b29156b73073739f2e88f85b306b2c5eaaa55e4dfd98149.jpg",
+     "connected_since": "2020-09",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Global Technology Strategy Associate there; 7 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Arnav Machavarapu",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/arnavmac/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ce8d2f5caa5c93279a62da8a7386a5ed8d1c7e9f43d9f05cc2bb0a6785f4202d.jpg",
+     "connected_since": "2020-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Summer Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ishaan Verma",
+     "title": "Securities Services Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/verma-ishaan/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/623d7010cea8a47b57c4ad56d24a348e1f04e5012a50359b2ecb508189b37a18.jpg",
+     "connected_since": "2025-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Securities Services Summer Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Berkeley Hale",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/berkeley-hale-ucb/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/38cb6f2f1d8fa1f9a0594b37afd5e6a550da3e3528df1a72f2d8a21c3e67ff65.jpg",
+     "connected_since": "2025-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Summer Analyst there; 5 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Dev Maniar",
+     "title": "Analyst",
+     "linkedin": "https://www.linkedin.com/in/devmaniar/",
+     "photo": null,
+     "connected_since": "2025-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Analyst there; 3 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Archita Sahijpal",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/archita-sahijpal/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/0651eaed21fe1b853fc0041d0a951d8f3a370b81ef07c2e4540ca28cd30bca36.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2025-07",
+     "can_vouch": true,
+     "vouch_score": 0.41,
+     "vouch_reason": "Software Engineer there; 48 months; left 2025-07; both technology roles",
+     "vouch_for": {
+      "contact_id": "393233",
+      "name": "Ture Armas",
+      "title": "CTO, Head of Commercial Bank Lending Technology"
+     }
+    },
+    {
+     "name": "Abhinav Challa",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/abhichalla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/24445db67ec76bde00b28d3308c1dc6830fe115327409863b85d8361b87362ef.jpg",
+     "connected_since": "2024-12",
+     "former": true,
+     "left": "2026-04",
+     "can_vouch": true,
+     "vouch_score": 0.36,
+     "vouch_reason": "Software Engineer there; 11 months; left 2026-04; same area as the target",
+     "vouch_for": {
+      "contact_id": "983551",
+      "name": "Venkata Sandeep Gadepalli",
+      "title": "Senior Manager of Software Engineering/Engineering Leader/Vice President"
+     }
+    },
+    {
+     "name": "Rianna Zhou",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/ruohua/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ef7821ce8e968b32d20d13dbfc28ea9486ee04624cf7023e4fdb3931e8c283ff.jpg",
+     "connected_since": "2026-07",
+     "former": true,
+     "left": "2024-07",
+     "can_vouch": false,
+     "vouch_score": 0.34,
+     "vouch_reason": "Software Engineer there; 58 months; left 2024-07; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Shefali Breitbach",
+     "title": "Consultant",
+     "linkedin": "https://www.linkedin.com/in/shefali-breitbach/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/a7db7dd9629a7c88f2cfc5780d67b2aa3d407438b0538e88920cf2dbfaa4089c.jpg",
+     "connected_since": "2024-11",
+     "former": true,
+     "left": "2025-01",
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Consultant there; 4 months; left 2025-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Riya Dhir",
+     "title": "Analyst",
+     "linkedin": "https://www.linkedin.com/in/riyadhir/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f0d4f041c3460311737b48f8aaacc2d730c5bd09b4394c2e6ab093c74b3663d6.jpg",
+     "connected_since": "2024-01",
+     "former": true,
+     "left": "2026-04",
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Analyst there; 11 months; left 2026-04; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Kristina Nguyen Aguilar",
+     "title": "Associate Banker",
+     "linkedin": "https://www.linkedin.com/in/kristina-aguilar/",
+     "photo": null,
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2025-07",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Associate Banker there; 6 months; left 2025-07; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Jagruti Jain",
+     "title": "Sr. Research Manager, Consumer & Competitive Intelligence",
+     "linkedin": "https://www.linkedin.com/in/jagrutijain/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/01f8b1fc39f4e1d4a1e934133a86cf0aa05ed76a48878f06df5e860f93f1acec.jpg",
+     "connected_since": "2024-01",
+     "former": true,
+     "left": "2015-01",
+     "can_vouch": false,
+     "vouch_score": 0.08,
+     "vouch_reason": "Sr. Research Manager, Consumer & Competitive Intelligence there; 48 months; left 2015-01; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Alex Cheng",
+     "title": "2023 Data for Good Hackathon Winner",
+     "linkedin": "https://www.linkedin.com/in/abcheng/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/4614e4a5e8eb13f3dafeb65687ec2321225a6bf7621c842d4df0365fbf9b05bc.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2023-10",
+     "can_vouch": false,
+     "vouch_score": 0.06,
+     "vouch_reason": "2023 Data for Good Hackathon Winner there; 0 months; left 2023-10; both technology roles; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Benjamin Sokol 💬",
+     "title": "Business Intelligence & Innovation",
+     "linkedin": "https://www.linkedin.com/in/benjaminsokol/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7b8e435e6277c88d62d3d98a0ca8ad4fe993728551f4d45530245a6a6f6f79a0.jpg",
+     "connected_since": "2020-06",
+     "former": true,
+     "left": "2018-01",
+     "can_vouch": false,
+     "vouch_score": 0.06,
+     "vouch_reason": "Business Intelligence & Innovation there; 24 months; left 2018-01; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Harvinder Rattan",
+     "title": "Regulatory Controller",
+     "linkedin": "https://www.linkedin.com/in/harvinder-rattan-expense-reduction/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2fe3685f9997ace17df3e86a4c43d22e4ae5f647ad02853b0d1117ccc83311a2.jpg",
+     "connected_since": "2026-07",
+     "former": true,
+     "left": "2007-04",
+     "can_vouch": false,
+     "vouch_score": 0.06,
+     "vouch_reason": "Regulatory Controller there; 51 months; left 2007-04; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Keya Panchal",
+     "title": "Datathon Team Member",
+     "linkedin": "https://www.linkedin.com/in/keyapanchal/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1d663fcc79114d0a3b5fa43f7e915a24e816fec806d917a8e06a1b0b3dcef060.jpg",
+     "connected_since": "2024-04",
+     "former": true,
+     "left": "2023-10",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Datathon Team Member there; 0 months; left 2023-10; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Vivitsaa Dhakal",
+     "title": "Investment Banking Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/vivitsaa/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8d13dbf8e41e077885ad006aa97123c031f05554320914fcb71140746dbcf96c.jpg",
+     "connected_since": "2020-06",
+     "former": true,
+     "left": "2023-01",
+     "can_vouch": false,
+     "vouch_score": 0.04,
+     "vouch_reason": "Investment Banking Summer Analyst there; 0 months; left 2023-01; same area as the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Karan Sharma",
+     "title": "Data Science Analyst (Focused Analytics Solutions Team)",
+     "linkedin": "https://www.linkedin.com/in/karandsharma/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/8e68ed4233c6fb158a355a5993c82bc03c62be528b4467994df6554c6b51517b.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2022-04",
+     "can_vouch": false,
+     "vouch_score": 0.03,
+     "vouch_reason": "Data Science Analyst (Focused Analytics Solutions Team) there; 6 months; left 2022-04; both technology roles; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Sharvil Patel",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/sharvil09/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1361e90c4a4c5d98e406601795e06d134e38d61b6cfcfcad773f983ecc379dab.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2020-08",
+     "can_vouch": false,
+     "vouch_score": 0.02,
+     "vouch_reason": "Summer Analyst there; 1 months; left 2020-08; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Timothy Rivera",
+     "title": "Marketing Analyst",
+     "linkedin": "https://www.linkedin.com/in/timothyrivera/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e4a95de291e3dc3eeef7840c739af63d9f0b44b1311a164bc2097523cf6568aa.jpg",
+     "connected_since": "2023-05",
+     "former": true,
+     "left": "2017-02",
+     "can_vouch": false,
+     "vouch_score": 0.02,
+     "vouch_reason": "Marketing Analyst there; 6 months; left 2017-02; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    },
+    {
+     "name": "Fanny Zheng",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/zfanny/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/471e80af1e4afac9ab8f673e3d6b142ea6917ec170f403dfc7c4a84115d21de2.jpg",
+     "connected_since": "2020-08",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Josh “FINO” Ferrufino",
+     "title": "Fellow, Innovation Development Program",
+     "linkedin": "https://www.linkedin.com/in/jferrufino/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b0b865d7a362115d14e96e64f48c89d757297660357df68cb2ba5634687313b4.jpg",
+     "connected_since": "2024-11",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Fellow, Innovation Development Program)",
+     "vouch_for": null
+    },
+    {
+     "name": "Thomas Macheras",
+     "title": "Software Engineering Intern",
+     "linkedin": "https://www.linkedin.com/in/thomasmacheras/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/4e2054a061afe5e916be1b3463672e96b24164ca78fd6804c23ce99df93077a2.jpg",
+     "connected_since": "2019-08",
+     "former": true,
+     "left": "2020-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineering Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Tilak Sharma",
+     "title": "Investment Banking Intern",
+     "linkedin": "https://www.linkedin.com/in/tisharma/",
+     "photo": null,
+     "connected_since": "2025-10",
+     "former": true,
+     "left": "2008-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Investment Banking Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 3
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "Raymond Tam",
+     "title": "Rotational Product Manager",
+     "linkedin": "https://www.linkedin.com/in/raymondtam2/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/c7a783c8e5c0c5c63901abfc6961fb1b03f14ee57846fc3f60233e854220ea54.jpg",
+     "connected_since": "2024-03",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.48,
+     "vouch_reason": "Rotational Product Manager there; 10 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "1530181",
+      "name": "Danial R.",
+      "title": "Senior Director, Engineering & Product - Network Automation & SRE"
+     }
+    },
+    {
+     "name": "Kevin Espinoza",
+     "title": "Banking Analyst",
+     "linkedin": "https://www.linkedin.com/in/kevinespinoza2/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/6479a578afd5df4829a03a32878f1b9024c7822d0c19ca20bb93eb91b3af064b.jpg",
+     "connected_since": "2023-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.21,
+     "vouch_reason": "Banking Analyst there; 6 months; still there; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Manya Lamba",
+     "title": "Financial Analyst",
+     "linkedin": "https://www.linkedin.com/in/manyalamba/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/807580f600349555ff8f4ed31a711c99baa2af9f0dfbf27f55dd0afadf86891e.jpg",
+     "connected_since": "2023-02",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.16,
+     "vouch_reason": "Financial Analyst there; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Anna Roney",
+     "title": "Analyst",
+     "linkedin": "https://www.linkedin.com/in/annaroney/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f5f285064739a95e9e2caebebec21b96fe0951aa6f97e65f9802b582c67d6019.jpg",
+     "connected_since": "2024-04",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Analyst there; 15 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Berkeley Hale",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/berkeley-hale-ucb/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/38cb6f2f1d8fa1f9a0594b37afd5e6a550da3e3528df1a72f2d8a21c3e67ff65.jpg",
+     "connected_since": "2023-10",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Summer Analyst there; 5 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Ming Xi Chen",
+     "title": "Internal Audit Analyst",
+     "linkedin": "https://www.linkedin.com/in/mingxi-chen99/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2b2a8a933a04c9e5ff4363d02adb5dd34795cfe95ba0f7c0249199a5618ad9fa.jpg",
+     "connected_since": "2025-01",
+     "former": true,
+     "left": "2025-11",
+     "can_vouch": false,
+     "vouch_score": 0.1,
+     "vouch_reason": "Internal Audit Analyst there; 8 months; left 2025-11; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Loukya Kotla",
+     "title": "Summer Analyst",
+     "linkedin": "https://www.linkedin.com/in/loukyakotla/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/95327de873a472c1a44d87b5bab4ed83220b743de41f765349fb70181b117e34.jpg",
+     "connected_since": "2025-10",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": false,
+     "vouch_score": 0.09,
+     "vouch_reason": "Summer Analyst there; 2 months; left 2025-08; a different part of the company from the target",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 1
+  }
+ ]
+}

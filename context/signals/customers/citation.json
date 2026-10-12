@@ -1,0 +1,255 @@
+{
+  "slug": "citation",
+  "name": "The Citation Group",
+  "domain": "citation.co.uk",
+  "industry": "compliance SaaS",
+  "industry_crustdata": "Legal Services",
+  "employee_range": "201-500",
+  "company_id": 1166351,
+  "conversion_date": "2026-01-01",
+  "window_start": "2025-01-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "44ca0a0509791c1d",
+      "slug": "citation",
+      "cls": "hiring_freeze_or_cut",
+      "source": "headcount",
+      "date": "2025-12-29",
+      "title": "Headcount 557 -> 535 (-3.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": -3.9
+      }
+    },
+    {
+      "id": "6b46d40019d69508",
+      "slug": "citation",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 3 -> 4 (+33.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Engineering",
+        "pct": 33.3
+      }
+    },
+    {
+      "id": "3c54b6f83d3e3646",
+      "slug": "citation",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 25 -> 25 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "be941622d8864cad",
+      "slug": "citation",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "By tracking Devin\u2019s pull requests directly, we finally had a clean, production-level signal of impact.",
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "be941622d8864cad",
+      "slug": "citation",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Once we paired Devin with structured specs, the results became consistent. We built a rinse-and-repeat pattern that engineers could trust,",
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "be941622d8864cad",
+      "slug": "citation",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin isn\u2019t just another tool. To get value, you have to change your ways of working. Once we did that, it started delivering results we wouldn\u2019t have reached otherwise.",
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b90faee59796dc7c",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Legacy modernization (.NET Framework and AngularJS to .NET Core and React 18)",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5725862616714ce1",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Backlog throughput (dependency upgrades, bug fixes, corrective action feature)",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6459e85c6ba63681",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Debugging by non-engineers (Business Analysts querying the codebase)",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9cdc81ec2751aede",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Customer support root-cause analysis of help desk tickets",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f7a4523c5fe0ae30",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Rapid prototyping and proofs of concept",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "96ed3977f89352dc",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Tech debt remediation and refactors",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bb892337794dec08",
+      "slug": "citation",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-01",
+      "title": "Use case: Documentation-driven development with structured specs",
+      "quote": null,
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [],
+  "case_study": {
+    "champion_titles": [
+      "AI Engineering Lead"
+    ],
+    "economic_buyer_titles": [
+      "Engineering leaders"
+    ],
+    "use_cases": [
+      "Legacy modernization (.NET Framework and AngularJS to .NET Core and React 18)",
+      "Backlog throughput (dependency upgrades, bug fixes, corrective action feature)",
+      "Debugging by non-engineers (Business Analysts querying the codebase)",
+      "Customer support root-cause analysis of help desk tickets",
+      "Rapid prototyping and proofs of concept",
+      "Tech debt remediation and refactors",
+      "Documentation-driven development with structured specs"
+    ],
+    "pains_before": [
+      "Scaling engineering output while managing legacy systems, distributed teams, and accumulated tech debt",
+      "Traditional metrics such as sprint velocity varied too much to isolate Devin's impact",
+      "Concern that AI-generated changes might not meet production standards and could add technical debt",
+      "Medium-priority tasks such as dependency upgrades and bug fixes slipped sprint to sprint",
+      "Features that would normally wait weeks while teams focused on core delivery",
+      "Unstructured prompts often produced inconsistent results"
+    ],
+    "outcomes": [
+      "271 Devin PRs merged with an 80% merge rate",
+      "50% improvement in engineering efficiency (ACU-to-PR ratio) in first 3 months",
+      "85% reduction in legacy app refresh time",
+      "180+ Devin sessions per week and 1,200+ lifetime sessions logged in GitHub",
+      "Legacy compliance tool migration prototype reached in two weeks versus an estimated three months, with test coverage above 90%",
+      "147 merged PRs in one corrective action feature, about 367 story points, comparable to a multi-sprint epic delivered in weeks",
+      "Backlog items cleared without increasing headcount",
+      "Faster customer support resolution with fewer escalations to engineering"
+    ],
+    "why_quotes": [
+      "By tracking Devin\u2019s pull requests directly, we finally had a clean, production-level signal of impact.",
+      "Once we paired Devin with structured specs, the results became consistent. We built a rinse-and-repeat pattern that engineers could trust,",
+      "Devin isn\u2019t just another tool. To get value, you have to change your ways of working. Once we did that, it started delivering results we wouldn\u2019t have reached otherwise."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Citation plans to expand Devin\u2019s role in platform modernization and legacy upgrades over the next twelve months.",
+    "url": "https://devin.ai/customers/thecitationgroup"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and mostly post-hoc. All tier-1 signals come from the vendor case study published on the conversion-proxy date, so they describe outcomes, not pre-purchase triggers. The stated drivers are legacy .NET Framework/AngularJS modernization [b90faee59796dc7c], medium-priority backlog that kept slipping [5725862616714ce1], and tech debt [96ed3977f89352dc]. Adoption stuck once teams used structured specs [bb892337794dec08] and could measure impact through merged PRs [be941622d8864cad]. The pre-conversion signals are weak. Total headcount fell 3.9% [44ca0a0509791c1d] and IT headcount was flat [3c54b6f83d3e3646]. This fits a 'more output without hiring' story, but it is circumstantial. The Engineering function grew only 3->4 [6b46d40019d69508], which is likely a mislabelled or tiny slice of the team.",
+    "top_signal_event_ids": [
+      "b90faee59796dc7c",
+      "5725862616714ce1",
+      "be941622d8864cad",
+      "44ca0a0509791c1d",
+      "3c54b6f83d3e3646"
+    ],
+    "buying_center_pattern": "Champion: AI Engineering Lead, who drove the spec-based workflow and PR-based impact measurement. Signer: 'Engineering leaders', given only generically with no specific title. Blocker: none named. The implied resistance was engineers' concern that AI-generated changes would miss production standards and add tech debt. Business Analysts and customer support appear as downstream users, not buyers. There is no current buying-center data.",
+    "approach_order": [
+      "AI Engineering Lead / head of AI enablement",
+      "Engineering leadership (VP/Head of Engineering)",
+      "Senior engineers / tech leads owning legacy apps",
+      "Business Analysts and support leads (expansion)"
+    ],
+    "lookalike_hint": "A mid-size compliance or regulated-workflow SaaS company (roughly 500 staff) running legacy .NET Framework/AngularJS apps. Before buying it would show flat or shrinking IT/engineering headcount alongside a modest overall reduction. It would likely have a dedicated AI engineering or enablement role and a recurring backlog of dependency upgrades and bug fixes. Leadership would want hard, PR-level ROI metrics rather than sprint velocity. Treat the headcount signals as weak corroboration only."
+  },
+  "credits": 0.0,
+  "errors": []
+}

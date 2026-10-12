@@ -1,0 +1,43 @@
+[
+  {
+    "Id": "00vHs0000000ABM1",
+    "CampaignId": "701Hs00000MODSCL",
+    "AccountId": "001Hs00000Ford01",
+    "ContactId": null,
+    "Status": "Engaged",
+    "Campaign": {
+      "Id": "701Hs00000MODSCL",
+      "Name": "Modernization at Scale",
+      "Type": "ABM",
+      "Status": "In Progress",
+      "IsActive": true,
+      "StartDate": "2026-09-28",
+      "EndDate": "2026-12-19",
+      "Theme__c": "legacy migration",
+      "Audience__c": "Named accounts, Tier 1, automotive and industrial engineering orgs with 1,000+ developers",
+      "Creative_Summary__c": "COBOL-to-cloud: three-part sequence (LinkedIn carousel, long-form migration playbook, exec roundtable invite) showing how Devin takes mainframe and legacy service migrations from months to weeks with engineers reviewing every PR.",
+      "Owner": {"Id": "005Hs00000Mkt001", "Name": "Dana Whitfield", "Email": "dana.whitfield@cognition.com"}
+    }
+  },
+  {
+    "Id": "00vHs0000000ABM2",
+    "CampaignId": "701Hs00000MODSCL",
+    "AccountId": "001Hs00000Ford01",
+    "ContactId": "003Hs00000Sayee1",
+    "Status": "Sent",
+    "FirstRespondedDate": null,
+    "Campaign": {
+      "Id": "701Hs00000MODSCL",
+      "Name": "Modernization at Scale",
+      "Type": "ABM",
+      "Status": "In Progress",
+      "IsActive": true,
+      "StartDate": "2026-09-28",
+      "EndDate": "2026-12-19",
+      "Theme__c": "legacy migration",
+      "Audience__c": "Named accounts, Tier 1, automotive and industrial engineering orgs with 1,000+ developers",
+      "Creative_Summary__c": "COBOL-to-cloud: three-part sequence (LinkedIn carousel, long-form migration playbook, exec roundtable invite) showing how Devin takes mainframe and legacy service migrations from months to weeks with engineers reviewing every PR.",
+      "Owner": {"Id": "005Hs00000Mkt001", "Name": "Dana Whitfield", "Email": "dana.whitfield@cognition.com"}
+    }
+  }
+]

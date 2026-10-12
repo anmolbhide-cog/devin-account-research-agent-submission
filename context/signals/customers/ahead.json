@@ -1,0 +1,1212 @@
+{
+  "slug": "ahead",
+  "name": "AHEAD",
+  "domain": "ahead.com",
+  "industry": "IT services",
+  "industry_crustdata": "IT Services and IT Consulting",
+  "employee_range": "1001-5000",
+  "company_id": 663431,
+  "conversion_date": "2026-04-01",
+  "window_start": "2025-04-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "aa22d4d77854e7ba",
+      "slug": "ahead",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-03-30",
+      "title": "Headcount 3499 -> 4080 (+16.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 16.6
+      }
+    },
+    {
+      "id": "920f873568f151c1",
+      "slug": "ahead",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 811 -> 938 (+15.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 15.7
+      }
+    },
+    {
+      "id": "5c87f54ff108106f",
+      "slug": "ahead",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 414 -> 482 (+16.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "function": "Engineering",
+        "pct": 16.4
+      }
+    },
+    {
+      "id": "8548672456ff81b1",
+      "slug": "ahead",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Aladin Gohar: Field CTO",
+      "quote": "Field CTO",
+      "url": "https://www.linkedin.com/in/aladingohar",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "685bb8aca59da434",
+      "slug": "ahead",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Stephen Churpakovich: Senior Director, Security Engineering and Operations",
+      "quote": "Senior Director, Security Engineering and Operations",
+      "url": "https://www.linkedin.com/in/schurpakovich",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "d9dbeefb6d93917b",
+      "slug": "ahead",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Donie Lochan: Chief Information Officer",
+      "quote": "Chief Information Officer",
+      "url": "https://www.linkedin.com/in/donielochan",
+      "tier": 2,
+      "days_before_conversion": 274,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "06479f9574ead136",
+      "slug": "ahead",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Steve S.: Director of Services - Identity Security",
+      "quote": "Director of Services - Identity Security",
+      "url": "https://www.linkedin.com/in/steveszulczewski",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "b143c376a8074e68",
+      "slug": "ahead",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Michelle Kahan: Senior Director, Enterprise AI, Integrations",
+      "quote": "Senior Director, Enterprise AI, Integrations",
+      "url": "https://www.linkedin.com/in/michelle-kahan",
+      "tier": 2,
+      "days_before_conversion": 121,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "969d1ac03e3a85c0",
+      "slug": "ahead",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Hysam Galal: SVP, AI Services Transformation",
+      "quote": "SVP, AI Services Transformation",
+      "url": "https://www.linkedin.com/in/hysamgalal",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1730a3dfed0e608f",
+      "slug": "ahead",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Landon 'Erik' Stewart: Vice President Data Center Services",
+      "quote": "Vice President Data Center Services",
+      "url": "https://www.linkedin.com/in/landonerikstewart",
+      "tier": 2,
+      "days_before_conversion": 274,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "9b6d8c98cf8db669",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Brian Vermillion: Senior Director, Platform Services",
+      "quote": "Senior Director, Platform Services",
+      "url": "https://www.linkedin.com/in/brian-vermillion-6315589",
+      "tier": 2,
+      "days_before_conversion": 90,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "8badba6a395b2ab4",
+      "slug": "ahead",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "William Fothergill: Sr. Director, AI & Cloud Consulting",
+      "quote": "Sr. Director, AI & Cloud Consulting",
+      "url": "https://www.linkedin.com/in/williamfothergill",
+      "tier": 2,
+      "days_before_conversion": 274,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "151547bcc4818187",
+      "slug": "ahead",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Matthew Beaverson: Field Chief Technology Officer - Healthcare",
+      "quote": "Field Chief Technology Officer - Healthcare",
+      "url": "https://www.linkedin.com/in/mbeaverson",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e495c4cff6ec0eff",
+      "slug": "ahead",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "David Dowsett: Senior Vice President, AI & Agentic Engineering",
+      "quote": "Senior Vice President, AI & Agentic Engineering",
+      "url": "https://www.linkedin.com/in/david-dowsett",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "68ec1c55d5277a2a",
+      "slug": "ahead",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Michal Lubas: Director of AI Services",
+      "quote": "Director of AI Services",
+      "url": "https://www.linkedin.com/in/michallubas",
+      "tier": 2,
+      "days_before_conversion": 90,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "e5cee4806d74fcb1",
+      "slug": "ahead",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Michael Kolbrener: Field Chief Technology Officer",
+      "quote": "Field Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/kolbrener",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "3a663e923eee2398",
+      "slug": "ahead",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "David Frohnapfel: Client Director, Cybersecurity",
+      "quote": "Client Director, Cybersecurity",
+      "url": "https://www.linkedin.com/in/davefroh",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "1316b3af067888c7",
+      "slug": "ahead",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-04-14",
+      "title": "Job post: Senior Specialty Solutions Engineer - ServiceNow",
+      "quote": "Understanding of JavaScript, HTML and libraries/frameworks such AngularJS, jQuery, Prototype and bootstrap fundamentals a plus.",
+      "url": "https://www.linkedin.com/jobs/view/4208415120",
+      "tier": 1,
+      "days_before_conversion": 352,
+      "meta": {
+        "keyword": "AngularJS"
+      }
+    },
+    {
+      "id": "dcce96e8a9d82366",
+      "slug": "ahead",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-04-21",
+      "title": "Job post: Senior Observability Engineer",
+      "quote": "a variety of technology stacks.Engage effectively with customers, vendors, and other team membersObtain and/or maintain technical skills required to meet the obligations of our customersDocument operational processes / procedures to optimize support and management of systemsBe proactive in spotting and fixing potential problemsProvide emergency after-hours support as part of a scheduled on-call rotationProvide periodic after-hours support for scheduled maintenance activities",
+      "url": "https://www.linkedin.com/jobs/view/4212817724",
+      "tier": 1,
+      "days_before_conversion": 345,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "dfab93a9dc5f9263",
+      "slug": "ahead",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-04-22",
+      "title": "Job post: Principal Consultant - Application Modernization",
+      "quote": "Principal Consultant - Application Modernization",
+      "url": "https://www.linkedin.com/jobs/view/4213668286",
+      "tier": 1,
+      "days_before_conversion": 344,
+      "meta": {
+        "keyword": "application modernization"
+      }
+    },
+    {
+      "id": "c7a2f2bc3a52e782",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-05-21",
+      "title": "Job post: Senior Technical Consultant, Platform Engineering",
+      "quote": "Senior Technical Consultant, Platform Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4234453105",
+      "tier": 1,
+      "days_before_conversion": 315,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "3fe353c649f32142",
+      "slug": "ahead",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-05-23",
+      "title": "Job post: Sr. Engineer, Release Management",
+      "quote": "Advanced knowledge of IaC tools (e.g., Terraform, CloudFormation, AWS CDK), CI/CD tools (e.g., Jenkins, Python, GitLab CI/CD, AWS CodePipeline), and containerization technologies (e.g., Docker, Kubernetes).",
+      "url": "https://www.linkedin.com/jobs/view/4233591239",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "b9ea9c8b4975ac39",
+      "slug": "ahead",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-23",
+      "title": "Job post: Sr. Engineer, Release Management",
+      "quote": "Knowledge of modern monitoring and observability tools such as Prometheus, Grafana, and Datadog.",
+      "url": "https://www.linkedin.com/jobs/view/4233591239",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "7472fd2f28c17593",
+      "slug": "ahead",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-05-23",
+      "title": "Job post: GCP Cloud Engineer",
+      "quote": "Advanced knowledge of IaC tools (e.g., Terraform, CloudFormation, AWS CDK), CI/CD tools (e.g., Jenkins, Python, GitLab CI/CD, AWS CodePipeline), and containerization technologies (e.g., Docker, Kubernetes).",
+      "url": "https://www.linkedin.com/jobs/view/4233588463",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "a4f01ca7f95dda54",
+      "slug": "ahead",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-23",
+      "title": "Job post: GCP Cloud Engineer",
+      "quote": "Knowledge of modern monitoring and observability tools such as Prometheus, Grafana, and Datadog.",
+      "url": "https://www.linkedin.com/jobs/view/4233588463",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "63c180c8b8077119",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-05-28",
+      "title": "Job post: Principal Consultant - Cloud & Platform Engineering",
+      "quote": "Principal Consultant - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4237025246",
+      "tier": 1,
+      "days_before_conversion": 308,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "015a0858097b24c2",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: Senior Consultant - Cloud & Platform Engineering",
+      "quote": "Senior Consultant - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4238822663",
+      "tier": 1,
+      "days_before_conversion": 306,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "35296b6ed2f1495f",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-06-03",
+      "title": "Job post: Principal Technical Consultant, Platform Engineering",
+      "quote": "Principal Technical Consultant, Platform Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4241175141",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "f8c564694af49caa",
+      "slug": "ahead",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-06-03",
+      "title": "Job post: Senior Technical Consultant - Azure, Platform Engineering",
+      "quote": "Senior Technical Consultant - Azure, Platform Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4241171543",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "keyword": "Platform Engineering"
+      }
+    },
+    {
+      "id": "11af68185e139dcc",
+      "slug": "ahead",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-05",
+      "title": "Job post: Virtualization Engineer",
+      "quote": "complex infrastructure issues Work with vendors to resolve virtualization and compute issues Plan and perform maintenance activities Create and maintain detailed documentation Ensure that clients' infrastructure is healthy, stable, documented, and configured with accepted technical best practices Communicate with customers and internal teams with transparency Participate in on-call rotation Complete training and certification as assigned to further skills and knowledge",
+      "url": "https://www.linkedin.com/jobs/view/4242639605",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "f7530689f180d50c",
+      "slug": "ahead",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-09-07",
+      "title": "company page post by AHEAD ()",
+      "quote": "As CIO, he will lead the transformation of AHEAD\u2019s internal IT to drive innovation, enrich digital experiences and refine operational efficiency.",
+      "url": "https://www.linkedin.com/posts/ahead_2_ahead-leadership-alert-were-excited-activity-7358123388860538880-L3NV",
+      "tier": 1,
+      "days_before_conversion": 206,
+      "meta": {
+        "reactions": 587
+      }
+    },
+    {
+      "id": "c4580b221c0349b5",
+      "slug": "ahead",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by AHEAD ()",
+      "quote": "Our innovative programs enhance efficiency and accelerate deployment, while AHEAD Hatch\u2122 ensures seamless lifecycle management tailored to your goals.",
+      "url": "https://www.linkedin.com/posts/ahead_2_ahead-nextgen-gtm-foundry-end-to-end-infrastructure-activity-7259947397236113408-aWvj",
+      "tier": 1,
+      "days_before_conversion": 233,
+      "meta": {
+        "reactions": 501
+      }
+    },
+    {
+      "id": "66f90280439080c4",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-13",
+      "title": "company page post by AHEAD ()",
+      "quote": "Real ServiceNow impact happens when AI, agentic workflows, and IT operations work as one system delivering measurable results.",
+      "url": "https://www.linkedin.com/posts/ahead_2_aheadintelligentops-servicenowelite-activity-7434277662208126976-Ki7U",
+      "tier": 1,
+      "days_before_conversion": 19,
+      "meta": {
+        "reactions": 463
+      }
+    },
+    {
+      "id": "de53b13d7bcf9304",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by AHEAD ()",
+      "quote": "AHEAD Foundry offers a holistic, full-lifecycle approach to infrastructure modernization and deployment, empowering enterprise leaders to accelerate modernization and drive innovation at scale.",
+      "url": "https://www.linkedin.com/posts/ahead_2_ahead-foundry-ugcPost-7247597822341001216-DAFg",
+      "tier": 1,
+      "days_before_conversion": 231,
+      "meta": {
+        "reactions": 173
+      }
+    },
+    {
+      "id": "20be4c0de22c0153",
+      "slug": "ahead",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "company page post by AHEAD ()",
+      "quote": "This innovation accelerates digital transformation, reduces costs, and boosts operational efficiency, all while ensuring top-notch security.",
+      "url": "https://www.linkedin.com/posts/ahead_2_openshift-activity-7233862317971501056-7uVW",
+      "tier": 1,
+      "days_before_conversion": 247,
+      "meta": {
+        "reactions": 135
+      }
+    },
+    {
+      "id": "9a5d0192da5452ee",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-29",
+      "title": "company page post by AHEAD ()",
+      "quote": "Agentic security.",
+      "url": "https://www.linkedin.com/posts/ahead_2_aheadgtc26-nvidiagtc-ugcPost-7439339542136086528-7G1s",
+      "tier": 1,
+      "days_before_conversion": 3,
+      "meta": {
+        "reactions": 124
+      }
+    },
+    {
+      "id": "9deea464f676241d",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-29",
+      "title": "company page post by AHEAD ()",
+      "quote": "We\u2019re excited to share that AHEAD has been named a finalist for the 2025 AWS Global Partner of the Year Award in Public Sector Migration & Modernization!",
+      "url": "https://www.linkedin.com/posts/ahead_2_awspartner-cloudinnovation-publicsector-activity-7409280153945534464-DeUl",
+      "tier": 1,
+      "days_before_conversion": 93,
+      "meta": {
+        "reactions": 109
+      }
+    },
+    {
+      "id": "d10b7f254be1822b",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-16",
+      "title": "company page post by AHEAD ()",
+      "quote": "NVIDIA GTC is a moment to take stock of where accelerated computing, physical AI, and agentic workflows are actually heading.",
+      "url": "https://www.linkedin.com/posts/ahead_2_capitalmarkets-nvidiagtc-aheadgtc26-activity-7435398807825293312-Q1uR",
+      "tier": 1,
+      "days_before_conversion": 16,
+      "meta": {
+        "reactions": 108
+      }
+    },
+    {
+      "id": "c1e85b75dd36598c",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-17",
+      "title": "company page post by AHEAD ()",
+      "quote": "Our new whitepaper shows how FlashStack powers modern generative AI and how validated designs from Cisco and #AHEADFoundry simplify deployment and accelerate results.",
+      "url": "https://www.linkedin.com/posts/ahead_2_aheadfoundry-activity-7384685831053090816-bhnG",
+      "tier": 1,
+      "days_before_conversion": 135,
+      "meta": {
+        "reactions": 100
+      }
+    },
+    {
+      "id": "e9cf0c2b2e6b59e3",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-15",
+      "title": "company page post by AHEAD ()",
+      "quote": "AHEAD Principal Technical Consultant, Rocco Cuffari, put together a clear, no-nonsense guide to what makes agentic systems dependable in the long run.",
+      "url": "https://www.linkedin.com/posts/ahead_2_aheadai-agenticai-enterpriseai-activity-7402103346838319105-phJK",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "reactions": 78
+      }
+    },
+    {
+      "id": "18180456bfef93df",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by AHEAD ()",
+      "quote": "\ud83d\udd0d Exploring Breakthroughs in Healthcare Using #GenAI for Radiology Imaging \ud83e\ude7b",
+      "url": "https://www.linkedin.com/posts/ahead_2_genai-gtc25-healthcare-activity-7305625542244913152-s9fC",
+      "tier": 1,
+      "days_before_conversion": 230,
+      "meta": {
+        "reactions": 73
+      }
+    },
+    {
+      "id": "3617bc22c3299cba",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by AHEAD ()",
+      "quote": "Download the Gartner\u00ae Emerging Tech Report to learn about #liquidcooling and future-proofing your infrastructure for #GenAI \u2935\ufe0f",
+      "url": "https://www.linkedin.com/posts/ahead_2_datacenters-liquidcooling-genai-activity-7348376592349315072-B8dy",
+      "tier": 1,
+      "days_before_conversion": 230,
+      "meta": {
+        "reactions": 73
+      }
+    },
+    {
+      "id": "63ea110f4fb247d8",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-26",
+      "title": "employee post by Shashank Akkala (Apprentice)",
+      "quote": "\ud83c\udfaf AI Agents Workshop \u2013 Practical, hands-on exposure to building and configuring AI agents.",
+      "url": "https://www.linkedin.com/posts/shashank-akkala-89a683288_servicenow-aisummit-ai-activity-7376950239976542208-erxA",
+      "tier": 1,
+      "days_before_conversion": 157,
+      "meta": {
+        "reactions": 405
+      }
+    },
+    {
+      "id": "52e26f604670c87a",
+      "slug": "ahead",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Hratch Beylerian (Client Services Partner)",
+      "quote": "They want to use technology to deliver differentiating customer experiences, launch new digital products faster, and uncover massive efficiency gains through automation and modernization.",
+      "url": "https://www.linkedin.com/posts/hratchbeylerian_newrole-clientservices-digitaltransformation-activity-7360661514971713538-8PwH",
+      "tier": 1,
+      "days_before_conversion": 197,
+      "meta": {
+        "reactions": 386
+      }
+    },
+    {
+      "id": "7b9bee3d6f7316a2",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-09",
+      "title": "employee post by David Dowsett (Senior Vice President, AI & Agentic Engineering)",
+      "quote": "It\u2019s been an incredible journey \u2014 building one of the industry\u2019s most advanced GenAI and MLaaS platforms, helping operationalize AI responsibly across the enterprise, and working with some of the most talented teams in the business.",
+      "url": "https://www.linkedin.com/posts/david-dowsett_ai-digitaltransformation-leadership-activity-7383637589620342784-BeoA",
+      "tier": 1,
+      "days_before_conversion": 143,
+      "meta": {
+        "reactions": 359
+      }
+    },
+    {
+      "id": "f08a40023cc007dd",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "employee post by Amarbir Singh (Sr Director - DSG)",
+      "quote": "Exciting times at AHEAD India COE as we growing rapidly our footprints in Cloud Migrations, Data and App modernization.",
+      "url": "https://www.linkedin.com/posts/amarbir-singh-43395759_cloudengineering-devops-remotejobs-activity-7351971379883233281-ckI8",
+      "tier": 1,
+      "days_before_conversion": 232,
+      "meta": {
+        "reactions": 299
+      }
+    },
+    {
+      "id": "282ec32cb551ccc0",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-12",
+      "title": "employee post by Felix Vargas (Senior Director, Security Specialist Solution Engineering)",
+      "quote": "It was an honor to be on stage representing\u00a0AHEAD Security, talking about how AI, agentic systems, and cyber resilience are reshaping the future of security.",
+      "url": "https://www.linkedin.com/posts/felixdvargas_accelerator2026-cybersecurity-aisecurity-ugcPost-7427480655774797824-nFgU",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 285
+      }
+    },
+    {
+      "id": "18a38d1b8b4f0789",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Nick Colyer (Vice President, AI & Cloud Solutions)",
+      "quote": "Grateful to be part of this community pushing the boundaries in platform engineering, software engineering excellence, and DevOps innovation.",
+      "url": "https://www.linkedin.com/posts/nick-colyer_nationaldevopsday-activity-7332080201167765504-BK9A",
+      "tier": 1,
+      "days_before_conversion": 239,
+      "meta": {
+        "reactions": 283
+      }
+    },
+    {
+      "id": "dee140668965e079",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-03-05",
+      "title": "employee post by Jeff Alighieri (Senior Client Director)",
+      "quote": "AHEAD aligned the entire company around a unified framework to drive value for our customers around: AI Transformation, AI\u2011Enabled Infrastructure, Data Platform Acceleration, Secure & Resilient Architecture, Platform & Workload Modernization, and Operational Excellence.",
+      "url": "https://www.linkedin.com/posts/jeffalighieri_back-from-ahead-sko-this-week-hands-down-activity-7425574161395380225-Jetg",
+      "tier": 1,
+      "days_before_conversion": 27,
+      "meta": {
+        "reactions": 250
+      }
+    },
+    {
+      "id": "3c950ce3850c46e5",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-08",
+      "title": "employee post by Julie Talbot-Hubbard (Vice President, Security Services)",
+      "quote": "With AI agents requiring system access and hybrid environments spanning multiple providers, traditional perimeter models cannot accommodate current reality.",
+      "url": "https://www.linkedin.com/posts/talbotjd_%F0%9D%97%A7%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%B5%F0%9D%97%BB%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%BC%F0%9D%97%B4%F0%9D%98%86-%F0%9D%97%AE%F0%9D%98%80-%F0%9D%97%AE-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B2-activity-7369334682015911942-kgIR",
+      "tier": 1,
+      "days_before_conversion": 205,
+      "meta": {
+        "reactions": 241
+      }
+    },
+    {
+      "id": "23472e1aba1975a2",
+      "slug": "ahead",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-12-09",
+      "title": "employee post by Sam Shrefler (SVP, Digital Operations, Business Applications)",
+      "quote": "We delivered a complete replatform across Salesforce, NetSuite, PSA, Billing, Compensation, and more \u2014 and we built the AHEAD Data Platform to unify and activate data across the enterprise.",
+      "url": "https://www.linkedin.com/posts/shrefler_over-the-last-two-years-ive-been-pretty-activity-7402696818947477504-DPqM",
+      "tier": 1,
+      "days_before_conversion": 113,
+      "meta": {
+        "reactions": 210
+      }
+    },
+    {
+      "id": "0ccf16c2fa9e1242",
+      "slug": "ahead",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-22",
+      "title": "employee post by Felix Vargas (Senior Director, Security Specialist Solution Engineering)",
+      "quote": "Security: NVIDIA \u00d7 CrowdStrike \u00d7 AHEAD:\u00a0Powering\u00a0agentic SOCs.",
+      "url": "https://www.linkedin.com/posts/felixdvargas_im-on-site-with-the-ahead-crew-at-nvidia-activity-7389009101852409856-7tUp",
+      "tier": 1,
+      "days_before_conversion": 130,
+      "meta": {
+        "reactions": 205
+      }
+    },
+    {
+      "id": "151c50573ae36a2c",
+      "slug": "ahead",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "As soon as we started provisioning it like we would a developer, training it like we would a developer, everything changed.",
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "151c50573ae36a2c",
+      "slug": "ahead",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "I'm trying to turn our software engineers into product engineers. The machine is so much faster than we will ever be at entering code. I want people spending more time designing the software and giving the AI the guardrails it needs.",
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "151c50573ae36a2c",
+      "slug": "ahead",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin is the keystone of our AI Accelerated Development offering. Our customers are solving business problems, not just technical ones, and Devin lets us tackle both. The advisory, enablement, and customization we've built around it are what help the world's biggest companies actually get there.",
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "45e39de10ad76673",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Salesforce unit test failure analysis",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e3b892a6af96bc44",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: MuleSoft API documentation and testing",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c5efa876c3a40f36",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Terraform provider upgrades",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "30b3dbcd83154f11",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Snowflake",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9439ae120e664f84",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Go services",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bbbce2480d9467ea",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Azure resource provisioning",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cbefb4920951835f",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: dbt data model evolution",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9a62f5d147a5bbf5",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: CI pipeline repair and scheduling",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6f0836ecf05dd220",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Vendor release notes analysis against codebase",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ab8381750168e0ef",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: Package management override evaluation",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "1558ccf9bb22bb48",
+      "slug": "ahead",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-04-01",
+      "title": "Use case: AI model benchmarking against cost and performance thresholds",
+      "quote": null,
+      "url": "https://devin.ai/customers/ahead",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Matt Narzikul",
+      "title": "Client Director, Cybersecurity Portfolio",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-12-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/matt-narzikul"
+    },
+    {
+      "name": "Stephen Churpakovich",
+      "title": "Senior Director, Security Engineering and Operations",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-04-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/schurpakovich"
+    },
+    {
+      "name": "Felix Vargas",
+      "title": "Senior Director, Security Specialist Solution Engineering",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-01-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/felixdvargas"
+    },
+    {
+      "name": "David Frohnapfel",
+      "title": "Client Director, Cybersecurity",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-02-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/davefroh"
+    },
+    {
+      "name": "Michelle Kahan",
+      "title": "Senior Director, Enterprise AI, Integrations",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-12-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/michelle-kahan"
+    },
+    {
+      "name": "Mark G.",
+      "title": "Senior Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-03-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/markwglenn"
+    },
+    {
+      "name": "Eric Kaplan",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2010-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/kaplaneric"
+    },
+    {
+      "name": "Julie Talbot-Hubbard",
+      "title": "Vice President, Security Services",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-10-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/talbotjd"
+    },
+    {
+      "name": "Grant Sewell",
+      "title": "Chief Security Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-05-01",
+      "role": "blocker",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/grantsewell"
+    },
+    {
+      "name": "Brian Kennedy",
+      "title": "Field CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2021-02-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/brianmkennedy"
+    },
+    {
+      "name": "Aladin Gohar",
+      "title": "Field CTO",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-03-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/aladingohar"
+    },
+    {
+      "name": "Bill O'Brien",
+      "title": "Director, Data Center Storage and Data Protection",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2021-02-01",
+      "role": "blocker",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/bill-o-brien-a803109"
+    },
+    {
+      "name": "Daniel Dubay",
+      "title": "Sr Director of ServiceNow Managed Services",
+      "seniority": "Director",
+      "sub_department": "Software Engineering",
+      "start_date": "2023-02-01",
+      "role": "adjacent",
+      "fit": 0.78,
+      "url": "https://www.linkedin.com/in/danieldubay"
+    },
+    {
+      "name": "Jason Rahl",
+      "title": "Senior Director, Digital Engineering",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.69,
+      "url": "https://www.linkedin.com/in/jason-rahl-71a2a47"
+    },
+    {
+      "name": "Nick Colyer",
+      "title": "Vice President, AI & Cloud Solutions",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/nick-colyer"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Senior engineer",
+      "Engineers"
+    ],
+    "economic_buyer_titles": [
+      "CTO"
+    ],
+    "use_cases": [
+      "Salesforce unit test failure analysis",
+      "MuleSoft API documentation and testing",
+      "Terraform provider upgrades",
+      "Snowflake",
+      "Go services",
+      "Azure resource provisioning",
+      "dbt data model evolution",
+      "CI pipeline repair and scheduling",
+      "Vendor release notes analysis against codebase",
+      "Package management override evaluation",
+      "AI model benchmarking against cost and performance thresholds"
+    ],
+    "pains_before": [
+      "Building three APIs took four weeks manually",
+      "Manual diagnosis of failed Salesforce deployments and error logs",
+      "Engineers spending time on implementation rather than architecture",
+      "Weekend CI pipeline failures requiring manual login to diagnose"
+    ],
+    "outcomes": [
+      "8x to 40x time savings against manual baselines across 8 production use cases",
+      "Three APIs built in a single day (previously took 4 weeks)",
+      "8x faster per MuleSoft API flow",
+      "12x faster per Salesforce unit test failure analysis",
+      "Devin fully productive within two business days",
+      "Two ready-to-merge pull requests opened overnight after a Sunday CI failure",
+      "Devin playbooks created for reuse on client engagements"
+    ],
+    "why_quotes": [
+      "As soon as we started provisioning it like we would a developer, training it like we would a developer, everything changed.",
+      "I'm trying to turn our software engineers into product engineers. The machine is so much faster than we will ever be at entering code. I want people spending more time designing the software and giving the AI the guardrails it needs.",
+      "Devin is the keystone of our AI Accelerated Development offering. Our customers are solving business problems, not just technical ones, and Devin lets us tackle both. The advisory, enablement, and customization we've built around it are what help the world's biggest companies actually get there."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/ahead"
+  },
+  "narrative": {
+    "why_they_bought": "Mostly a go-to-market bet, not just internal toil relief: Devin became the 'keystone' of AHEAD's AI Accelerated Development offering [151c50573ae36a2c]. A wave of AI leadership hires [e495c4cff6ec0eff][969d1ac03e3a85c0][b143c376a8074e68][68ec1c55d5277a2a] and a company-wide AI and modernization framework [dee140668965e079] set the stage. Internally, the Salesforce/NetSuite replatform [23472e1aba1975a2] maps directly onto the Salesforce and MuleSoft use cases [45e39de10ad76673][e3b892a6af96bc44]. Weekend CI pain fits on-call job posts [dcce96e8a9d82366], but that link is inferred. Engineering grew 16% [5c87f54ff108106f], so this was not a headcount-cut story. Caveat: almost all pre-purchase signals are generic marketing or hiring; nothing names Devin or a trial before the case study.",
+    "top_signal_event_ids": [
+      "151c50573ae36a2c",
+      "e495c4cff6ec0eff",
+      "23472e1aba1975a2",
+      "45e39de10ad76673",
+      "dee140668965e079",
+      "969d1ac03e3a85c0",
+      "dfab93a9dc5f9263",
+      "5c87f54ff108106f"
+    ],
+    "buying_center_pattern": "Champions: hands-on senior engineers per the case study, likely backed by the Senior Director of Software Engineering and the Senior Director, Enterprise AI, Integrations. This is inferred; no named champion events exist. Signer: the long-tenured CTO, with Field CTOs as likely co-sponsors since Devin is resold to clients. Blockers: security leadership (Chief Security Officer, VP Security Services, the Security Engineering and Operations directors). They are flagged by role only. There is no evidence they actually blocked, though the VP Security Services publicly raised AI-agent access concerns [3c950ce3850c46e5].",
+    "approach_order": [
+      "Senior engineers / Senior Director of Software Engineering (hands-on pilot on CI, Salesforce, Terraform toil)",
+      "SVP/Senior Director of AI & Agentic Engineering or AI Services (packaging into a client offering)",
+      "Chief Security Officer / VP Security Services (agent access and provisioning model)",
+      "CTO (economic sign-off)"
+    ],
+    "lookalike_hint": "An IT services or consulting firm that is standing up AI-transformation practice leaders (an SVP of AI Services or AI & Agentic Engineering). It would also show heavy application-modernization and platform-engineering consultant hiring, an internal SaaS replatform (Salesforce, MuleSoft, Snowflake, dbt), and an SKO-level reorg around AI offerings. Expect the buy to be justified partly as resale or enablement IP (playbooks for client engagements), not only internal productivity."
+  },
+  "credits": 4.0,
+  "errors": []
+}

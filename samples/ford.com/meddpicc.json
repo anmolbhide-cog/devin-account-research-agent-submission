@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "value": "Services migrated per week; target two days per service instead of ten; prior measures were cycle time and PR volume per developer",
+    "confidence": 0.7,
+    "evidence": [
+      "fathom:918273645#u013",
+      "fathom:918273645#u014",
+      "fathom:918273645#u015"
+    ]
+  },
+  "economic_buyer": {
+    "value": "Suresh Kandula (Chief Technology Officer, Integrated Services)",
+    "confidence": 0.5,
+    "evidence": [
+      "buying map (inferred from title)"
+    ]
+  },
+  "decision_criteria": {
+    "value": "Measurable throughput gain on real services, code stays in network (VPC, no public egress), no training on code, multi-repo capability",
+    "confidence": 0.6,
+    "evidence": [
+      "fathom:918273645#u011",
+      "fathom:918273645#u019",
+      "fathom:918273645#u021",
+      "fathom:918273645#u036"
+    ]
+  },
+  "decision_process": {
+    "value": "Kishore sees pilot output, Parshuram brings numbers to Hadi; AI items route through Hadi and governance; AppSec (Vivek) sign-off required",
+    "confidence": 0.6,
+    "evidence": [
+      "fathom:918273645#u023",
+      "fathom:918273645#u025",
+      "fathom:918273645#u034"
+    ]
+  },
+  "paper_process": {
+    "value": null,
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "identified_pain": {
+    "value": "Java 8 to 17 upgrade across 120 services with Q1 EOL deadline; current pace misses date",
+    "confidence": 0.9,
+    "evidence": [
+      "fathom:918273645#u004",
+      "fathom:918273645#u006",
+      "fathom:918273645#u009"
+    ]
+  },
+  "champion": {
+    "value": "Hadi Saab (Sr. Director, Enterprise AI Transformation Management)",
+    "confidence": 0.5,
+    "evidence": [
+      "buying map (inferred from title)"
+    ]
+  },
+  "competition": {
+    "value": "GitHub Copilot agent mode evaluated; prior unnamed AI code assistant",
+    "confidence": 0.8,
+    "evidence": [
+      "fathom:918273645#u011",
+      "fathom:918273645#u036"
+    ]
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "slug": "rohlik",
+  "name": "Rohlik Group",
+  "domain": "rohlik.group",
+  "industry": "grocery e-commerce",
+  "industry_crustdata": "Food and Beverage Services",
+  "employee_range": "1001-5000",
+  "company_id": 673339,
+  "conversion_date": "2026-02-01",
+  "window_start": "2025-02-01",
+  "devin_first_mention": "2025-09-09",
+  "events": [
+    {
+      "id": "a72ca89fb08d6b16",
+      "slug": "rohlik",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 330 -> 369 (+11.8%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 11.8
+      }
+    },
+    {
+      "id": "30b251c7b7a0a4c1",
+      "slug": "rohlik",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 31 -> 35 (+12.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 12.9
+      }
+    },
+    {
+      "id": "278099c4819c121b",
+      "slug": "rohlik",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 64 -> 80 (+25.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Engineering",
+        "pct": 25.0
+      }
+    },
+    {
+      "id": "1d38ca365df88367",
+      "slug": "rohlik",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Jan Karel: Group Head of IT Operations",
+      "quote": "Group Head of IT Operations",
+      "url": "https://www.linkedin.com/in/jankarel",
+      "tier": 2,
+      "days_before_conversion": 215,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "c82ee18ee24754db",
+      "slug": "rohlik",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Dalibor P\u00e1tek: VP Product: Retail Technology & Process Excellence",
+      "quote": "VP Product: Retail Technology & Process Excellence",
+      "url": "https://www.linkedin.com/in/dalibor-patek",
+      "tier": 2,
+      "days_before_conversion": 215,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Product Management Technical"
+      }
+    },
+    {
+      "id": "12f1f9482c81aa89",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "company page post by Rohlik Group ()",
+      "quote": "Michal Kecera | What AI agents mean for your data stack \u2013\u00a0from vector DBs to AgentOps.",
+      "url": "https://www.linkedin.com/posts/rohlikgroup_techmeetup-ai-engineering-activity-7333420481544372224-3EjU",
+      "tier": 1,
+      "days_before_conversion": 182,
+      "meta": {
+        "reactions": 114
+      }
+    },
+    {
+      "id": "b3c27739137d187a",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-11",
+      "title": "company page post by Rohlik Group ()",
+      "quote": "And a shared drive to lead the next transformation of retail \u2013 fueled by AI, automation, and agentic execution.",
+      "url": "https://www.linkedin.com/posts/rohlikgroup_rohlik-group-2025-activity-7413890923719303168-Swfq",
+      "tier": 1,
+      "days_before_conversion": 21,
+      "meta": {
+        "reactions": 72
+      }
+    },
+    {
+      "id": "0f8101c89b9dd54b",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Michal Kecera (Group Chief Technology Officer)",
+      "quote": "- Agentic System Infrastructure: Including MCP servers & vector DBs",
+      "url": "https://www.linkedin.com/posts/michal-kecera_llmops-mlops-aiplatform-activity-7354409426914578433-tZej",
+      "tier": 1,
+      "days_before_conversion": 182,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "3e4eeb7224558714",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-26",
+      "title": "employee post by Petr Lizner (Director of Strategy & Growth)",
+      "quote": "Your role will be to make sure our message gets out in the most efficient way possible\u2014using modern, AI-enabled and agentic marketing methods to move faster, test more, and drive outsized impact.",
+      "url": "https://www.linkedin.com/posts/petrlizner_b2bmarketing-retailtech-egrocery-activity-7415392500099739648-LuET",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {
+        "reactions": 28
+      }
+    },
+    {
+      "id": "520bdf3407167f39",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Michal Kecera (Group Chief Technology Officer)",
+      "quote": "If you enjoy building autonomous agentic systems, shipping solutions, learning and iterating fast, this is for you.",
+      "url": "https://www.linkedin.com/posts/michal-kecera_ai-engineering-manager-activity-7352255045666541569-7cfH",
+      "tier": 1,
+      "days_before_conversion": 182,
+      "meta": {
+        "reactions": 19
+      }
+    },
+    {
+      "id": "539a8d30a5342d96",
+      "slug": "rohlik",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-06",
+      "title": "employee post by Daniel Ondruj (Senior Engineering Manager)",
+      "quote": "We walked through workflows where agentic development can offload repetitive tasks to AI agents, freeing our teams to focus on more complex and creative work.",
+      "url": "https://www.linkedin.com/posts/danielondruj_claude-droid-devin-activity-7393920616388780032-kphV",
+      "tier": 1,
+      "days_before_conversion": 57,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "bd91b6bdf78f798f",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-09",
+      "title": "Michael Ol\u0161avsk\u00fd (Technical Domain Lead) mentions Devin",
+      "quote": "And yes \u2014 you\u2019ll get to use the latest AI tools daily (Devin, Claude Code, Cursor, Copilot, \u2026) to move faster and focus on the fun parts of engineering.",
+      "url": "https://www.linkedin.com/posts/michael-olsavsky_rohlikgroup-softwareengineering-rohlik-activity-7366867953310474242-Odb1",
+      "tier": 1,
+      "days_before_conversion": 145,
+      "meta": {}
+    },
+    {
+      "id": "d3c750999c1d6df8",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-16",
+      "title": "Jan Karel (Group Head of IT Operations) mentions Devin",
+      "quote": "- Integration to Slack, Cursor, Devin, chatPRD and many others",
+      "url": "https://www.linkedin.com/posts/jankarel_we-just-killed-jira-long-live-linear-activity-7364392648259903489-kP2i",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {}
+    },
+    {
+      "id": "5f8f852059cec191",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-14",
+      "title": "Veronika Landov\u00e1 (Office & Event Manager) mentions Devin",
+      "quote": "When I heard the team from Devin.ai was coming to visit us, I knew we couldn't keep this experience just for ourselves.",
+      "url": "https://www.linkedin.com/posts/veronika-landov%C3%A1-064079191_something-big-is-happening-at-rohlik-group-activity-7459581098667413505-HlXJ",
+      "tier": 1,
+      "days_before_conversion": -102,
+      "meta": {}
+    },
+    {
+      "id": "270873c42959f823",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-26",
+      "title": "Michal Kecera (Group Chief Technology Officer) mentions Devin",
+      "quote": "May 19, Rohlik Group HQ \u2014 we're hosting Devin.ai and Duvo.ai for an evening on what shipping software with autonomous agents actually looks like in 2026.",
+      "url": "https://www.linkedin.com/posts/michal-kecera_the-team-that-built-the-worlds-first-ai-activity-7459561970598363136-LtaD",
+      "tier": 1,
+      "days_before_conversion": -114,
+      "meta": {}
+    },
+    {
+      "id": "5e532b0a048c1444",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-13",
+      "title": "Veronika Landov\u00e1 (Office & Event Manager) mentions Devin",
+      "quote": "Kv\u016fli confidential infu, kter\u00e9 bylo ur\u010den\u00e9 jen pro u\u0161i p\u0159\u00edtomn\u00fdch, v\u00e1m sice Devin (Cognition) speech neuk\u00e1\u017eeme, ale m\u016f\u017eete se mrknout na Michala od n\u00e1s z Rohl\u00edku a Marka z Duva.",
+      "url": "https://www.linkedin.com/posts/veronika-landov%C3%A1-064079191_im-not-generally-a-fan-of-talks-but-agentic-activity-7462883792387629056-vPS6",
+      "tier": 1,
+      "days_before_conversion": -132,
+      "meta": {}
+    },
+    {
+      "id": "460aca89b91fd352",
+      "slug": "rohlik",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-07-20",
+      "title": "Michael Ol\u0161avsk\u00fd (Technical Domain Lead) mentions Devin",
+      "quote": "I kicked it off from my phone via Cognition (Devin).",
+      "url": "https://www.linkedin.com/posts/michael-olsavsky_today-i-saw-something-magical-i-shipped-activity-7482896728006819842-QRsV",
+      "tier": 1,
+      "days_before_conversion": -169,
+      "meta": {}
+    },
+    {
+      "id": "372ba066888433b4",
+      "slug": "rohlik",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "In order to achieve the ambitious plans we have, we need to be able to move really fast. If we want to maintain this position of being at the forefront of innovation in online grocery, we need to be able to essentially multiply our engineering output.",
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "372ba066888433b4",
+      "slug": "rohlik",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "If your company pays attention to the tooling setup, Devin can just handle it.",
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "372ba066888433b4",
+      "slug": "rohlik",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Data analytics was a bottleneck before. If you wanted to ask a question, you needed to ask someone to prepare the analysis. We are now at the point where that's no longer the bottleneck \u2014 the bottleneck is the ideas themselves.",
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e59697746b70642e",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Agent-generated code across the SDLC: planning, code generation, code review, and incident response",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "21b7b39c7d2aa21e",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: AutoStore warehouse robotics integration",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "416d078c0e9a3928",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Maia AI shopping assistant for customer emails, chats, voice, and agentic payments",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6fa7b931993adf12",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Data analysis by business users against the Snowflake data warehouse",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0ad6ea4a5c6ed71b",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Warehouse exception management, including vendor claims and invoice follow-up",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "778f4d74d2269874",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Labor planning in the warehouse organization",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d130713fc1ed4f21",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Rapid prototyping of product ideas before engineering investment",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7f74440f34ec9fc8",
+      "slug": "rohlik",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Product managers submitting PRs directly",
+      "quote": null,
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Michal Kecera",
+      "title": "Group Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-07-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/michal-kecera"
+    },
+    {
+      "name": "Zden\u011bk Prok\u016fpek",
+      "title": "IT Security Director",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-10-01",
+      "role": "blocker",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/zprokupe"
+    },
+    {
+      "name": "Jan Karel",
+      "title": "Group Head of IT Operations",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/jankarel"
+    },
+    {
+      "name": "Tom\u00e1\u0161 \u010cupr",
+      "title": "Group Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2014-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/tomascupr"
+    },
+    {
+      "name": "Olivier Sainson",
+      "title": "Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/olivier-sainson-28743823a"
+    },
+    {
+      "name": "Karel Foltyn",
+      "title": "Group Chief People Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/karel-foltyn-7b2a64"
+    },
+    {
+      "name": "Erwin Brunner",
+      "title": "Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/erwin-brunner-8578ab36a"
+    },
+    {
+      "name": "Olin Nov\u00e1k",
+      "title": "CEO international",
+      "seniority": "CXO",
+      "sub_department": "Government Policy & Relations",
+      "start_date": "2022-09-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/olin-nov\u00e1k-9676757"
+    },
+    {
+      "name": "Rita Kerbaj",
+      "title": "Chief Strategy Officer",
+      "seniority": "CXO",
+      "sub_department": "Corporate Strategy & Business Development",
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/rita-kerbaj"
+    },
+    {
+      "name": "Erwin Brunner",
+      "title": "Group COO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2023-08-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/erwin-brunner-7a38414"
+    },
+    {
+      "name": "Peter Jani\u0161",
+      "title": "Advisor to the Group CFO",
+      "seniority": "CXO",
+      "sub_department": "Wealth & Relationship Management",
+      "start_date": "2026-02-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/peter-janis"
+    },
+    {
+      "name": "Ji\u0159\u00ed Machala",
+      "title": "Group CFO",
+      "seniority": "CXO",
+      "sub_department": "Financial Planning & Analysis",
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/jirimachala"
+    },
+    {
+      "name": "Mircea Jumuga",
+      "title": "Group Vice President Commercial",
+      "seniority": "Vice President",
+      "sub_department": "Industry & Specialist Sales",
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/mirceajumuga"
+    },
+    {
+      "name": "Radek Stegbauer",
+      "title": "Chief Operating Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2024-09-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/radek-stegbauer"
+    },
+    {
+      "name": "Raul Martinez",
+      "title": "Vice President Supply Chain",
+      "seniority": "Vice President",
+      "sub_department": "Supply Chain & Logistics",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.11,
+      "url": "https://www.linkedin.com/in/raul-martinez-cabiedes"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "tech lead for last-mile logistics",
+      "product lead for warehouse automation"
+    ],
+    "economic_buyer_titles": [
+      "Group CTO"
+    ],
+    "use_cases": [
+      "Agent-generated code across the SDLC: planning, code generation, code review, and incident response",
+      "AutoStore warehouse robotics integration",
+      "Maia AI shopping assistant for customer emails, chats, voice, and agentic payments",
+      "Data analysis by business users against the Snowflake data warehouse",
+      "Warehouse exception management, including vendor claims and invoice follow-up",
+      "Labor planning in the warehouse organization",
+      "Rapid prototyping of product ideas before engineering investment",
+      "Product managers submitting PRs directly"
+    ],
+    "pains_before": [
+      "Engineering output could not keep up with the ambition to move fast and stay at the forefront of online grocery",
+      "Integration software for warehouse robotics had to be built entirely in-house to evolve operations fast; similar projects typically take 2-3 years",
+      "Data analytics was a bottleneck because questions required someone to prepare the analysis",
+      "Early Devin experience was buggy and did not manage the full SDLC, requiring many hints",
+      "Engineers spent most of their time writing code"
+    ],
+    "outcomes": [
+      "2x engineering throughput since November",
+      "4x faster automation rollout; AutoStore warehouse robotics integration delivered in 8 months versus 2-3 years typical",
+      "30x faster prototyping: ideas tested in one day instead of one month of development",
+      "About 90% of code is agent-generated",
+      "About 30% of Devin usage is data analysis",
+      "Best engineers now spend 80% of their time reviewing code rather than writing it",
+      "Teams test fifteen variants of an idea before investing engineering effort in the winner"
+    ],
+    "why_quotes": [
+      "In order to achieve the ambitious plans we have, we need to be able to move really fast. If we want to maintain this position of being at the forefront of innovation in online grocery, we need to be able to essentially multiply our engineering output.",
+      "If your company pays attention to the tooling setup, Devin can just handle it.",
+      "Data analytics was a bottleneck before. If you wanted to ask a question, you needed to ask someone to prepare the analysis. We are now at the point where that's no longer the bottleneck \u2014 the bottleneck is the ideas themselves."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Within a few years for warehouse fulfillment operations needing minimal skilled management; next three to six months for adjusting to hands-off engineering",
+    "url": "https://devin.ai/customers/rohlikgroup"
+  },
+  "narrative": {
+    "why_they_bought": "Stated driver: the group needed to 'multiply engineering output' to stay ahead in online grocery [372ba066888433b4]. The Group CTO set an agentic-AI agenda in Aug 2025 [0f8101c89b9dd54b][520bdf3407167f39][12f1f9482c81aa89]. Devin was already in daily use by Sep 2025 [bd91b6bdf78f798f][d3c750999c1d6df8], so the 2026-02-01 date reflects case-study publication, not the purchase; the real buy was likely mid-2025. Engineering headcount grew 25% [278099c4819c121b], which coincides with the claimed '2x since November' scale-up. Concrete pulls were the AutoStore robotics integration [21b7b39c7d2aa21e] and the Snowflake analytics bottleneck [6fa7b931993adf12]. Caveat: there is no pre-purchase pain evidence beyond the vendor case study.",
+    "top_signal_event_ids": [
+      "372ba066888433b4",
+      "0f8101c89b9dd54b",
+      "520bdf3407167f39",
+      "bd91b6bdf78f798f",
+      "d3c750999c1d6df8",
+      "278099c4819c121b",
+      "21b7b39c7d2aa21e",
+      "6fa7b931993adf12"
+    ],
+    "buying_center_pattern": "Champions per the case study were the tech lead for last-mile logistics and the product lead for warehouse automation. In posts, a Technical Domain Lead and the Group Head of IT Operations (hired Jul 2025, who rolled Devin into the Linear/Slack toolchain) also show champion behaviour. The Group CTO signed and publicly evangelised Devin, including hosting the Devin team in 2026. The IT Security Director is tagged as a blocker, but there is no event evidence of actual blocking, so this is inferred only. The CTO start_date of 2026-07-01 in buying-center data conflicts with posts from Aug 2025 under the same title, so treat it as a data quality issue.",
+    "approach_order": [
+      "Group CTO (agentic-AI mandate owner)",
+      "Product/tech leads in operations domains (warehouse automation, logistics)",
+      "Group Head of IT Operations (toolchain integration)",
+      "IT Security Director (pre-empt review)",
+      "Group COO (operations ROI on robotics/warehouse use cases)"
+    ],
+    "lookalike_hint": "Look for an e-grocery or retail-ops company whose CTO publicly posts about agentic infrastructure (MCP, vector DBs, AgentOps) and hires AI engineering managers. Other markers include an engineering team growing 20%+, in-house warehouse robotics or automation integration with long build timelines, a central data warehouse that business users wait on analysts for, and engineers already listing AI coding agents in hiring posts."
+  },
+  "credits": 3.5,
+  "errors": []
+}

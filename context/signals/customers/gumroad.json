@@ -1,0 +1,358 @@
+{
+  "slug": "gumroad",
+  "name": "Gumroad",
+  "domain": "gumroad.com",
+  "industry": "commerce",
+  "industry_crustdata": "Consumer Services",
+  "employee_range": "11-50",
+  "company_id": 633496,
+  "conversion_date": "2024-12-01",
+  "window_start": "2023-12-02",
+  "devin_first_mention": "2025-08-07",
+  "events": [
+    {
+      "id": "49d992cffc567ed9",
+      "slug": "gumroad",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2024-11-25",
+      "title": "Headcount 156 -> 243 (+55.8%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 55.8
+      }
+    },
+    {
+      "id": "e382281bae2d3c36",
+      "slug": "gumroad",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-11",
+      "title": "employee post by MD NAYEMUR RAHMAN (Designer)",
+      "quote": "I\u2019m happy to share that I\u2019ve obtained a new certification: Introduction to Generative AI from Google!",
+      "url": "https://www.linkedin.com/posts/md-nayemur-rahman-61781724b_im-happy-to-share-that-ive-obtained-a-new-activity-7171375466770096128-oSEb",
+      "tier": 1,
+      "days_before_conversion": 112,
+      "meta": {
+        "reactions": 1
+      }
+    },
+    {
+      "id": "259f8176ff3a30d2",
+      "slug": "gumroad",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-07",
+      "title": "Gumroad () mentions Devin",
+      "quote": "We love having Devin on our team \ud83e\ude77",
+      "url": "https://www.linkedin.com/posts/gumroad_devin-is-the-top-code-contributor-at-e-commerce-activity-7326310870790086657-2O_W",
+      "tier": 1,
+      "days_before_conversion": -249,
+      "meta": {}
+    },
+    {
+      "id": "2166d906017aa580",
+      "slug": "gumroad",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "The best feeling was Devin working during my commute. Build was failing in Flexile production so I went to Slack on my phone, and tagged Devin to fix the failing build. I biked over to the office, saw build was passing so I just merged the fix. It worked perfectly.",
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c7d080e134b14ffc",
+      "slug": "gumroad",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "I used to keep feature ideas in my Apple Notes. Now I DM them to Devin and those ideas come back as draft PRs",
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "664f9aaec5c5f00a",
+      "slug": "gumroad",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "From the engineering perspective, it's much easier to work from a starting point. The task has already been warmed up and you can either have Devin close the loop or you can take it over the finish line.",
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2926e1ff2cbfca12",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Bug fixes",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c12a0aae8ecfcb72",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Configuration changes",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a7882ab9bfe19c35",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Version upgrades",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "99e23d2e47cc4c4a",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Updating onboarding",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4f7b6c956b159cf0",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Marketing site copy and changes",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9704b716b3011c1a",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Fixing flaky tests and build failures",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "3ba37dcf7da81aa5",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Upgrading Ruby version",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "eb70d157483a60cd",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Completing a 50-file refactor",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a42c5e2b5d6bc6e9",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Scaffolding a new moderation feature",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "90052583bc30de48",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Investigating user-reported bugs and drafting fixes",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "01edcc0e9505e1b7",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Building the Gumroad Helper bot",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9ae97aff755b65ae",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Turning feature ideas into draft PRs",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2c6b49d1d43d1735",
+      "slug": "gumroad",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2024-12-01",
+      "title": "Use case: Removing unnecessary code",
+      "quote": null,
+      "url": "https://devin.ai/customers/gumroad",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Sahil Lavingia",
+      "title": "Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2011-09-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/sahil-lavingia-5919a7334"
+    },
+    {
+      "name": "Suzana Jelinic",
+      "title": "Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/suzana-jelinic-350164213"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Senior Software Engineer (Flexile)",
+      "Software Engineer (Iffy)",
+      "Support team member",
+      "Marketing team member"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Bug fixes",
+      "Configuration changes",
+      "Version upgrades",
+      "Updating onboarding",
+      "Marketing site copy and changes",
+      "Fixing flaky tests and build failures",
+      "Upgrading Ruby version",
+      "Completing a 50-file refactor",
+      "Scaffolding a new moderation feature",
+      "Investigating user-reported bugs and drafting fixes",
+      "Building the Gumroad Helper bot",
+      "Turning feature ideas into draft PRs",
+      "Removing unnecessary code"
+    ],
+    "pains_before": [
+      "Feature ideas kept in notes that often went untouched or landed in a long ticket backlog",
+      "Engineers pulled away from deep work to handle shadow dev work and triage",
+      "Support and marketing had to escalate routine tasks to engineering",
+      "Build failures required engineer attention"
+    ],
+    "outcomes": [
+      "1,583 PRs merged",
+      "About 85% merge rate (>85% per case study text)",
+      "About 10 PRs merged by Devin daily",
+      "#1 contributor in 5 of the 7 most active repos",
+      "About 155 changes made to the docs",
+      "About 316 bugs root-caused and patched",
+      "75 PRs merged for the Gumroad Helper bot, which the company said would have taken several weeks without Devin",
+      "Engineers stay focused on deep work while Devin handles shadow dev work",
+      "Solo developer on Iffy gained leverage, including a change to about 2,500 lines of code",
+      "Shorter escalation time and fewer engineer interruptions for triage"
+    ],
+    "why_quotes": [
+      "The best feeling was Devin working during my commute. Build was failing in Flexile production so I went to Slack on my phone, and tagged Devin to fix the failing build. I biked over to the office, saw build was passing so I just merged the fix. It worked perfectly.",
+      "I used to keep feature ideas in my Apple Notes. Now I DM them to Devin and those ideas come back as draft PRs",
+      "From the engineering perspective, it's much easier to work from a starting point. The task has already been warmed up and you can either have Devin close the loop or you can take it over the finish line."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Nov 2024: a handful of engineers tested Devin. Dec 2024: Gumroad Team account connected to key repositories and rolled out across Engineering, Product, Support and more. After 4 months, Devin merged 1,583 PRs.",
+    "url": "https://devin.ai/customers/gumroad"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is almost entirely post-hoc case study material. A handful of engineers trialed Devin in Nov 2024, then a team account rolled out across Engineering, Product and Support in Dec 2024. Stated drivers: offloading shadow dev work like failing builds and flaky tests [2166d906017aa580][9704b716b3011c1a], turning stale feature ideas into draft PRs [c7d080e134b14ffc][9ae97aff755b65ae], and warm-started tasks engineers can finish [664f9aaec5c5f00a]. Pre-conversion signals are weak. One designer's GenAI certificate [e382281bae2d3c36] is noise. A +55.8% headcount jump [49d992cffc567ed9] is suspect for a famously lean team, and is likely contractor or mis-attributed profiles. Later public advocacy [259f8176ff3a30d2] confirms retention, not cause.",
+    "top_signal_event_ids": [
+      "2166d906017aa580",
+      "c7d080e134b14ffc",
+      "664f9aaec5c5f00a",
+      "9704b716b3011c1a",
+      "9ae97aff755b65ae",
+      "259f8176ff3a30d2"
+    ],
+    "buying_center_pattern": "Bottom-up and practitioner-led. The case study champions are a Senior Software Engineer (Flexile) and a Software Engineer (Iffy, a solo developer), with Support and Marketing team members as secondary users. No economic buyer is named in the case study. The current buying-center data lists only the Founder & CEO, whose sign-off is inferred, not evidenced; this record appears twice, with one entry dated 2025-03, suggesting a data artifact. No blocker is documented.",
+    "approach_order": [
+      "Senior Software Engineer owning a production product (build/CI pain)",
+      "Solo or small-team engineer on a side product needing leverage",
+      "Support and Marketing leads who escalate routine changes to engineering",
+      "Founder & CEO (economic sign-off at a small, founder-run company)"
+    ],
+    "lookalike_hint": "A small, founder-led commerce or SaaS company with several products maintained by a thin engineering team. Expect visible CI/build-failure toil, a backlog of minor features, and non-engineers (support, marketing) regularly escalating copy, config and docs changes. Look also for Slack-centric async work and openness to letting engineers trial tools without procurement. Pre-purchase public signals are likely sparse; this account showed almost none credible."
+  },
+  "credits": 1.0,
+  "errors": []
+}

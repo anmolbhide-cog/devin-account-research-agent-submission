@@ -1,0 +1,1270 @@
+{
+ "fetches": [
+  {
+   "fetched_at": "2026-10-08T00:00:00+00:00",
+   "endpoint": "/company/search",
+   "fields": [
+    "crustdata_company_id",
+    "basic_info",
+    "headcount.total",
+    "locations",
+    "taxonomy.professional_network_industry"
+   ],
+   "filter": "crustdata_company_id in [28 ids from HIERARCHY.md]",
+   "ids": [
+    339,
+    492,
+    1097,
+    1912,
+    1914,
+    2043,
+    2196,
+    5038,
+    5722,
+    5729,
+    5740,
+    629266,
+    631372,
+    631480,
+    631519,
+    633062,
+    673667,
+    689494,
+    703956,
+    719991,
+    822049,
+    923300,
+    1035913,
+    1105720,
+    1137033,
+    1930052,
+    6034174,
+    6036739
+   ],
+   "returned": 28,
+   "total_count": 28,
+   "credits": 0.84
+  }
+ ],
+ "companies": {
+  "339": {
+   "crustdata_company_id": 339,
+   "basic_info": {
+    "name": "Arihant Capital Markets Ltd",
+    "crustdata_company_id": 339,
+    "primary_domain": "arihantcapital.com",
+    "all_domains": [
+     "arihantcapital.com",
+     "arihantplus.com"
+    ],
+    "website": "https://www.arihantcapital.com",
+    "professional_network_url": "https://www.linkedin.com/company/arihant-capital-markets-ltd",
+    "professional_network_id": "940270",
+    "profile_name": "Arihant Capital Markets Ltd",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/9451e926960a8f990d95765cb1eea4e9fc837a7661ef407e21ead5644d5fd127.jpg",
+    "description": "Arihant Capital Markets Limited is a public limited company incorporated in 1992, with a mission to make every Indian financially independent by offering suitable investment products, best-in-class service, and guidance that always puts the “client first”.We offer a wide range of services, including equity and derivatives broking, online trading, mutual fund advisory, IPO investments, depository services, commodities and currency broking, financial planning, and wealth management.The company is a SEBI-registered stockbroker, an AMFI-registered mutual fund distributor, and a SEBI-approved Category I Merchant Banker, catering to individual investors, corporates, HNIs, and NRIs. We are committed to creating wealth for our clients through need-based and research-driven advice.SEBI Stock Broker Registration number: INZ000180939.SEBI Research Analyst Reg. No. - INH000002764.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1992,
+    "employee_count_range": "201-500",
+    "markets": [
+     "NSE",
+     "PRIVATE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 1060
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Marol Bazar, J.B. Nagar, Marol Naka, Mahārāshtra, India",
+    "street_address": "901, Ground Floor Solitaire Corporate Park Building #9, Chakala, Andheri (East), Marol Bazar, J.B. Nagar, Marol Naka, Mahārāshtra",
+    "city": null,
+    "state": "Mahārāshtra",
+    "all_office_addresses": [
+     "#1011 Solitaire Corporate Park, Mumbai, 400093, IN"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Capital Markets"
+   }
+  },
+  "492": {
+   "crustdata_company_id": 492,
+   "basic_info": {
+    "name": "Axis Bank Limited",
+    "crustdata_company_id": 492,
+    "primary_domain": "axis.bank.in",
+    "all_domains": [
+     "axis.bank.in"
+    ],
+    "website": "https://www.axisbank.com/",
+    "professional_network_url": "https://www.linkedin.com/company/axis-bank-limited-outsouces-",
+    "professional_network_id": "33991104",
+    "profile_name": "Axis Bank Limited",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8401b1df10988cb0e24423a41ba6e17e2577b059b8f3a9bf402a861131da4b75.jpg",
+    "description": "Axis Bank Limited, formerly known as UTI Bank (1993–2007), is an Indian banking and financial services company headquartered in Mumbai, Maharashtra. It is India's third largest private sector bank by assets and Fourth largest by Market capitalisation.It sells financial services to large and mid-size companies, SMEs and retail businesses.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1993,
+    "employee_count_range": "501-1000",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 8195
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Tajmahal, Mumbai G.P.O., Stock Exchange, Town Hall (Mumbai), Bazargate, M.P.T., Maharashtra, India",
+    "street_address": "R.No-10, Adinath H.S.No-2 Vikhroli Park Site, Hanuman Nagar,Vikhroli (W),, Tajmahal, Mumbai G.P.O., Stock Exchange, Town Hall (Mumbai), Bazargate, M.P.T., Maharashtra",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Banking"
+   }
+  },
+  "1097": {
+   "crustdata_company_id": 1097,
+   "basic_info": {
+    "name": "D-Link India Limited",
+    "crustdata_company_id": 1097,
+    "primary_domain": "dlink.com",
+    "all_domains": [
+     "dlink.com"
+    ],
+    "website": "https://in.dlink.com/en/business",
+    "professional_network_url": "https://www.linkedin.com/company/d-link-india-limited",
+    "professional_network_id": "613788",
+    "profile_name": "D-Link India Limited",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/5c7680cfc9efb351bc5cb1e2c66ecb8ed9bbb053a8a2871c7dacb3029abe7fb0.jpg",
+    "description": "D-Link is a global leader in connecting people, businesses, and cities with our computer networking solutions and technology. Our innovative products and services meet the needs of digital home consumers, small to medium-sized businesses, enterprise environments, and service providers. D-Link implements and supports unified network solutions that integrate capabilities in Switching, Wireless, Broadband, IP Surveillance, Cloud-Based Network Management, and Structured Cabling.You may reach our Business Solution team at sales@in.dlink.com",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1987,
+    "employee_count_range": "201-500",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 2774
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Marol Bazar, J.B. Nagar, Marol Naka, Mahārāshtra, India",
+    "street_address": "Marol Bazar, J.B. Nagar, Marol Naka, Mahārāshtra, India",
+    "city": null,
+    "state": "Mahārāshtra",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Computer Networking Products"
+   }
+  },
+  "1912": {
+   "crustdata_company_id": 1912,
+   "basic_info": {
+    "name": "HDFC Limited",
+    "crustdata_company_id": 1912,
+    "primary_domain": "hdfc.com",
+    "all_domains": [
+     "hdfc.com",
+     "hdfc.bank.in"
+    ],
+    "website": "http://www.hdfc.com",
+    "professional_network_url": "https://www.linkedin.com/company/hdfc",
+    "professional_network_id": "13136",
+    "profile_name": "HDFC Limited",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/acac1921dc93856dc12c6423f2d3db2d5eecf99d200ac03fd825b24c2c554f52.jpg",
+    "description": "This page will be inactive from Feb 28, 2025. From Mar 1, follow @hdfc-bank for home loan updates. The page will have a verified badge on LinkedIn.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1977,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 11998
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Mumbai, Maharashtra, India",
+    "street_address": "HUL House, H T Parekh Marg, 165-166 Backbay Reclamation, Churchgate,, Mumbai, Maharashtra",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "all_office_addresses": [
+     ", IN"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "1914": {
+   "crustdata_company_id": 1914,
+   "basic_info": {
+    "name": "HDFC Bank",
+    "crustdata_company_id": 1914,
+    "primary_domain": "hdfc.bank.in",
+    "all_domains": [
+     "hdfc.com",
+     "hdfc.bank.in",
+     "hdfcbank.com"
+    ],
+    "website": "https://www.hdfc.bank.in/",
+    "professional_network_url": "https://www.linkedin.com/company/hdfc-bank",
+    "professional_network_id": "164151",
+    "profile_name": "HDFC Bank",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8e39d9a8c43c63d52d2f562d97b25a6c1646094734fa80c1545b58736e3e212c.jpg",
+    "description": "HDFC Bank is India's largest private sector bank, offering a comprehensive range of financial products and services to our customer base of over 92 million. Our extensive distribution network of 8,919 branches and 21,031 ATMs across 3,836 cities and towns as of August 2024, reaches every corner of the country, making us accessible to millions. Promoted by Housing Development Finance Corporation (HDFC), India's leading housing finance company, HDFC Bank began operations in 1995 with a simple mission: to be a \"World-class Indian Bank\". With a single-minded focus on product leadership, customer focus and operational excellence, we have emerged as a leading player in all our business segments. We cater to individuals and businesses, offering a full range of innovative banking solutions including loans, payments, and wealth management. Our business solutions empower companies of all sizes, from MSMEs to large corporations, helping them grow with tailored banking services and financial tools. In 2023, the Bank merged with HDFC Ltd, combining our robust banking services with HDFC Ltd's legacy of leadership in housing finance. This merger enhances our ability to offer home loans and other financial services, ensuring seamless access for customers across urban and rural areas. As a socially responsible corporate citizen, we believe in banking with a purpose. Through our CSR initiative, Parivartan, we actively work to drive positive change across education, healthcare, skills training, and sustainable livelihoods impacting over 10 crore lives across the country. Our commitment to community impact is as strong as our dedication to delivering value to our stakeholders. As we expand, we continue to stay at the forefront of innovation, offering seamless digital banking experiences to enhance the lives of our customers. HDFC Bank prioritises the security of its systems and remains committed to maintaining the confidentiality of its customers' data. As a precaution",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1994,
+    "employee_count_range": "10001+",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 217452
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Delisle Road, Maharashtra, India",
+    "street_address": "Lower Parel Road, Delisle Road, Maharashtra",
+    "city": null,
+    "state": "Maharashtra",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Banking"
+   }
+  },
+  "2043": {
+   "crustdata_company_id": 2043,
+   "basic_info": {
+    "name": "ICICI Prudential Life Insurance Company Limited",
+    "crustdata_company_id": 2043,
+    "primary_domain": "iciciprulife.com",
+    "all_domains": [
+     "iciciprulife.com"
+    ],
+    "website": "http://www.iciciprulife.com",
+    "professional_network_url": "https://www.linkedin.com/company/icici-prudential-life-insurance-company-limited",
+    "professional_network_id": "164274",
+    "profile_name": "ICICI Prudential Life Insurance Company Limited",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/2502cb419e3985245e8e578474c7159e1196c67ed32e14c65d88427cf127a483.jpg",
+    "description": "This is the official brand page for ICICI Prudential Life Insurance Company Ltd. (ICICI Prudential Life)ICICI Prudential Life is one of India’s leading private sector life insurance companies.At ICICI Prudential Life, we are committed to providing solutions that help you secure your family and achieve your long term financial goals. From term plans, wealth plans, child education plans and retirement plans, we offer a wide range of products that cater to every life stage of our customers. Our innovative service and product offerings, commitment to customers, innovation and values over the years, have won us numerous awards. Our Life Cover Plan, iProtect Smart was recognized for its innovation and voted ‘Product of the Year 2016’ in life insurance category.*   Your continued support over the years has helped us to maintain a notable position in the life insurance industry.*Survey of over 7000 people conducted by NielsenStatutory Disclaimer: http://bit.ly/2d44FS8SOM/IA/0671/2016-17",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 2000,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 32490
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "New Prabhadevi Road, Prabhadevi, Maharashtra, India",
+    "street_address": "ICICI Pru Life Towers, 1089 Appasaheb Marathe Marg, Prabhadevi, New Prabhadevi Road, Prabhadevi, Maharashtra",
+    "city": null,
+    "state": "Maharashtra",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Insurance"
+   }
+  },
+  "2196": {
+   "crustdata_company_id": 2196,
+   "basic_info": {
+    "name": "Info Edge India Ltd",
+    "crustdata_company_id": 2196,
+    "primary_domain": "infoedge.in",
+    "all_domains": [
+     "infoedge.in"
+    ],
+    "website": "http://www.infoedge.in",
+    "professional_network_url": "https://www.linkedin.com/company/info-edge-india-ltd",
+    "professional_network_id": "5944",
+    "profile_name": "Info Edge India Ltd",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bc58444dd32767bc387002e344144fd0b053c74b8d7e1ad9827308a02929e609.jpg",
+    "description": "Info Edge, India’s premier online classifieds company is fundamentally in the matching business. The umbrella brand has an online recruitment classifieds, www.naukri.com– India’s No. 1 Jobsite with over 75% traffic share, a matrimony classifieds, www.jeevansathi.com, a real estate classifieds, www.99acres.com– India’s largest property marketplace and an education classifieds, www.shiksha.comFind out more about the Company at www.infoedge.inAt Info Edge we celebrate the spirit of new ideas and how we can create transformational experiences for the consumers using Data and Technology. While the Company has been growing at the anvil of Product, Technology, Design and Technology, in order to ensure that the most relevant products get matched to the consumer needs, the Company is increasingly turning towards Artificial Intelligence, Machine Learning and Deep Learning.We are now setting up a next generation Research Lab to build capability within the organization to solve large complex problems which can be game changer.The Research Lab will leverage Data Science to innovate, disrupt and solve for key business problems, and lay foundation for our next-gen products. It will develop complex, scalable search and matching algorithms leveraging the vast amount of available user data available across our different platforms.About Info Edge: Info Edge (India) Limited (NSE: NAUKRI) is among the leading internet companies in India. With a network of 62 offices located in 43 cities throughout India, Info Edge has 4,049 employees engaged in innovation, product development, integration with mobile and social media, technology and technology updation, research and development, quality assurance, sales, marketing and payment collection.http://www.infoedge.in/research.asp",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1995,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "NSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 5764
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Noida Sector 27, Noida Sector 12, Noida H.O, Noida Sector 16, Uttar Pradesh, India",
+    "street_address": "B-8, Sector 132,           Near Jaypee Green Wishtown,, Noida Sector 27, Noida Sector 12, Noida H.O, Noida Sector 16, Uttar Pradesh",
+    "city": null,
+    "state": "Uttar Pradesh",
+    "all_office_addresses": [
+     ", US"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Technology, Information and Internet"
+   }
+  },
+  "5038": {
+   "crustdata_company_id": 5038,
+   "basic_info": {
+    "name": "Tata Motors",
+    "crustdata_company_id": 5038,
+    "primary_domain": "tatamotors.com",
+    "all_domains": [
+     "tatamotors.com"
+    ],
+    "website": "http://www.tatamotors.com",
+    "professional_network_url": "https://www.linkedin.com/company/tata-motors",
+    "professional_network_id": "5665",
+    "profile_name": "Tata Motors",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/dcff96e5781921eee7abcfd362c949035c11677b23111f0902e399ef15da1e38.jpg",
+    "description": "At the forefront of shaping mobility for over eight decades, driven by a legacy of innovation and an unwavering commitment to excellence.We fuse next-generation technologies with operational precision and continuous value creation — across every vehicle and process. But what truly sets us apart is our purpose: transforming lives, empowering communities, and building next-gen mobility solutions.Smart tech. Safer mobility. Greener journeys — creating a cleaner, more connected world and shaping a better future.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1945,
+    "employee_count_range": "10001+",
+    "markets": [
+     "NSE",
+     "NYSE",
+     "BSE"
+    ]
+   },
+   "headcount": {
+    "total": 78356
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Ambegaon BK, Katraj, Maharashtra, India",
+    "street_address": "Bypass Road, Ambegaon BK, Katraj, Maharashtra",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Motor Vehicle Manufacturing"
+   }
+  },
+  "5722": {
+   "crustdata_company_id": 5722,
+   "basic_info": {
+    "name": "General Motors",
+    "crustdata_company_id": 5722,
+    "primary_domain": "gm.com",
+    "all_domains": [
+     "buick.com",
+     "gm.com",
+     "cadillac.com"
+    ],
+    "website": "http://www.gm.com",
+    "professional_network_url": "https://www.linkedin.com/company/general-motors",
+    "professional_network_id": "1472",
+    "profile_name": "General Motors",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/25f4b4f399793706de4baee90412ff54181017a4cfd3581ea082ecb2dfdded20.jpg",
+    "description": "General Motors’ vision is to create a world with Zero Crashes, Zero Emissions and Zero Congestion, and we have committed ourselves to leading the way toward this future. Today, we are in the midst of a transportation revolution, and we have the ambition, the talent and the technology to realize the safer, better and more sustainable world we want. As an open, inclusive company, we’re also creating an environment where everyone feels welcomed and valued for who they are. One team, where all ideas are considered and heard, where everyone can contribute to their fullest potential, with a culture based in respect, integrity, accountability and equality. Our team brings wide-ranging perspectives and experiences to solving the complex transportation challenges of today and tomorrow.For information on the GM Privacy Statement, please visit http://www.gm.com/privacy-statement.html",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1908,
+    "employee_count_range": "10001+",
+    "markets": [
+     "NYSE"
+    ]
+   },
+   "headcount": {
+    "total": 116521
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "Detroit, Michigan, United States",
+    "street_address": "100 Renaissance Center, Detroit, Michigan",
+    "city": "Detroit",
+    "state": "Michigan",
+    "all_office_addresses": [
+     "P.O. Box 33170, Detroit, Michigan, 48232-5170, US",
+     "800 N Glenwood Ave, Pontiac, MI, 48340, US",
+     "Avenida Americo Vespucio 811, Huechuraba, Santiago Metropolitan, 8580000, CL",
+     "500 Wentworth St W, Oshawa, Ontario, L1J 6G5, CA",
+     "6 October City , Giza , 12581, EG",
+     "Calle 56A Sur,  Bogotá, CO",
+     "600 Corvette Dr, Bowling Green, Kentucky, 42101, US",
+     "Boulevard Lilienthal 6, Glattbrugg, Zurich, 8152, CH",
+     "Avenida Goiás 1805, São Caetano do Sul, São Paulo, 09550-051, BR",
+     "Calle Santa Ana Tlapaltitlan 50071, State of Mexico, México, MX",
+     "Castletroy V94 5F68, Limerick, IE",
+     "3201 Fairfax Trafficway, Kansas City, Kansas, 66115, US",
+     "Sheikh Zayed Road, Dubai, AE",
+     "191 Salmon St, Port Melbourne, Victoria, 3207, AU",
+     "Shenkar St. 13, Herzliya, IL",
+     "5350 Biloxi Ave, Los Angeles, California, 91601, US",
+     "204 Government Rd W, Kapuskasing, Ontario, P5N 2X8, CA",
+     "17707 118 Ave NW, Edmonton, Alberta, T5S 1P7, CA",
+     "27475 58 Crescent, Langley, British Columbia, V4W 3W3, CA",
+     "13201 McCallen Pass, Austin, Texas, 78753, US",
+     "3300 General Motors Rd, Milford, Michigan, 48380, US",
+     "1035 Sun Valley Dr, Roswell, Georgia, 30076, US"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Motor Vehicle Manufacturing"
+   }
+  },
+  "5729": {
+   "crustdata_company_id": 5729,
+   "basic_info": {
+    "name": "PhonePe",
+    "crustdata_company_id": 5729,
+    "primary_domain": "phonepe.com",
+    "all_domains": [
+     "phonepe.com"
+    ],
+    "website": "https://www.phonepe.com",
+    "professional_network_url": "https://www.linkedin.com/company/phonepe-internet",
+    "professional_network_id": "10479149",
+    "profile_name": "PhonePe",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c89bac587afb0b9ecae4e22676a47626ce9670777e65408a379cb1806abc4943.jpg",
+    "description": "At PhonePe, we are building the future of digital finance in India. Trusted by over 700M users and 50M+ merchants across the country, we are creating technology that empowers people and businesses to manage their money with ease.Our mission: Make financial services accessible, simple and secure for every Indian. From UPI payments to business and personal loans, insurance and wealth management to merchant solutions, we are building a diverse digital ecosystem that helps people send, spend, manage and grow their money with confidence. With products like Share.Market, our stock broking platform, and Indus Appstore, India’s first localised app marketplace, we continue to expand our ecosystem and empower consumers and businesses with more ways to access digital services.At our core, we are a team of innovators, problem-solvers and builders working at the intersection of technology, finance and impact. Our people are driven by the opportunity to solve complex challenges at scale, create inclusive digital solutions and shape the way India transacts.Our culture of ownership, collaboration and continuous learning enables teams to build products that redefine everyday financial experiences.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2015,
+    "employee_count_range": "5001-10000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 20293
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "Bellandur, Panathur, Karnataka, India",
+    "street_address": "Green Glen Layout Road PhonePe Private Limited Office-2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Service Road, Green Glen Layout, Bellandur Bengaluru, Karnataka-KA, Pincode- 560103, Bellandur, Panathur, Karnataka",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "5740": {
+   "crustdata_company_id": 5740,
+   "basic_info": {
+    "name": "Hike",
+    "crustdata_company_id": 5740,
+    "primary_domain": "hike.in",
+    "all_domains": [
+     "hike.in"
+    ],
+    "website": "http://work.hike.in/",
+    "professional_network_url": "https://www.linkedin.com/company/hike",
+    "professional_network_id": "2790400",
+    "profile_name": "Hike",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/797210adc25634b134f30627fed20a6b8ee1626cbfa95aec2b4c780f94a3635f.jpg",
+    "description": "At Hike, we’re building the Hike Gaming Nation. We're taking gaming, one of the fastest-growing segments of entertainment in India, and converting it into a brand new source of economic opportunity. We're building a new kind of game economy where players can play, earn & grow and become true owners in the very networks that they help create. Hike’s latest round of funding came in August 2021, where we raised capital from the world’s best product innovators & investors. The round was led by Justin Mateen (Co-Founder, Tinder). Rajeev Misra (CEO, SoftBank Vision Fund), Sean Rad (Co-Founder, Tinder), Arjun Sethi (Co-Founder & Partner, Tribe Capital), Bhavin Turakhia (Co-Founder, Zeta & Titan), Kunal Shah (Founder, Cred), Binny Bansal (Co-Founder, Flipkart), Aditya Agarwal (Partner in Residence, South Park Commons), Kunal Bahl (Co-Founder & CEO, Snapdeal) & Rohit Kumar Bansal (Co-Founder, Snapdeal), also participated in the round.Currently, our dedicated team comprises approximately ~110 professionals who work remotely from over 30 different cities. The way we see it is we’ve been dropped off on a mountain that’s unexplored, without a map and it’s our job to figure things out. It’s an opportunity of a lifetime, a chance to do our life's best work.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2012,
+    "employee_count_range": "51-200",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 388
+   },
+   "locations": {
+    "country": "India",
+    "headquarters": "New Delhi, Delhi, India",
+    "street_address": "New Delhi, Delhi, India",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Technology, Information and Internet"
+   }
+  },
+  "629266": {
+   "crustdata_company_id": 629266,
+   "basic_info": {
+    "name": "Ripple",
+    "crustdata_company_id": 629266,
+    "primary_domain": "ripple.com",
+    "all_domains": [
+     "ripple.co.uk",
+     "rail.io",
+     "hiddenroad.com",
+     "ripple.com"
+    ],
+    "website": "http://www.ripple.com",
+    "professional_network_url": "https://www.linkedin.com/company/ripple",
+    "professional_network_id": "3249443",
+    "profile_name": "Ripple",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0019a4dda26a223b61491123e6e63262a6b59cd599d7a915071bf2c6dfe5fb72.jpg",
+    "description": "Using proven crypto and blockchain technology honed over a decade, Ripple’s enterprise-grade solutions are faster, more transparent, and more cost-effective than traditional financial services. Our customers use these solutions to source crypto, facilitate instant payments, empower their treasury, engage new audiences, lower capital requirements, and drive new revenue.Founded in 2012, Ripple's vision is to enable a world where value moves as seamlessly as information flows today—an Internet of Value. Ripple is the only enterprise blockchain company today with products in commercial use. Ripple’s global payments network includes over 300 customers across 40+ countries and  six continents.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2012,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 2249
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "San Francisco, California, United States",
+    "street_address": "San Francisco, California, United States",
+    "city": "San Francisco",
+    "state": "California",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Technology, Information and Internet"
+   }
+  },
+  "631372": {
+   "crustdata_company_id": 631372,
+   "basic_info": {
+    "name": "AngelList",
+    "crustdata_company_id": 631372,
+    "primary_domain": "angellist.com",
+    "all_domains": [
+     "90.gold",
+     "angellist.com"
+    ],
+    "website": "https://www.angellist.com/",
+    "professional_network_url": "https://www.linkedin.com/company/angellist",
+    "professional_network_id": "1806556",
+    "profile_name": "AngelList",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/17994b35311dda216d6578573c3bdc5e7c0eb4111415602fae33954aca936bd9.jpg",
+    "description": "AngelList is the financial system for private markets. A portfolio of businesses that move capital between funds, investors, and companies. Now with over $200B in assets on the platform.Each business handles a different layer of private market participation: how funds form and operate, how individuals find investment opportunities, and how deposits are held and payments are processed.Our businesses: Funds | USVC | Nova | MeridianCapital comes in, deploys, returns, and reinvests, all on AngelList infrastructure.Every participant in the system benefits from the scale of our work. Our mission is to give everyone a stake in the future of technology.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2010,
+    "employee_count_range": "51-200",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 540
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "San Francisco, California, United States",
+    "street_address": "90 Gold St, San Francisco, California",
+    "city": "San Francisco",
+    "state": "California",
+    "all_office_addresses": [
+     "257 Park Ave S, New York, NY, 10010, US"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Technology, Information and Internet"
+   }
+  },
+  "631480": {
+   "crustdata_company_id": 631480,
+   "basic_info": {
+    "name": "Airbnb",
+    "crustdata_company_id": 631480,
+    "primary_domain": "airbnb.com",
+    "all_domains": [
+     "airbnb.com",
+     "airbnb.org"
+    ],
+    "website": "http://airbnb.com",
+    "professional_network_url": "https://www.linkedin.com/company/airbnb",
+    "professional_network_id": "309694",
+    "profile_name": "Airbnb",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0fde49bc016086f183c3c0bee17d8fb4ab58fb0af264b3467400e4207871ebd0.jpg",
+    "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays, experiences and services that make it possible for guests to connect with communities in a more authentic way.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 2007,
+    "employee_count_range": "5001-10000",
+    "markets": [
+     "LSE",
+     "BVMF",
+     "NASDAQ"
+    ]
+   },
+   "headcount": {
+    "total": 72850
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "San Francisco, California, United States",
+    "street_address": "888 Brannan Street, San Francisco, California",
+    "city": "San Francisco",
+    "state": "California",
+    "all_office_addresses": [
+     "158 Cecil St, Singapore, Singapore, 069545, SG",
+     "South Lotts Road, Dublin, County Dublin, IE"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Software Development"
+   }
+  },
+  "631519": {
+   "crustdata_company_id": 631519,
+   "basic_info": {
+    "name": "Rivian",
+    "crustdata_company_id": 631519,
+    "primary_domain": "rivian.com",
+    "all_domains": [
+     "rivian.com"
+    ],
+    "website": "https://careers.rivian.com/",
+    "professional_network_url": "https://www.linkedin.com/company/rivian",
+    "professional_network_id": "737010",
+    "profile_name": "Rivian",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d980f40782213192bdfca6cdfbd8c1d5b2febf6e7f40a630081844e3af55259d.jpg",
+    "description": "Doing something different is never easy. It requires courage, optimism and grit. Core to our mission is building a team of adventurous individuals determined to make a positive impact on the world. This means challenging ourselves constantly. Stretching beyond the bounds of conventional thinking. Reframing old problems. Seeking new solutions. And operating comfortably in a space of uncertainty. While our backgrounds are diverse, our team shares a love of the outdoors and a desire to protect it for future generations. Do you like doing the impossible? We’d love to hear from you.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 2009,
+    "employee_count_range": "10001+",
+    "markets": [
+     "FRA",
+     "NASDAQ"
+    ]
+   },
+   "headcount": {
+    "total": 12128
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "Irvine, California, United States",
+    "street_address": "14600 Myford Rd, Irvine, California",
+    "city": "Irvine",
+    "state": "California",
+    "all_office_addresses": [
+     "13250 N Haggerty Rd, Plymouth, Michigan, 48170, US",
+     "100 Rivian Motorway, Normal, Illinois, 61761, US",
+     "607 Hansen Way, Palo Alto, California, 94304, US",
+     "1083 Homer St, Vancouver, British Columbia, V6B 2X5, CA",
+     "1059 E Bedmar St, Carson, California, 90746, US",
+     "30700 W Patton Rd, Wittmann, Arizona, 85361, US",
+     "Tadije Sondermajera 11/7, Belgrade, 11070, RS"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Motor Vehicle Manufacturing"
+   }
+  },
+  "633062": {
+   "crustdata_company_id": 633062,
+   "basic_info": {
+    "name": "Bilt",
+    "crustdata_company_id": 633062,
+    "primary_domain": "bilt.com",
+    "all_domains": [
+     "bilt.com",
+     "kairoshq.com",
+     "biltrewards.com"
+    ],
+    "website": "http://www.bilt.com",
+    "professional_network_url": "https://www.linkedin.com/company/biltrewards",
+    "professional_network_id": "66924903",
+    "profile_name": "Bilt",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/ad670076609d260935617292fca49b73a98fd310b9abd1eb69b14f6152fa7cce.jpg",
+    "description": "With Bilt, paying rent now unlocks rewards & benefits at home, in your neighborhood, and when you travel–no matter where you live.Bilt Members can earn points and access exclusive benefits at any home on rent payments, condo & co-op fees, and around their neighborhood at local restaurants, fitness studios, rideshare, and more. Ranked the highest-value point currency by top publications, Bilt Points can be transferred 1:1 to major airline and hotel programs, or used towards rent payments, shopping, fitness, and even a down payment on a home. Members also get access to credit-building benefits, member-only experiences, and an Elite Status program.In partnership with the top multifamily owners and operators across the country, we’ve also created the Bilt Alliance, a network of 4.5M+ apartments and homes across the country that reward residents on rent. Residents who live in the network make payments directly through the Bilt Payment Center and get access to benefits including additional earn opportunities on new leases, renewals, and more.While Bilt Members can use any debit or credit card to earn points and access their benefits, Bilt has partnered with Mastercard and Wells Fargo to create the Bilt Mastercard® - the first and only credit card that lets you pay rent and earn points without the transaction fee.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2021,
+    "employee_count_range": "201-500",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 438
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "New York, New York, United States",
+    "street_address": "31 Bond St, New York, New York",
+    "city": "New York",
+    "state": "New York",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "673667": {
+   "crustdata_company_id": 673667,
+   "basic_info": {
+    "name": "Nubank",
+    "crustdata_company_id": 673667,
+    "primary_domain": "nubank.com.br",
+    "all_domains": [
+     "nubank.com.br"
+    ],
+    "website": "https://international.nubank.com.br/about/",
+    "professional_network_url": "https://www.linkedin.com/company/nubank",
+    "professional_network_id": "3767529",
+    "profile_name": "Nubank",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/b014b72d6a89a6c668e9eb81b1bfef9adca92c1a14dd2242bc4bc261020bdeac.jpg",
+    "description": "Nu is one of the largest digital financial services platforms in the world, serving 135 million customers across Brazil, Mexico, and Colombia. The company has been leading an industry transformation by leveraging data and proprietary technology to develop innovative products and services.Guided by its mission to fight complexity and empower people, Nu caters to customers’ complete financial journey, promoting financial access and advancement with responsible lending and transparency. The company is powered by an efficient and scalable business model that combines low cost to serve with growing returns.https://www.youtube.com/watch?v=kwwzcXK2PUo",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2013,
+    "employee_count_range": "5001-10000",
+    "markets": [
+     "NYSE"
+    ]
+   },
+   "headcount": {
+    "total": 12536
+   },
+   "locations": {
+    "country": "Brazil",
+    "headquarters": "São Paulo, State of São Paulo, Brazil",
+    "street_address": "Rua Capote Valente, São Paulo, State of São Paulo",
+    "city": "São Paulo",
+    "state": "State of São Paulo",
+    "all_office_addresses": [
+     "Rosenthaler Straße, Berlin, Mitte, 10119, DE",
+     ", Ciudad de México, Ciudad de México, 06600, MX",
+     ", Buenos Aires, Cidade Autônoma, B1638 BEV, AR",
+     "Carrera 11 # 79 - 66, Bogota, Colombia, Bogotá, CO",
+     "101 W Chapel Hill St, Durham, North Carolina, 27701, US",
+     "1950 University Ave, East Palo Alto, California, 94303, US",
+     "Rua Capote Valente 120, São Paulo, SP, 05409-000, BR",
+     "Grafenauweg 8, Zug, ZG, 6300, CH",
+     "Avenida Paulo Camilo Pena 432, Belo Horizonte, Minas Gerais, 30320, BR"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "689494": {
+   "crustdata_company_id": 689494,
+   "basic_info": {
+    "name": "Ramp",
+    "crustdata_company_id": 689494,
+    "primary_domain": "ramp.com",
+    "all_domains": [
+     "ramp.com"
+    ],
+    "website": "http://ramp.com",
+    "professional_network_url": "https://www.linkedin.com/company/ramp",
+    "professional_network_id": "1406226",
+    "profile_name": "Ramp",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/902f40b9769d972f97dcdeb9fbca2e36a6bea5d2bf7f4047cfe307bbeb383229.jpg",
+    "description": "Ramp is an all-in-one financial operations platform designed to save businesses time and money. Combining corporate cards, expense management, bill payments, accounting automation, procurement, travel, treasury, and more, Ramp empowers finance teams to do their best work. More than 70,000 companies, from family-owned farms to space startups, have saved $10B and 27.5M hours with Ramp since its founding in 2019.Investors include Founders Fund, Thrive Capital, Khosla Ventures, Sequoia, Greylock, Stripe, Goldman Sachs, Coatue, and Redpoint, as well as over 100 angel investors who were founders or executives of leading companies. The Ramp team comprises talented leaders from leading financial services and fintech companies—Stripe, Affirm, Goldman Sachs, American Express, Mastercard, Visa, Capital One—as well as technology companies such as Meta, Uber, Netflix, Twitter, Dropbox, and Instacart.Ramp has been named to Fast Company's Most Innovative Companies list and LinkedIn's Top U.S. Startups for over 3 years, as well as the Forbes Cloud 100, CNBC Disruptor 50, and TIME Magazine's 100 Most Influential Companies.Visit our website for a full list of US state licenses & disclosures: https://ramp.com/legal/state-disclosures",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2019,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 7490
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "New York, New York, United States",
+    "street_address": "New York, New York, United States",
+    "city": "New York",
+    "state": "New York",
+    "all_office_addresses": [
+     "215 NW 24th St, Miami, Florida, 33127, US"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "703956": {
+   "crustdata_company_id": 703956,
+   "basic_info": {
+    "name": "Litera",
+    "crustdata_company_id": 703956,
+    "primary_domain": "litera.com",
+    "all_domains": [
+     "litera.com"
+    ],
+    "website": "http://www.litera.com",
+    "professional_network_url": "https://www.linkedin.com/company/literaai",
+    "professional_network_id": "853742",
+    "profile_name": "Litera",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/423daca27b5c2f153749d762507072e5e9b58ebddecd7ef80623d690df4ab8fd.jpg",
+    "description": "Litera is trusted Legal AI that best unifies the practice and business of law, built on 30 years of legal expertise that no AI startup can shortcut, and engineered for the decades ahead. The company combines purpose-built legal technology with Lito, its award-winning Legal AI agent, to Raise The BarTM for the legal profession worldwide. With AI solutions spanning legal drafting, document comparison, contract review, knowledge management, business development, and more, Litera serves over 15,000 global customers and 2.3 million daily users, including 99% of the AmLaw 100. Integrated directly into Microsoft 365 and Google Workspace across devices, Litera delivers the right data, in the right place, at the right time - reducing context-switching so lawyers can practice law, not manage tools, while winning more business, driving efficiency and the deeper client relationships that fuel sustainable growth. For more information, visit litera.com or follow us on LinkedIn.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2001,
+    "employee_count_range": "501-1000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 1556
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "Chicago, Illinois, United States",
+    "street_address": "227 W Monroe St #2100, Chicago, Illinois",
+    "city": "Chicago",
+    "state": "Illinois",
+    "all_office_addresses": [
+     "370 King Street West Box 67, Toronto, Ontario, M5V 1J9, CA",
+     "8 Devonshire Square, Liverpool Street, England, EC2M 4YJ, GB",
+     "23 West Street, Haslemere, England, GU27 2AB, GB",
+     "Stadsplateau 5, Utrecht, 3512 AZ, NL",
+     "7 Gustav Majer, Pristina, 10000, XK",
+     "Centrum IT Park, Wagle Estate, Thane, Maharashtra, 400604, IN",
+     "Privilon Building, Nr: Iscon Cross Road, Ahmedabad , Gujarat, 380059, IN",
+     "66-75 Clarence St, Sydney, New South Wales, 2000, AU",
+     "101 Crawfords Corner Rd, Holmdel, New Jersey, 07733, US"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Artificial Intelligence"
+   }
+  },
+  "719991": {
+   "crustdata_company_id": 719991,
+   "basic_info": {
+    "name": "Mercedes-Benz AG",
+    "crustdata_company_id": 719991,
+    "primary_domain": "mercedes-benz.com",
+    "all_domains": [
+     "mercedes-benz.com"
+    ],
+    "website": "http://www.mercedes-benz.com/",
+    "professional_network_url": "https://www.linkedin.com/company/mercedes-benz_ag",
+    "professional_network_id": "5383634",
+    "profile_name": "Mercedes-Benz AG",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a1dde8a43b51733ce282c313c605b9be0969ea44e13cea955ed23d077986b355.jpg",
+    "description": "\"Love of invention will never end.\" - Carl BenzLearn more about us as we continue to pioneer the future of driving excellence. Data privacy: mb4.me/provider_privacyMercedes-Benz AGMercedesstraße 12070372 StuttgartGermanyPhone: +49 7 11 17-0E-Mail: dialog@mercedes-benz.comFor inquiries regarding the content on this website, please contact any of the provided contacts. You may address your concerns in English or your respective native language.Represented by the Board of Management:Ola Källenius, Chairman; Jörg Burzer, Mathias Geisen, Olaf Schick, Markus Schäfer, Britta Seeger, Oliver Thöne, Harald WilhelmChairman of the Supervisory Board: Martin BrudermüllerCourt of Registry: Stuttgart; commercial register no. 76 2873VAT ID: DE321281763",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": null,
+    "employee_count_range": "10001+",
+    "markets": [
+     "ETR",
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 49334
+   },
+   "locations": {
+    "country": "Germany",
+    "headquarters": "Stuttgart Vaihingen, Stuttgart, Stuttgart Möhringen, Baden-Württemberg, Germany",
+    "street_address": "Am Wallgraben, Stuttgart Vaihingen, Stuttgart, Stuttgart Möhringen, Baden-Württemberg",
+    "city": "Stuttgart",
+    "state": "Baden-Württemberg",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Motor Vehicle Manufacturing"
+   }
+  },
+  "822049": {
+   "crustdata_company_id": 822049,
+   "basic_info": {
+    "name": "Comarch",
+    "crustdata_company_id": 822049,
+    "primary_domain": "comarch.com",
+    "all_domains": [
+     "comarch.com",
+     "comarch.pl",
+     "comarchcommunications.com",
+     "softm.com",
+     "cgi.com"
+    ],
+    "website": "http://www.kariera.comarch.pl",
+    "professional_network_url": "https://www.linkedin.com/company/comarch",
+    "professional_network_id": "3529",
+    "profile_name": "Comarch",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d22bf7beb2d7ce90eab65f71e951c79ca44ad16fc01e183e015660fb1dbad14f.jpg",
+    "description": "Comarch is a global IT business solution provider that optimizes operational and business processes. Since its inception in 1993, we have developed at a rapid pace. Comarch is the leading global IT company and employs 5000 experienced IT engineers, business consultants, marketing specialists, and more. Thousands of complex and successful IT projects and implementation of our software in more than 40,000 companies worldwide are a source of great pride. Information on the processing of your personal data and your rights in this connection is available at https://www.comarch.com/information-on-the-processing-of-personal-data-social-networking-sites/",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 1993,
+    "employee_count_range": "5001-10000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 4978
+   },
+   "locations": {
+    "country": "Poland",
+    "headquarters": "Kraków, Lesser Poland Voivodeship, Poland",
+    "street_address": "al. Jana Pawła II 39A, Kraków, Lesser Poland Voivodeship",
+    "city": "Krakow",
+    "state": "Lesser Poland Voivodeship",
+    "all_office_addresses": [
+     "Comarch AG, Dresden, 01187, DE",
+     "17 rue Paul Langevin, Lezennes, 59260, FR",
+     "Müllerstraße 1, Innsbruck, Tyrol, 6020, AT",
+     "Mariahilfer Straße 123 a, Vienna, Vienna, 1060, AT",
+     "Fasanenstraße 4, Berlin, Berlin, 10623, DE",
+     "Avenue de la Toison d'Or 67, St-Gillis, Brussels Region, 1060, BE",
+     "Anne-Conway-Straße 2, Bremen, Bremen, 28359, DE",
+     "Heidenkampsweg 82 a, Hamburg, Hamburg, 20097, DE",
+     "Großer Kolonnenweg 21, Hannover, Lower Saxony, 30163, DE",
+     "Al. Jerozolimskie 134, Warszawa, Mazowieckie, 02-305, PL",
+     "ul. Puławska 525, Warszawa, Mazowieckie, 02-844, PL",
+     "ul. Leśna 2, Warszawa, Mazowieckie, 02-840, PL",
+     "ul. Michałowicza 12, Bielsko-Biała, 43-300, PL",
+     "ul. Elizy Orzeszkowej 32, Białystok, 15-084, PL",
+     "ul. gen. Jana Henryka Dąbrowskiego 17,  Częstochowa, 42-202, PL",
+     "Avenue de la Toison d'Or 67, Brussels, 1060, BE",
+     "Kazachiy Pereulok 5/2, Moscow, 119017, RU",
+     "5600 N River Rd, Rosemont, Illinois, 60018, US",
+     "Av. Viaducto Miguel Alemán 892 – 302 Colonia Nápoles, Alcaldía Benito Juárez C.P. 03810, Ciudad de México, México, MX",
+     "Suipacha 1380, piso 2°,, Ciudad Autonoma de Buenos Aires, AR",
+     "Providencia, Santiago, Región Metropolitana Chile, Providencia, Santiago, Región Metropolitana Chile, CL",
+     "Chico, Carrera 18, Nro 86 A-14 Bogota, Bogota, Bogota, Nro 86 A-14 , CO",
+     "Via Ricardo J. Alfaro Building P. H. Century Tower 7th floor, office 721, Panama, PA",
+     "Av. República de Panamá 3420, Of. 1701, Lima, Perú, Peru, PE",
+     "Dubai Internet City, Building 17, room 158, Dubai UAE PO BOX: 500824, 500824, AE",
+     "Riyadh, Olaya District, Olaya Main Road P.O. Box 84421, Riyadh, 11671, SA",
+     "Room 3610-2, Block 11, No.3855 Shangnan Road Pudong New Area Shanghai, Shanghai, CN",
+     "Level 28, Shinagawa Intercity Tower A, 2-15-1 Konan Minato-ku, Tokyo 108-6028, Tokyo, 108-6028, JP",
+     "Level 15-2, Bangunan Faber Imperial Court, Jalan Sultan Ismail, Kuala Lumpur , 50250, MY",
+     "1788 SINGHA COMPLEX Unit no. 1901, New Petchaburi Rd., BangKapi, Huai Khwang,, Bangkok,  10310, TH",
+     "Level 16, Tower 2 Darling Park 201 Sussex St Sydney NSW 2000, Sydney, NSW 2000, AU",
+     "Via Luigi Galvani, 24, Milan, Lombardy, 20124, IT",
+     "Via Ludovisi, 35, Rome, Latium, 00187, IT"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Software Development"
+   }
+  },
+  "923300": {
+   "crustdata_company_id": 923300,
+   "basic_info": {
+    "name": "Safran",
+    "crustdata_company_id": 923300,
+    "primary_domain": "safran-group.com",
+    "all_domains": [
+     "safran-group.com"
+    ],
+    "website": "http://www.safran-group.com/",
+    "professional_network_url": "https://www.linkedin.com/company/safran",
+    "professional_network_id": "521777",
+    "profile_name": "Safran",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/1a535c1d2707c1d21219799741ab084fbc49959ae2b875835ecc897920d5f812.jpg",
+    "description": "Safran is an international high-technology group, operating in the aviation (propulsion, equipment and interiors), defense and space markets. Its core purpose is to contribute to a safer, more sustainable world, where air transport is more environmentally friendly, comfortable and accessible. Safran has a global presence, with 100,000 employees and holds, alone or in partnership, world or European leadership positions in its core markets.",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 2005,
+    "employee_count_range": "10001+",
+    "markets": [
+     "PRIVATE",
+     "EPA"
+    ]
+   },
+   "headcount": {
+    "total": 75730
+   },
+   "locations": {
+    "country": "France",
+    "headquarters": "Paris, Paris 15, Île-de-France, France",
+    "street_address": "2, Boulevard du général Martial Valin, Paris, Paris 15, Île-de-France",
+    "city": null,
+    "state": "Île-de-France",
+    "all_office_addresses": [
+     "46, Rue Camille Desmoulins, Issy-les-Moulineaux, Île-de-France, 92130, FR",
+     "Rue des Jeunes Bois, Châteaufort, Île-de-France, 78117, FR",
+     "1, Rue Louis Blériot, Blagnac, Occitanie, 31700, FR",
+     "1 Rue Genevieve Aube, Magny-les-Hameaux, IdF, 78114, FR",
+     "Rue Louis Bleriot, Blagnac, Occitanie, 31700, FR"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Aviation and Aerospace Component Manufacturing"
+   }
+  },
+  "1035913": {
+   "crustdata_company_id": 1035913,
+   "basic_info": {
+    "name": "Itaú Unibanco",
+    "crustdata_company_id": 1035913,
+    "primary_domain": "itau.com.br",
+    "all_domains": [
+     "avitaseg.com.br",
+     "itau.com.br"
+    ],
+    "website": "http://www.itau.com.br",
+    "professional_network_url": "https://www.linkedin.com/company/itau",
+    "professional_network_id": "333329",
+    "profile_name": "Itaú Unibanco",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/01b41af4b17f907e0f0588ce557e5b0373602ef04631e380760ebd69956f982f.jpg",
+    "description": "Hello! This is Itaú Unibanco's profile on Linkedin. We are the largest bank in Latin America and our purpose is to stimulate people's power of transformation. Here, we will share with you news about the bank, details about our work environment, opportunities and trends. 😉",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": null,
+    "employee_count_range": "10001+",
+    "markets": [
+     "PRIVATE",
+     "NYSE"
+    ]
+   },
+   "headcount": {
+    "total": 113073
+   },
+   "locations": {
+    "country": "Brazil",
+    "headquarters": "Sao Paulo, São Paulo, Brazil",
+    "street_address": "Praça Alfredo Egydio de Souza Aranha, 100, Sao Paulo, São Paulo",
+    "city": null,
+    "state": "São Paulo",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Banking"
+   }
+  },
+  "1105720": {
+   "crustdata_company_id": 1105720,
+   "basic_info": {
+    "name": "66degrees",
+    "crustdata_company_id": 1105720,
+    "primary_domain": "66degrees.com",
+    "all_domains": [
+     "66degrees.com"
+    ],
+    "website": "https://www.66degrees.com",
+    "professional_network_url": "https://www.linkedin.com/company/66degrees",
+    "professional_network_id": "2583589",
+    "profile_name": "66degrees",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/22ac26277e7ea39059e82b7c044a1db9c34e2415a477bf4785a164b9eeb39f81.jpg",
+    "description": "66degrees is an AI-native company that partners with enterprises to turn AI into a real operating advantage. We engineer across the full Google Cloud stack, with forward-deployed engineers and Paradigm°, our AI-native delivery platform, grounded in how you operate.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2009,
+    "employee_count_range": "501-1000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 1139
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "Chicago, Illinois, United States",
+    "street_address": "328 S Jefferson St, Chicago, Illinois",
+    "city": "Chicago",
+    "state": "Illinois",
+    "all_office_addresses": [
+     "16/2, Sobha Alexander Plaza, Commissariat Rd, Bengaluru, Karnataka, 560025, IN",
+     "San Ana Edificio Murano, San Jose, Heredia, 40104, CR"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Artificial Intelligence"
+   }
+  },
+  "1137033": {
+   "crustdata_company_id": 1137033,
+   "basic_info": {
+    "name": "GE Aerospace",
+    "crustdata_company_id": 1137033,
+    "primary_domain": "geaerospace.com",
+    "all_domains": [
+     "geaerospace.com",
+     "ocrobotics.com"
+    ],
+    "website": "http://www.geaerospace.com",
+    "professional_network_url": "https://www.linkedin.com/company/geaerospace",
+    "professional_network_id": "570550",
+    "profile_name": "GE Aerospace",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c04b956e76bb476013ce90ad10aa1874dd70d3aed7e80338f3cda00538e04346.jpg",
+    "description": "GE Aerospace is a world-leading provider of jet and turboprop engines, components and integrated systems for commercial, military, business and general aviation aircraft. At GE Aerospace, we were meant to fly. Read our latest stories — https://www.geaerospace.com/news/articles",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": null,
+    "employee_count_range": "10001+",
+    "markets": [
+     "PRIVATE",
+     "NYSE"
+    ]
+   },
+   "headcount": {
+    "total": 115671
+   },
+   "locations": {
+    "country": "United States",
+    "headquarters": "Cincinnati, Ohio, United States",
+    "street_address": "Cincinnati, Cincinnati, Ohio",
+    "city": "Cincinnati",
+    "state": "Ohio",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Aviation and Aerospace Component Manufacturing"
+   }
+  },
+  "1930052": {
+   "crustdata_company_id": 1930052,
+   "basic_info": {
+    "name": "Evinova",
+    "crustdata_company_id": 1930052,
+    "primary_domain": "evinova.com",
+    "all_domains": [
+     "evinova.com"
+    ],
+    "website": "https://evinova.com/",
+    "professional_network_url": "https://www.linkedin.com/company/evinova",
+    "professional_network_id": "101659172",
+    "profile_name": "Evinova",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/baaae8cde476a173c33bf75d2e75073f044fd6f82d922a0d4a0344460a99d8ad.jpg",
+    "description": "Digital solutions need to do more to propel clinical development, elevate user experiences and accelerate better health outcomes.At Evinova, we’re doing something about it.We’re a healthtech business, with globally-scaled digital products that have proven benefits for sponsors, sites and patients.We've accelerated timelines, improved patient experiences, reduced costs, and minimised carbon footprints across hundreds of clinical studies.Evinova is a 300+ person strong team offering digital solutions to pharma, biotech and CROs to support clinical research globally.Community Guidelines: http://bit.ly/3JIeErQ",
+    "company_type": "Public Company",
+    "status": "active",
+    "year_founded": 2023,
+    "employee_count_range": "201-500",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 428
+   },
+   "locations": {
+    "country": "",
+    "headquarters": "",
+    "street_address": "",
+    "city": null,
+    "state": null,
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Software Development"
+   }
+  },
+  "6034174": {
+   "crustdata_company_id": 6034174,
+   "basic_info": {
+    "name": "EBANX",
+    "crustdata_company_id": 6034174,
+    "primary_domain": "ebanx.com",
+    "all_domains": [
+     "ebanx.com",
+     "labsnews.com"
+    ],
+    "website": "https://ebanx.com/en/",
+    "professional_network_url": "https://www.linkedin.com/company/ebanx",
+    "professional_network_id": "2513052",
+    "profile_name": "EBANX",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/f41d69e89777ca55c001b5297540cd43c27a9f53d297ed697b0365fd37c2b32f.jpg",
+    "description": "EBANX is the leading technology platform connecting global businesses to the world’s fastest-growing digital markets. Founded in 2012 in Brazil, EBANX was built with a mission to expand access to international digital commerce. Leveraging proprietary technology, deep market expertise, and robust infrastructure, the platform enables global businesses to offer hundreds of local payment methods and streamline cross-border payments across Latin America, Africa, and Asia. With a global footprint, it established a technology and regulatory headquarters in Singapore in 2026. More than just payments, EBANX drives growth, enhances sales, and delivers seamless purchase experiences for businesses and end users alike.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2012,
+    "employee_count_range": "501-1000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 926
+   },
+   "locations": {
+    "country": "Brazil",
+    "headquarters": "Curitiba, State of Paraná, Brazil",
+    "street_address": "Marechal Deodoro, 630 Praça San Marco, Curitiba, State of Paraná",
+    "city": "Curitiba",
+    "state": "State of Paraná",
+    "all_office_addresses": [
+     "Rua Marechal Deodoro, 630, Curitiba, Paraná, 80010010, BR",
+     "Rua Funchal 375, São Paulo, SP, 04551-060, BR",
+     "Calle Montes Urales 424, Ciudad de México, Mexico City, 11000, MX",
+     ", San Francisco, US",
+     ", New York, US",
+     ", Austin, US",
+     ", Shenzen, CN",
+     ", London, GB",
+     ", Mexico City, MX"
+    ]
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  },
+  "6036739": {
+   "crustdata_company_id": 6036739,
+   "basic_info": {
+    "name": "FE fundinfo",
+    "crustdata_company_id": 6036739,
+    "primary_domain": "fefundinfo.com",
+    "all_domains": [
+     "financialexpress.net",
+     "fefundinfo.com"
+    ],
+    "website": "http://www.fefundinfo.com",
+    "professional_network_url": "https://www.linkedin.com/company/fefundinfo",
+    "professional_network_id": "20352159",
+    "profile_name": "FE fundinfo",
+    "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/6ad60f81e2af52e54cd71e7635a6996abdb574e6895c9a67c7b71369d501e4ef.jpg",
+    "description": "FE fundinfo is a leading financial data company connecting the investment industry in the UK, Europe and Asia Pacific – all on one integrated platform, Nexus.Through our integrated data and intelligence solutions, we support the investment management industry in driving asset growth, operational efficiency, and regulatory compliance across global markets.",
+    "company_type": "Privately Held",
+    "status": "active",
+    "year_founded": 2005,
+    "employee_count_range": "1001-5000",
+    "markets": [
+     "PRIVATE"
+    ]
+   },
+   "headcount": {
+    "total": 1250
+   },
+   "locations": {
+    "country": "United Kingdom",
+    "headquarters": "London, England, United Kingdom",
+    "street_address": "3rd Floor Golden House 30 Great Pulteney Street, London, England",
+    "city": "London",
+    "state": "England",
+    "all_office_addresses": []
+   },
+   "taxonomy": {
+    "professional_network_industry": "Financial Services"
+   }
+  }
+ }
+}

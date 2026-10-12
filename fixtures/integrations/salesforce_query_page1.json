@@ -1,0 +1,13 @@
+{
+  "totalSize": 2,
+  "done": false,
+  "nextRecordsUrl": "/services/data/v68.0/query/01gD0000002HU6KIAW-2000",
+  "records": [
+    {
+      "attributes": {
+        "type": "Task"
+      },
+      "Id": "00T1"
+    }
+  ]
+}

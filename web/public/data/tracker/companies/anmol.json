@@ -1,0 +1,38 @@
+[
+ {
+  "domain": "intuit.com",
+  "name": "Intuit",
+  "tracked_at": "2026-10-10T20:28:49+00:00",
+  "last_checked": "2026-10-10T22:53:10+00:00",
+  "new_updates": 8,
+  "top_update": {
+   "title": "Alex Balazs posted about coding agents",
+   "date": "2026-08-25",
+   "signal": "ai_native_mandate"
+  }
+ },
+ {
+  "domain": "crowncastle.com",
+  "name": "Crown Castle",
+  "tracked_at": "2026-10-10T20:28:50+00:00",
+  "last_checked": "2026-10-10T22:53:12+00:00",
+  "new_updates": 1,
+  "top_update": {
+   "title": "Matthew James started as Director of Infrastructure & Cloud Services",
+   "date": "2026-07-01",
+   "signal": "devex_platform_org"
+  }
+ },
+ {
+  "domain": "crowdstrike.com",
+  "name": "CrowdStrike",
+  "tracked_at": "2026-10-10T20:28:50+00:00",
+  "last_checked": "2026-10-10T23:19:17+00:00",
+  "new_updates": 0,
+  "top_update": {
+   "title": "Teh Han Lin 鄭漢霖 posted about AI-native",
+   "date": "2026-09-04",
+   "signal": "ai_native_mandate"
+  }
+ }
+]

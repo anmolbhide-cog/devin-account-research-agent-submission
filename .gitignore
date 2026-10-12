@@ -1,0 +1,29 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+out/
+*.sqlite
+*.sqlite-journal
+.cache/
+node_modules/
+web/.next/
+web/out/
+.DS_Store
+fixtures/live/
+.env.*
+!.env.example
+web/.env.local
+web/.design-shots/
+web/.vercel/
+context/reps/registry.json
+.claude/worktrees/
+
+# screener per-day detector results (re-runs the same day are free; not source)
+context/screener/cache/
+context/secrets.env
+
+# Loom recording script (not part of the project)
+LOOM_SCRIPT.pdf
+IMPLEMENTATION.pdf
+WRITEUP.md

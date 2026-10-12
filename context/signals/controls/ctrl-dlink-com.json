@@ -1,0 +1,98 @@
+{
+  "slug": "ctrl-dlink-com",
+  "name": "D-Link India Limited",
+  "domain": "dlink.com",
+  "is_customer": false,
+  "paired_with": "evinova",
+  "industry": "Software Development",
+  "industry_crustdata": "Computer Networking Products",
+  "employee_range": "201-500",
+  "company_id": 1097,
+  "conversion_date": "2026-02-01",
+  "window_start": "2025-02-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "06cfcb0032c78ba2",
+      "slug": "ctrl-dlink-com",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 2758 -> 2768 (+0.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 0.4
+      }
+    },
+    {
+      "id": "479e1583955a6e95",
+      "slug": "ctrl-dlink-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 301 -> 305 (+1.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Engineering",
+        "pct": 1.3
+      }
+    },
+    {
+      "id": "af6992049e11570e",
+      "slug": "ctrl-dlink-com",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 192 -> 189 (-1.6%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -1.6
+      }
+    },
+    {
+      "id": "3154af73c41a1fff",
+      "slug": "ctrl-dlink-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-02-01",
+      "title": "employee post by Kishan Sharma (Sr. Solution Support)",
+      "quote": "Our partners at @SUSE have joined the @The Linux Foundation Agentic AI Foundation (AAIF).",
+      "url": "https://www.linkedin.com/posts/kishan-sharma-578766195_suse-joins-the-agentic-ai-foundation-activity-7414730883359932418-hatc",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {
+        "reactions": 4
+      }
+    },
+    {
+      "id": "e6003ccc319358db",
+      "slug": "ctrl-dlink-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-03",
+      "title": "employee post by Kishan Sharma (Sr. Solution Support)",
+      "quote": "and it\u2019s the first OS to embed Agentic AI directly into the core.",
+      "url": "https://www.linkedin.com/posts/kishan-sharma-578766195_susepartnerloyaltyplatform-suse-sles16-activity-7391804018202861568-dYYb",
+      "tier": 1,
+      "days_before_conversion": 60,
+      "meta": {
+        "reactions": 1
+      }
+    }
+  ],
+  "credits": 3.53,
+  "errors": [
+    "filings: EDGAR match 'd-wave quantum inc.' does not look like D-Link India Limited; skipped"
+  ],
+  "built_at": "2026-10-10"
+}

@@ -1,0 +1,223 @@
+# Signal taxonomy for ARA (Devin). One entry per signal class.
+# kind: need (implies a Devin-shaped workload) | timing (implies the account is ready to talk now).
+# ceiling: max strength a judge may assign for this class (1-5). sources: where find_signals looks.
+# keywords are LITERAL match terms (used in Crustdata [.] filters and for cutting the quote from source text).
+# query_templates use {company}. proof_points are slugs from ara/positioning/kb (customers.yaml has the same slugs).
+version: 1
+classes:
+  - key: modernization_program
+    label: Modernization program
+    description: A named legacy modernization or migration effort (COBOL, SAS, mainframe, .NET Framework, AngularJS, Clarion) that must move to a modern stack.
+    ceiling: 5
+    kind: need
+    sources: [jobs, posts, web_news, edgar, transcripts]
+    keywords: ["COBOL", "mainframe", "SAS", ".NET Framework", "AngularJS", "legacy modernization", "legacy migration", "modernization program", "application modernization", "re-platform", "replatform"]
+    query_templates:
+      - "{company} legacy modernization mainframe COBOL"
+      - "{company} application modernization program migration"
+    devin_use_case: Legacy migration (COBOL/SAS to Python or Java, .NET Framework to .NET 8, AngularJS to React) run as parallel Devin sessions with human review on each PR.
+    proof_points: [itau, mercedes, comarch, cobol_automaker]
+
+  - key: version_upgrade_wave
+    label: Version upgrade wave
+    description: Framework or runtime upgrades in flight across many repos (Java 17/21, Spring Boot 3, .NET 8, React 18, Python 3, Angular 18), visible in PR titles, Renovate/Dependabot config, or job posts.
+    ceiling: 4
+    kind: need
+    sources: [jobs, github]
+    keywords: ["Java 17", "Java 21", "Spring Boot 3", ".NET 8", ".NET 6", "React 18", "Python 3", "Angular 18", "Angular 17", "Renovate", "Dependabot", "upgrade to", "migrate to"]
+    query_templates:
+      - "{company} Java 17 Spring Boot 3 upgrade"
+    devin_use_case: Repo-by-repo dependency and framework upgrades (Java 8 to 17, Spring Boot 2 to 3, .NET Framework to 8, React 16 to 18) via Devin playbooks.
+    proof_points: [bilt]
+
+  - key: data_platform_migration
+    label: Data platform migration
+    description: Migration of a data platform or warehouse (to Snowflake, Databricks, dbt, Airflow, BigQuery) visible in data engineering roles.
+    ceiling: 4
+    kind: need
+    sources: [jobs, web_news]
+    keywords: ["Snowflake", "Databricks", "dbt", "Airflow", "Redshift", "BigQuery", "data platform migration", "warehouse migration", "PySpark"]
+    query_templates:
+      - "{company} Snowflake Databricks migration data platform"
+    devin_use_case: Bulk SQL/ETL translation and data-class migrations (Redshift to Snowflake, Hive to Databricks, dbt model conversion) with parallel agents.
+    proof_points: [angellist, nubank]
+
+  - key: test_quality_push
+    label: Test and quality push
+    description: A surge in SDET/QE automation hiring, stated coverage targets, or regression automation programs.
+    ceiling: 4
+    kind: need
+    sources: [jobs, posts]
+    keywords: ["SDET", "test automation", "code coverage", "coverage target", "Playwright", "Selenium", "quality engineering", "regression suite", "unit test coverage", "automation framework"]
+    query_templates:
+      - "{company} test automation quality engineering coverage"
+    devin_use_case: Test generation and legacy-suite migration (Selenium to Playwright) to lift coverage from 50-60% to 80-90%.
+    proof_points: [litera, wpp]
+
+  - key: security_backlog
+    label: Security remediation backlog
+    description: Vulnerability remediation at scale (SonarQube, Veracode, Snyk, Fortify, Checkmarx findings; CVE SLAs) owned by engineering.
+    ceiling: 4
+    kind: need
+    sources: [jobs, posts]
+    keywords: ["SonarQube", "Veracode", "Snyk", "Fortify", "Checkmarx", "vulnerability remediation", "CVE", "remediation SLA", "SAST", "DAST"]
+    query_templates:
+      - "{company} vulnerability remediation SonarQube Veracode"
+    devin_use_case: Scan-report-driven remediation where Devin fixes findings and opens PRs with tests; security fixes in minutes instead of half-hour each.
+    proof_points: [itau]
+
+  - key: regulatory_code_change
+    label: Regulatory code change
+    description: A dated regulation or compliance deadline that forces code changes (tax ID formats, reporting standards, data residency, accessibility).
+    ceiling: 4
+    kind: need
+    sources: [jobs, web_news, edgar]
+    keywords: ["regulatory deadline", "compliance deadline", "DORA", "PCI DSS 4", "ISO 20022", "accessibility compliance", "WCAG", "regulatory change", "compliance remediation", "data residency"]
+    query_templates:
+      - "{company} regulatory deadline compliance software changes 2026"
+    devin_use_case: Deadline-driven changes across many services (format changes, reporting fields) executed in parallel with traceable PRs.
+    proof_points: [itau]
+
+  - key: ai_native_mandate
+    label: AI-native engineering mandate
+    description: CEO/CTO statements about the share of code written by AI, productivity targets, or mandated adoption of coding agents.
+    ceiling: 5
+    kind: need
+    sources: [posts, web_news, transcripts, jobs]
+    keywords: ["AI-first", "AI first", "AI-native", "AI coding agents", "coding agents", "written by AI", "AI-generated code", "AI agents", "agentic", "spec-driven development", "AI-assisted development", "engineering productivity"]
+    query_templates:
+      - "{company} CEO AI code engineers productivity agents"
+      - "{company} AI-first engineering coding agents mandate"
+    devin_use_case: Standing up an agent-driven engineering program with measured PR throughput and merge rates; Devin as the autonomous track beside IDE assistants.
+    proof_points: [ramp, ebanx]
+
+  - key: devex_platform_org
+    label: Developer experience or platform org
+    description: A named Developer Experience, Developer Productivity, Engineering Effectiveness, or Platform Engineering organization with a leader.
+    ceiling: 5
+    kind: timing
+    sources: [people, jobs, posts]
+    keywords: ["Developer Experience", "Developer Productivity", "Engineering Effectiveness", "Platform Engineering", "Engineering Productivity", "DevEx", "Developer Platform", "Internal Developer Platform"]
+    query_templates:
+      - "{company} developer experience platform engineering"
+    devin_use_case: Platform teams own the rollout; Devin playbooks and automations as a service across hundreds of repos.
+    proof_points: [fefundinfo]
+
+  - key: applied_ai_team
+    label: Applied AI team inside engineering
+    description: An Applied AI, AI Engineering, or AI Center of Excellence function inside engineering with a named lead.
+    ceiling: 5
+    kind: timing
+    sources: [people, jobs, posts]
+    keywords: ["Applied AI", "AI Engineering", "AI Center of Excellence", "AI CoE", "Enterprise AI", "GenAI Engineering", "AI Transformation", "AI Platform"]
+    query_templates:
+      - "{company} applied AI engineering team lead"
+    devin_use_case: The applied AI team evaluates and operates coding agents; Devin API and managed sessions as a backend for internal agents.
+    proof_points: [ramp, citation]
+
+  - key: ai_tooling_in_jobs
+    label: AI coding tools required in jobs
+    description: Job posts that list Cursor, Copilot, Claude Code, Windsurf, or coding agents as required skills or daily tools.
+    ceiling: 4
+    kind: need
+    sources: [jobs, github]
+    keywords: ["Cursor", "GitHub Copilot", "Copilot", "Claude Code", "Windsurf", "coding agent", "AI coding assistant", "AI coding tools", "Codex", "CLAUDE.md", ".cursorrules"]
+    query_templates:
+      - "{company} engineers Cursor Copilot Claude Code"
+    devin_use_case: Teams already using IDE assistants add Devin for the async, long-running backlog (migrations, test generation, triage).
+    proof_points: []
+
+  - key: outsourcing_spend
+    label: Outsourcing and SI spend
+    description: Cognizant, Infosys, Endava, WPP, LTM, Accenture, TCS, Wipro, or Capgemini named as development vendors, or an SI relationship starting or ending.
+    ceiling: 4
+    kind: need
+    sources: [jobs, web_news, posts]
+    keywords: ["Cognizant", "Infosys", "Endava", "Accenture", "Tata Consultancy", "TCS", "Wipro", "Capgemini", "LTIMindtree", "HCLTech", "system integrator", "managed services provider", "offshore development"]
+    query_templates:
+      - "{company} Cognizant OR Infosys OR Accenture OR TCS engineering contract"
+    devin_use_case: Devin through the SI channel (Cognizant, Infosys, Endava, WPP, AHEAD) or as a lower-cost line beside outsourced delivery.
+    proof_points: [odyssey, endava, wpp]
+
+  - key: efficiency_pressure
+    label: Efficiency pressure
+    description: Transcript or news language about technology expense, engineering headcount constraints, hiring freezes, or layoffs.
+    ceiling: 4
+    kind: timing
+    sources: [transcripts, web_news, edgar, posts]
+    keywords: ["hiring freeze", "reduction in force", "layoffs", "technology expense", "cost reduction", "headcount", "cost discipline", "efficiency", "restructuring", "do more with less", "operating leverage"]
+    query_templates:
+      - "{company} layoffs hiring freeze engineering 2026"
+      - "{company} technology expense cost reduction engineering"
+    devin_use_case: Hold or raise output with flat engineering headcount; measured productive engineering hours per session; the $10M productivity guarantee.
+    proof_points: []
+
+  - key: repo_estate_multi_scm
+    label: Large or multi-SCM repo estate
+    description: GitHub Enterprise Server, Bitbucket Data Center, Azure DevOps, Perforce, or Gerrit in use, or a stated repo count.
+    ceiling: 3
+    kind: need
+    sources: [jobs]
+    keywords: ["GitHub Enterprise", "Bitbucket", "Azure DevOps", "Perforce", "Gerrit", "GitLab", "monorepo", "repositories"]
+    query_templates:
+      - "{company} GitHub Enterprise Bitbucket Azure DevOps"
+    devin_use_case: Devin integrates with GHES, GitLab, Bitbucket DC, Azure DevOps, Perforce and Gerrit; playbooks across thousands of repos.
+    proof_points: [fefundinfo]
+
+  - key: oncall_toil
+    label: On-call toil
+    description: PagerDuty, Sentry, Datadog alert volume or alert fatigue in SRE/on-call roles.
+    ceiling: 3
+    kind: need
+    sources: [jobs, posts]
+    keywords: ["PagerDuty", "Sentry", "on-call", "alert fatigue", "incident response", "toil", "Datadog", "SRE", "site reliability"]
+    query_templates:
+      - "{company} SRE on-call PagerDuty alert fatigue"
+    devin_use_case: Auto-triage of incidents and Sentry issues (Slack + Datadog/Sentry MCP) with a first-pass investigation before a human is paged.
+    proof_points: [modal, crosby]
+
+  - key: new_leader_champion_role
+    label: New leader in a champion role
+    description: A VP or Director in engineering, platform, developer productivity, AI, cloud, or quality who started in the last 180 days.
+    ceiling: 3
+    kind: timing
+    sources: [people]
+    keywords: ["Engineering", "Platform", "Developer", "Software", "AI", "Cloud", "Data", "Technology", "Digital", "Transformation", "Architecture", "Quality", "SRE", "DevOps", "Modernization"]
+    query_templates: []
+    devin_use_case: New leaders set a 90-day agenda; an agent-driven modernization or productivity program is a visible early win.
+    proof_points: []
+
+  - key: existing_devin_footprint
+    label: Existing Devin footprint
+    description: Devin or Windsurf (now Devin Desktop) named in job posts, skills, or employee posts.
+    ceiling: 5
+    kind: timing
+    sources: [jobs, posts, web_news]
+    keywords: ["Devin", "Windsurf", "Cognition AI", "Cognition Labs", "Devin Desktop"]
+    query_templates:
+      - "{company} Devin Cognition AI software engineer agent"
+    devin_use_case: Expansion from a team pilot to an org-wide program with usage dashboards and ACU governance.
+    proof_points: []
+
+  - key: competitor_engagement
+    label: Competitor engagement
+    description: Target leaders posting about or reacting to Cursor, Claude Code, Copilot, Codex, or Factory content.
+    ceiling: 3
+    kind: timing
+    sources: [posts]
+    keywords: ["Cursor", "Claude Code", "GitHub Copilot", "Copilot", "Codex", "Factory", "coding agent"]
+    query_templates: []
+    devin_use_case: Leaders already evaluating agents; position Devin for the async, context-heavy work IDE assistants do not cover.
+    proof_points: []
+
+  - key: earnings_tech_forward
+    label: Earnings call technology-forward statement
+    description: An earnings call or investor day statement about becoming more technology-forward, engineering productivity, software-defined products, or modernization timelines.
+    ceiling: 5
+    kind: need
+    sources: [transcripts, web_news, edgar]
+    keywords: ["software-defined", "engineering productivity", "modernization", "technology investment", "digital transformation", "software development", "AI", "productivity", "in-house software", "software engineers"]
+    query_templates:
+      - "{company} earnings call software engineering productivity AI"
+    devin_use_case: Tie Devin to the stated program (software-defined vehicle, platform consolidation) with a scoped pilot and a measured throughput number.
+    proof_points: []

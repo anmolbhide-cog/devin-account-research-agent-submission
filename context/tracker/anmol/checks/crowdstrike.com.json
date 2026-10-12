@@ -1,0 +1,730 @@
+{
+ "latest": {
+  "domain": "crowdstrike.com",
+  "name": "CrowdStrike",
+  "window": "90d",
+  "window_start": "2026-07-12",
+  "window_end": "2026-10-10",
+  "checked_at": "2026-10-10T23:19:17+00:00",
+  "updates": [
+   {
+    "id": "u_526ea576d8ea",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Teh Han Lin 鄭漢霖 posted about AI-native",
+    "detail": "Teh Han Lin 鄭漢霖 (Senior Technical Account Manager) posted about AI-native.",
+    "date": "2026-09-04",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/activity-7500798090841436160-gWLr",
+     "quote": "From AI runtime protection with Falcon Guardian to Falcon intelligence in Gemini Enterprise, AI-native security operations with Charlotte AI, and stronger AI governance with Falcon Shield – we’re helping organizations secure AI across the enterprise stack."
+    },
+    "people": [
+     {
+      "name": "Teh Han Lin 鄭漢霖",
+      "title": "Senior Technical Account Manager",
+      "linkedin": "https://www.linkedin.com/in/tehhanlin",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 86,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+8 engineering / AI / platform role",
+      "+6 recency (36 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 3 different employees posting"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_4a48c9d616af",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Teh Han Lin 鄭漢霖 posted about AI-native",
+    "detail": "Teh Han Lin 鄭漢霖 (Senior Technical Account Manager) posted about AI-native.",
+    "date": "2026-09-04",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/activity-7501128972798275584-mZrN",
+     "quote": "CrowdStrike is bringing AI-native cybersecurity to where enterprises are putting AI to work."
+    },
+    "people": [
+     {
+      "name": "Teh Han Lin 鄭漢霖",
+      "title": "Senior Technical Account Manager",
+      "linkedin": "https://www.linkedin.com/in/tehhanlin",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 86,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+8 engineering / AI / platform role",
+      "+6 recency (36 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 3 different employees posting"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_3b0428e48bd9",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Senior Technical Director, Office of the CEO: Andy Schworer",
+    "detail": "Andy Schworer started as Senior Technical Director, Office of the CEO in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/schwo",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Andy Schworer",
+      "title": "Senior Technical Director, Office of the CEO",
+      "linkedin": "https://www.linkedin.com/in/schwo",
+      "started_on": "2026-07-01",
+      "seniority": "CXO"
+     }
+    ],
+    "relevance": {
+     "score": 82,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+20 seniority (CXO)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_f9bb873f33d3",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Jennifer Tamasi posted about AI-native",
+    "detail": "Jennifer Tamasi (Sr. Manager, Field & Channel) posted about AI-native.",
+    "date": "2026-09-10",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/activity-7502769936935657472-hLSO",
+     "quote": "CrowdStrike is bringing AI-native cybersecurity to where enterprises are putting AI to work."
+    },
+    "people": [
+     {
+      "name": "Jennifer Tamasi",
+      "title": "Sr. Manager, Field & Channel",
+      "linkedin": "https://www.linkedin.com/in/jennifertamasi",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 79,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+7 recency (30 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 3 different employees posting"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_9034b36e5a1a",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Jennifer Tamasi posted about coding agents",
+    "detail": "Jennifer Tamasi (Sr. Manager, Field & Channel) posted about coding agents.",
+    "date": "2026-09-10",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/activity-7502771305839075329-eN-y",
+     "quote": "Coding agents now assemble applications from open-source packages pulled off public registries at machine speed."
+    },
+    "people": [
+     {
+      "name": "Jennifer Tamasi",
+      "title": "Sr. Manager, Field & Channel",
+      "linkedin": "https://www.linkedin.com/in/jennifertamasi",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 79,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+7 recency (30 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 3 different employees posting"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_7f8d1a5489f7",
+    "signal": "ai_native_mandate",
+    "label": "AI-first mandate",
+    "title": "Zaid A. posted about coding agents",
+    "detail": "Zaid A. (Senior Sales Development Representative) posted about coding agents.",
+    "date": "2026-09-08",
+    "source": {
+     "kind": "linkedin.post",
+     "url": "https://www.linkedin.com/posts/zaid-a-ba4463108_ai-has-changed-how-software-gets-built-and-activity-7501249895257841665-sENT",
+     "quote": "Coding agents now assemble applications from open-source packages pulled off public registries at machine speed."
+    },
+    "people": [
+     {
+      "name": "Zaid A.",
+      "title": "Senior Sales Development Representative",
+      "linkedin": "https://www.linkedin.com/in/zaid-a-ba4463108",
+      "started_on": null,
+      "seniority": null
+     }
+    ],
+    "relevance": {
+     "score": 78,
+     "reasons": [
+      "base 42: AI-first mandate",
+      "+6 recency (32 days ago)",
+      "+10 verified quote, first-party source",
+      "+10 corroborated by a second source or person",
+      "+10 3 different employees posting"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_e5674587ba5c",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Vice President of Software Engineering | Cloud Security: Lior Becker",
+    "detail": "Lior Becker started as Vice President of Software Engineering | Cloud Security in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/liorbecker",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Lior Becker",
+      "title": "Vice President of Software Engineering | Cloud Security",
+      "linkedin": "https://www.linkedin.com/in/liorbecker",
+      "started_on": "2026-07-01",
+      "seniority": "Vice President"
+     }
+    ],
+    "relevance": {
+     "score": 74,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+12 seniority (Vice President)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_ff5d7b89996f",
+    "signal": "efficiency_pressure",
+    "label": "Efficiency pressure",
+    "title": "Headcount down 18.9%",
+    "detail": "Total headcount fell 18.9% over the last 3 months to 14,211.",
+    "date": "2026-10-09",
+    "source": {
+     "kind": "crustdata.headcount",
+     "url": "https://www.linkedin.com/company/crowdstrike",
+     "quote": null
+    },
+    "people": [],
+    "relevance": {
+     "score": 70,
+     "reasons": [
+      "base 40: Efficiency pressure",
+      "+10 recency (0 days ago)",
+      "+10 corroborated by a second source or person",
+      "+10 headcount down 18.9%"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_7d6793cac995",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Director of Engineering: Amit Jagtap",
+    "detail": "Amit Jagtap started as Director of Engineering in August 2026.",
+    "date": "2026-08-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/amit-jagtap-70753b15",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Amit Jagtap",
+      "title": "Director of Engineering",
+      "linkedin": "https://www.linkedin.com/in/amit-jagtap-70753b15",
+      "started_on": "2026-08-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 69,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+2 recency (70 days ago)",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_3d96dd881174",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Sr. Director AI Operations: Jim Egan",
+    "detail": "Jim Egan started as Sr. Director AI Operations in August 2026.",
+    "date": "2026-08-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/jim-egan-8461101a",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Jim Egan",
+      "title": "Sr. Director AI Operations",
+      "linkedin": "https://www.linkedin.com/in/jim-egan-8461101a",
+      "started_on": "2026-08-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 69,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+2 recency (70 days ago)",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_cc628f49406b",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Director of Software Engineering - Next-Gen SIEM: Michelle Xue",
+    "detail": "Michelle Xue started as Director of Software Engineering - Next-Gen SIEM in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/michelle-xue-ba4ab05",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Michelle Xue",
+      "title": "Director of Software Engineering - Next-Gen SIEM",
+      "linkedin": "https://www.linkedin.com/in/michelle-xue-ba4ab05",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 67,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_6abbc94c04a8",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Senior Director of Engineering: Julio Lins",
+    "detail": "Julio Lins started as Senior Director of Engineering in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/juliolins",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Julio Lins",
+      "title": "Senior Director of Engineering",
+      "linkedin": "https://www.linkedin.com/in/juliolins",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 67,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_5c3637cc1280",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Director - Federal IT: Patrick L.",
+    "detail": "Patrick L. started as Director - Federal IT in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/patrick-large",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Patrick L.",
+      "title": "Director - Federal IT",
+      "linkedin": "https://www.linkedin.com/in/patrick-large",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 67,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_1ff9d4a04e51",
+    "signal": "new_leader_champion_role",
+    "label": "New engineering leader",
+    "title": "New Director, Global Cloud Alliances: Brooke A.",
+    "detail": "Brooke A. started as Director, Global Cloud Alliances in July 2026.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/brookeagather",
+     "quote": null
+    },
+    "people": [
+     {
+      "name": "Brooke A.",
+      "title": "Director, Global Cloud Alliances",
+      "linkedin": "https://www.linkedin.com/in/brookeagather",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 67,
+     "reasons": [
+      "base 44: New engineering leader",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_a5d6420a7ed4",
+    "signal": "applied_ai_team",
+    "label": "Applied AI team",
+    "title": "Calin B. Miron started as Director, Applied AI Research",
+    "detail": "Calin B. Miron started as Director, Applied AI Research in July 2026, an applied AI leader role.",
+    "date": "2026-07-01",
+    "source": {
+     "kind": "crustdata.person",
+     "url": "https://www.linkedin.com/in/calinbogdanmiron",
+     "quote": "Director, Applied AI Research"
+    },
+    "people": [
+     {
+      "name": "Calin B. Miron",
+      "title": "Director, Applied AI Research",
+      "linkedin": "https://www.linkedin.com/in/calinbogdanmiron",
+      "started_on": "2026-07-01",
+      "seniority": "Director"
+     }
+    ],
+    "relevance": {
+     "score": 59,
+     "reasons": [
+      "base 36: Applied AI team",
+      "+5 seniority (Director)",
+      "+8 engineering / AI / platform role",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_e6cd0cc51d83",
+    "signal": "devex_platform_org",
+    "label": "Platform or developer experience team",
+    "title": "Job post 'Infrastructure Engineer, TechOps CICD (Hybrid, IND)' mentions Developer Experience",
+    "detail": "A CrowdStrike job posting dated 2026-10-06 asks for Developer Experience. 3 more job posts for this signal in the window.",
+    "date": "2026-10-06",
+    "source": {
+     "kind": "crustdata.job_post",
+     "url": "https://in.indeed.com/viewjob?jk=a266d32ca06705aa",
+     "quote": "model Design and implement automation and tooling to improve infrastructure reliability and developer experience Ensure proper monitoring, maintenance, and resilience of R&D environments Perform root-cause analysis on incidents and drive resolution Participate in the team on-call rotation Document processes and procedures; perform code reviews for IaC and scripts What You'll Need: 5+ years of experience in an infrastructure, DevOps, or"
+    },
+    "people": [],
+    "relevance": {
+     "score": 55,
+     "reasons": [
+      "base 30: Platform or developer experience team",
+      "+10 recency (4 days ago)",
+      "+5 verified quote, company job post",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   },
+   {
+    "id": "u_a366c67c058c",
+    "signal": "applied_ai_team",
+    "label": "Applied AI team",
+    "title": "Job post 'Sr. AI Agent Developer (Remote)' mentions Enterprise AI",
+    "detail": "A CrowdStrike job posting dated 2026-10-09 asks for Enterprise AI. 2 more job posts for this signal in the window.",
+    "date": "2026-10-09",
+    "source": {
+     "kind": "crustdata.job_post",
+     "url": "https://www.linkedin.com/jobs/view/4474888539",
+     "quote": "You will partner closely with Legal, Enterprise AI, Data, Security, Privacy, and Engineering teams to move ideas from early discovery through production deployment and adoption."
+    },
+    "people": [],
+    "relevance": {
+     "score": 55,
+     "reasons": [
+      "base 30: Applied AI team",
+      "+10 recency (1 days ago)",
+      "+5 verified quote, company job post",
+      "+10 corroborated by a second source or person"
+     ]
+    },
+    "new": false
+   }
+  ],
+  "suppressed": [
+   {
+    "title": "Job post 'Senior Engineer - Cloud' mentions Cursor",
+    "reason": "relevance 48 is below the threshold 50",
+    "signal": "ai_tooling_in_jobs",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Job post 'Sr. Program Manager, Engineering (Hybrid)' mentions GitHub Copilot",
+    "reason": "relevance 46 is below the threshold 50",
+    "signal": "ai_tooling_in_jobs",
+    "date": "2026-09-11"
+   },
+   {
+    "title": "Job post 'Engineering Manager, Cloud Backend - AI Detection and Response (AIDR) (Hybrid)' mentions Copilot",
+    "reason": "relevance 46 is below the threshold 50",
+    "signal": "ai_tooling_in_jobs",
+    "date": "2026-09-11"
+   },
+   {
+    "title": "Job post 'Professional Services Explorer Intern - Summer 2027 (Arlington, VA)' mentions SAS",
+    "reason": "job post for a non-engineering role",
+    "signal": "modernization_program",
+    "date": "2026-10-01"
+   },
+   {
+    "title": "Job post 'Partner Sales Executive, MSSP (Remote, GBR)' mentions SAS",
+    "reason": "job post for a non-engineering role",
+    "signal": "modernization_program",
+    "date": "2026-09-23"
+   },
+   {
+    "title": "Job post 'Manager, Development - Malware Research' mentions AngularJS",
+    "reason": "job post for a non-engineering role",
+    "signal": "modernization_program",
+    "date": "2026-08-07"
+   },
+   {
+    "title": "Job post 'Partner Sales Executive, MSSP SEUR' mentions SAS",
+    "reason": "job post for a non-engineering role",
+    "signal": "modernization_program",
+    "date": "2026-08-06"
+   },
+   {
+    "title": "Job post 'Alliance Partner Executive, MSSP (Remote, BRA)' mentions SAS",
+    "reason": "job post for a non-engineering role",
+    "signal": "modernization_program",
+    "date": "2026-08-06"
+   },
+   {
+    "title": "Job post 'Engineer II - Site Reliability (Hybrid, IND)' mentions Platform Engineering",
+    "reason": "one job-post update per signal; counted under 'Job post 'Infrastructure Engineer, TechOps CICD (Hybrid, IND)' mentions Developer Experience'",
+    "signal": "devex_platform_org",
+    "date": "2026-10-06"
+   },
+   {
+    "title": "Job post 'Engineer III, AI SDLC Engineer (Remote)' mentions Platform Engineering",
+    "reason": "one job-post update per signal; counted under 'Job post 'Infrastructure Engineer, TechOps CICD (Hybrid, IND)' mentions Developer Experience'",
+    "signal": "devex_platform_org",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Job post 'Vice President, AI Architect (Remote)' mentions Developer Experience",
+    "reason": "one job-post update per signal; counted under 'Job post 'Infrastructure Engineer, TechOps CICD (Hybrid, IND)' mentions Developer Experience'",
+    "signal": "devex_platform_org",
+    "date": "2026-10-02"
+   },
+   {
+    "title": "Job post 'Sr. Software Engineer - Charlotte AI (Hybrid, ROU)' mentions AI Engineering",
+    "reason": "one job-post update per signal; counted under 'Job post 'Sr. AI Agent Developer (Remote)' mentions Enterprise AI'",
+    "signal": "applied_ai_team",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Job post 'Cyber Business Operations Manager (Remote)' mentions Enterprise AI",
+    "reason": "job post for a non-engineering role",
+    "signal": "applied_ai_team",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Job post 'Vice President, AI Architect (Remote)' mentions AI Engineering",
+    "reason": "one job-post update per signal; counted under 'Job post 'Sr. AI Agent Developer (Remote)' mentions Enterprise AI'",
+    "signal": "applied_ai_team",
+    "date": "2026-10-02"
+   },
+   {
+    "title": "News: CrowdStrike Layoffs: 500 Jobs Cut, 5% of Workforce",
+    "reason": "relevance 37 is below the threshold 50",
+    "signal": "efficiency_pressure",
+    "date": "2026-07-20"
+   }
+  ],
+  "rules_version": "2026-10-10.1",
+  "credits_used": 1.2,
+  "notes": []
+ },
+ "history": [
+  {
+   "checked_at": "2026-10-10T20:32:55+00:00",
+   "window": "30d",
+   "shown_ids": [
+    "u_fb0b27c75322",
+    "u_a366c67c058c",
+    "u_e6cd0cc51d83"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T22:53:15+00:00",
+   "window": "90d",
+   "shown_ids": [
+    "u_526ea576d8ea",
+    "u_4a48c9d616af",
+    "u_3b0428e48bd9",
+    "u_f9bb873f33d3",
+    "u_9034b36e5a1a",
+    "u_7f8d1a5489f7",
+    "u_e5674587ba5c",
+    "u_7d6793cac995",
+    "u_3d96dd881174",
+    "u_cc628f49406b",
+    "u_6abbc94c04a8",
+    "u_5c3637cc1280",
+    "u_1ff9d4a04e51"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T23:18:58+00:00",
+   "window": "30d",
+   "shown_ids": [
+    "u_fb0b27c75322",
+    "u_a366c67c058c",
+    "u_e6cd0cc51d83"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T23:18:58+00:00",
+   "window": "30d",
+   "shown_ids": [
+    "u_fb0b27c75322",
+    "u_a366c67c058c",
+    "u_e6cd0cc51d83"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T23:19:15+00:00",
+   "window": "90d",
+   "shown_ids": [
+    "u_526ea576d8ea",
+    "u_4a48c9d616af",
+    "u_3b0428e48bd9",
+    "u_f9bb873f33d3",
+    "u_9034b36e5a1a",
+    "u_7f8d1a5489f7",
+    "u_e5674587ba5c",
+    "u_ff5d7b89996f",
+    "u_7d6793cac995",
+    "u_3d96dd881174",
+    "u_cc628f49406b",
+    "u_6abbc94c04a8",
+    "u_5c3637cc1280",
+    "u_1ff9d4a04e51",
+    "u_a5d6420a7ed4",
+    "u_e6cd0cc51d83",
+    "u_a366c67c058c"
+   ]
+  },
+  {
+   "checked_at": "2026-10-10T23:19:17+00:00",
+   "window": "90d",
+   "shown_ids": [
+    "u_526ea576d8ea",
+    "u_4a48c9d616af",
+    "u_3b0428e48bd9",
+    "u_f9bb873f33d3",
+    "u_9034b36e5a1a",
+    "u_7f8d1a5489f7",
+    "u_e5674587ba5c",
+    "u_ff5d7b89996f",
+    "u_7d6793cac995",
+    "u_3d96dd881174",
+    "u_cc628f49406b",
+    "u_6abbc94c04a8",
+    "u_5c3637cc1280",
+    "u_1ff9d4a04e51",
+    "u_a5d6420a7ed4",
+    "u_e6cd0cc51d83",
+    "u_a366c67c058c"
+   ]
+  }
+ ]
+}

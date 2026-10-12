@@ -1,0 +1,477 @@
+{
+ "id": "pat_20261011181333_a5c2dd",
+ "status": "done",
+ "params": {
+  "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+  "universe": "watchlist",
+  "limit": 25,
+  "domains": [],
+  "max_credits": 40.0,
+  "window_days": null,
+  "rep": "anmol"
+ },
+ "pattern_name": "New engineering leader + Efficiency pressure",
+ "pattern": {
+  "id": "and:new_leader_champion_role+efficiency_pressure",
+  "name": "New engineering leader + Efficiency pressure",
+  "plain": "All of these inside the same six months: a new VP, Director or C-level engineering leader started; news, posts or filings talk about layoffs, hiring freezes or cost discipline.",
+  "features": [
+   "new_leader_champion_role",
+   "efficiency_pressure"
+  ],
+  "ordered": false,
+  "window_days": 180,
+  "gap_days": null,
+  "customers_with": 8,
+  "controls_with": 0,
+  "customers": 64,
+  "controls": 15,
+  "paired_customers_with": 2,
+  "paired_customers": 15,
+  "precision": 1.0,
+  "recall": 0.125,
+  "lift": 5.0,
+  "fisher_p": 0.2414,
+  "median_lead_days": 103,
+  "label": "hypothesis",
+  "firm_only": {
+   "customers_with": 2,
+   "customers": 15,
+   "controls_with": 0,
+   "controls": 15,
+   "precision": 1.0
+  },
+  "customer_slugs": [
+   "cisco",
+   "fiserv",
+   "geaerospace",
+   "lowes",
+   "nvidia",
+   "ocbcbank",
+   "rvtech",
+   "wayfair"
+  ],
+  "examples": [
+   {
+    "customer": "GE Aerospace",
+    "slug": "geaerospace",
+    "domain": "geaerospace.com",
+    "conversion_date": "2026-02-01",
+    "firm_date": true,
+    "lead_days": 136,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2025-09-01",
+      "title": "Shyamala Grover: Senior Director, Technical Product Management - Direct Sourcing, Supplier Experience and Analytics",
+      "url": "https://www.linkedin.com/in/shyamala-grover",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2025-09-18",
+      "title": "Ge Aerospace Layoffs Impact Industry Growth and Job Markets",
+      "url": "https://www.cgaa.org/article/ge-aerospace-layoffs",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "RV Tech (Rivian and VW Group Technologies)",
+    "slug": "rvtech",
+    "domain": "rivian.com",
+    "conversion_date": "2026-03-01",
+    "firm_date": true,
+    "lead_days": 117,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2025-10-01",
+      "title": "Khaled Bahei-eldin: Director, Charging & Energy Engineering",
+      "url": "https://www.linkedin.com/in/khaled-bahei-eldin-30601447",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2025-11-04",
+      "title": "10-Q mentions \"reduction in force\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000052/rivn-20250930.htm",
+      "source": "filings"
+     }
+    ]
+   },
+   {
+    "customer": "Fiserv",
+    "slug": "fiserv",
+    "domain": "fiserv.com",
+    "conversion_date": "2026-05-28",
+    "firm_date": true,
+    "lead_days": 32,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2026-01-01",
+      "title": "Michael Wynston: Senior Director | Cloud Network Engineering, Operations & Architecture",
+      "url": "https://www.linkedin.com/in/michaelwynston",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-04-26",
+      "title": "Fiserv Solutions Layoffs 2026 | Layoff Today",
+      "url": "https://layoff.today/company/fiserv-solutions",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "OCBC Bank",
+    "slug": "ocbcbank",
+    "domain": "ocbc.com",
+    "conversion_date": "2026-04-29",
+    "firm_date": true,
+    "lead_days": 6,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2025-11-01",
+      "title": "Yanhui Chen: Executive Director, AI Engineering",
+      "url": "https://www.linkedin.com/in/yanhui-chen-1110a717",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-04-23",
+      "title": "DBS, OCBC, UOB shed nearly 3,000 jobs in 2025 amid restructuring, productivity push - The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/dbs-ocbc-uob-shed-nearly-3000-jobs-2025-amid-restructuring-productivity-push",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "Lowe's",
+    "slug": "lowes",
+    "domain": "lowes.com",
+    "conversion_date": "2026-06-01",
+    "firm_date": false,
+    "lead_days": 108,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2026-01-01",
+      "title": "Venkataraman Vaithyanathan: Sr Director of AI engineering",
+      "url": "https://www.linkedin.com/in/venkataraman-vaithyanathan-29453a29",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-02-13",
+      "title": "Lowe's cuts 600 corporate jobs in restructuring - Charlotte Business Journal",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/02/13/lowes-layoffs-jobs-technology-retail.html",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "Nvidia",
+    "slug": "nvidia",
+    "domain": "nvidia.com",
+    "conversion_date": "2026-09-08",
+    "firm_date": false,
+    "lead_days": 105,
+    "events": [
+     {
+      "feature": "new_leader_champion_role",
+      "label": "New engineering leader",
+      "date": "2026-04-01",
+      "title": "Eric Ryan: Director of Engineering",
+      "url": "https://www.linkedin.com/in/ewryan",
+      "source": "hires"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-05-26",
+      "title": "Nvidia CEO has blunt message on AI layoffs in 2026 - TheStreet",
+      "url": "https://www.thestreet.com/employment/nvidias-ceo-has-a-blunt-message-on-ai-and-layoffs-in-2026-jensen-huang-layoffs-employments-jobs",
+      "source": "news"
+     }
+    ]
+   }
+  ],
+  "rank": 5
+ },
+ "progress": {
+  "done": 25,
+  "total": 25
+ },
+ "window_start": "2026-04-14",
+ "window_end": "2026-10-11",
+ "companies": 25,
+ "credits_used": 4.71,
+ "started_at": "2026-10-11T22:13:33+00:00",
+ "finished_at": "2026-10-11T22:13:35+00:00",
+ "error": null,
+ "notes": [],
+ "results": [
+  {
+   "domain": "crowdstrike.com",
+   "name": "CrowdStrike",
+   "fortune_rank": 883,
+   "industry": "Computer Software",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-07-20",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2025-10-01",
+     "title": "Cory Hendrixson: Director of Engineering - Sensor Dev Tools",
+     "url": "https://www.linkedin.com/in/coryhendrixson",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-07-20",
+     "title": "News: CrowdStrike Layoffs: 500 Jobs Cut, 5% of Workforce",
+     "url": "https://unanswered.io/guide/crowdstrike-layoffs",
+     "source": "news",
+     "quote": "Will CrowdStrike lay off 5% of its workforce?"
+    }
+   ],
+   "features_present": [
+    "applied_ai_team",
+    "devex_platform_org",
+    "efficiency_pressure",
+    "headcount_cut",
+    "new_cto_cio",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "synopsys.com",
+   "name": "Synopsys",
+   "fortune_rank": 584,
+   "industry": "Computer Software",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-05-24",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2025-05-01",
+     "title": "Pedro Cardoso Lopes: Operations Director, R&D Engineering",
+     "url": "https://www.linkedin.com/in/pedrocardosolopes",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-24",
+     "title": "News: Synopsys Layoffs 2026: 2,000 Cuts After $35B Ansys",
+     "url": "https://tech-insider.org/synopsys-layoffs-2000-employees-ansys-acquisition-2026/",
+     "source": "news",
+     "quote": "Then on **September 2, 2026** , Synopsys disclosed a fourth Bay Area notice covering **more than 100 additional positions** , filed the same day Amazon disclosed its own Bay Area job cuts, according to the _Mercury News_ ."
+    }
+   ],
+   "features_present": [
+    "applied_ai_team",
+    "efficiency_pressure",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "intuit.com",
+   "name": "Intuit",
+   "fortune_rank": 297,
+   "industry": "Computer Software",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-05-20",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2026-04-01",
+     "title": "Diego Moreira: Product Director AI Platform & Ecosystem International",
+     "url": "https://www.linkedin.com/in/ddmmoreira",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-20",
+     "title": "News: Intuit Layoffs 2026 - 3,000 Jobs Cut | layoffhedge",
+     "url": "https://layoffhedge.com/company/intuit",
+     "source": "news",
+     "quote": "Goodarzi told staff the restructuring was about \"reducing complexity and simplifying the structure\" so that Intuit can \"deliver better products\" and sharpen focus on a smaller set of strategic priorities."
+    }
+   ],
+   "features_present": [
+    "applied_ai_team",
+    "efficiency_pressure",
+    "headcount_cut",
+    "new_cto_cio",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "block.xyz",
+   "name": "Block",
+   "fortune_rank": 186,
+   "industry": "Financial Data Services",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-05-07",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2026-04-01",
+     "title": "Matthew S.: Head of Corporate Security & Workforce Platform Engineering",
+     "url": "https://www.linkedin.com/in/matthewsolly",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-07",
+     "title": "SEC 10-Q filed 2026-05-07 mentions 'workforce reduction'",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026032200/xyz-20260331.htm",
+     "source": "filing",
+     "quote": "the continuation of such trends, our expectations related to our recently announced workforce reduction and anticipated costs, impact, risks and benefits of such action, our plans with respect to patents and other intellectual property, our expectations regarding litigation and regulatory matters, the adequacy of reserves for such matters and the impact of any such matters or settlements thereof on our"
+    }
+   ],
+   "features_present": [
+    "devex_platform_org",
+    "efficiency_pressure",
+    "headcount_cut",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "delltechnologies.com",
+   "name": "Dell Technologies",
+   "fortune_rank": 48,
+   "industry": "Computers, Office Equipment",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-05-05",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2015-06-01",
+     "title": "Mark D'Arcy: Senior Director, EMEA Enterprise Support Services",
+     "url": "https://www.linkedin.com/in/mark-d-arcy-625760b",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-05",
+     "title": "News: Dell Layoffs 2026: 11,000 Cuts and Where the Talent Goes - KORE1",
+     "url": "https://www.kore1.com/dell-layoffs-2026/",
+     "source": "news",
+     "quote": "+ Is this the last round of Dell layoffs?"
+    }
+   ],
+   "features_present": [
+    "applied_ai_team",
+    "efficiency_pressure",
+    "new_cto_cio",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "coinbase.com",
+   "name": "Coinbase Global",
+   "fortune_rank": 870,
+   "industry": "Securities",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-05-05",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2026-04-01",
+     "title": "Maxim Frenkel: Senior Manager, Head of Data Protection Engineering & Insider Threat",
+     "url": "https://www.linkedin.com/in/maxim-frenkel",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-05",
+     "title": "SEC 8-K filed 2026-05-05 mentions 'restructuring plan'",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000049/coin-20260505.htm",
+     "source": "filing",
+     "quote": "(the “Company”) announced a restructuring plan (the “Plan”) to (i) manage its operating expenses in response to current market conditions and (ii) optimize the Company’s operations for the AI era."
+    }
+   ],
+   "features_present": [
+    "applied_ai_team",
+    "devex_platform_org",
+    "efficiency_pressure",
+    "headcount_cut",
+    "new_cto_cio",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "crowncastle.com",
+   "name": "Crown Castle",
+   "fortune_rank": 505,
+   "industry": "Real estate",
+   "pattern_id": "and:new_leader_champion_role+efficiency_pressure",
+   "matched_on": "2026-04-22",
+   "events": [
+    {
+     "feature": "new_leader_champion_role",
+     "label": "New engineering leader",
+     "date": "2026-04-01",
+     "title": "Mark Lennon: Chief Information Officer",
+     "url": "https://www.linkedin.com/in/mark-lennon-49293814",
+     "source": "hires",
+     "quote": null
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-04-22",
+     "title": "SEC 8-K filed 2026-04-22 mentions 'workforce reduction'",
+     "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000046/q12026earningsrelease.htm",
+     "source": "filing",
+     "quote": "• Services contribution is expected to increase by approximately $5 million at the midpoint, as service activity levels similar to 2025 are complemented by $5 million of expense savings from the workforce reduction."
+    }
+   ],
+   "features_present": [
+    "efficiency_pressure",
+    "headcount_cut",
+    "new_cto_cio",
+    "new_leader_champion_role"
+   ],
+   "headcount_checked": true
+  }
+ ]
+}

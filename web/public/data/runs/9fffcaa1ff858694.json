@@ -1,0 +1,30 @@
+{
+ "run_id": "9fffcaa1ff858694",
+ "account_domain": "ford.com",
+ "mode": "full",
+ "rep_id": "anmol",
+ "started_at": "2026-10-08T22:17:40+00:00",
+ "finished_at": "2026-10-08T22:32:01+00:00",
+ "stage": "done",
+ "cost": {
+  "crustdata_credits": 0.0,
+  "anthropic_usd": 3.5483,
+  "together_usd": 0.024,
+  "other_usd": 0.0,
+  "calls": 144,
+  "cache_hits": 117
+ },
+ "counts": {
+  "facts": 23,
+  "contacts": 102,
+  "signals": 12,
+  "warm_paths": 22,
+  "relationships": 226,
+  "touches": 314,
+  "drafts": 31,
+  "interactions": 1
+ },
+ "errors": [],
+ "notes": [],
+ "effective_run_id": "9fffcaa1ff858694"
+}

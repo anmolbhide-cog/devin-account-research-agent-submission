@@ -1,0 +1,730 @@
+{
+  "slug": "airbyte",
+  "name": "Airbyte",
+  "domain": "airbyte.com",
+  "industry": "data infrastructure",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 631387,
+  "conversion_date": "2025-12-01",
+  "window_start": "2024-12-01",
+  "devin_first_mention": "2025-08-04",
+  "events": [
+    {
+      "id": "6d178424c942c98b",
+      "slug": "airbyte",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-12-01",
+      "title": "Headcount 140 -> 139 (-0.7%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": -0.7
+      }
+    },
+    {
+      "id": "3c0b36f4e2cff9e1",
+      "slug": "airbyte",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 56 -> 46 (-17.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 30,
+      "meta": {
+        "function": "Engineering",
+        "pct": -17.9
+      }
+    },
+    {
+      "id": "57e8bee68f8b6bf3",
+      "slug": "airbyte",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 15 -> 23 (+53.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 30,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 53.3
+      }
+    },
+    {
+      "id": "9e662f76b2c24689",
+      "slug": "airbyte",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Davin Chia: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/davin-chia",
+      "tier": 2,
+      "days_before_conversion": 30,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "f914928b40b77556",
+      "slug": "airbyte",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-04-25",
+      "title": "Job post: Technical Support Engineer",
+      "quote": "Java, Kotlin, CI/CD pipelines, Github, ELT workflows, data orchestration tools (e.g., Apache Airflow, Dagster), and observability tools (e.g., Datadog, Prometheus, OpenTelemetry) is a plus.Experience working closely with Engineering teams and/or Developer customers.Proven ability to communicate effectively with Enterprise customers, including documenting and communicating breaking changes.Flexibility to adapt to changing technologies and processes.Exceptional organizational skills, adept time management, efficient written communications,",
+      "url": "https://www.linkedin.com/jobs/view/4217622070",
+      "tier": 1,
+      "days_before_conversion": 220,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "1cc48d592870a361",
+      "slug": "airbyte",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-04-25",
+      "title": "Job post: Technical Support Engineer",
+      "quote": "workflows, data orchestration tools (e.g., Apache Airflow, Dagster), and observability tools (e.g., Datadog, Prometheus, OpenTelemetry) is a plus.Experience working closely with Engineering teams and/or Developer customers.Proven ability to communicate effectively with Enterprise customers, including documenting and communicating breaking changes.Flexibility to adapt to changing technologies and processes.Exceptional organizational skills, adept time management, efficient written communications, and the ability to prioritize tasks",
+      "url": "https://www.linkedin.com/jobs/view/4217622070",
+      "tier": 1,
+      "days_before_conversion": 220,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "ec69f4392dbb408c",
+      "slug": "airbyte",
+      "cls": "oncall_toil",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "company page post by Airbyte ()",
+      "quote": "Join other data-driven companies like Datadog, TUI, Perplexity.ai, Monday, and Calendly who trust Airbyte for mission-critical pipelines.",
+      "url": "https://www.linkedin.com/posts/airbytehq_dataengineering-airbyte-opensource-activity-7244359980219293696-wG5t",
+      "tier": 1,
+      "days_before_conversion": 110,
+      "meta": {
+        "reactions": 465
+      }
+    },
+    {
+      "id": "7f74742053b1f928",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-24",
+      "title": "company page post by Airbyte ()",
+      "quote": "\ud83d\udc49 Developer Experience",
+      "url": "https://www.linkedin.com/posts/airbytehq_were-hiring-current-open-roles-in-developer-activity-7346976359664992256-n1s9",
+      "tier": 1,
+      "days_before_conversion": 99,
+      "meta": {
+        "reactions": 42
+      }
+    },
+    {
+      "id": "50e665d8aeccd1d6",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-28",
+      "title": "company page post by Airbyte ()",
+      "quote": "\ud83d\udc77 How to build the right data infrastructure for GenAI",
+      "url": "https://www.linkedin.com/posts/airbytehq_dataaisummit-activity-7335745353956184064-80Ee",
+      "tier": 1,
+      "days_before_conversion": 95,
+      "meta": {
+        "reactions": 31
+      }
+    },
+    {
+      "id": "125a0bb67b948c06",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-22",
+      "title": "company page post by Airbyte ()",
+      "quote": "As enterprises deploy AI agents across systems, three things matter most:",
+      "url": "https://www.linkedin.com/posts/airbytehq_ai-without-trust-is-just-noise-airbyte-activity-7392227803624235008-ydmk",
+      "tier": 1,
+      "days_before_conversion": 9,
+      "meta": {
+        "reactions": 18
+      }
+    },
+    {
+      "id": "e3b33ca36f19c943",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-16",
+      "title": "company page post by Airbyte ()",
+      "quote": "In a world of AI agents, we're putting the power of data movement directly into your LLM workflows.",
+      "url": "https://www.linkedin.com/posts/airbytehq_one-more-exciting-thing-from-airbyte-activity-7378807105392185344-EEJ6",
+      "tier": 1,
+      "days_before_conversion": 46,
+      "meta": {
+        "reactions": 16
+      }
+    },
+    {
+      "id": "fdfbe46d9794f28b",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-09",
+      "title": "company page post by Airbyte ()",
+      "quote": "Building AI agents that can securely make requests on behalf of your customers is a game-changer.",
+      "url": "https://www.linkedin.com/posts/airbytehq_building-ai-agents-that-can-securely-make-activity-7365764916974075906-dd0D",
+      "tier": 1,
+      "days_before_conversion": 83,
+      "meta": {
+        "reactions": 5
+      }
+    },
+    {
+      "id": "501190c738918ff7",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "This week's acquisition is a continuation of Salesforce\u2019s focus on generative AI.",
+      "url": "https://www.linkedin.com/posts/micheltricot_salesforce-just-dropped-8b-on-informatica-activity-7333912163104829440-kD66",
+      "tier": 1,
+      "days_before_conversion": 118,
+      "meta": {
+        "reactions": 124
+      }
+    },
+    {
+      "id": "0d96b81a3784506c",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-14",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "Movement, activation, agentic data integration, all built from one codebase.",
+      "url": "https://www.linkedin.com/posts/micheltricot_theres-been-some-very-interesting-ma-activity-activity-7383579031486615552-_a-c",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "reactions": 90
+      }
+    },
+    {
+      "id": "b382011182ce6d14",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "- \"Utilizing Generative AI to Improve Soft Skils\"",
+      "url": "https://www.linkedin.com/posts/micheltricot_movedata-speakers-ugcPost-7307508743410241536-VvZf",
+      "tier": 1,
+      "days_before_conversion": 120,
+      "meta": {
+        "reactions": 61
+      }
+    },
+    {
+      "id": "7633106d54901068",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-05",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "AgentKit, Sora 2, Apps in ChatGPT - we\u2019re getting closer to the promise of a fully agentic world!!!",
+      "url": "https://www.linkedin.com/posts/micheltricot_openai-is-having-its-app-store-moment-activity-7381724402897485824-XeoK",
+      "tier": 1,
+      "days_before_conversion": 26,
+      "meta": {
+        "reactions": 53
+      }
+    },
+    {
+      "id": "e7e8a87be096bbe6",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "Building AI agents?",
+      "url": "https://www.linkedin.com/posts/micheltricot_building-ai-agents-you-shouldnt-say-no-activity-7345878339905110018-c1VY",
+      "tier": 1,
+      "days_before_conversion": 118,
+      "meta": {
+        "reactions": 49
+      }
+    },
+    {
+      "id": "9c446cdb3ca9e989",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-09",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "Everyone's racing to deploy AI agents everywhere.",
+      "url": "https://www.linkedin.com/posts/micheltricot_everyones-racing-to-deploy-ai-agents-everywhere-activity-7369040485371285506-96JW",
+      "tier": 1,
+      "days_before_conversion": 83,
+      "meta": {
+        "reactions": 43
+      }
+    },
+    {
+      "id": "e25446140aa92c67",
+      "slug": "airbyte",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "Looking forward to discussing real-world examples of how AI boosts efficiency and innovation by automating routine tasks.",
+      "url": "https://www.linkedin.com/posts/micheltricot_airbyte-activity-7226549748684460033-VULW",
+      "tier": 1,
+      "days_before_conversion": 121,
+      "meta": {
+        "reactions": 37
+      }
+    },
+    {
+      "id": "39dabe4e61b2f74f",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Tanmay Sarkar (Senior Manager - Demand Generation)",
+      "quote": "It is about how humans use GenAI and not how machines talk to machines.",
+      "url": "https://www.linkedin.com/posts/tanmay-sarkar_geo-activity-7348387935370518529-JUjk",
+      "tier": 1,
+      "days_before_conversion": 119,
+      "meta": {
+        "reactions": 26
+      }
+    },
+    {
+      "id": "152a92954571b297",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "Data sovereignty isn\u2019t optional for agentic AI.",
+      "url": "https://www.linkedin.com/posts/micheltricot_dataweek-2025-activity-7368681928838762498-RjQW",
+      "tier": 1,
+      "days_before_conversion": 75,
+      "meta": {
+        "reactions": 23
+      }
+    },
+    {
+      "id": "24ab444884637b05",
+      "slug": "airbyte",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-11",
+      "title": "employee post by Michel Tricot (Co-Founder & CEO)",
+      "quote": "They\u2019ve established Infrastructure that connects legacy systems to agentic workflows.",
+      "url": "https://www.linkedin.com/posts/micheltricot_large-companies-have-increased-productivity-activity-7389333617371668480-EJr7",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 18
+      }
+    },
+    {
+      "id": "3be5f243c1348317",
+      "slug": "airbyte",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-04",
+      "title": "Tanmay Sarkar (Senior Manager - Demand Generation) mentions Devin",
+      "quote": "Got the Claude access by joining Devin.",
+      "url": "https://www.linkedin.com/posts/tanmay-sarkar_plot-twist-of-the-year-cognition-just-acquired-activity-7350594879153991680-zl2B",
+      "tier": 1,
+      "days_before_conversion": 119,
+      "meta": {}
+    },
+    {
+      "id": "6c84b66cffe1f586",
+      "slug": "airbyte",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-15",
+      "title": "Aaron (\"AJ\") Steers (Staff Software Engineer) mentions Devin",
+      "quote": "Any other Devin.ai users out there?",
+      "url": "https://www.linkedin.com/posts/aaronsteers_github-aaronsteersdevin-action-a-reusable-activity-7362277213099978752-P21z",
+      "tier": 1,
+      "days_before_conversion": 77,
+      "meta": {}
+    },
+    {
+      "id": "3383d4057176fab7",
+      "slug": "airbyte",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-03-07",
+      "title": "Michel Tricot (Co-Founder & CEO) mentions Devin",
+      "quote": "Every weekday morning, a GitHub Actions workflow kicks off a Devin session that reads through all the previous day's commits, filters out the noise, and drops a clean summary straight into Slack.",
+      "url": "https://www.linkedin.com/posts/micheltricot_our-codebase-moves-fast-really-fast-christo-activity-7432107048097501185-QJfV",
+      "tier": 1,
+      "days_before_conversion": -96,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"We have 700 things that could break at any time, even if they were working yesterday,\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": " \"It shortens the amount of time that they have to spend looking at easier or more trivial or more recurring kinds of issues,\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"and really focus more of their time on the more complex issues that are harder to reproduce or actually need more engineering time.\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"essentially no way\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"Devin, here's a hard problem, let's talk about it,\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": " \"And within a day I generally have a PR that either does the thing, or does 50 or 70 percent of the thing and then finds the unblockers that otherwise would have been weeks of investigation to find.\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"The way that I find out what I don't know is just try to have Devin build it and see where it gets stuck,\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "31ce7bcdd441a85f",
+      "slug": "airbyte",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "\"Sometimes the cool features we can ship are actually low hanging,\"",
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b72cafa7380bb091",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Automated bug triage, fix, and verification for engineering issues on connectors",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0328696903132180",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Support ticket classification, deduplication, and technical investigation inside Zendesk",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "87ad8e4c6b7c954c",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Keeping customer-facing connector documentation up to date as APIs change",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "43834e0af0967071",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Monitoring third-party providers for API deprecations",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f9c794d201584cc1",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Exploratory prototyping of feature work to surface blockers before committing engineering time",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e2fab10e5e6ad521",
+      "slug": "airbyte",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-12-01",
+      "title": "Use case: Early investigation of issues before engineers pick them up for on-call",
+      "quote": null,
+      "url": "https://devin.ai/customers/airbyte",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Davin Chia",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-11-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/davin-chia"
+    },
+    {
+      "name": "Michel Tricot",
+      "title": "Co-Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/micheltricot"
+    },
+    {
+      "name": "Jean Lafleur",
+      "title": "Co-founder & COO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/jeanhenrilafleur"
+    },
+    {
+      "name": "Michel Tricot",
+      "title": "CEO & Co-Founder",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/michel-tricot-a48918332"
+    },
+    {
+      "name": "Ally Olney",
+      "title": "VP, People",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/ally-olney-3312603a"
+    },
+    {
+      "name": "Michel Tricot",
+      "title": "Co-Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/michel-tricot-a86744383"
+    },
+    {
+      "name": "Michel Tricot",
+      "title": "Co-Founder & CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/michel-tricot-540a46382"
+    },
+    {
+      "name": "Jean Lafleur",
+      "title": "Co-founder & COO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2019-12-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/jean-lafleur-294083185"
+    },
+    {
+      "name": "Mario Moscatiello",
+      "title": "VP of Marketing",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-12-01",
+      "role": "champion",
+      "fit": 0.09,
+      "url": "https://www.linkedin.com/in/mmoscatiello"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "staff software engineer",
+      "software engineer",
+      "head of technical writing"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Automated bug triage, fix, and verification for engineering issues on connectors",
+      "Support ticket classification, deduplication, and technical investigation inside Zendesk",
+      "Keeping customer-facing connector documentation up to date as APIs change",
+      "Monitoring third-party providers for API deprecations",
+      "Exploratory prototyping of feature work to surface blockers before committing engineering time",
+      "Early investigation of issues before engineers pick them up for on-call"
+    ],
+    "pains_before": [
+      "Third-party APIs change, deprecate endpoints, and alter behavior, requiring constant connector updates across 700+ integrations",
+      "Only one person dedicated full-time to documentation for roughly 600\u2013700 frequently changing connectors",
+      "Roughly 50% of support tickets received a first response within 24 business hours before rollout",
+      "Support investigations waited for regional teams to come online",
+      "Engineers spent significant time on easier, trivial, or recurring issues",
+      "Feature blockers took weeks of investigation to find"
+    ],
+    "outcomes": [
+      "Average time to resolve support tickets roughly halved (described as 2x faster)",
+      "First-response rate within 24 business hours rose from roughly 50% to more than 95% by April",
+      "Devin triaged about 990 engineering issues, drafted 413 fixes, and ran 467 verification sessions over 90 days",
+      "Roughly 50\u201360% of Devin-created PRs merged; 5\u201310% merge without human review",
+      "62% of documentation changes auto-merged from June through August",
+      "Devin-powered support workflows ran more than 1,600 times in 90 days",
+      "Engineers freed to focus on more complex issues",
+      "Documentation maintenance handled by Devin, freeing the head of technical writing for product work and research"
+    ],
+    "why_quotes": [
+      "\"We have 700 things that could break at any time, even if they were working yesterday,\"",
+      " \"It shortens the amount of time that they have to spend looking at easier or more trivial or more recurring kinds of issues,\"",
+      "\"and really focus more of their time on the more complex issues that are harder to reproduce or actually need more engineering time.\"",
+      "\"essentially no way\"",
+      "\"Devin, here's a hard problem, let's talk about it,\"",
+      " \"And within a day I generally have a PR that either does the thing, or does 50 or 70 percent of the thing and then finds the unblockers that otherwise would have been weeks of investigation to find.\"",
+      "\"The way that I find out what I don't know is just try to have Devin build it and see where it gets stuck,\"",
+      "\"Sometimes the cool features we can ship are actually low hanging,\""
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Before Airbyte began rolling out Devin-powered support tooling in February 2026; by April 2026 first-response rate exceeded 95%; documentation auto-merge figures cover June through August; 90-day metrics cover the most recent period.",
+    "url": "https://devin.ai/customers/airbyte"
+  },
+  "narrative": {
+    "why_they_bought": "Core pain was connector maintenance: 700+ third-party integrations that 'could break at any time' [31ce7bcdd441a85f], plus support and docs backlogs. Adoption looks bottom-up: a Staff Software Engineer was already using Devin and publishing reusable tooling by Sept 2025 [6c84b66cffe1f586]. Pre-conversion headcount shows an engineering cut (56->46) [3c0b36f4e2cff9e1] and a new CTO [9e662f76b2c24689]. The cut implies capacity pressure, but causation is unproven. Stated uses are connector bug triage [b72cafa7380bb091], Zendesk support [0328696903132180], docs [87ad8e4c6b7c954c] and on-call pre-investigation [e2fab10e5e6ad521]. CEO AI posts mostly market Airbyte's own product, so they are weak signals. Dates conflict: the case-study timeline cites 2026 rollout dates, after the conversion proxy.",
+    "top_signal_event_ids": [
+      "31ce7bcdd441a85f",
+      "6c84b66cffe1f586",
+      "3c0b36f4e2cff9e1",
+      "9e662f76b2c24689",
+      "b72cafa7380bb091",
+      "0328696903132180",
+      "e2fab10e5e6ad521"
+    ],
+    "buying_center_pattern": "Champions were practitioners: the Staff Software Engineer, a Software Engineer, and the Head of Technical Writing (case study). No economic buyer is named. The CTO, newly in seat Nov 2025, is the most plausible signer, but that is an inference, not evidence. The CEO publicly endorsed Devin only after conversion [3383d4057176fab7]. No blocker appears in the data. The Demand Gen manager's Devin mention [3be5f243c1348317] is noise.",
+    "approach_order": [
+      "Staff/Senior Software Engineer owning connectors or integrations",
+      "Head of Technical Writing / Docs lead",
+      "Support engineering lead",
+      "CTO",
+      "CEO/Co-founder"
+    ],
+    "lookalike_hint": "Look for data-infrastructure or integration vendors that maintain hundreds of third-party API connectors. Signals include: support roles requiring documentation of breaking changes [f914928b40b77556]; an engineering headcount that is flat or shrinking while connector count grows; a lone documentation owner; and an individual engineer already experimenting with Devin or AI agents in GitHub Actions."
+  },
+  "credits": 1.5,
+  "errors": []
+}

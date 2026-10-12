@@ -1,0 +1,262 @@
+{
+  "slug": "crossmint",
+  "name": "Crossmint",
+  "domain": "crossmint.com",
+  "industry": "web3",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 1037762,
+  "conversion_date": "2025-01-14",
+  "window_start": "2024-01-15",
+  "devin_first_mention": "2025-08-05",
+  "events": [
+    {
+      "id": "0bdcdd5c1b29309d",
+      "slug": "crossmint",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-01-13",
+      "title": "Headcount 56 -> 64 (+14.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 1,
+      "meta": {
+        "pct": 14.3
+      }
+    },
+    {
+      "id": "815c9e43bde2aa94",
+      "slug": "crossmint",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-01-01",
+      "title": "Engineering headcount 20 -> 20 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 13,
+      "meta": {
+        "function": "Engineering",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "72b6af47e635febf",
+      "slug": "crossmint",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-01-01",
+      "title": "Information Technology headcount 3 -> 3 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 13,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "e4aa40f4be092245",
+      "slug": "crossmint",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-04-01",
+      "title": "Austin D. Feight: Engineering Director",
+      "quote": "Engineering Director",
+      "url": "https://www.linkedin.com/in/austin-feight",
+      "tier": 2,
+      "days_before_conversion": 288,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "85b71ce6612e11de",
+      "slug": "crossmint",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-04",
+      "title": "company page post by Crossmint ()",
+      "quote": "At the same time, generative AI is making it harder to distinguish what's real versus what's not, driving demand from publishers, brands, and consumers for cryptography tools for verification and authenticity.",
+      "url": "https://www.linkedin.com/posts/crossmint-io_were-excited-to-announce-the-acquisition-activity-7222265567095750658-5Fdr",
+      "tier": 1,
+      "days_before_conversion": 163,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "406c0fbd89c2ffeb",
+      "slug": "crossmint",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-15",
+      "title": "employee post by Rodri Fern\u00e1ndez Touza (Co-Founder)",
+      "quote": "Autonomous agents already account for a large share of onchain transactions, and publishers, brands, and consumers are demanding better cryptography tools to verify authenticity, as generative AI is making it increasingly harder to distinguish what\u2019s real vs not.",
+      "url": "https://www.linkedin.com/posts/rodrifernandez_today-is-a-big-day-for-crossmint-excited-activity-7222265285054021636-XATC",
+      "tier": 1,
+      "days_before_conversion": 121,
+      "meta": {
+        "reactions": 562
+      }
+    },
+    {
+      "id": "5cdbf8542b55a282",
+      "slug": "crossmint",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-06",
+      "title": "employee post by Panos Halios (Software Engineer)",
+      "quote": "Embracing the Generative AI Wave: Opportunities and Challenges in Tech",
+      "url": "https://www.linkedin.com/posts/panoshalios_embracing-the-generative-ai-wave-opportunities-activity-7150603924750622721-Ht1L",
+      "tier": 1,
+      "days_before_conversion": 161,
+      "meta": {
+        "reactions": 9
+      }
+    },
+    {
+      "id": "11b8531d1cc76528",
+      "slug": "crossmint",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-05",
+      "title": "Crossmint () mentions Devin",
+      "quote": "Coding agents from Cursor, Claude, Devin, and Windsurf can now build with Crossmint APIs.",
+      "url": "https://www.linkedin.com/posts/crossmint-io_authorizing-ai-agents-ugcPost-7325598058467966979-_-4a",
+      "tier": 1,
+      "days_before_conversion": -203,
+      "meta": {}
+    },
+    {
+      "id": "9ded4e24a892a440",
+      "slug": "crossmint",
+      "cls": "existing_devin_footprint",
+      "source": "news",
+      "date": "2025-01-14",
+      "title": "Scaling Open Source Development of GOAT with Devin: A Crossmint Case Study | Cognition",
+      "quote": "[](https://cognition.com/)\n\nMenu\n\n[](https://cognition.com/) Close\n\n* [Home](https://cognition.com/)\n* [Careers](https://cognition.com/careers)\n* [Research](https://cognition.com/research)\n* [Blog](https://cognition.com/blog)\n* [Get a Demo](https://cognition.com/demo)\n* [Devin](https://devin.ai/)\n\n[",
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "tier": 3,
+      "days_before_conversion": 0,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "4fc9ec61c560dafa",
+      "slug": "crossmint",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-01-14",
+      "title": "Customer on why they chose Devin",
+      "quote": "we saw an opportunity to test an innovative hypothesis: Could we leverage AI to scale our open-source development while allowing human developers to focus on higher-order challenges?",
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f5903fa3b817d429",
+      "slug": "crossmint",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-01-14",
+      "title": "Use case: Scaling open-source integration work for GOAT SDK, a library that enables AI agents to interact with blockchain tools",
+      "quote": null,
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "77db6ded3e3e5fdc",
+      "slug": "crossmint",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-01-14",
+      "title": "Use case: Building a DEXScreener plugin for GOAT SDK",
+      "quote": null,
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "8c5ee7f7ae822c1f",
+      "slug": "crossmint",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-01-14",
+      "title": "Use case: Adding Sui blockchain integration to GOAT SDK",
+      "quote": null,
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Austin D. Feight",
+      "title": "Engineering Director",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/austin-feight"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "maintainers of GOAT SDK"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Scaling open-source integration work for GOAT SDK, a library that enables AI agents to interact with blockchain tools",
+      "Building a DEXScreener plugin for GOAT SDK",
+      "Adding Sui blockchain integration to GOAT SDK"
+    ],
+    "pains_before": [
+      "The library required constant integration work to keep pace with new protocols and dApps entering the ecosystem",
+      "The integration backlog was growing faster than contributors could handle",
+      "Needed a solution that could scale development efforts while maintaining code quality"
+    ],
+    "outcomes": [
+      "Devin became the #1 contributor by PR count during the initial trial, merging 8 PRs versus 4 for the next contributor",
+      "The majority of Devin's contributions were high-quality and successfully merged",
+      "DEXScreener plugin merged after a single round of GitHub feedback",
+      "Sui blockchain integration merged with about an hour of human involvement, versus days to build from scratch"
+    ],
+    "why_quotes": [
+      "we saw an opportunity to test an innovative hypothesis: Could we leverage AI to scale our open-source development while allowing human developers to focus on higher-order challenges?"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://cognition.com/blog/crossmint-devin"
+  },
+  "narrative": {
+    "why_they_bought": "Crossmint maintained the open-source GOAT SDK, which lets AI agents use blockchain tools. Its integration backlog was growing faster than contributors could clear it [4fc9ec61c560dafa][f5903fa3b817d429]. Engineering headcount was flat at 20 [815c9e43bde2aa94] while total company headcount grew 14% [0bdcdd5c1b29309d]. That points to pressure to scale output without hiring engineers. Devin was framed as a hypothesis test on bounded plugin and chain-integration work (DEXScreener, Sui) [77db6ded3e3e5fdc][8c5ee7f7ae822c1f]. The company's existing AI-agent product focus probably lowered resistance [406c0fbd89c2ffeb]. Evidence is thin. The source is a vendor case study, it names no economic buyer, and the trial-to-paid status is unclear.",
+    "top_signal_event_ids": [
+      "4fc9ec61c560dafa",
+      "f5903fa3b817d429",
+      "815c9e43bde2aa94",
+      "0bdcdd5c1b29309d",
+      "406c0fbd89c2ffeb",
+      "e4aa40f4be092245"
+    ],
+    "buying_center_pattern": "Champions were the GOAT SDK maintainers, per the case study. An Engineering Director hired about 9 months before the case study is a plausible but weakly evidenced (fit 0.4) sponsor. No signer or economic buyer is identified, and co-founder involvement is likely at a company of roughly 60 people but undocumented. No blocker is recorded.",
+    "approach_order": [
+      "Open-source/SDK maintainers (staff or lead engineers)",
+      "Engineering Director",
+      "Co-Founder/CTO"
+    ],
+    "lookalike_hint": "Look for a small web3 or AI-agent infrastructure company (about 50\u201370 staff) with the following signals: an open-source SDK whose plugin and integration backlog outpaces contributors, flat engineering headcount while the overall company grows, a recently hired engineering leader, and public founder messaging about autonomous agents onchain."
+  },
+  "credits": 4.6,
+  "errors": []
+}

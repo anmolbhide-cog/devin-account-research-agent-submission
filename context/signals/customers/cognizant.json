@@ -1,0 +1,1212 @@
+{
+  "slug": "cognizant",
+  "name": "Cognizant",
+  "domain": "cognizant.com",
+  "industry": "IT services",
+  "industry_crustdata": "IT Services and IT Consulting",
+  "employee_range": "10001+",
+  "company_id": 681049,
+  "conversion_date": "2026-01-28",
+  "window_start": "2025-01-28",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "73dc13ab178bdea2",
+      "slug": "cognizant",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 333361 -> 354117 (+6.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 6.2
+      }
+    },
+    {
+      "id": "582bbbbc9f65253d",
+      "slug": "cognizant",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 40866 -> 44304 (+8.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 8.4
+      }
+    },
+    {
+      "id": "633af30dc0ab2284",
+      "slug": "cognizant",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 92302 -> 98029 (+6.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "function": "Engineering",
+        "pct": 6.2
+      }
+    },
+    {
+      "id": "80ba6944cf547626",
+      "slug": "cognizant",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-03-08",
+      "title": "Funding: post_ipo_equity (241000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 326,
+      "meta": {}
+    },
+    {
+      "id": "8ac706f85abe525f",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Krzysztof Szukiec: Director of AI Engineering",
+      "quote": "Director of AI Engineering",
+      "url": "https://www.linkedin.com/in/kris-szukiec",
+      "tier": 2,
+      "days_before_conversion": 272,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "362f819052aa2eed",
+      "slug": "cognizant",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Jason McKinney: Vice President - 3Cloud Service Line - Communications, Media and Technology",
+      "quote": "Vice President - 3Cloud Service Line - Communications, Media and Technology",
+      "url": "https://www.linkedin.com/in/jasonmckinney",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "a5ef0ce7d3a7ee8e",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Yann Le Gouic: Chief Technology Officer - IOA",
+      "quote": "Chief Technology Officer - IOA",
+      "url": "https://www.linkedin.com/in/yannlegouic",
+      "tier": 2,
+      "days_before_conversion": 149,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "0cdcfbd796de7875",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Kevin M.: Senior Partner - Consulting / CTO - ANZ",
+      "quote": "Senior Partner - Consulting / CTO - ANZ",
+      "url": "https://www.linkedin.com/in/mccabeitltdkevin",
+      "tier": 2,
+      "days_before_conversion": 58,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Management Consulting"
+      }
+    },
+    {
+      "id": "d85e628d5b623707",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Suhail Mukadam: Global Delivery Head ServiceNow & ITSM/ESM Tools",
+      "quote": "Global Delivery Head ServiceNow & ITSM/ESM Tools",
+      "url": "https://www.linkedin.com/in/suhailmukadam",
+      "tier": 2,
+      "days_before_conversion": 272,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3dfc395e1e4c2120",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Ethan White: Director Artificial Intelligence for Aerospace and Defense",
+      "quote": "Director Artificial Intelligence for Aerospace and Defense",
+      "url": "https://www.linkedin.com/in/ethan-white-ai",
+      "tier": 2,
+      "days_before_conversion": 241,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "b639af85bc90e4ed",
+      "slug": "cognizant",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Auren M.: vBusiness CISO | AI & Data Security Strategy- Banking clients",
+      "quote": "vBusiness CISO | AI & Data Security Strategy- Banking clients",
+      "url": "https://www.linkedin.com/in/aurenmalik",
+      "tier": 2,
+      "days_before_conversion": 119,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Data Science & Analytics"
+      }
+    },
+    {
+      "id": "d29b42f8ec1050d5",
+      "slug": "cognizant",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Sudhir Londhe: Assoc. Director Cybersecurity",
+      "quote": "Assoc. Director Cybersecurity",
+      "url": "https://www.linkedin.com/in/sudhir-londhe-21898a5",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "1550cea08f14b6e3",
+      "slug": "cognizant",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Gousikan Rajan: Head - Cyber Security Services - UK&I",
+      "quote": "Head - Cyber Security Services - UK&I",
+      "url": "https://www.linkedin.com/in/gousikan-rajan-7a318aa3",
+      "tier": 2,
+      "days_before_conversion": 272,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "9efc398033fa4d01",
+      "slug": "cognizant",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Ramthilagar Govindasamy: Associate Director - Cloud Infrastructure Security",
+      "quote": "Associate Director - Cloud Infrastructure Security",
+      "url": "https://www.linkedin.com/in/ramthilagar-govindasamy-065421111",
+      "tier": 2,
+      "days_before_conversion": 302,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "f00ce4024d15cf08",
+      "slug": "cognizant",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Alicia Herring: CISO, Cognizant Americas and TriZetto",
+      "quote": "CISO, Cognizant Americas and TriZetto",
+      "url": "https://www.linkedin.com/in/aliciaherring",
+      "tier": 2,
+      "days_before_conversion": 241,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e637d0153dbc747c",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Sairam Peddinti: Associate Director, Gen AI | AIML Projects",
+      "quote": "Associate Director, Gen AI | AIML Projects",
+      "url": "https://www.linkedin.com/in/sairampeddinti",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "20c5b2db3b1dbb39",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Venkatesh Upadrista: Global Head  - AI Model Training and Data Services",
+      "quote": "Global Head  - AI Model Training and Data Services",
+      "url": "https://www.linkedin.com/in/venkateshupadrista",
+      "tier": 2,
+      "days_before_conversion": 119,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "653a01e15c5d8c0f",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Sushant Warikoo: Chief Business Officer AI",
+      "quote": "Chief Business Officer AI",
+      "url": "https://www.linkedin.com/in/sushant-warikoo-4a6645",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "72adcf68acbed80f",
+      "slug": "cognizant",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Vamsi Dasari: Assistant Vice President, Cloud & Infrastructure Delivery - Europe",
+      "quote": "Assistant Vice President, Cloud & Infrastructure Delivery - Europe",
+      "url": "https://www.linkedin.com/in/vamsi-dasari-6bb5659",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "a0975a8ba1a7df4c",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Anand Srinivasan: Senior Vice President, Telecom, Platforms & AI",
+      "quote": "Senior Vice President, Telecom, Platforms & AI",
+      "url": "https://www.linkedin.com/in/anandrs",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "6665cf2d5836d9da",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Stig Martin Fisk\u00e5: Global Head of AI for Good, Cognizant AI Lab",
+      "quote": "Global Head of AI for Good, Cognizant AI Lab",
+      "url": "https://www.linkedin.com/in/stigmartin",
+      "tier": 2,
+      "days_before_conversion": 180,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "f47bd649fc04f547",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Saritha P A: Engineering Leader ( Vice President)",
+      "quote": "Engineering Leader ( Vice President)",
+      "url": "https://www.linkedin.com/in/saritha-p-a-1982821a",
+      "tier": 2,
+      "days_before_conversion": 302,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "7a2561533799d0f5",
+      "slug": "cognizant",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Alex Nicholas: Vice President - Global Cloud Business Group",
+      "quote": "Vice President - Global Cloud Business Group",
+      "url": "https://www.linkedin.com/in/alex-nicholas-1a48317",
+      "tier": 2,
+      "days_before_conversion": 180,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "1dfadc496efcb673",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Sankha Raychaudhuri: EMEA SBU Head \u2013 Digital Engineering",
+      "quote": "EMEA SBU Head \u2013 Digital Engineering",
+      "url": "https://www.linkedin.com/in/sankha-raychaudhuri-1509542b",
+      "tier": 2,
+      "days_before_conversion": 333,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "2038f359f447f656",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Niwas Rengarajan: Engineering Director",
+      "quote": "Engineering Director",
+      "url": "https://www.linkedin.com/in/niwas-rengarajan-490253123",
+      "tier": 2,
+      "days_before_conversion": 302,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b9b63ca976a6d7fb",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Yukthi Manjunath, Pcc: Associate Director - Strategy and Technology Transformation Office",
+      "quote": "Associate Director - Strategy and Technology Transformation Office",
+      "url": "https://www.linkedin.com/in/yukthi-manjunath-pcc-0451596",
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "7f59647860dfc561",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Narayanan TK: AVP - ENGINEERING LEADER - AI PLATFORMS",
+      "quote": "AVP - ENGINEERING LEADER - AI PLATFORMS",
+      "url": "https://www.linkedin.com/in/narayanan-tk-4835467",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "699808e18118ad7f",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Golam Mostapha Khan: Associate Director - Gen AI & AIML",
+      "quote": "Associate Director - Gen AI & AIML",
+      "url": "https://www.linkedin.com/in/golammkhan",
+      "tier": 2,
+      "days_before_conversion": 149,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "5d799b5c43871cf8",
+      "slug": "cognizant",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Dharinidevi S: Associate Director - Cyber Security",
+      "quote": "Associate Director - Cyber Security",
+      "url": "https://www.linkedin.com/in/dharinidevi-s",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "d2c1c7757c4e7012",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Sandeep Parikh: Associate Director - Network Security",
+      "quote": "Associate Director - Network Security",
+      "url": "https://www.linkedin.com/in/sparikh2",
+      "tier": 2,
+      "days_before_conversion": 211,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "9d127cf41b9a39ea",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Venkatesh Jayakumar: Chief Architect / Director \u2013 Moment Contact Center, CX & CRM Practice",
+      "quote": "Chief Architect / Director \u2013 Moment Contact Center, CX & CRM Practice",
+      "url": "https://www.linkedin.com/in/venkateshjayakumar",
+      "tier": 2,
+      "days_before_conversion": 302,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "879777456dd9249c",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Timothy J. Dwyer: CTO & Head of Healthcare Technology (TriZetto & Life Sciences)",
+      "quote": "CTO & Head of Healthcare Technology (TriZetto & Life Sciences)",
+      "url": "https://www.linkedin.com/in/timothy-dwyer-us",
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Clinical Laboratory Sciences"
+      }
+    },
+    {
+      "id": "7e68ab48b624b136",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Mathew Capron: Partner | AI Native CTO | Solutions Head, Agentic AI and Data Transformation",
+      "quote": "Partner | AI Native CTO | Solutions Head, Agentic AI and Data Transformation",
+      "url": "https://www.linkedin.com/in/mathew-capron",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d4719bb94906f3d5",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "James Peret: Director, Geospatial Intelligence Systems | Geospatial Practice Lead",
+      "quote": "Director, Geospatial Intelligence Systems | Geospatial Practice Lead",
+      "url": "https://www.linkedin.com/in/jperet",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Geoscience & Geology Engineering"
+      }
+    },
+    {
+      "id": "b041c278ab44be19",
+      "slug": "cognizant",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Kameshwaran Thangarajan: Director - Chief AI Architect",
+      "quote": "Director - Chief AI Architect",
+      "url": "https://www.linkedin.com/in/kameshwaranthangarajan",
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "4f1dc6573934aae4",
+      "slug": "cognizant",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Vandana Viswanathan: Senior Partner Consulting, CIO Advisory Americas Practice Leader",
+      "quote": "Senior Partner Consulting, CIO Advisory Americas Practice Leader",
+      "url": "https://www.linkedin.com/in/vandana-viswanathan",
+      "tier": 2,
+      "days_before_conversion": 333,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e9d2014e1250c82e",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Hiren Mel: Associate Director Software Engineering",
+      "quote": "Associate Director Software Engineering",
+      "url": "https://www.linkedin.com/in/hirenmel",
+      "tier": 2,
+      "days_before_conversion": 149,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "50b44fe5c80f4f67",
+      "slug": "cognizant",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Fred Luchsinger: Director of Engineering -Transitions PPM COE",
+      "quote": "Director of Engineering -Transitions PPM COE",
+      "url": "https://www.linkedin.com/in/fredluchsinger",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "cda09495f3a4aac8",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Mainframe Service Manager",
+      "quote": "Mainframe \u2013 COBOL, JCL, DB2, VSAM, IMS DB, CICS, Mainframe utilities",
+      "url": "https://www.linkedin.com/jobs/view/4136984639",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "COBOL"
+      }
+    },
+    {
+      "id": "13e9ec1db055110c",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: : Mainframe developer with Card Products (like Cardlink or VisionPLUS)",
+      "quote": "The ideal candidate will be well-versed in COBOL, JCL, and CICS, and possess strong analytical skills.",
+      "url": "https://www.linkedin.com/jobs/view/4135856759",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "COBOL"
+      }
+    },
+    {
+      "id": "a2dc1ec12fdfad15",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: AS400 Developer",
+      "quote": "The ideal candidate will have prior experience in AS400 development and be well-versed in COBOL.",
+      "url": "https://www.linkedin.com/jobs/view/4135861709",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "COBOL"
+      }
+    },
+    {
+      "id": "ce4ade25dd92b599",
+      "slug": "cognizant",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: TOSCA Automation Testing",
+      "quote": "Skill Area: CSV and Testing, TOSCA Test Automation",
+      "url": "https://www.linkedin.com/jobs/view/4137168772",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "9d90d6aa4bc58264",
+      "slug": "cognizant",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Technical  Delivery Lead - Databricks",
+      "quote": "Technical  Delivery Lead - Databricks",
+      "url": "https://www.linkedin.com/jobs/view/4137219591",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "Databricks"
+      }
+    },
+    {
+      "id": "9a35f0eef8625d32",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Ingenium Developer",
+      "quote": "Ingenium, P-steps, S-steps COBOL, SQL, DB2, REXX",
+      "url": "https://www.linkedin.com/jobs/view/4137214866",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "COBOL"
+      }
+    },
+    {
+      "id": "f7d3f96a9833b188",
+      "slug": "cognizant",
+      "cls": "security_backlog",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Senior Devops Engineer",
+      "quote": "artifact management practices with Artifactory to enable consistent dependency management across projects.Utilize SonarQube for static code analysis to ensure code quality and adherence to coding standards.Leverage Veracode for application security testing and vulnerability assessment during the software development lifecycle.Collaborate with development and QA teams to improve deployment strategies and processes.Automate deployment pipelines and improve CI/CD workflows to enhance software delivery.Monitor",
+      "url": "https://www.linkedin.com/jobs/view/4137220222",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "SonarQube"
+      }
+    },
+    {
+      "id": "2be76e40bb7b2cc2",
+      "slug": "cognizant",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Senior Devops Engineer",
+      "quote": "Manage and maintain version control systems using Bitbucket for continuous integration and collaboration.Implement artifact management practices with Artifactory to enable consistent dependency management across projects.Utilize SonarQube for static code analysis to ensure code quality and adherence to coding standards.Leverage Veracode for application security testing and vulnerability assessment during the software development lifecycle.Collaborate with development and QA teams to improve deployment",
+      "url": "https://www.linkedin.com/jobs/view/4137220222",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "6ba2d2e406ca6642",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: SnM - Data Analyst",
+      "quote": "SAS/SQL/Collibra/Advanced Excel/MS-office suiteAny BI/Visualization tools like Tableau/Qlikview/Qliksense etc.",
+      "url": "https://www.linkedin.com/jobs/view/4137215869",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "62a62ee4708c1a43",
+      "slug": "cognizant",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-01-28",
+      "title": "Job post: Senior Data Engineer",
+      "quote": "team, and client deliverables Design and develop common utility frameworks using python, DBT and airflow.Data onboarding to AWS cloud.Common Data Lake Applications UpkeepDesign and development of Pyspark, Spark-Sql and Scala applications, airflow pipelines, and Python Rest API applicationsCreate SQL logic for data warehouse platforms like AWS Redshift and Postgres databases.Existing pipeline enhancements, bug fixes, and performance improvement activities Process creation",
+      "url": "https://www.linkedin.com/jobs/view/4137296173",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "dbt"
+      }
+    },
+    {
+      "id": "c8de0b0ab5f67658",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by Cognizant ()",
+      "quote": "He further emphasized AI's potential to bridge the digital divide, revolutionize science and technology, and fully transform the future of work, as AI agents will collaborate with humans to get work done in a new and better way.",
+      "url": "https://www.linkedin.com/posts/cognizant_we-were-thrilled-to-present-tonights-time100-ugcPost-7241664439446384640-3UHn",
+      "tier": 1,
+      "days_before_conversion": 167,
+      "meta": {
+        "reactions": 3746
+      }
+    },
+    {
+      "id": "952ba20a799a5889",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "company page post by Cognizant ()",
+      "quote": "At Cognizant, we are engineering AI for impact helping businesses future proof their data foundations, drive growth with enterprise grade AI, and reimagine operations with Agentic AI responsibly across the enterprise.",
+      "url": "https://www.linkedin.com/posts/cognizant_generativeai-gartneremq-ai-activity-7361913794471579650-Enz8",
+      "tier": 1,
+      "days_before_conversion": 148,
+      "meta": {
+        "reactions": 2466
+      }
+    },
+    {
+      "id": "18afb6f89ea76477",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-07-30",
+      "title": "company page post by Cognizant ()",
+      "quote": "\u2714\ufe0f Modernization",
+      "url": "https://www.linkedin.com/posts/cognizant_awsreinvent-ugcPost-7270863924646891521-jZgf",
+      "tier": 1,
+      "days_before_conversion": 182,
+      "meta": {
+        "reactions": 2179
+      }
+    },
+    {
+      "id": "f67b82c58030d5b4",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Deepasha Shukla (Programmer Analyst)",
+      "quote": "From NASA\u2019s Ingenuity Helicopter (F Prime) to ISRO\u2019s SAGA-220 Supercomputer, IPL live streaming (FFmpeg, 59M peak viewers!) and GenAI models like Stable Diffusion, LLaMA and DeepSeek\u2014open source is powering the world in ways we don\u2019t always realize.",
+      "url": "https://www.linkedin.com/posts/deepashashukla_opensource-oscode-github-activity-7312190382275010561-2wQD",
+      "tier": 1,
+      "days_before_conversion": 179,
+      "meta": {
+        "reactions": 4423
+      }
+    },
+    {
+      "id": "3b424d5da881e038",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-31",
+      "title": "employee post by Ravi Kumar S (Chief Executive Officer)",
+      "quote": "A fantastic showcase demonstrating our offerings and client work related to Agentic and digital technologies to make manufacturing -intelligent, connected and autonomous.",
+      "url": "https://www.linkedin.com/posts/imravikumars_smartmanufacturing-activity-7359707397176614912-xSQr",
+      "tier": 1,
+      "days_before_conversion": 150,
+      "meta": {
+        "reactions": 3931
+      }
+    },
+    {
+      "id": "10f3d9036a6f786f",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "employee post by Surya Gummadi (President, Cognizant Americas)",
+      "quote": "We know our clients\u2019 business processes and tech stack inside and out and can utilize this expertise in the building of AI agents and tailored solutions that will help our clients scale AI effectively.",
+      "url": "https://www.linkedin.com/posts/surya-gummadi-1b33952_wef25-ugcPost-7288568328682450944-jRJM",
+      "tier": 1,
+      "days_before_conversion": 133,
+      "meta": {
+        "reactions": 2116
+      }
+    },
+    {
+      "id": "a18b799381b7a4d5",
+      "slug": "cognizant",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2025-12-11",
+      "title": "Cognizant, Infosys, TCS and Wipro emerge as Frontier Firms with Microsoft\u2014deploying Copilot and agentic AI across the enterprise - Source Asia",
+      "quote": "[11 December, 2025](https://news.microsoft.com/source/asia/2025/12/)\n\n* [Category: Company News](https://news.microsoft.com/source/asia/category/company-news/)\n\n# Cognizant, Infosys, TCS and Wipro emerge as Frontier Firms with Microsoft\u2014deploying Copilot and agentic AI across the enterprise\n\n* [Sour",
+      "url": "https://news.microsoft.com/source/asia/2025/12/11/cognizant-infosys-tcs-and-wipro-emerge-as-frontier-firms-with-microsoft-deploying-copilot-and-agentic-ai-across-the-enterprise/",
+      "tier": 3,
+      "days_before_conversion": 48,
+      "meta": {
+        "si": "Infosys"
+      }
+    },
+    {
+      "id": "e8d9e4b4025c9834",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-03-25",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000112/exhibit9913252025.htm",
+      "tier": 1,
+      "days_before_conversion": 309,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "65b68e9a6231a1ac",
+      "slug": "cognizant",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-02-12",
+      "title": "10-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000017/ctsh-20241231.htm",
+      "tier": 1,
+      "days_before_conversion": 350,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "6fe3a43d13162746",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-07-30",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000266/exhibit9916302025.htm",
+      "tier": 1,
+      "days_before_conversion": 182,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "a576c136c40466ee",
+      "slug": "cognizant",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-10-29",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000341/ctsh-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 91,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "1fb170a2956c7b16",
+      "slug": "cognizant",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Customer on why they chose Devin",
+      "quote": "Our partnership with Cognition combines autonomous and agentic engineering capabilities with enterprise\u2011grade delivery, governance and scale, helping clients modernize faster and realize real value.",
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cae9db938e12bfd0",
+      "slug": "cognizant",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Use case: Enterprise modernization and engineering transformation programs",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "8716983f2027b421",
+      "slug": "cognizant",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Use case: Code migration and refactoring",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "324f861a65857190",
+      "slug": "cognizant",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Use case: Testing and quality engineering",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f4e1fde0df8808e3",
+      "slug": "cognizant",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Use case: Ongoing application maintenance",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "194b7974b862e2bf",
+      "slug": "cognizant",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-01-28",
+      "title": "Use case: Applying AI across software development lifecycle (SDLC) activities at scale",
+      "quote": null,
+      "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Sudhir Londhe",
+      "title": "Assoc. Director Cybersecurity",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-01-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/sudhir-londhe-21898a5"
+    },
+    {
+      "name": "Krzysztof Szukiec",
+      "title": "Director of AI Engineering",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/kris-szukiec"
+    },
+    {
+      "name": "Karthik Veluchamy Sarguru",
+      "title": "Principal Data & AI Architect (Director of Engineering) - Global Solution Architects",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-04-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/karthikvs"
+    },
+    {
+      "name": "Abdul Aziz Gani",
+      "title": "Associate Director - Cyber Security Service",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-11-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/abdulazizgani"
+    },
+    {
+      "name": "Goutam Misra",
+      "title": "Chief Architect & Head of Technology Office, Insurance Solutions Group",
+      "seniority": "CXO",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/goutam-misra-768b1265"
+    },
+    {
+      "name": "Siva VRS",
+      "title": "Vice President - Cyber Security Services",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-02-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/sivavrs"
+    },
+    {
+      "name": "Dharamvir Kumar",
+      "title": "Director(Chief Architect Technology)",
+      "seniority": "CXO",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2022-12-01",
+      "role": "economic_buyer",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/dharamvirk"
+    },
+    {
+      "name": "Vikas Jain",
+      "title": "Head \u2013 Cloud Infrastructure & Security, BFSI Americas",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2026-02-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/v8jain"
+    },
+    {
+      "name": "Gousikan Rajan",
+      "title": "Head - Cyber Security Services - UK&I",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2025-05-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/gousikan-rajan-7a318aa3"
+    },
+    {
+      "name": "Ramthilagar Govindasamy",
+      "title": "Associate Director - Cloud Infrastructure Security",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-04-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/ramthilagar-govindasamy-065421111"
+    },
+    {
+      "name": "Claudio Gut",
+      "title": "CTO Digital Engineering Europe",
+      "seniority": "CXO",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2021-02-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/claudio-gut-67781851"
+    },
+    {
+      "name": "Amir Banifatemi",
+      "title": "Chief Responsible AI Officer",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-10-01",
+      "role": "blocker",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/abanifatemi"
+    },
+    {
+      "name": "Ramprasad Gupta",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/ramprasadgupta"
+    },
+    {
+      "name": "Scott Johnson",
+      "title": "Chief Technology Officer, TriZetto",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-10-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/scott-johnson-aa059a4"
+    },
+    {
+      "name": "Vijay Kumar",
+      "title": "Program Director - Data Engineering, Cloud Migration & Modernization & AI Transformation",
+      "seniority": "Director",
+      "sub_department": "Data Engineering & Analytics",
+      "start_date": "2021-10-01",
+      "role": "champion",
+      "fit": 0.9,
+      "url": "https://www.linkedin.com/in/vijay-kumar-5b933723"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [
+      "Chief Executive Officer of Cognizant"
+    ],
+    "use_cases": [
+      "Enterprise modernization and engineering transformation programs",
+      "Code migration and refactoring",
+      "Testing and quality engineering",
+      "Ongoing application maintenance",
+      "Applying AI across software development lifecycle (SDLC) activities at scale"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Cognizant reports 30 percent of its code is already generated with AI, with a goal of 50 percent in the near future",
+      "Cognizant's internal Vibe Coding initiative, powered by Windsurf, culminated in a Guinness World Record for the largest online Gen AI hackathon"
+    ],
+    "why_quotes": [
+      "Our partnership with Cognition combines autonomous and agentic engineering capabilities with enterprise\u2011grade delivery, governance and scale, helping clients modernize faster and realize real value."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://news.cognizant.com/2026-01-28-Cognizant-and-Cognition-Partner-to-Scale-Autonomous-Software-Engineering-and-Deliver-Business-Value-Across-Enterprise-Operations"
+  },
+  "narrative": {
+    "why_they_bought": "Thin evidence: Cognizant is a channel partner, not an end buyer, and the 'conversion' is a partnership press release [1fb170a2956c7b16]. The stated logic is resale: pair Devin's autonomous engineering with Cognizant delivery so clients modernize faster [1fb170a2956c7b16]. Target uses are modernization, migration, testing and maintenance [cae9db938e12bfd0][8716983f2027b421][324f861a65857190][f4e1fde0df8808e3]. Context includes client-facing COBOL and mainframe staffing [cda09495f3a4aac8][9a35f0eef8625d32] and filings tying AI to software development [6fe3a43d13162746][a576c136c40466ee]. The CEO also posted agentic messaging [3b424d5da881e038], and rival SIs were named agentic 'Frontier Firms' [a18b799381b7a4d5]. At 350k headcount, hires and growth signals are mostly noise.",
+    "top_signal_event_ids": [
+      "1fb170a2956c7b16",
+      "8716983f2027b421",
+      "cae9db938e12bfd0",
+      "a576c136c40466ee",
+      "6fe3a43d13162746",
+      "a18b799381b7a4d5",
+      "cda09495f3a4aac8",
+      "9a35f0eef8625d32",
+      "3b424d5da881e038"
+    ],
+    "buying_center_pattern": "Signed: the case study names the Chief Executive Officer as economic buyer, which fits a top-down alliance deal. Championed: no champion is named in the source. Plausible sponsors, inferred only, are the Chief Business Officer AI [653a01e15c5d8c0f] and the Partner, AI Native CTO / Solutions Head, Agentic AI [7e68ab48b624b136], both hired about 27 days pre-announcement. Blocked: there is no evidence of blocking. Security leaders (CISO Americas/TriZetto [f00ce4024d15cf08], Head Cyber Security Services UK&I [1550cea08f14b6e3], vBusiness CISO AI & Data Security [b639af85bc90e4ed]) are model-inferred governance gatekeepers, not documented objectors. The listed 'buying_center_now' roles are fit-scored guesses, not observed participants.",
+    "approach_order": [
+      "Chief Executive Officer / executive sponsor of AI strategy",
+      "Chief Business Officer AI or AI-native CTO / Agentic AI solutions head",
+      "Chief Architect / Head of Technology Office for a modernization-heavy practice (e.g., Insurance Solutions Group)",
+      "Director of AI Engineering (technical champion)",
+      "CISO / Cyber Security Services head (governance sign-off)"
+    ],
+    "lookalike_hint": "An IT services peer would likely show these before a similar partnership. Public filings and CEO posts would frame AI as reshaping software development and delivery. It would publicly claim AI-generated code share; Cognizant cites 30% with a 50% goal, after an internal Windsurf vibe-coding push. It would hold a large book of client legacy work, such as COBOL, mainframe, AS400 or Ingenium job posts. Fresh CXO-level AI commercial and AI-native CTO hires would appear, and competitors would be announcing agentic alliances. Expect an alliance/resale deal signed by the CEO, not a bottom-up engineering purchase. Hiring and headcount signals will not discriminate at this scale."
+  },
+  "credits": 17.25,
+  "errors": []
+}

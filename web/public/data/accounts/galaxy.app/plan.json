@@ -1,0 +1,790 @@
+{
+ "domain": "galaxy.app",
+ "account": {
+  "name": "Galaxy",
+  "domain": "galaxy.app"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:17:45+00:00",
+ "summary": "Galaxy is building out developer experience: a new Head of Developer Experience since June, a DevEx director role opening in India, and a new VP focused on AI adoption across software delivery. Start with Minh, who owns DevEx directly, then Christopher and Wendy on day-to-day engineering work, with Robert and Daniel in parallel.",
+ "why_now": [
+  {
+   "id": "c5e657cbaf845225",
+   "text": "Developer experience or platform org: Employee post: Shai Perednik (VP, Architect & Member of Tech Staff) posted about Developer Experience. Hiring a 'Director, Senior Developer Experience (DevEx) Engineer' shows an active DevEx org investing in developer productivity.",
+   "headline": "Hiring a Director, Senior DevEx Engineer in India",
+   "so_what": "The DevEx team is expanding to India, so developer productivity work is growing beyond one location.",
+   "url": "https://www.linkedin.com/posts/shaiperednik_director-senior-developer-experience-devex-activity-7485340310768807936-YD0a",
+   "date": "2026-08-13",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "Galaxy is growing, and we’re hiring for a Director, Senior Developer Experience (DevEx) Engineer in India.",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 19,
+    "of": 64,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-11-01",
+      "days_before_buy": 87,
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "quote": "Director, Integration Platform Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e842f075ff623a92",
+   "text": "New leader in a champion role: John Brennan is Vice President - AI Product and Research Engineer (started 2026-06-01). New VP (started 2026-06-01) whose headline is 'Scaling AI Adoption Across Software Delivery Teams', a natural champion for coding agents.",
+   "headline": "New VP focused on scaling AI adoption across software delivery",
+   "so_what": "Since June, someone is tasked with measurable AI adoption across delivery teams under responsible governance.",
+   "url": "https://www.linkedin.com/in/johnbrennan-ai",
+   "date": "2026-06-01",
+   "cls": "new_leader_champion_role",
+   "strength": 3,
+   "quote": "AI Enablement Leader | Scaling AI Adoption Across Software Delivery Teams| Measurable Impact | Responsible AI Governance",
+   "deal_evidence": {
+    "cls": "new_leader_champion_role",
+    "seen_in": 38,
+    "of": 64,
+    "lift": 1.46,
+    "median_lead_days": 123,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "B3",
+      "event_date": "2026-04-01",
+      "days_before_buy": 174,
+      "title": "Camila Paulucio: Associate Director of Information Technology",
+      "url": "https://www.linkedin.com/in/camila-paulucio-28556260",
+      "quote": "Associate Director of Information Technology"
+     },
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-12-01",
+      "days_before_buy": 57,
+      "title": "Sarah Campbell: Head of Corporate Functions Technology, EMEA",
+      "url": "https://www.linkedin.com/in/sarah-campbell-61029a6",
+      "quote": "Head of Corporate Functions Technology, EMEA"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2025-07-01",
+      "days_before_buy": 26,
+      "title": "Daniel Walker: Branch Technology Enablement Manager, Sr Vice President",
+      "url": "https://www.linkedin.com/in/daniel-walker-b022776",
+      "quote": "Branch Technology Enablement Manager, Sr Vice President"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3fcd4a5f83d0ffab",
+   "text": "Developer experience or platform org: Minh Pham is Head of Developer Experience (started 2026-06-01). \"Head of Developer Experience\" newly started 2026-06-01 shows a named DevEx leader, a fresh buyer for developer productivity tooling.",
+   "headline": "Head of Developer Experience role started June 2026",
+   "so_what": "DevEx now has a named owner setting priorities for developer tooling and toil reduction.",
+   "url": "https://www.linkedin.com/in/miniseagoat",
+   "date": "2026-06-01",
+   "cls": "devex_platform_org",
+   "strength": 4,
+   "quote": "Head of Developer Experience",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 19,
+    "of": 64,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Mizuho Securities",
+      "event_date": "2025-11-01",
+      "days_before_buy": 87,
+      "title": "Nageswaran Vellathangam: Director, Integration Platform Engineering",
+      "url": "https://www.linkedin.com/in/nageswaran-vellathangam-243502156",
+      "quote": "Director, Integration Platform Engineering"
+     },
+     {
+      "customer": "Citi",
+      "event_date": "2024-10-01",
+      "days_before_buy": 299,
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "quote": "Director, Engineering Excellence - Chief Technology Office"
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2025-01-01",
+      "days_before_buy": 191,
+      "title": "Anshuman Bora: Vice President | Ledger Engineering | Platform Solutions",
+      "url": "https://www.linkedin.com/in/anshuman-bora",
+      "quote": "Vice President | Ledger Engineering | Platform Solutions"
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "216890060",
+   "name": "Christopher Rosa",
+   "title": "Vice President - AI Enablement Engineer",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/christopher-rosa-055b6b98",
+   "email": null,
+   "photo": "/faces/fc038fe0841bca1b.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Christopher yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Christopher and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "AI adoption in delivery",
+     "body": "Hi Christopher,\n\nGalaxy now has a VP role focused on scaling AI adoption across software delivery teams, with measurable impact and governance in the brief. In my experience, the hard part is less picking tools and more finding work that agents can finish end to finish without a human babysitting every step. At Cognition we build Devin, an autonomous software engineer that takes tickets like upgrades, migrations and test coverage through to a pull request.\n\nWhich kind of delivery work are your teams trying to hand to AI first?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Christopher, I work at Cognition on Devin, an autonomous software engineer. Your focus on scaling AI adoption across delivery teams with measurable impact is the problem we spend most of our time on. Which delivery work are you trying to hand to AI first? Happy to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "36235857",
+   "name": "Minh Pham",
+   "title": "Head of Developer Experience",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/miniseagoat",
+   "email": null,
+   "photo": "/faces/46e727443590adad.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Minh yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Minh and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "DevEx priorities",
+     "body": "Hi Minh,\n\nYou took on Head of Developer Experience in June, and Galaxy is also hiring a DevEx director in India, so the team looks like it is growing fast. New DevEx leads often find the backlog is full of toil nobody owns: dependency upgrades, migrations, missing tests. Devin, which we build at Cognition, is an autonomous software engineer that works through that kind of ticket and opens a pull request for review.\n\nWhat is the biggest chunk of toil on your list right now?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Minh, Congrats on the Head of Developer Experience role; I’m at Cognition building Devin, an autonomous software engineer that handles upgrades, migrations and test work as pull requests. I can run a quick audit on your top toil. Worth a look?\n\nAnmol"
+    },
+    "intro_request": null,
+    "voiced_by": "together:openai/gpt-oss-120b"
+   }
+  },
+  {
+   "contact_id": "27055264",
+   "name": "Daniel Marcus",
+   "title": "Vice President, Site Reliability Engineer",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/daniel-marcus-61197b11",
+   "email": null,
+   "photo": null,
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Daniel yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Daniel and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "SRE toil",
+     "body": "Hi Daniel,\n\nGalaxy is investing in developer experience this year, with a new Head of DevEx and a DevEx director role open in India. SRE teams often carry the follow-up work from that kind of push: config changes, dependency bumps, runbook fixes and small reliability patches that sit in the queue. At Cognition we build Devin, an autonomous software engineer that picks up tickets like these and returns a pull request for review.\n\nWhich reliability chores keep slipping on your team?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Daniel, I work at Cognition on Devin, an autonomous software engineer that takes tickets like dependency bumps and small reliability fixes through to a pull request. Curious which SRE chores keep slipping for your team. Happy to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "3198465",
+   "name": "Wendy M.",
+   "title": "Director Software Engineering",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/wendymock",
+   "email": null,
+   "photo": "/faces/1ebe99fcba7ea373.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Wendy yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Wendy and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Backlog toil",
+     "body": "Hi Wendy,\n\nGalaxy added a Head of Developer Experience in June and a VP focused on AI adoption across delivery teams. For engineering directors, that usually means pressure to show where AI actually takes work off the team. At Cognition we build Devin, an autonomous software engineer that handles tickets like library upgrades, migrations and test coverage, then opens a pull request your engineers review.\n\nIs there a backlog item your team keeps pushing to next quarter?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Wendy, I’m at Cognition on Devin, an autonomous software engineer that takes upgrades, migrations and test work to a pull request. Curious which backlog items your team keeps pushing back. Happy to connect. Anmol"
+    },
+    "intro_request": null,
+    "voiced_by": "together:openai/gpt-oss-120b"
+   }
+  },
+  {
+   "contact_id": "349542",
+   "name": "Robert Cornish",
+   "title": "Chief Technology Officer",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/robertjcornish",
+   "email": null,
+   "photo": "/faces/f13af74b7078b729.jpg",
+   "evidence": null,
+   "route": {
+    "type": "cold",
+    "via_name": null,
+    "via_title": null,
+    "via_company": null,
+    "via_linkedin": null,
+    "relationship": "No one in your network connects to Robert yet, so this one starts cold.",
+    "strength": "none",
+    "ask": null,
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Email Robert and send a LinkedIn connect the same day.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "DevEx and AI",
+     "body": "Hi Robert,\n\nGalaxy has made three moves this year on engineering productivity: a Head of Developer Experience in June, a new VP for AI adoption across software delivery, and a DevEx director role opening in India. At Cognition we build Devin, an autonomous software engineer that completes tickets such as migrations, upgrades and test coverage and opens pull requests for review, which gives those teams a measurable output to track.\n\nWhat result would make this year's AI investment a success for you?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Robert, I work at Cognition on Devin, an autonomous software engineer. Galaxy's new DevEx and AI adoption leadership suggests productivity is a priority this year. Curious what result would make that investment a success for you. Happy to connect."
+    },
+    "intro_request": null,
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Email Christopher and send a LinkedIn connect",
+   "target_contact_id": "216890060"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Email Minh and send a LinkedIn connect",
+   "target_contact_id": "36235857"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Galaxy's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Email Daniel and send a LinkedIn connect",
+   "target_contact_id": "27055264"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Email Wendy and send a LinkedIn connect",
+   "target_contact_id": "3198465"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "No reply from Christopher: send the LinkedIn message, then call",
+   "target_contact_id": "216890060"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "No reply from Minh: send the LinkedIn message, then call",
+   "target_contact_id": "36235857"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Email Robert and send a LinkedIn connect",
+   "target_contact_id": "349542"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "No reply from Daniel: send the LinkedIn message, then call",
+   "target_contact_id": "27055264"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "No reply from Wendy: send the LinkedIn message, then call",
+   "target_contact_id": "3198465"
+  }
+ ],
+ "stack": null,
+ "people": {
+  "216890060": {
+   "name": "Christopher Rosa",
+   "title": "Vice President - AI Enablement Engineer",
+   "company": "Galaxy",
+   "linkedin": "https://www.linkedin.com/in/christopher-rosa-055b6b98",
+   "photo": "/faces/fc038fe0841bca1b.jpg",
+   "kind": "target",
+   "contact_id": "216890060",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Christopher on LinkedIn yet; Christopher is Vice President - AI Enablement Engineer at Galaxy.",
+   "why_relevant": "Christopher is Vice President - AI Enablement Engineer at Galaxy, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "349542",
+     "kind": "reports_to",
+     "text": "Reports to Robert (inferred, 17%)",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Gabe Parker comment on Christopher Rosa's post: The king of lending reports",
+     "url": "https://www.linkedin.com/posts/zack-pokorny-392179117_galaxy-researchs-quarterly-leverage-report-activity-7437263010261487616-LTyo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+     "date": "2026-03-11",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Vice President - AI Enablement Engineer at Galaxy since 2026-05-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bgenai\\b|enterprise ai/",
+     "url": "https://www.linkedin.com/in/christopher-rosa-055b6b98",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Applied AI / AI CoE lead' /applied ai|ai (center|centre) of excellence|\\bai coe\\b|head of ai|ai engineering|generative ai|\\bgenai\\b|enterprise ai|ai (platform|enablement|transformation|acceleratio",
+     "url": null,
+     "date": "2026-10-10",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "36235857": {
+   "name": "Minh Pham",
+   "title": "Head of Developer Experience",
+   "company": "Galaxy",
+   "linkedin": "https://www.linkedin.com/in/miniseagoat",
+   "photo": "/faces/46e727443590adad.jpg",
+   "kind": "target",
+   "contact_id": "36235857",
+   "known_by": {
+    "rep": "aarushi",
+    "name": "aarushi"
+   },
+   "connected_since": "2024-09",
+   "how_known": "Your colleague aarushi has been connected to Minh on LinkedIn since Sep 2024; Minh is Head of Developer Experience at Galaxy.",
+   "why_relevant": "Minh is Head of Developer Experience at Galaxy, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "In aarushi's LinkedIn connections: Student Assistant at SSALLEX, connected 22 Sep 2024",
+     "url": "https://www.linkedin.com/in/minhhaas/",
+     "date": "2024-09-22",
+     "source": "rep_network:aarushi"
+    },
+    {
+     "text": "Vitaly Andrejeus comment on Minh Pham's post: Determinism mattered for past abstractions, but the shift now looks like building systems that tolerate non-determinism through evaluation and feedback loops. Instead of perf",
+     "url": "https://www.linkedin.com/posts/miniseagoat_many-people-in-tech-have-made-the-claim-ai-activity-7453475905861001216-R_Xr?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+     "date": "2026-04-25",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "Head of Developer Experience at Galaxy since 2026-06-01 | persona keyword: /developer experience|\\bdevex\\b|\\bdx\\b/",
+     "url": "https://www.linkedin.com/in/miniseagoat",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP/SVP Cloud Platform, SRE and Developer Experience' /cloud (transformation|platform|engineering|infrastructure)|site reliability|\\bsre\\b|developer experience|\\bdevex\\b|\\bdevops\\b/ weight 0.43 (ev",
+     "url": null,
+     "date": "2026-10-10",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "27055264": {
+   "name": "Daniel Marcus",
+   "title": "Vice President, Site Reliability Engineer",
+   "company": "Galaxy",
+   "linkedin": "https://www.linkedin.com/in/daniel-marcus-61197b11",
+   "photo": null,
+   "kind": "target",
+   "contact_id": "27055264",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Daniel on LinkedIn yet; Daniel is Vice President, Site Reliability Engineer at Galaxy.",
+   "why_relevant": "Daniel is Vice President, Site Reliability Engineer at Galaxy, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "349542",
+     "kind": "reports_to",
+     "text": "Reports to Robert (inferred, 17%)",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Paden Gayle 🦘 and Daniel Marcus both worked at Bloomberg at the same time",
+     "url": "https://www.linkedin.com/in/padengayle/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Riya Arora and Daniel Marcus both worked at Bloomberg at the same time",
+     "url": "https://www.linkedin.com/in/riya-arora-615279169/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Brandon Su and Daniel Marcus both worked at Bloomberg",
+     "url": "https://www.linkedin.com/in/brandonssu/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Mallika Dharmaraj and Daniel Marcus both worked at Bloomberg",
+     "url": "https://www.linkedin.com/in/mallika-dharmaraj/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Vice President, Site Reliability Engineer at Galaxy since 2026-04-01 | persona keyword: /site reliability|\\bsre\\b|\\bdevops\\b|reliability engineering/",
+     "url": "https://www.linkedin.com/in/daniel-marcus-61197b11",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP/SVP Cloud Platform, SRE and Developer Experience' /cloud (transformation|platform|engineering|infrastructure)|site reliability|\\bsre\\b|developer experience|\\bdevex\\b|\\bdevops\\b/ weight 0.43 (ev",
+     "url": null,
+     "date": "2026-10-10",
+     "source": "archetype:financial_services"
+    }
+   ]
+  },
+  "3198465": {
+   "name": "Wendy M.",
+   "title": "Director Software Engineering",
+   "company": "Galaxy",
+   "linkedin": "https://www.linkedin.com/in/wendymock",
+   "photo": "/faces/1ebe99fcba7ea373.jpg",
+   "kind": "target",
+   "contact_id": "3198465",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Wendy on LinkedIn yet; Wendy is Director Software Engineering at Galaxy.",
+   "why_relevant": "Wendy is Director Software Engineering at Galaxy, the champion this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "349542",
+     "kind": "former_colleague",
+     "text": "Both worked at Gemini (until Jul 2024): Robert",
+     "count": null,
+     "last_at": "2024-07"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Luke Kulik and Wendy M. both worked at Goldman Sachs at the same time",
+     "url": "https://www.linkedin.com/in/lukekulik/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Bohan Wu, PhD and Wendy M. both worked at Goldman Sachs at the same time",
+     "url": "https://www.linkedin.com/in/bohan-wu-phd-baa02764/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Hank Couture and Wendy M. both worked at Goldman Sachs at the same time",
+     "url": "https://www.linkedin.com/in/hank-couture/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Isabel Abonitalla and Wendy M. both worked at Hunter College at the same time",
+     "url": "https://www.linkedin.com/in/isabel-abonitalla/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "R.J. Napolitano and Wendy M. both worked at Goldman Sachs",
+     "url": "https://www.linkedin.com/in/rjnapolitano/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Rohan Singh and Wendy M. both worked at Goldman Sachs",
+     "url": "https://www.linkedin.com/in/rohan-singh9/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    }
+   ]
+  },
+  "349542": {
+   "name": "Robert Cornish",
+   "title": "Chief Technology Officer",
+   "company": "Galaxy",
+   "linkedin": "https://www.linkedin.com/in/robertjcornish",
+   "photo": "/faces/f13af74b7078b729.jpg",
+   "kind": "target",
+   "contact_id": "349542",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Robert on LinkedIn yet; Robert is Chief Technology Officer at Galaxy.",
+   "why_relevant": "Robert is Chief Technology Officer at Galaxy, the economic buyer this plan targets; no one at Cognition knows them yet, so this one starts cold.",
+   "relations": [
+    {
+     "to": "216890060",
+     "kind": "reports_to",
+     "text": "Christopher reports to them (inferred, 17%)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "27055264",
+     "kind": "reports_to",
+     "text": "Daniel reports to them (inferred, 17%)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "3198465",
+     "kind": "former_colleague",
+     "text": "Both worked at Gemini (until Jul 2024): Wendy",
+     "count": null,
+     "last_at": "2024-07"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Nick DeMeuse and Robert Cornish both studied at University of Minnesota",
+     "url": "https://www.linkedin.com/in/nick-demeuse-83a38613/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Aryan Parekh and Robert Cornish both worked at Gemini",
+     "url": "https://www.linkedin.com/in/aryanmparekh/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Andre Membrido and Robert Cornish both worked at Gemini",
+     "url": "https://www.linkedin.com/in/sean-andre-membrido/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Nick Hartl and Robert Cornish both studied at University of Minnesota",
+     "url": "https://www.linkedin.com/in/nickhartl/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Harshita Somani and Robert Cornish both studied at University of Minnesota",
+     "url": "https://www.linkedin.com/in/harshita-somani/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    },
+    {
+     "text": "Manroop Kaur and Robert Cornish both worked at PGIM",
+     "url": "https://www.linkedin.com/in/manroop-kaur/",
+     "date": null,
+     "source": "crustdata.person_enrich"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "/faces/57a30f4149eebe39.jpg",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Galaxy's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Christopher Rosa",
+   "key": "216890060"
+  },
+  {
+   "text": "Robert Cornish",
+   "key": "349542"
+  },
+  {
+   "text": "Daniel Marcus",
+   "key": "27055264"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Christopher",
+   "key": "216890060"
+  },
+  {
+   "text": "Minh Pham",
+   "key": "36235857"
+  },
+  {
+   "text": "Wendy M.",
+   "key": "3198465"
+  },
+  {
+   "text": "Daniel",
+   "key": "27055264"
+  },
+  {
+   "text": "Robert",
+   "key": "349542"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Wendy",
+   "key": "3198465"
+  },
+  {
+   "text": "Minh",
+   "key": "36235857"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Kai Han",
+     "title": "Investor",
+     "linkedin": "https://www.linkedin.com/in/kai-han-b5685713b/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/cf973680edad4dbcdd3c9271f9f6b34f59a45dd3383fc1e3939598d6bfabfd59.jpg",
+     "connected_since": "2020-09",
+     "former": true,
+     "left": "2020-01",
+     "can_vouch": false,
+     "vouch_score": 0.05,
+     "vouch_reason": "Investor there; 12 months; left 2020-01; a different part of the company from the target; left before the target joined",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  }
+ ]
+}

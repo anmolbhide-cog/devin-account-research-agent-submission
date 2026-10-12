@@ -1,0 +1,498 @@
+{
+ "id": "pat_20261011181333_02978b",
+ "status": "done",
+ "params": {
+  "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+  "universe": "watchlist",
+  "limit": 25,
+  "domains": [],
+  "max_credits": 40.0,
+  "window_days": null,
+  "rep": "anmol"
+ },
+ "pattern_name": "AI-first post, then efficiency pressure within 90 days",
+ "pattern": {
+  "id": "then:ai_native_mandate+efficiency_pressure",
+  "name": "AI-first post, then efficiency pressure within 90 days",
+  "plain": "Employees or the company posted about going ai-first, ai-native or using coding agents, and within 90 days news, posts or filings talk about layoffs, hiring freezes or cost discipline.",
+  "features": [
+   "ai_native_mandate",
+   "efficiency_pressure"
+  ],
+  "ordered": true,
+  "window_days": 180,
+  "gap_days": 90,
+  "customers_with": 8,
+  "controls_with": 0,
+  "customers": 64,
+  "controls": 15,
+  "paired_customers_with": 2,
+  "paired_customers": 15,
+  "precision": 1.0,
+  "recall": 0.125,
+  "lift": 5.0,
+  "fisher_p": 0.2414,
+  "median_lead_days": 67,
+  "label": "hypothesis",
+  "firm_only": {
+   "customers_with": 2,
+   "customers": 15,
+   "controls_with": 0,
+   "controls": 15,
+   "precision": 1.0
+  },
+  "customer_slugs": [
+   "cisco",
+   "fiserv",
+   "geaerospace",
+   "lowes",
+   "natura",
+   "ocbcbank",
+   "rvtech",
+   "wayfair"
+  ],
+  "examples": [
+   {
+    "customer": "GE Aerospace",
+    "slug": "geaerospace",
+    "domain": "geaerospace.com",
+    "conversion_date": "2026-02-01",
+    "firm_date": true,
+    "lead_days": 136,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-08-07",
+      "title": "company page post by GE Aerospace ()",
+      "url": "https://www.linkedin.com/posts/geaerospace_artificialintelligence-ai-geaerospaceinindia-ugcPost-7244188116759011328-xHYs",
+      "source": "posts"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2025-09-18",
+      "title": "Ge Aerospace Layoffs Impact Industry Growth and Job Markets",
+      "url": "https://www.cgaa.org/article/ge-aerospace-layoffs",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "RV Tech (Rivian and VW Group Technologies)",
+    "slug": "rvtech",
+    "domain": "rivian.com",
+    "conversion_date": "2026-03-01",
+    "firm_date": true,
+    "lead_days": 117,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2025-09-16",
+      "title": "employee post by Radhika Ravindra (Business Analyst)",
+      "url": "https://www.linkedin.com/posts/radhika-ravindra_ai-hackathons-hackathon-activity-7367349473951301632-B_Me",
+      "source": "posts"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2025-11-04",
+      "title": "10-Q mentions \"reduction in force\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417825000052/rivn-20250930.htm",
+      "source": "filings"
+     }
+    ]
+   },
+   {
+    "customer": "Fiserv",
+    "slug": "fiserv",
+    "domain": "fiserv.com",
+    "conversion_date": "2026-05-28",
+    "firm_date": true,
+    "lead_days": 32,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2026-02-19",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
+      "source": "filings"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-04-26",
+      "title": "Fiserv Solutions Layoffs 2026 | Layoff Today",
+      "url": "https://layoff.today/company/fiserv-solutions",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "Natura",
+    "slug": "natura",
+    "domain": "natura.com.br",
+    "conversion_date": "2026-09-22",
+    "firm_date": true,
+    "lead_days": 21,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2026-07-12",
+      "title": "employee post by Alexandre Lima (Digital Product Lead)",
+      "url": "https://www.linkedin.com/posts/alexandrelimaa_forumecommercebrasil-ecommerce-ia-activity-7480214045539749888-tIq3",
+      "source": "posts"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-09-01",
+      "title": "Natura announces change in leadership as part of restructuring",
+      "url": "https://valorinternational.globo.com/business/news/2026/09/01/natura-announces-change-in-leadership-as-part-of-restructuring.ghtml",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "OCBC Bank",
+    "slug": "ocbcbank",
+    "domain": "ocbc.com",
+    "conversion_date": "2026-04-29",
+    "firm_date": true,
+    "lead_days": 6,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2026-02-12",
+      "title": "company page post by Deepali Bhagat (Chief Executive Officer)",
+      "url": "https://www.linkedin.com/posts/deepali-bhagat-42448051_we-sincerely-thank-the-leadership-team-of-activity-7416165520162377728-k55B",
+      "source": "posts"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-04-23",
+      "title": "DBS, OCBC, UOB shed nearly 3,000 jobs in 2025 amid restructuring, productivity push - The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/dbs-ocbc-uob-shed-nearly-3000-jobs-2025-amid-restructuring-productivity-push",
+      "source": "news"
+     }
+    ]
+   },
+   {
+    "customer": "Lowe's",
+    "slug": "lowes",
+    "domain": "lowes.com",
+    "conversion_date": "2026-06-01",
+    "firm_date": false,
+    "lead_days": 108,
+    "events": [
+     {
+      "feature": "ai_native_mandate",
+      "label": "AI-first post",
+      "date": "2026-02-10",
+      "title": "company page post by Lowe's Companies, Inc. ()",
+      "url": "https://www.linkedin.com/posts/lowe%27s-home-improvement_nrf2026-meridius-builtbyretailersforretailers-activity-7416475337208823808-YLWk",
+      "source": "posts"
+     },
+     {
+      "feature": "efficiency_pressure",
+      "label": "Efficiency pressure",
+      "date": "2026-02-13",
+      "title": "Lowe's cuts 600 corporate jobs in restructuring - Charlotte Business Journal",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/02/13/lowes-layoffs-jobs-technology-retail.html",
+      "source": "news"
+     }
+    ]
+   }
+  ],
+  "rank": 6
+ },
+ "progress": {
+  "done": 25,
+  "total": 25
+ },
+ "window_start": "2026-04-14",
+ "window_end": "2026-10-11",
+ "companies": 25,
+ "credits_used": 6.0,
+ "started_at": "2026-10-11T22:13:35+00:00",
+ "finished_at": "2026-10-11T22:14:31+00:00",
+ "error": null,
+ "notes": [],
+ "results": [
+  {
+   "domain": "kellanova.com",
+   "name": "Kellanova",
+   "fortune_rank": 272,
+   "industry": "Food Consumer Products",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-09-04",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-06-15",
+     "title": "Sarah Zhu (Principal Enterprise Architect) posted about agentic",
+     "url": "https://www.linkedin.com/posts/sarah-zhu-527b24_sarah-zhu-credentials-wallet-accredible-activity-7470124493739470849-2jdS",
+     "source": "posts",
+     "quote": "Thrilled to share that I’ve have completed the Applied Agentic AI for Organizational Transformation program with MIT Professional Education."
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-09-04",
+     "title": "News: Kellanova Layoffs 2026 - 112 Jobs Cut | layoffhedge",
+     "url": "https://layoffhedge.com/company/kellanova",
+     "source": "news",
+     "quote": "Kellanova announced layoffs of 112 employees on September 4, 2026."
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "discover.com",
+   "name": "Discover Financial Services",
+   "fortune_rank": 194,
+   "industry": "Commercial Banks",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-06-25",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-16",
+     "title": "Gregory Wren (Sr. Principal, Industry Relations) posted about agentic",
+     "url": "https://www.linkedin.com/posts/activity-7439411403637182464-ocWr",
+     "source": "posts",
+     "quote": "Everything from agentic commerce to fraud to cryptocurrency payments."
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-06-25",
+     "title": "News: Capital One Discover Layoffs 2026: Are the Merger Cuts Over?",
+     "url": "https://www.grindhotline.com/capital-one-discover-layoffs-2026-merger-cuts-not-over.html",
+     "source": "news",
+     "quote": "You need to know which group a layoff notice covers, whether your work survives the integration, and who has approved the staffing that follows."
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "purestorage.com",
+   "name": "Pure Storage",
+   "fortune_rank": 923,
+   "industry": "Computers, Office Equipment",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-06-09",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-19",
+     "title": "Joel Ramirez (Senior System Engineer, Enterprise, Financial Services) posted about AI agents",
+     "url": "https://www.linkedin.com/posts/joeljet_ai-storageplatform-enterprisedatacloud-activity-7439711291952336896-zQvP",
+     "source": "posts",
+     "quote": "Recently, the company launched PrivateMind, a fully governed AI platform that empowers firms to deploy AI agents securely and drive AI-powered analytics.\""
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-06-09",
+     "title": "News: Pure Storage Layoffs | Layoffs.fyi",
+     "url": "https://layoffs.fyi/company/pure-storage/",
+     "source": "news",
+     "quote": "Seen a layoff list and want to help the affected people?"
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "synopsys.com",
+   "name": "Synopsys",
+   "fortune_rank": 584,
+   "industry": "Computer Software",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-05-24",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-14",
+     "title": "Aniruddha M. (S&A Lead Chief Technologist, Synopsys) posted about agentic",
+     "url": "https://www.linkedin.com/posts/anirudhm_ansys-cadfem-ai-activity-7447983711460986880-M6MN",
+     "source": "posts",
+     "quote": "Join us at prostep ivip Symposium 2026 to explore more trends around agentic AI and software-defined industry topics!"
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-24",
+     "title": "News: Synopsys Layoffs 2026: 2,000 Cuts After $35B Ansys",
+     "url": "https://tech-insider.org/synopsys-layoffs-2000-employees-ansys-acquisition-2026/",
+     "source": "news",
+     "quote": "Then on **September 2, 2026** , Synopsys disclosed a fourth Bay Area notice covering **more than 100 additional positions** , filed the same day Amazon disclosed its own Bay Area job cuts, according to the _Mercury News_ ."
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "intuit.com",
+   "name": "Intuit",
+   "fortune_rank": 297,
+   "industry": "Computer Software",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-05-20",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-14",
+     "title": "Prashant Varshney (Senior Software Engineer) posted about agentic",
+     "url": "https://www.linkedin.com/posts/buildwithprashant_rag-agenticai-enterpriseai-activity-7442790655535484928-w_Mq",
+     "source": "posts",
+     "quote": "AGENTIC RAG"
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-20",
+     "title": "News: Intuit Layoffs 2026 - 3,000 Jobs Cut | layoffhedge",
+     "url": "https://layoffhedge.com/company/intuit",
+     "source": "news",
+     "quote": "Goodarzi told staff the restructuring was about \"reducing complexity and simplifying the structure\" so that Intuit can \"deliver better products\" and sharpen focus on a smaller set of strategic priorities."
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "juniper.net",
+   "name": "Juniper Networks",
+   "fortune_rank": 594,
+   "industry": "Network and Other Communications Equipment",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-05-10",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-20",
+     "title": "Michael Melloul (Sales Engineering Director - EMEA Key Global Service Providers) posted about agentic",
+     "url": "https://www.linkedin.com/posts/michael-melloul-a72b031_it-has-been-a-great-honor-for-us-to-host-activity-7442261916984606720-JPoi",
+     "source": "posts",
+     "quote": "Dominique Lacroix-Penther, presenting Orange’s vision for AI and AI agentic ready Networks"
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-10",
+     "title": "News: HPE Layoffs 2026: Juniper Integration Talent Impact - KORE1",
+     "url": "http://kore1.com/hpe-layoffs-2026",
+     "source": "news",
+     "quote": "+ Are Juniper employees being laid off separately from HPE?"
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "block.xyz",
+   "name": "Block",
+   "fortune_rank": 186,
+   "industry": "Financial Data Services",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-05-07",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-14",
+     "title": "Matthew Boston (L7 Software Engineer) posted about AI agents",
+     "url": "https://www.linkedin.com/posts/bostonaholic_jamon-holmgren-activity-7439276384029663233-Sgi5",
+     "source": "posts",
+     "quote": "\"I decided that I will take the day shift, and AI agents will take the night shift."
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-07",
+     "title": "SEC 10-Q filed 2026-05-07 mentions 'workforce reduction'",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026032200/xyz-20260331.htm",
+     "source": "filing",
+     "quote": "the continuation of such trends, our expectations related to our recently announced workforce reduction and anticipated costs, impact, risks and benefits of such action, our plans with respect to patents and other intellectual property, our expectations regarding litigation and regulatory matters, the adequacy of reserves for such matters and the impact of any such matters or settlements thereof on our"
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure",
+    "headcount_cut"
+   ],
+   "headcount_checked": true
+  },
+  {
+   "domain": "delltechnologies.com",
+   "name": "Dell Technologies",
+   "fortune_rank": 48,
+   "industry": "Computers, Office Equipment",
+   "pattern_id": "then:ai_native_mandate+efficiency_pressure",
+   "matched_on": "2026-05-05",
+   "events": [
+    {
+     "feature": "ai_native_mandate",
+     "label": "AI-first post",
+     "date": "2026-04-14",
+     "title": "Helen O'Sullivan (AI Business Development Manager - Solutions Specialist) posted about agentic",
+     "url": "https://www.linkedin.com/posts/helen-osullivan28_gtc-gtc-iwork4dell-activity-7439742905780613121-aa7N",
+     "source": "posts",
+     "quote": "- How quickly agentic AI and robotics are moving from concept to real‑world deployments"
+    },
+    {
+     "feature": "efficiency_pressure",
+     "label": "Efficiency pressure",
+     "date": "2026-05-05",
+     "title": "News: Dell Layoffs 2026: 11,000 Cuts and Where the Talent Goes - KORE1",
+     "url": "https://www.kore1.com/dell-layoffs-2026/",
+     "source": "news",
+     "quote": "+ Is this the last round of Dell layoffs?"
+    }
+   ],
+   "features_present": [
+    "ai_native_mandate",
+    "efficiency_pressure"
+   ],
+   "headcount_checked": true
+  }
+ ]
+}

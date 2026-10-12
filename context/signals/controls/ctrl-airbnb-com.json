@@ -1,0 +1,375 @@
+{
+  "slug": "ctrl-airbnb-com",
+  "name": "Airbnb",
+  "domain": "airbnb.com",
+  "is_customer": false,
+  "paired_with": "comarch",
+  "industry": "Software Development",
+  "industry_crustdata": "Software Development",
+  "employee_range": "5001-10000",
+  "company_id": 631480,
+  "conversion_date": "2026-03-01",
+  "window_start": "2025-03-01",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "db56b525601dba6f",
+      "slug": "ctrl-airbnb-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-02-23",
+      "title": "Headcount 52473 -> 69514 (+32.5%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 32.5
+      }
+    },
+    {
+      "id": "b0481cf57d231626",
+      "slug": "ctrl-airbnb-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 1455 -> 1794 (+23.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 23.3
+      }
+    },
+    {
+      "id": "f9a5007e336ca279",
+      "slug": "ctrl-airbnb-com",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 3102 -> 3607 (+16.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "function": "Engineering",
+        "pct": 16.3
+      }
+    },
+    {
+      "id": "09a3d7942dead808",
+      "slug": "ctrl-airbnb-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Kalinda Raina: Vice President, Chief Privacy Officer",
+      "quote": "Vice President, Chief Privacy Officer",
+      "url": "https://www.linkedin.com/in/kalinda-raina-9183463",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Data Privacy & Governance"
+      }
+    },
+    {
+      "id": "1d5e3157044c1dd4",
+      "slug": "ctrl-airbnb-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Michael A: Director of Product Management - AI & Foundational Platforms",
+      "quote": "Director of Product Management - AI & Foundational Platforms",
+      "url": "https://www.linkedin.com/in/michaelprofilelink",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "72b6caba3136980c",
+      "slug": "ctrl-airbnb-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Stephanie Moyerman: Director ML/AI, Relevance and Personalization",
+      "quote": "Director ML/AI, Relevance and Personalization",
+      "url": "https://www.linkedin.com/in/stephanie-moyerman",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "565925559846c103",
+      "slug": "ctrl-airbnb-com",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Usman Abbasi: Sr. Director of Engineering, Marketplace & Application Platforms",
+      "quote": "Sr. Director of Engineering, Marketplace & Application Platforms",
+      "url": "https://www.linkedin.com/in/uabbasi",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "da819fb61a8eca67",
+      "slug": "ctrl-airbnb-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Rachel Zhao: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/rachelzhao",
+      "tier": 2,
+      "days_before_conversion": 28,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "0dcbdfdea0830610",
+      "slug": "ctrl-airbnb-com",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Harsha Binnamangalam: Director - AI Experiences and Platforms",
+      "quote": "Director - AI Experiences and Platforms",
+      "url": "https://www.linkedin.com/in/harshasethu",
+      "tier": 2,
+      "days_before_conversion": 243,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "aeb298d152f6c322",
+      "slug": "ctrl-airbnb-com",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Ahmad Al-Dahle: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/ahmad-al-dahle",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e7e25af00cb766eb",
+      "slug": "ctrl-airbnb-com",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Niran Fajemisin: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/niranfajemisin",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "fa636a01d60b10dd",
+      "slug": "ctrl-airbnb-com",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Bistra Hinova: Interim Chief Compliance Officer (APUK)",
+      "quote": "Interim Chief Compliance Officer (APUK)",
+      "url": "https://www.linkedin.com/in/bistra-hinova-bb098316",
+      "tier": 2,
+      "days_before_conversion": 59,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Regulatory & Environmental Compliance"
+      }
+    },
+    {
+      "id": "ec44083f6b47d59d",
+      "slug": "ctrl-airbnb-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-03-04",
+      "title": "Job post: Trust Investigation Lead",
+      "quote": "ability to translate strategic objectives into actionable plans for operational teams.Exceptional communication skills with the ability to provide clear context and leadership through change.Proficiency in data analysis tools (e.g., Tableau, SQL, Excel, Google Sheets) to track and optimize performance.Demonstrated commitment to fostering a diverse and inclusive work environment.Ability to work weekends and be on-call as needed to support urgent escalations.",
+      "url": "https://www.linkedin.com/jobs/view/4172580816",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "0f1eb214d5e60f58",
+      "slug": "ctrl-airbnb-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-03-04",
+      "title": "Job post: Senior Staff Software Engineer, Reliability Engineering",
+      "quote": "Assess how the organization manages incidents and responds to them; reduce operational toil stemming from incident management.",
+      "url": "https://www.linkedin.com/jobs/view/4173160275",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "keyword": "toil"
+      }
+    },
+    {
+      "id": "586cdc6c039552af",
+      "slug": "ctrl-airbnb-com",
+      "cls": "devex_platform_org",
+      "source": "jobs",
+      "date": "2025-03-13",
+      "title": "Job post: Staff Technical Program Manager- Developer Platform",
+      "quote": "Staff Technical Program Manager- Developer Platform",
+      "url": "https://www.linkedin.com/jobs/view/4184290046",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "Developer Platform"
+      }
+    },
+    {
+      "id": "1005db52c36b2bf6",
+      "slug": "ctrl-airbnb-com",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2025-03-19",
+      "title": "Job post: Senior Machine Learning Engineer, Guest & Host",
+      "quote": "natural language processing, personalization and recommendation).Experience with 3 or more of these technologies: Tensorflow, PyTorch, Kubernetes, Spark, Airflow (or equivalent), Kafka (or equivalent), data warehouse (eg.",
+      "url": "https://www.linkedin.com/jobs/view/4189076046",
+      "tier": 1,
+      "days_before_conversion": 347,
+      "meta": {
+        "keyword": "Airflow"
+      }
+    },
+    {
+      "id": "68aad9c47687cc34",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-03-20",
+      "title": "Job post: Staff Software Engineer, Community Support Platform - Chatbot",
+      "quote": "Strong expertise with backend systems in service-oriented architectures Experience with LLM driven chatbot and Agentic AI products would be a big plus Excellent communication skills and the ability to work well within a team and with teams across the engineering, product & design organizations Passionate about efficiency, availability, technical quality and system quality.",
+      "url": "https://www.linkedin.com/jobs/view/4189686844",
+      "tier": 1,
+      "days_before_conversion": 346,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "d63ab25270cbbd4e",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-03-28",
+      "title": "Job post: Senior Frontend Engineer, Core Foundation",
+      "quote": "React, npm, webpack...)Deep expertise of client-side and server-side performance considerations and cross-browser compatibility issuesExperience with improving architecture and developer tooling/libraries of a high traffic websiteStrong collaboration with partner teams in a remote environmentDeep experience of understanding and solving engineering productivity pain pointsSolid engineering and coding skills.",
+      "url": "https://www.linkedin.com/jobs/view/4193986002",
+      "tier": 1,
+      "days_before_conversion": 338,
+      "meta": {
+        "keyword": "engineering productivity"
+      }
+    },
+    {
+      "id": "17e1dcff084a5d13",
+      "slug": "ctrl-airbnb-com",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-03-29",
+      "title": "Job post: Senior Manager, Engineering - Auth Infrastructure (Core Services)",
+      "quote": "stakeholders and cross-functional teams, including Product Engineering, Security, Trust & Privacy, and other engineering teams, to understand requirements and deliver impactful solutions.Sustain efficient operations and lead incident response for your team's critical systems.Stay up-to-date with the latest trends and technologies in authentication, authorization, and security, and proactively help the team in adopting best practices and relevant trends from the industry.",
+      "url": "https://www.linkedin.com/jobs/view/4196332967",
+      "tier": 1,
+      "days_before_conversion": 337,
+      "meta": {
+        "keyword": "incident response"
+      }
+    },
+    {
+      "id": "846387a70126ef57",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-15",
+      "title": "employee post by Ahmad Al-Dahle (Chief Technology Officer)",
+      "quote": "We have learned so much already that we are applying to the development of Llama 4 which will be omni-model, focused on agentic capabilities and much more.",
+      "url": "https://www.linkedin.com/posts/ahmad-al-dahle_i-tend-to-keep-my-head-down-and-focus-on-activity-7292224860200583168-nU-u",
+      "tier": 1,
+      "days_before_conversion": 198,
+      "meta": {
+        "reactions": 1666
+      }
+    },
+    {
+      "id": "65269927f727ea44",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-26",
+      "title": "employee post by Ahmad Al-Dahle (Chief Technology Officer)",
+      "quote": "Meta\u2019s GenAI org actually turned 2 years old on February 27th and it has been so inspiring and humbling to see them work so hard to  improve Llama in such real ways for developers, startups and enterprises around the world.",
+      "url": "https://www.linkedin.com/posts/ahmad-al-dahle_i-generally-dont-get-hung-up-on-numbers-ugcPost-7307767133172600835-WDS4",
+      "tier": 1,
+      "days_before_conversion": 218,
+      "meta": {
+        "reactions": 1037
+      }
+    },
+    {
+      "id": "a2ff6a322412613b",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "employee post by Ahmad Al-Dahle (Chief Technology Officer)",
+      "quote": "Excited about the future, love seeing Llama leading the way, and really proud of our GenAI and Infra teams for their tireless work to get us here.",
+      "url": "https://www.linkedin.com/posts/ahmad-al-dahle_very-cool-to-visit-one-of-our-data-centers-activity-7257585327089831938-yQav",
+      "tier": 1,
+      "days_before_conversion": 165,
+      "meta": {
+        "reactions": 951
+      }
+    },
+    {
+      "id": "8102796996bc3351",
+      "slug": "ctrl-airbnb-com",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-12",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "form": "10-K"
+      }
+    }
+  ],
+  "credits": 6.93,
+  "errors": [],
+  "built_at": "2026-10-10"
+}

@@ -1,0 +1,514 @@
+{
+  "slug": "ctrl-hdfc-bank-in",
+  "name": "HDFC Bank",
+  "domain": "hdfc.bank.in",
+  "is_customer": false,
+  "paired_with": "itau",
+  "industry": "Banking",
+  "industry_crustdata": "Banking",
+  "employee_range": "10001+",
+  "company_id": 1914,
+  "conversion_date": "2025-09-01",
+  "window_start": "2024-09-01",
+  "devin_mentions": [
+    {
+      "id": "147462e6584e0c5a",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-12-13",
+      "title": "Rishav Kumar Mishra (Artificial Intelligence Engineer) mentions Devin",
+      "quote": "\ud83d\udd39 AI-generated software development (ChatDev, Devin variants)",
+      "url": "https://www.linkedin.com/posts/rishavkumarmishra_30daysaiinaction-30daysaiinaction-genai-activity-7399097185717379072-268p",
+      "tier": 1,
+      "days_before_conversion": -103,
+      "meta": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "5c3ad90ef764eedc",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Headcount 190221 -> 207335 (+9.0%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 9.0
+      }
+    },
+    {
+      "id": "6cd4efd6b1104844",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Engineering headcount 1254 -> 1455 (+16.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 16.0
+      }
+    },
+    {
+      "id": "31f3522f7875b893",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Information Technology headcount 3661 -> 3919 (+7.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 7.0
+      }
+    },
+    {
+      "id": "16fd09941f23e0fb",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Sanjoy Bhattacharjee: Chief Data Officer",
+      "quote": "Chief Data Officer",
+      "url": "https://www.linkedin.com/in/sanjoy-bhattacharjee-836563b",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "861348be14e33657",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Sandeep Sood: Sr VP-II  Information Technology Risk",
+      "quote": "Sr VP-II  Information Technology Risk",
+      "url": "https://www.linkedin.com/in/sandeep-sood-379a516",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "87e0842f5425babd",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Mahesh Ranade: Senior vice President-Cyber Defense Center -Information Security Group",
+      "quote": "Senior vice President-Cyber Defense Center -Information Security Group",
+      "url": "https://www.linkedin.com/in/mahesh-ranade-8641003a",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "9a99a59f56b79bdc",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Pratik Raval: Assistant Vice President - Information Security Group (ISG)",
+      "quote": "Assistant Vice President - Information Security Group (ISG)",
+      "url": "https://www.linkedin.com/in/pratik-raval-4510bb89",
+      "tier": 2,
+      "days_before_conversion": 274,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "829969b48cbae23d",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Kedar Tendulkar: Vice President  - Data - Data Engineering - Information Technology",
+      "quote": "Vice President  - Data - Data Engineering - Information Technology",
+      "url": "https://www.linkedin.com/in/kedar-tendulkar-14876149",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "dbc2ea291d99bd5c",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Sachin Anklekar: Lead - Artificial Intelligence - Credit Risk Analytics and Innovation (VP)",
+      "quote": "Lead - Artificial Intelligence - Credit Risk Analytics and Innovation (VP)",
+      "url": "https://www.linkedin.com/in/sachin-anklekar-09a69950",
+      "tier": 2,
+      "days_before_conversion": 274,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "818ef52126c573e5",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Shankar Gouda: Vertical Head - Data Engineering",
+      "quote": "Vertical Head - Data Engineering",
+      "url": "https://www.linkedin.com/in/shankar-gouda-37448a82",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "15dea36b45b082c6",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Rupin Desai: Unit Head - GenAI Validation",
+      "quote": "Unit Head - GenAI Validation",
+      "url": "https://www.linkedin.com/in/rupin-desai",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "614a2b477d4b95a0",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Aditya Devadiga: Asst. Vice President - Infrastucture Finance Group",
+      "quote": "Asst. Vice President - Infrastucture Finance Group",
+      "url": "https://www.linkedin.com/in/aditya-devadiga-18326717b",
+      "tier": 2,
+      "days_before_conversion": 62,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "c5c0324c117d09d9",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Keshav Kashyap: Assistant Vice President - DevOps",
+      "quote": "Assistant Vice President - DevOps",
+      "url": "https://www.linkedin.com/in/kkashyap1707",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "33e72e0680e37484",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Sudhir Kumar Yadav: Assistant Vice President - Lead Data Engineer",
+      "quote": "Assistant Vice President - Lead Data Engineer",
+      "url": "https://www.linkedin.com/in/sudkyadav",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "e5efa80677ceefbf",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Sathishkannan Ramasamy: Deputy Vice President \u2013 IT | NoSQL, RDBMS & Distributed Systems Specialist | Cloud & Data Platforms",
+      "quote": "Deputy Vice President \u2013 IT | NoSQL, RDBMS & Distributed Systems Specialist | Cloud & Data Platforms",
+      "url": "https://www.linkedin.com/in/sathishkannan-ramasamy-7782ab17",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "594ee8fab7b2f5e2",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Vaibhav Billoray: Assistant Vice President Technology",
+      "quote": "Assistant Vice President Technology",
+      "url": "https://www.linkedin.com/in/vaibhav-billoray-16649534",
+      "tier": 2,
+      "days_before_conversion": 62,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "c256505b13ce5d32",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Mukesh Kumaar Raut: Vice President & Unit Head CAD",
+      "quote": "Vice President & Unit Head CAD",
+      "url": "https://www.linkedin.com/in/mukesh-kumaar-raut-0a942854",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "CAD Design & Technical Drafting"
+      }
+    },
+    {
+      "id": "dff12008dd3832f8",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-09-09",
+      "title": "Job post: Data Engineer",
+      "quote": "Mastery in Big Data Solutions like Apache Spark, Apache Flink, Google Dataproc, NoSQL Cassandra/Mongo, and BigQuery.",
+      "url": "https://in.linkedin.com/jobs/view/data-engineer-at-hdfc-bank-4019729645",
+      "tier": 1,
+      "days_before_conversion": 357,
+      "meta": {
+        "keyword": "BigQuery"
+      }
+    },
+    {
+      "id": "662c1668e263b263",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-09-10",
+      "title": "Job post: Lead Site Reliability Engineer- Bangalore",
+      "quote": "\u25cf Lead a team of SRE engineers",
+      "url": "https://in.linkedin.com/jobs/view/lead-site-reliability-engineer-bangalore-at-hdfc-bank-4020372055",
+      "tier": 1,
+      "days_before_conversion": 356,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "b6c97d2daa2d7085",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-09-11",
+      "title": "Job post: Business Analyst- Audit Automation",
+      "quote": "Experience in industry leading GRC systems such as SaS Institute, RSA-Archer, ServiceNow, MetricStream, etc..",
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-audit-automation-at-hdfc-bank-4021180566",
+      "tier": 1,
+      "days_before_conversion": 355,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "d99e44f8e56f28f2",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "security_backlog",
+      "source": "jobs",
+      "date": "2024-09-13",
+      "title": "Job post: Software Engineer - Flutter",
+      "quote": "Code Quality Tools: SonarQube..",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-flutter-at-hdfc-bank-4023309292",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "SonarQube"
+      }
+    },
+    {
+      "id": "fafa3c55b152dbb8",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-09-13",
+      "title": "Job post: Software Engineer - Flutter",
+      "quote": "Code Versioning tools: Git, Github, Bitbucket..",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-flutter-at-hdfc-bank-4023309292",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "57a9467edb1920ba",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2024-10-01",
+      "title": "Job post: Unit Head - RLO - TDS/Pension/PIS - Operations",
+      "quote": "\u00b7 Ensure Compliance to Process / Policy guidelines related to TDS/TCS/SFT- Form61A/Form 61/ /RBI DEAF/NPS and other regulatory processes.",
+      "url": "https://in.linkedin.com/jobs/view/unit-head-rlo-tds-pension-pis-operations-at-hdfc-bank-4037742786",
+      "tier": 1,
+      "days_before_conversion": 335,
+      "meta": {
+        "keyword": "TCS"
+      }
+    },
+    {
+      "id": "ac16f6d1ffce68b2",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "security_backlog",
+      "source": "jobs",
+      "date": "2024-10-11",
+      "title": "Job post: Software Engineer -\u00a0Flutter",
+      "quote": "Code Quality Tools: SonarQube..",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%C2%A0flutter-at-hdfc-bank-4045530271",
+      "tier": 1,
+      "days_before_conversion": 325,
+      "meta": {
+        "keyword": "SonarQube"
+      }
+    },
+    {
+      "id": "86bb5e9f03541c80",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-10-11",
+      "title": "Job post: Software Engineer -\u00a0Flutter",
+      "quote": "Code Versioning tools: Git, Github, Bitbucket..",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%C2%A0flutter-at-hdfc-bank-4045530271",
+      "tier": 1,
+      "days_before_conversion": 325,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "5542fcaa882382d7",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-10-16",
+      "title": "Job post: Data Engineer - Credit Analytics",
+      "quote": "Creation and support of real-time data pipelines built on AWS technologies (such as EMR, Glue, Kinesis, Redshift/Postgres and Athena) and Azure technologies (such as data bricks, ADF...etc).",
+      "url": "https://in.linkedin.com/jobs/view/data-engineer-credit-analytics-at-hdfc-bank-4049523134",
+      "tier": 1,
+      "days_before_conversion": 320,
+      "meta": {
+        "keyword": "Redshift"
+      }
+    },
+    {
+      "id": "90a99198580b1598",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-11-13",
+      "title": "Job post: Portfolio Risk Manager - Home Loans",
+      "quote": "\u00b7 Knowledge of various data and productivity tools like SAS, SQL, python, MS office etc.",
+      "url": "https://in.linkedin.com/jobs/view/portfolio-risk-manager-home-loans-at-hdfc-bank-4073726660",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "c6de29bdb6f281c6",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-07",
+      "title": "employee post by Pushpendra Kumar Mishra (Manager - Senior Internal Auditor | Digital Audit & Risk Automation)",
+      "quote": "\ud83c\udfc6 Topping the list is IRFC (Indian Railway Finance Corporation) with an astounding \u20b9488,834 Cr AUM \u2013 a government-owned NBFC that doesn\u2019t serve retail clients, yet leads with a focused mandate: financing the growth and modernization of Indian Railways \ud83d\ude84.",
+      "url": "https://www.linkedin.com/posts/pushpendra-kumar-mishra-195b4a111_nbfc-bfsi-indianeconomy-activity-7342454887772733440-mKxm",
+      "tier": 1,
+      "days_before_conversion": 25,
+      "meta": {
+        "reactions": 1135
+      }
+    },
+    {
+      "id": "57bba0ae41d568d3",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by HITESH KUMAR (Data Scientist - Digital Banking - Digital Experience Analytics)",
+      "quote": "Hdfc Bank is looking for  junior Data Scientist with skills in Python, Sql , Data Science and basic GenAI.",
+      "url": "https://www.linkedin.com/posts/hitesh-kumar-716a7016a_datascience-hiring-machinelearning-activity-7338906330914512896-A7mN",
+      "tier": 1,
+      "days_before_conversion": 30,
+      "meta": {
+        "reactions": 747
+      }
+    },
+    {
+      "id": "0ee21dca4a2229c1",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Dipesh Patel (Deputy Vice President - Unit Head - Cloud Network & Security Engineering)",
+      "quote": "#NextCSO #NextCSOAwards2024 #CSOAwards #CyberSecurityLeaders #CISO #FutureCSO #NextGenCISO #TechLeaders #CyberSecurity #Next100FutureCIO #FutureCIOIndia #CIO #Next1002024 #CIOandLeader #AISecurityGovernance #AIRiskManagement #AIGovernance #AICompliance #AIGuardRails #ITNEXT #CloudAdoption #GenAI #MultiCloud #AWS #GCP #Azure #TechLeadership #HDFCBANK #CloudSecurity #CloudIAM #PaloAlto #F5 #Zscaler #CNAPP",
+      "url": "https://www.linkedin.com/posts/deepeshp1981_nextcso-infosec-cloudsecurity-activity-7276451364371652608-rk_V",
+      "tier": 1,
+      "days_before_conversion": 30,
+      "meta": {
+        "reactions": 438
+      }
+    },
+    {
+      "id": "147462e6584e0c5a",
+      "slug": "ctrl-hdfc-bank-in",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-12-13",
+      "title": "Rishav Kumar Mishra (Artificial Intelligence Engineer) mentions Devin",
+      "quote": "\ud83d\udd39 AI-generated software development (ChatDev, Devin variants)",
+      "url": "https://www.linkedin.com/posts/rishavkumarmishra_30daysaiinaction-30daysaiinaction-genai-activity-7399097185717379072-268p",
+      "tier": 1,
+      "days_before_conversion": -103,
+      "meta": {}
+    }
+  ],
+  "credits": 6.9,
+  "errors": [
+    "filings: EDGAR match 'bank of america corp /de/' does not look like HDFC Bank; skipped"
+  ],
+  "built_at": "2026-10-10"
+}

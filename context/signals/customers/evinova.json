@@ -1,0 +1,679 @@
+{
+  "slug": "evinova",
+  "name": "Evinova (AstraZeneca)",
+  "domain": "evinova.com",
+  "industry": "health tech",
+  "industry_crustdata": "Software Development",
+  "employee_range": "201-500",
+  "company_id": 1930052,
+  "conversion_date": "2026-02-01",
+  "window_start": "2025-02-01",
+  "devin_first_mention": "2025-08-05",
+  "events": [
+    {
+      "id": "6f173732ffced7e5",
+      "slug": "evinova",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 346 -> 405 (+17.1%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 17.1
+      }
+    },
+    {
+      "id": "147d8535db5183a8",
+      "slug": "evinova",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 93 -> 132 (+41.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Engineering",
+        "pct": 41.9
+      }
+    },
+    {
+      "id": "ebc95a4e57dace77",
+      "slug": "evinova",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 25 -> 35 (+40.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 40.0
+      }
+    },
+    {
+      "id": "64684a83228b8732",
+      "slug": "evinova",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Sasha Manohar: Product Director - AI Authoring",
+      "quote": "Product Director - AI Authoring",
+      "url": "https://www.linkedin.com/in/sasha-manohar",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "ddf95961e68617c8",
+      "slug": "evinova",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Francesco Multari: Director of Applied AI and ML",
+      "quote": "Director of Applied AI and ML",
+      "url": "https://www.linkedin.com/in/francesco-multari",
+      "tier": 2,
+      "days_before_conversion": 245,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "26070522fb53f38c",
+      "slug": "evinova",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Safiyah I.: Director, Technical Startup and Delivery",
+      "quote": "Director, Technical Startup and Delivery",
+      "url": "https://www.linkedin.com/in/safiyah-i",
+      "tier": 2,
+      "days_before_conversion": 184,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "e4b65f75b250df21",
+      "slug": "evinova",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Pietro Rustici: Director of Applied AI & ML",
+      "quote": "Director of Applied AI & ML",
+      "url": "https://www.linkedin.com/in/prustici",
+      "tier": 2,
+      "days_before_conversion": 215,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "59d24e3fc0cadfa9",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-03-18",
+      "title": "Job post: Associate Director of Data Science \u2013 Agentic AI",
+      "quote": "Associate Director of Data Science \u2013 Agentic AI",
+      "url": "https://www.linkedin.com/jobs/view/4188416225",
+      "tier": 1,
+      "days_before_conversion": 320,
+      "meta": {
+        "keyword": "agentic"
+      }
+    },
+    {
+      "id": "ade0c2c432e9b4bc",
+      "slug": "evinova",
+      "cls": "applied_ai_team",
+      "source": "jobs",
+      "date": "2025-05-27",
+      "title": "Job post: Senior Director, AI Engineering",
+      "quote": "Senior Director, AI Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4235612413",
+      "tier": 1,
+      "days_before_conversion": 250,
+      "meta": {
+        "keyword": "AI Engineering"
+      }
+    },
+    {
+      "id": "a4a8d32b9bf1e452",
+      "slug": "evinova",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-07-04",
+      "title": "Job post: Technical Test Lead Evinova",
+      "quote": "Are you a technically skilled test automation expert ready to lead quality initiatives at the cutting edge of healthcare technology?",
+      "url": "https://www.linkedin.com/jobs/view/4260915412",
+      "tier": 1,
+      "days_before_conversion": 212,
+      "meta": {
+        "keyword": "test automation"
+      }
+    },
+    {
+      "id": "72fe3acd3ab32776",
+      "slug": "evinova",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-07-04",
+      "title": "Job post: Technical Test Lead Evinova",
+      "quote": "reproducibility, and proper documentationIntegrate automated tests into CI/CD pipelines (e.g., GitHub Actions, GitLab CI, Jenkins)Collaborate with developers, DevOps, and product teams to define test strategies and embed quality across the SDLCProvide technical mentorship to test engineers, fostering a culture of automation and continuous improvementSupport validation testing, exploratory testing, and release readiness effortsMaintain comprehensive test documentation and contribute to audit readiness",
+      "url": "https://www.linkedin.com/jobs/view/4260915412",
+      "tier": 1,
+      "days_before_conversion": 212,
+      "meta": {
+        "keyword": "GitLab"
+      }
+    },
+    {
+      "id": "532ca5b0985b61b7",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-15",
+      "title": "company page post by Evinova ()",
+      "quote": "At Evinova, we\u2019re already putting this into action with our customers by accelerating clinical document development with AI, digitizing legacy data using AI agents to empower downstream automation, and helping sponsors go from study design to patient faster.",
+      "url": "https://www.linkedin.com/posts/evinova_aiinpharma-clinicalinnovation-digitaltransformation-activity-7399042928977027072-xbGQ",
+      "tier": 1,
+      "days_before_conversion": 48,
+      "meta": {
+        "reactions": 85
+      }
+    },
+    {
+      "id": "a2155ca1cf819c20",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-17",
+      "title": "employee post by Cristina Ortega Duran (President/ CEO)",
+      "quote": "By harnessing AI agents, we\u2019re supercharging life sciences processes.",
+      "url": "https://www.linkedin.com/posts/cristina-ortega-duran-1693a718_evinova-agenticai-clinicaldevelopment-ugcPost-7375799336963837952-xuoE",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "reactions": 408
+      }
+    },
+    {
+      "id": "11a4cb13c779cd30",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-15",
+      "title": "employee post by Sean Connolly (Vice President - Chief Product and Technology Officer)",
+      "quote": "Just 2 years since we began our journey, we\u2019ve seen 200% growth of our Unified Trials Solution and we officially launched two new AI-native products, Study Document Assistant and Study Designer, with our highest-ever CSAT (Customer Satisfaction) and UMUX (Usability Metric for User Experience) scores.",
+      "url": "https://www.linkedin.com/posts/sean--connolly_digitalhealth-clinicaltrials-ai-ugcPost-7408931457705988097-aOn6",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "reactions": 175
+      }
+    },
+    {
+      "id": "5b0ab4637a300981",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Gillian Bowden MBA (Chief Commercial & Customer Delivery Officer)",
+      "quote": "Our AI agents are LIVE \ud83d\ude4c\ud83d\ude4c\ud83d\ude4cin over 15 studies across oncology, respiratory and immunology!!",
+      "url": "https://www.linkedin.com/posts/gillian-bowden-mba-541b6b4_dpharm2025-artificialintelligence-clinicalresearch-activity-7369048842631139331-hexP",
+      "tier": 1,
+      "days_before_conversion": 138,
+      "meta": {
+        "reactions": 106
+      }
+    },
+    {
+      "id": "0f599e98aa5b7e27",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Ruud Kalis (Head of Engineering - Unified Trial Solution)",
+      "quote": "Great read on opportunities and challenges with agentic AI for software development:",
+      "url": "https://www.linkedin.com/posts/ruudkalis_great-read-on-opportunities-and-challenges-activity-7320709385595330560-iHfW",
+      "tier": 1,
+      "days_before_conversion": 174,
+      "meta": {
+        "reactions": 42
+      }
+    },
+    {
+      "id": "fbb3f82095ec2ea7",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Ali Soltani Tehrani (Director of Applied AI and ML)",
+      "quote": "Interested in doing some pretty cool agentic AI projects in the healthcare space?",
+      "url": "https://www.linkedin.com/posts/soltanitehrani_interested-in-doing-some-pretty-cool-agentic-activity-7339239621622456321-4e63",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 34
+      }
+    },
+    {
+      "id": "62c269ddb5465888",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-02",
+      "title": "employee post by Niccol\u00f2 Bulgarini, PhD (Senior Director Data Science and AI)",
+      "quote": "- Proficiency in applied ML & Generative AI",
+      "url": "https://www.linkedin.com/posts/nbulgarini_ai-healthcareinnovation-hiring-activity-7374000307875418112-VAbY",
+      "tier": 1,
+      "days_before_conversion": 122,
+      "meta": {
+        "reactions": 34
+      }
+    },
+    {
+      "id": "db6b772860551e29",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-08",
+      "title": "employee post by Gillian Bowden MBA (Chief Commercial & Customer Delivery Officer)",
+      "quote": "The team at Evinova are delighted to partner and support Harbour BioMeds growing pipeline and leveraging our agentic platform!",
+      "url": "https://www.linkedin.com/posts/gillian-bowden-mba-541b6b4_ai-biologics-drugdiscovery-activity-7392597076284502017-6nY7",
+      "tier": 1,
+      "days_before_conversion": 55,
+      "meta": {
+        "reactions": 24
+      }
+    },
+    {
+      "id": "b42a47d477ae540a",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-12",
+      "title": "employee post by Jeyanthi T. (Director of AI/ML Cloud Engineering)",
+      "quote": "This article explores that transformation\u2014and how  tools like LangGraph, Strands, and AgentCore are enabling the rise of Agentic AI.",
+      "url": "https://www.linkedin.com/posts/ugcPost-7359574310006464512-QePz",
+      "tier": 1,
+      "days_before_conversion": 142,
+      "meta": {
+        "reactions": 21
+      }
+    },
+    {
+      "id": "6fdc77b4bb563b89",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Maria Gomez Moriano (Director Data Privacy & Governance)",
+      "quote": "Sharing today my thoughts about how to pragmatically translate what I am reading these days about AI Agents governance into a pragmatic approach.",
+      "url": "https://www.linkedin.com/posts/mgmoriano_sharing-today-my-thoughts-about-how-to-pragmatically-activity-7322563809745813504-SKXA",
+      "tier": 1,
+      "days_before_conversion": 189,
+      "meta": {
+        "reactions": 10
+      }
+    },
+    {
+      "id": "efeb29932916881d",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-08",
+      "title": "employee post by Nate Zhang (General Manager, China)",
+      "quote": "I\u2019m thrilled to see our Agentic AI\u2013native platform helping pharma, biotech, and CRO teams move faster and smarter\u2014with compliance and quality built in.",
+      "url": "https://www.linkedin.com/posts/nate-zhang_evinova-agenticai-clinicaldevelopment-activity-7375949105501519872-1Smi",
+      "tier": 1,
+      "days_before_conversion": 116,
+      "meta": {
+        "reactions": 8
+      }
+    },
+    {
+      "id": "d4029e7f2bc53b03",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Maria Gomez Moriano (Director Data Privacy & Governance)",
+      "quote": "Last week, the European Commission announced a blanket ban on AI agents joining its virtual meetings.",
+      "url": "https://www.linkedin.com/posts/mgmoriano_eu-bans-the-bots-commission-bars-ai-agents-activity-7322361315165908992-kEVZ",
+      "tier": 1,
+      "days_before_conversion": 189,
+      "meta": {
+        "reactions": 6
+      }
+    },
+    {
+      "id": "b591342fc5945896",
+      "slug": "evinova",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Jill Flanagan (Director of Data Engineering & Integrations)",
+      "quote": "I am hiring for a Senior Data Architect on the Evinova Platform Engineering team.",
+      "url": "https://www.linkedin.com/posts/jill-flanagan_senior-data-architect-evinova-activity-7300995951165349888-65vS",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "3e9aad6de0f08aeb",
+      "slug": "evinova",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-05",
+      "title": "Stefan Mans. (Design Lead, Study Designer) mentions Devin",
+      "quote": "\ud83d\udc49 Esempi: tool come Devin o ElevenLabs.",
+      "url": "https://www.linkedin.com/posts/stefanmanastirliu_prodottidigitali-activity-7288131811308658688-VdPJ",
+      "tier": 1,
+      "days_before_conversion": 180,
+      "meta": {}
+    },
+    {
+      "id": "510491e32e50aa58",
+      "slug": "evinova",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-05-10",
+      "title": "Sean Connolly (Vice President - Chief Product and Technology Officer) mentions Devin",
+      "quote": "Check out our case study with Cognition on what this means in practice using Devin \u2014 8x faster GxP documentation, two-thirds of clear-cut bugs resolved autonomously, migrations measured in days instead of weeks.",
+      "url": "https://www.linkedin.com/posts/sean--connolly_customers-evinova-activity-7457420277321195520-TleH",
+      "tier": 1,
+      "days_before_conversion": -98,
+      "meta": {}
+    },
+    {
+      "id": "cd408e10694cd2b7",
+      "slug": "evinova",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "The way Devin approached the problem and was able to iterate on its solution until it resolved the problem was ultimately why we decided to go with this tool.",
+      "url": "https://devin.ai/customers/evinova",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "111054e59cbe736c",
+      "slug": "evinova",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: GxP documentation (User Requirement Specifications and Disaster Recovery Plans)",
+      "quote": null,
+      "url": "https://devin.ai/customers/evinova",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5cb75a6628ad671e",
+      "slug": "evinova",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Automated bug triage and resolution via AutoFixer playbook",
+      "quote": null,
+      "url": "https://devin.ai/customers/evinova",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2499eedbd2300eec",
+      "slug": "evinova",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Tech stack migration to TypeScript/Next.js",
+      "quote": null,
+      "url": "https://devin.ai/customers/evinova",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4e11f5a127835265",
+      "slug": "evinova",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Test automation (Playwright and Cucumber BDD)",
+      "quote": null,
+      "url": "https://devin.ai/customers/evinova",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Adeeb M.",
+      "title": "Head of Cybersecurity (CISO)",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-03-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/adeebmahmood"
+    },
+    {
+      "name": "Francesco Multari",
+      "title": "Director of Applied AI and ML",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/francesco-multari"
+    },
+    {
+      "name": "Pietro Rustici",
+      "title": "Director of Applied AI & ML",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/prustici"
+    },
+    {
+      "name": "Zeal S.",
+      "title": "Director - Cybersecurity Assurance",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-07-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/zealsomani"
+    },
+    {
+      "name": "Sean Connolly",
+      "title": "Vice President - Chief Product and Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Product Management Technical",
+      "start_date": "2023-11-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/sean--connolly"
+    },
+    {
+      "name": "Sasha Manohar",
+      "title": "Product Director - AI Authoring",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/sasha-manohar"
+    },
+    {
+      "name": "Pablo Esteban Avil\u00e9s Mena",
+      "title": "Associate Director, Enterprise IT Service Lead",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/pabloavilesm"
+    },
+    {
+      "name": "Peter N.",
+      "title": "Senior Director, Futures & AI/ML Operations",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/peternellius"
+    },
+    {
+      "name": "Safiyah I.",
+      "title": "Director, Technical Startup and Delivery",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/safiyah-i"
+    },
+    {
+      "name": "Elizabeth Roche",
+      "title": "Sr. Director of Design Research and Human Factors",
+      "seniority": "Director",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.33,
+      "url": "https://www.linkedin.com/in/elizabethroche"
+    },
+    {
+      "name": "Gillian Bowden",
+      "title": "Chief Commercial & Customer Delivery Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/gillian-bowden-mba-541b6b4"
+    },
+    {
+      "name": "Cristina Ortega Duran",
+      "title": "President/ CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-12-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/cristina-ortega-duran-1693a718"
+    },
+    {
+      "name": "Matthew Bonam",
+      "title": "VP, Digital Health, Evinova",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/matthew-bonam-88584620"
+    },
+    {
+      "name": "Kathryn Cookson",
+      "title": "PA to COO CFO and Chief of Design at Evinova",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-11-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/kathryn-cookson-9a86b682"
+    },
+    {
+      "name": "Paul O'Malley",
+      "title": "Chief Financial Officer & Interim Chief Strategy Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-07-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/paulgerardomalley"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Lead, Future Product Discovery and AI initiatives"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "GxP documentation (User Requirement Specifications and Disaster Recovery Plans)",
+      "Automated bug triage and resolution via AutoFixer playbook",
+      "Tech stack migration to TypeScript/Next.js",
+      "Test automation (Playwright and Cucumber BDD)"
+    ],
+    "pains_before": [
+      "Regulatory documents typically required 35 to 40 hours of cross-functional coordination across engineering, product, and QA",
+      "A single component migration historically required about five days of focused engineering time",
+      "Near-complete test automation coverage was projected to take two to three quarters"
+    ],
+    "outcomes": [
+      "8x faster GxP documentation",
+      "3x faster code migrations",
+      "66% of clear-cut bugs fixed autonomously",
+      "2\u20133x faster test-writing",
+      "Test automation timeline compressed from quarters to weeks",
+      "AutoFixer attempted 79 bugs in 22 days, merging clean fixes for half"
+    ],
+    "why_quotes": [
+      "The way Devin approached the problem and was able to iterate on its solution until it resolved the problem was ultimately why we decided to go with this tool."
+    ],
+    "prior_tools_tried": [
+      "Other leading AI coding tools (unnamed), evaluated against real engineering challenges; only Devin completed a complex task with third-party library dependencies"
+    ],
+    "stated_timeline": "Test automation coverage projected at two to three quarters before Devin; now looking at weeks",
+    "url": "https://devin.ai/customers/evinova"
+  },
+  "narrative": {
+    "why_they_bought": "Evinova sells an agentic-AI-native clinical trial platform [a2155ca1cf819c20][5b0ab4637a300981]. Engineering grew 93 to 132 [147d8535db5183a8] while a GxP-regulated shop faced heavy documentation and QA load: 35-40h per regulatory document, and two to three quarters projected for test automation coverage, consistent with a test-lead hire focused on CI/CD and audit readiness [a4a8d32b9bf1e452][72fe3acd3ab32776]. Leadership was already reading about agentic coding [0f599e98aa5b7e27]. Per the case study, Devin won a bake-off against unnamed AI coding tools by iterating until a complex dependency-heavy task was solved [cd408e10694cd2b7]. Stated uses were GxP docs, bug autofix, migration, and tests [111054e59cbe736c][5cb75a6628ad671e]. Most pre-purchase signals are generic AI branding, so causal evidence is thin.",
+    "top_signal_event_ids": [
+      "cd408e10694cd2b7",
+      "a4a8d32b9bf1e452",
+      "72fe3acd3ab32776",
+      "147d8535db5183a8",
+      "0f599e98aa5b7e27",
+      "111054e59cbe736c",
+      "5cb75a6628ad671e",
+      "11a4cb13c779cd30"
+    ],
+    "buying_center_pattern": "The case study names the Lead, Future Product Discovery and AI initiatives as champion. The economic buyer is not stated in the case study. The VP / Chief Product and Technology Officer is the inferred economic buyer: he publicly promoted the results afterwards [510491e32e50aa58] and had earlier touted AI-native products [11a4cb13c779cd30]. The Head of Engineering (Unified Trial Solution) shows interest in agentic coding [0f599e98aa5b7e27], but no role in the deal is evidenced. The model flags the Directors of Applied AI & ML as likely champions, but this is inferred. The CISO and the Director of Cybersecurity Assurance are modelled as potential blockers. In a GxP setting, the Director of Data Privacy & Governance (AI-agent governance posts [6fdc77b4bb563b89]) is also likely gating. No evidence of actual blocking exists.",
+    "approach_order": [
+      "Lead, Future Product Discovery / AI initiatives (innovation lead running tool bake-offs)",
+      "Head of Engineering / Technical Test Lead (owners of test and migration backlog)",
+      "VP Chief Product and Technology Officer (economic buyer)",
+      "Director Data Privacy & Governance and CISO / Cybersecurity Assurance (GxP, security clearance)"
+    ],
+    "lookalike_hint": "Lookalikes would be regulated health-tech or pharma-spinout companies that market an 'agentic AI' product externally. Before buying, they would likely show three things. First, rapid engineering headcount growth (~40%). Second, job posts for test automation and validation leads mentioning CI/CD and audit readiness. Third, governance staff writing about AI-agent controls. Expect a hands-on bake-off of AI coding tools on real dependency-heavy tasks. Expect the wedge to be compliance documentation (URS/DR plans) and test backlog rather than greenfield coding."
+  },
+  "credits": 1.0,
+  "errors": []
+}

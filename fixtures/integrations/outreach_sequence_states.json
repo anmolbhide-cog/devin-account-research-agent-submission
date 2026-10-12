@@ -1,0 +1,101 @@
+{
+  "data": [
+    {
+      "type": "sequenceState",
+      "id": 9911,
+      "attributes": {
+        "state": "active",
+        "stateChangedAt": "2026-10-02T09:00:00.000Z",
+        "activeAt": "2026-10-02T09:00:00.000Z",
+        "createdAt": "2026-10-02T08:59:00.000Z",
+        "updatedAt": "2026-10-06T09:00:00.000Z",
+        "deliverCount": 2,
+        "openCount": 1,
+        "replyCount": 0,
+        "repliedAt": null
+      },
+      "relationships": {
+        "sequence": {
+          "data": {
+            "type": "sequence",
+            "id": 41
+          }
+        },
+        "prospect": {
+          "data": {
+            "type": "prospect",
+            "id": 778
+          }
+        },
+        "mailbox": {
+          "data": {
+            "type": "mailbox",
+            "id": 5
+          }
+        },
+        "creator": {
+          "data": {
+            "type": "user",
+            "id": 9
+          }
+        }
+      }
+    },
+    {
+      "type": "sequenceState",
+      "id": 9912,
+      "attributes": {
+        "state": "finished",
+        "stateChangedAt": "2026-07-01T09:00:00.000Z",
+        "activeAt": "2026-06-01T09:00:00.000Z",
+        "createdAt": "2026-06-01T09:00:00.000Z",
+        "updatedAt": "2026-07-01T09:00:00.000Z"
+      },
+      "relationships": {
+        "sequence": {
+          "data": {
+            "type": "sequence",
+            "id": 12
+          }
+        },
+        "prospect": {
+          "data": {
+            "type": "prospect",
+            "id": 778
+          }
+        },
+        "mailbox": {
+          "data": {
+            "type": "mailbox",
+            "id": 5
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "sequence",
+      "id": 41,
+      "attributes": {
+        "name": "Q4 DevEx Leaders",
+        "enabled": true
+      }
+    },
+    {
+      "type": "sequence",
+      "id": 12,
+      "attributes": {
+        "name": "Summer nurture"
+      }
+    },
+    {
+      "type": "mailbox",
+      "id": 5,
+      "attributes": {
+        "email": "sam.patel@cognition.com"
+      }
+    }
+  ],
+  "links": {}
+}

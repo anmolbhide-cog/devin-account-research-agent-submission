@@ -1,0 +1,330 @@
+[
+ {
+  "id": 17,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:25+00:00",
+  "stage": "resolve",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 26,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:35+00:00",
+  "stage": "resolve",
+  "kind": "info",
+  "detail": "Walmart (walmart.com) crustdata_id=681009 conf=0.95"
+ },
+ {
+  "id": 27,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:35+00:00",
+  "stage": "resolve",
+  "kind": "done",
+  "detail": "{\"seconds\": 9.1, \"cost\": {\"crustdata_credits\": 4.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 2, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 28,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:35+00:00",
+  "stage": "company",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 29,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:35+00:00",
+  "stage": "org",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 30,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:35+00:00",
+  "stage": "sumble",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 31,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:46+00:00",
+  "stage": "sumble",
+  "kind": "info",
+  "detail": "{\"facts\": 12, \"sumble_credits\": 140.0, \"credits_remaining\": 46, \"gated\": {}}"
+ },
+ {
+  "id": 32,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:24:46+00:00",
+  "stage": "sumble",
+  "kind": "done",
+  "detail": "{\"seconds\": 11.6, \"cost\": {\"crustdata_credits\": 10.08, \"anthropic_usd\": 0.00154, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 8, \"cache_hits\": 3}, \"counts\": {\"facts\": 12}}"
+ },
+ {
+  "id": 34,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:25:23+00:00",
+  "stage": "company",
+  "kind": "done",
+  "detail": "{\"seconds\": 48.6, \"cost\": {\"crustdata_credits\": 10.74, \"anthropic_usd\": 0.06977, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 21, \"cache_hits\": 5}, \"counts\": {\"facts\": 31}}"
+ },
+ {
+  "id": 37,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:27:19+00:00",
+  "stage": "org",
+  "kind": "done",
+  "detail": "{\"seconds\": 164.9, \"cost\": {\"crustdata_credits\": 242.73, \"anthropic_usd\": 0.07123, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 57, \"cache_hits\": 6}, \"counts\": {\"contacts\": 191}}"
+ },
+ {
+  "id": 38,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:27:19+00:00",
+  "stage": "signals",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 51,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:04+00:00",
+  "stage": "signals",
+  "kind": "done",
+  "detail": "{\"seconds\": 224.4, \"cost\": {\"crustdata_credits\": 35.8, \"anthropic_usd\": 0.35957, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 60, \"cache_hits\": 9}, \"counts\": {\"signals\": 12}}"
+ },
+ {
+  "id": 52,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:04+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 53,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:04+00:00",
+  "stage": "warm_paths",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 54,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:04+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 1}, \"counts\": {\"touches\": 191}}"
+ },
+ {
+  "id": 55,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "warm_paths",
+  "kind": "done",
+  "detail": "{\"seconds\": 46.9, \"cost\": {\"crustdata_credits\": 134.33, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 14, \"cache_hits\": 28}, \"counts\": {\"warm_paths\": 160, \"relationships\": 4667}}"
+ },
+ {
+  "id": 56,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 57,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.0, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 58,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 59,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 60,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:31:51+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"touches\": 191}}"
+ },
+ {
+  "id": 63,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:33:54+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Sonia Wadhawan: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 65,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:34:02+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Justin Hunthrop: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 66,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:34:20+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Aniket P Athawale: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 67,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:24+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Anantha Raman: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 68,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Amol Neurgaonkar: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 69,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 274.3, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 2.76761, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 72, \"cache_hits\": 0}, \"counts\": {\"drafts\": 35}}"
+ },
+ {
+  "id": 70,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 71,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 72,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 73,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.2, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 74,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:36:25+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 85,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:38:41+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Sonia Wadhawan: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 86,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:38:47+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Aniket P Athawale: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 87,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:39:14+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Justin Hunthrop: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 90,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:40:46+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Amol Neurgaonkar: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 92,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:41:03+00:00",
+  "stage": "draft",
+  "kind": "info",
+  "detail": "Anantha Raman: 7 drafts, 7 passed checks"
+ },
+ {
+  "id": 93,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:41:03+00:00",
+  "stage": "draft",
+  "kind": "done",
+  "detail": "{\"seconds\": 277.5, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 2.7749, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 72, \"cache_hits\": 0}, \"counts\": {\"drafts\": 35}}"
+ },
+ {
+  "id": 94,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:41:03+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 95,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:41:03+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.2, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 96,
+  "run_id": "bcd1573a3c8c2963",
+  "at": "2026-10-10T20:41:03+00:00",
+  "stage": "run",
+  "kind": "done",
+  "detail": "{\"crustdata_credits\": 416.86, \"anthropic_usd\": 5.97332, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 277, \"cache_hits\": 43}"
+ }
+]

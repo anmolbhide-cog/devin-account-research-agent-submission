@@ -1,0 +1,444 @@
+group: automotive_and_mobility
+description: OEMs, EV makers, mobility and rental. Software sits beside vehicle engineering, so the Devin buyer is the cloud/platform/SRE/DevEx
+  leader or the vehicle-software org, signed by the CTO, CIO or Chief Software Officer. Functional safety, vehicle cybersecurity
+  and procurement are the gates.
+generated_at: '2026-10-10T20:56:32+00:00'
+n_customers: 3
+n_synthetic_deals: 3
+weighted_sources: 4.5
+confidence: medium
+confidence_rule: weighted sources = real customers + 0.5 x synthetic deals; low < 3, medium 3-5, high > 5
+examples:
+- hertz
+- mercedes
+- rvtech
+synthetic_examples:
+- SYN-AUTO-001
+- SYN-AUTO-002
+- SYN-AUTO-003
+champion:
+- title: VP / Head of Engineering
+  pattern: (vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head
+    of (software|technology)
+  support: 3.0
+  weight: 1.0
+  n_real: 3
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - hertz
+  - mercedes
+  - rvtech
+- title: Engineers on the pilot team
+  pattern: (software|frontend|backend|staff|senior|principal|full[- ]stack) (engineer|developer)
+  support: 2.0
+  weight: 0.67
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - hertz
+  - rvtech
+- title: Architecture lead
+  pattern: architect
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - mercedes
+- title: CTO as hands-on champion (smaller org)
+  pattern: \bcto\b|chief technology officer
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - rvtech
+- title: Dynamics and propulsion controls team lead
+  pattern: dynamics.*propulsion.*controls.*team
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - rvtech
+- title: Engineering Manager, Vehicle Access team
+  pattern: engineering.*vehicle.*access.*team
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - rvtech
+- title: Head of Engineering Platforms
+  pattern: engineering platforms?|platform engineering|platforms? (and|&) (infrastructure|tools)|technology platforms
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - hertz
+- title: VP of Infotainment & Connectivity
+  pattern: infotainment.*connectivity
+  support: 1.0
+  weight: 0.33
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  examples:
+  - rvtech
+- title: VP/SVP Cloud Platform, SRE and Developer Experience
+  pattern: cloud (transformation|platform|engineering|infrastructure)|site reliability|\bsre\b|developer experience|\bdevex\b|\bdevops\b
+  support: 1.0
+  weight: 0.33
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-AUTO-001
+  - synthetic:SYN-AUTO-003
+- title: Vehicle Software / Software-Defined Vehicle leader
+  pattern: vehicle software|software[- ]defined vehicle|\bsdv\b|connected (car|vehicle)
+  support: 0.5
+  weight: 0.17
+  n_real: 0
+  n_synthetic: 1
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-AUTO-002
+economic_buyer:
+- title: CIO
+  pattern: chief information officer|\bcio\b
+  support: 3.5
+  weight: 1.0
+  n_real: 3
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - hertz
+  - mercedes
+  - rvtech
+  - synthetic:SYN-AUTO-003
+- title: CTO
+  pattern: chief technology officer|\bcto\b
+  support: 1.5
+  weight: 0.43
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - case_study
+  - narrative
+  - synthetic
+  examples:
+  - rvtech
+  - synthetic:SYN-AUTO-001
+- title: Chief Software / Digital / Data Officer
+  pattern: chief (software|digital|data|product and technology) (and \w+ )?officer|\bcdo\b|\bcdio\b|\bcso\b
+  support: 1.5
+  weight: 0.43
+  n_real: 1
+  n_synthetic: 1
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - synthetic
+  examples:
+  - rvtech
+  - synthetic:SYN-AUTO-002
+- title: CEO / founder
+  pattern: \bceo\b|founder|chief executive
+  support: 1.0
+  weight: 0.29
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - case_study
+  - narrative
+  examples:
+  - rvtech
+- title: Chief Architect
+  pattern: chief (software |enterprise |technology )?architect
+  support: 1.0
+  weight: 0.29
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  examples:
+  - mercedes
+- title: Divisional / Group CTO or CIO
+  pattern: (divisional|division|group|business unit|\bbu\b|regional|global)[\w ,]*\b(cto|cio)\b|\b(cto|cio)\b[\w ,]*(division|group|business
+    unit)
+  support: 1.0
+  weight: 0.29
+  n_real: 1
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - narrative
+  examples:
+  - mercedes
+blocker:
+- title: CISO / information security
+  pattern: \bciso\b|information security|cyber ?security|security
+  support: 3.5
+  weight: 1.0
+  n_real: 2
+  n_synthetic: 3
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - hertz
+  - rvtech
+  - synthetic:SYN-AUTO-001
+  - synthetic:SYN-AUTO-002
+  - synthetic:SYN-AUTO-003
+- title: Procurement / sourcing
+  pattern: procurement|sourcing|purchasing
+  support: 2.5
+  weight: 0.71
+  n_real: 1
+  n_synthetic: 3
+  basis: evidence+seed
+  evidence_kinds:
+  - buying_center
+  - narrative
+  - synthetic
+  examples:
+  - mercedes
+  - synthetic:SYN-AUTO-001
+  - synthetic:SYN-AUTO-002
+  - synthetic:SYN-AUTO-003
+- title: Data privacy / protection
+  pattern: privacy|data protection|\bdpo\b
+  support: 2.0
+  weight: 0.57
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - hertz
+  - rvtech
+- title: Legal / general counsel / compliance
+  pattern: legal|counsel|compliance|regulatory affairs
+  support: 2.0
+  weight: 0.57
+  n_real: 2
+  n_synthetic: 0
+  basis: evidence
+  evidence_kinds:
+  - buying_center
+  - narrative
+  examples:
+  - hertz
+  - rvtech
+- title: Functional safety / homologation
+  pattern: functional safety|iso ?26262|system safety|homologation|product safety
+  support: 1.0
+  weight: 0.29
+  n_real: 0
+  n_synthetic: 2
+  basis: seed
+  evidence_kinds:
+  - synthetic
+  examples:
+  - synthetic:SYN-AUTO-001
+  - synthetic:SYN-AUTO-002
+sub_departments:
+- name: IT Leadership & Management
+  n: 11
+- name: Cybersecurity & Security Engineering
+  n: 5
+- name: Technology & Engineering Leadership
+  n: 2
+- name: Cloud & DevOps Engineering
+  n: 1
+- name: Network & Telecoms Engineering
+  n: 1
+- name: Procurement & Purchasing
+  n: 1
+- name: Regulatory & Environmental Compliance
+  n: 1
+approach_order:
+- vehicle software / SDV leader
+- platform / DevEx / SRE leader
+- CISO / security / third-party risk
+- functional safety / homologation
+- CTO / CIO / Chief Software Officer
+- procurement / sourcing
+approach_order_basis: evidence+seed
+approach_order_method: consensus of 6 approach orders (weighted mean position; steps in >= 25% of weight or >= 2 seed deals)
+approach_order_detail:
+- step: vehicle software / SDV leader
+  n_real: 1
+  n_synthetic: 1
+  presence: 0.33
+  mean_position: 0.0
+  basis: evidence+seed
+- step: engineers on the pilot team
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.22
+  mean_position: 0.0
+  basis: evidence
+- step: architecture / technical evaluation
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.22
+  mean_position: 0.0
+  basis: evidence
+- step: platform / DevEx / SRE leader
+  n_real: 1
+  n_synthetic: 3
+  presence: 0.56
+  mean_position: 0.15
+  basis: evidence+seed
+- step: VP / Head of Engineering
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.22
+  mean_position: 0.33
+  basis: evidence
+- step: QA / quality leader
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.22
+  mean_position: 0.33
+  basis: evidence
+- step: CISO / security / third-party risk
+  n_real: 2
+  n_synthetic: 2
+  presence: 0.67
+  mean_position: 0.62
+  basis: evidence+seed
+- step: functional safety / homologation
+  n_real: 0
+  n_synthetic: 2
+  presence: 0.22
+  mean_position: 0.62
+  basis: seed
+- step: CTO / CIO / Chief Software Officer
+  n_real: 3
+  n_synthetic: 3
+  presence: 1.0
+  mean_position: 0.66
+  basis: evidence+seed
+- step: procurement / sourcing
+  n_real: 1
+  n_synthetic: 3
+  presence: 0.56
+  mean_position: 1.0
+  basis: evidence+seed
+- step: AI governance / model risk
+  n_real: 1
+  n_synthetic: 0
+  presence: 0.22
+  mean_position: 1.0
+  basis: evidence
+approach_order_default:
+- platform / DevEx / SRE leader
+- vehicle software / SDV leader
+- CTO / CIO / Chief Software Officer
+- functional safety / homologation
+- CISO / security / third-party risk
+- procurement / sourcing
+lead_signals:
+- cls: ai_native_mandate
+  n_real: 3
+  n_synthetic: 1
+  support: 3.5
+  share_of_customers: 1.0
+- cls: new_leader_champion_role
+  n_real: 3
+  n_synthetic: 0
+  support: 3.0
+  share_of_customers: 1.0
+- cls: new_cto_cio
+  n_real: 2
+  n_synthetic: 1
+  support: 2.5
+  share_of_customers: 0.67
+- cls: applied_ai_team
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 0.67
+- cls: data_platform_migration
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 0.67
+- cls: earnings_tech_forward
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 0.67
+- cls: modernization_program
+  n_real: 1
+  n_synthetic: 2
+  support: 2.0
+  share_of_customers: 0.33
+- cls: new_blocker_role
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 0.67
+- cls: repo_estate_multi_scm
+  n_real: 2
+  n_synthetic: 0
+  support: 2.0
+  share_of_customers: 0.67
+- cls: efficiency_pressure
+  n_real: 1
+  n_synthetic: 1
+  support: 1.5
+  share_of_customers: 0.33
+notes:
+- 'basis per row: evidence = real customer dossiers only; seed = synthetic deals only (fixtures/deals, always labelled); evidence+seed
+  = both.'
+- weight = support / max support within the role (0..1). apply_archetype multiplies persona_fit by 1 + 0.3 x weight for a
+  matching title in the same buying role, capped at 1.0, and records tier-4 evidence archetype:<group>.
+- 'evidence_kinds: case_study (tier 1, customer''s own page), buying_center (tier 2, Crustdata snapshot, fit >= 0.7), narrative
+  (tier 4, model prose over cited events), synthetic (seed).'

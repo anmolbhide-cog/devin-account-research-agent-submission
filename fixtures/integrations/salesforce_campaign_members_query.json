@@ -1,0 +1,33 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "CampaignMember"
+      },
+      "Id": "00vxx1",
+      "CampaignId": "701xxABM",
+      "ContactId": "003Hs00000Saab01",
+      "Status": "Sent",
+      "Campaign": {
+        "attributes": {
+          "type": "Campaign"
+        },
+        "Id": "701xxABM",
+        "Name": "ABM Q4 legacy migration",
+        "Type": "ABM",
+        "Status": "In Progress",
+        "IsActive": true,
+        "StartDate": "2026-09-15",
+        "EndDate": "2026-12-15",
+        "Owner": {
+          "attributes": {
+            "type": "User"
+          },
+          "Email": "mia.chen@cognition.com"
+        }
+      }
+    }
+  ]
+}

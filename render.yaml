@@ -1,0 +1,68 @@
+# Render Blueprint for the ARA API (the Python backend). The web console deploys separately to Vercel and reaches
+# this service only through its logged-in /api/ara relay, which sends ARA_API_KEY. See deploy/DEPLOY.md.
+services:
+  - type: web
+    name: ara-api
+    runtime: python
+    plan: starter            # a persistent disk needs a paid instance
+    region: oregon
+    branch: main
+    buildCommand: pip install --upgrade pip && pip install -e .
+    startCommand: ./deploy/start-api.sh
+    healthCheckPath: /health
+    autoDeploy: true
+    disk:
+      name: ara-data
+      mountPath: /var/data
+      sizeGB: 2
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ARA_DATA_DIR
+        value: /var/data
+      - key: ARA_API_KEY
+        generateValue: true  # copy this value into Vercel as ARA_API_KEY
+      - key: ARA_UI_URL
+        sync: false          # the Vercel URL, e.g. https://cog.vercel.app
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: CRUSTDATA_API_KEY
+        sync: false
+      - key: TOGETHER_API_KEY
+        sync: false
+      - key: PARALLEL_API_KEY
+        sync: false
+      - key: SUMBLE_API_KEY
+        sync: false
+      - key: HUBSPOT_ACCESS_TOKEN
+        sync: false
+      - key: ARA_CRM
+        value: hubspot
+      - key: ARA_CRM_WRITE
+        value: "0"
+      - key: ARA_DEEP            # 1: a year of colleague engagement per live run (see .env.example for the credit cost)
+        value: "1"
+      - key: ARA_PHOTOS          # 1: local faces for everyone on a live run
+        value: "1"
+      - key: ARA_DEEP_BUDGET     # credits the two optional stages may spend together per run
+        value: "300"
+
+  # Weekly tracker check on the deployed API (its disk holds context/tracker/). A cron job cannot mount the web
+  # service's disk, so it asks the API to run the check (POST /tracker/check-all runs on a background thread).
+  - type: cron
+    name: ara-tracker-weekly
+    runtime: python
+    region: oregon
+    branch: main
+    schedule: "0 12 * * 1"   # Mondays 12:00 UTC
+    buildCommand: "true"
+    startCommand: >-
+      curl -fsS -X POST "$ARA_API_URL/tracker/check-all?window=30d" -H "x-ara-key: $ARA_API_KEY"
+    envVars:
+      - key: ARA_API_URL
+        sync: false          # the ara-api service URL, e.g. https://ara-api.onrender.com
+      - key: ARA_API_KEY
+        fromService:
+          type: web
+          name: ara-api
+          envVarKey: ARA_API_KEY

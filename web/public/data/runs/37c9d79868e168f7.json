@@ -1,0 +1,30 @@
+{
+ "run_id": "37c9d79868e168f7",
+ "account_domain": "wellsfargo.com",
+ "mode": "full",
+ "rep_id": "admin",
+ "started_at": "2026-10-10T20:44:01+00:00",
+ "finished_at": "2026-10-10T21:03:16+00:00",
+ "stage": "done",
+ "cost": {
+  "crustdata_credits": 480.68,
+  "anthropic_usd": 6.45181,
+  "together_usd": 0.0,
+  "other_usd": 0.0,
+  "calls": 288,
+  "cache_hits": 40
+ },
+ "counts": {
+  "facts": 28,
+  "contacts": 237,
+  "signals": 12,
+  "warm_paths": 155,
+  "relationships": 2689,
+  "touches": 237,
+  "drafts": 32,
+  "interactions": 0
+ },
+ "errors": [],
+ "notes": [],
+ "effective_run_id": "37c9d79868e168f7"
+}

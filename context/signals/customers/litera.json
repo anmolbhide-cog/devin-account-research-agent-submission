@@ -1,0 +1,946 @@
+{
+  "slug": "litera",
+  "name": "Litera",
+  "domain": "litera.com",
+  "industry": "legal tech",
+  "industry_crustdata": "Artificial Intelligence",
+  "employee_range": "501-1000",
+  "company_id": 703956,
+  "conversion_date": "2025-11-01",
+  "window_start": "2024-11-01",
+  "devin_first_mention": "2025-09-08",
+  "events": [
+    {
+      "id": "61dbd9930f27b2ce",
+      "slug": "litera",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-10-27",
+      "title": "Headcount 1475 -> 1545 (+4.7%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 4.7
+      }
+    },
+    {
+      "id": "5c0c2058881eff35",
+      "slug": "litera",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 305 -> 335 (+9.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 9.8
+      }
+    },
+    {
+      "id": "37e0cfb9a781f432",
+      "slug": "litera",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 96 -> 126 (+31.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 31.2
+      }
+    },
+    {
+      "id": "35790301b3dbd7a5",
+      "slug": "litera",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Bill Block: SVP, AI, Innovation and Architecture",
+      "quote": "SVP, AI, Innovation and Architecture",
+      "url": "https://www.linkedin.com/in/wblock",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "d5bd617cf6bcc22e",
+      "slug": "litera",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Nikhil Deshpande: Director of Software Engineering",
+      "quote": "Director of Software Engineering",
+      "url": "https://www.linkedin.com/in/nikhil-deshpande-13ba777",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b8332de0cce5f82c",
+      "slug": "litera",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-01-02",
+      "title": "Job post: Software Engineer",
+      "quote": "(or related experience)Experience with CI/CD and automated build and deployment processesExperience with GitHub Copilot a plus (but not required)Experience with Single Page Application (SPA) frameworks preferred Exposure to any (or all) of the following a plus: Azure Container Services, SQL Azure, Azure Storage, Azure Key Vault Exposure to document manage systems or other legal-industry applications is a plus Strong troubleshooting",
+      "url": "https://www.linkedin.com/jobs/view/4112691823",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "keyword": "GitHub Copilot"
+      }
+    },
+    {
+      "id": "12323613b54d7190",
+      "slug": "litera",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-01-02",
+      "title": "Job post: Software Engineer",
+      "quote": "SQL Azure (preferred) or SQL Server, and Microsoft Entity Framework, postgreSQL (preferred) Exposure to (knowledge of) automated test frameworks such as Playwright, JMeter and Cypress Exposure to artificial intelligence technologies as plus",
+      "url": "https://www.linkedin.com/jobs/view/4112691823",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "keyword": "Playwright"
+      }
+    },
+    {
+      "id": "0435fee437275be1",
+      "slug": "litera",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-01-02",
+      "title": "Job post: Senior Technical Lead, Software Engineering",
+      "quote": "C# and .NetMust have experience with cloud-native development in Microsoft Azure leveraging Azure DevOps, Azure Cosmos DB, Azure Storage, Azure Key Vault, Azure Service Bus, and Azure AD B2CExperience with containerization, including Docker and Kubernetes (AKS)Nice to have Skills include knowledge of compliance, security, and defensive coding best practices and AWS cloud native developmentExpert understanding of software development principles (object-oriented",
+      "url": "https://www.linkedin.com/jobs/view/4113037909",
+      "tier": 1,
+      "days_before_conversion": 303,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "ed8e66fee38bfa8e",
+      "slug": "litera",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-02-25",
+      "title": "Job post: Sr. AI Software Composer",
+      "quote": "engineering experienceDeep expertise using AI coding assistants in professional contexts (GitHub Copilot, Cursor, Anthropic's Claude, OpenAI's models)Strong .NET and React development expertiseSolid experience with cloud-based architectures (Azure preferred)Advanced prompt engineering skills with large language modelsAbility to rapidly analyze and contribute to unfamiliar codebasesExcellence in communicating technical concepts to various audiencesProven track record of technology evangelism and continuous learningExperience with modern",
+      "url": "https://www.linkedin.com/jobs/view/4164115868",
+      "tier": 1,
+      "days_before_conversion": 249,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "d2d92adcb4c63e55",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-02-25",
+      "title": "Job post: Sr. AI Software Composer",
+      "quote": "Directly contribute to team codebases by implementing solutions using AI-assisted development techniquesQuickly understand and navigate diverse technical domains to provide timely, high-impact assistanceIdentify strategic opportunities for AI-augmented development across engineering teamsEvaluate and recommend AI coding tools and platforms to enhance developer productivityEstablish comprehensive guidelines for AI coding assistant usage, including:Prompt engineering best practicesCode quality and security standards for AI-generated codeWorkflow",
+      "url": "https://www.linkedin.com/jobs/view/4164115868",
+      "tier": 1,
+      "days_before_conversion": 249,
+      "meta": {
+        "keyword": "AI-assisted development"
+      }
+    },
+    {
+      "id": "2546f853d5741169",
+      "slug": "litera",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-03-06",
+      "title": "Job post: Full Stack Engineer",
+      "quote": "design innovative GenAI-based products and features using tools like Cline, Replit, and Cursor.Research, evaluate, and document new technologies, dev agents, and similar tools as they appear on the market..Socialize recent technologies throughout the Engineering department.Function as an evangelist for leveraging GenAI to responsibly benefit the company and our clients.Write clean, maintainable code that is extensible with minimum number of defects.Collaborate",
+      "url": "https://www.linkedin.com/jobs/view/4175733621",
+      "tier": 1,
+      "days_before_conversion": 240,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "8a3ddd40c52504de",
+      "slug": "litera",
+      "cls": "existing_devin_footprint",
+      "source": "jobs",
+      "date": "2025-03-06",
+      "title": "Job post: Full Stack Engineer",
+      "quote": "lead for one or more teams of virtual developers using Cognition AI\u2019s Devin (or similar toolsets).Collaborate with Litera development teams to design innovative GenAI-based products and features using tools like Cline, Replit, and Cursor.Research, evaluate, and document new technologies, dev agents, and similar tools as they appear on the market..Socialize recent technologies throughout the Engineering department.Function as an evangelist for",
+      "url": "https://www.linkedin.com/jobs/view/4175733621",
+      "tier": 1,
+      "days_before_conversion": 240,
+      "meta": {
+        "keyword": "Devin"
+      }
+    },
+    {
+      "id": "dafab9a3ad737ed7",
+      "slug": "litera",
+      "cls": "ai_tooling_in_jobs",
+      "source": "jobs",
+      "date": "2025-03-10",
+      "title": "Job post: AI Automation Engineer",
+      "quote": "Strong skills in working with API endpoints.Low-Code/No-Code: Experience with rapid development platforms.Education: Degree in Computer Science, Software Engineering, or equivalent experience.Problem Solving & Communication: Strong analytical and communication skills.Vision & Innovation: Ability to design innovative AI and automation solutions.Collaboration: Proven teamwork in cross-functional settings.Engineering: Experience with modern development tools such as VS Code / Copilot, Cursor, Devin AI and/or Replit.",
+      "url": "https://www.linkedin.com/jobs/view/4177569558",
+      "tier": 1,
+      "days_before_conversion": 236,
+      "meta": {
+        "keyword": "Cursor"
+      }
+    },
+    {
+      "id": "c4e03e7f4dfaa854",
+      "slug": "litera",
+      "cls": "existing_devin_footprint",
+      "source": "jobs",
+      "date": "2025-03-10",
+      "title": "Job post: AI Automation Engineer",
+      "quote": "Strong skills in working with API endpoints.Low-Code/No-Code: Experience with rapid development platforms.Education: Degree in Computer Science, Software Engineering, or equivalent experience.Problem Solving & Communication: Strong analytical and communication skills.Vision & Innovation: Ability to design innovative AI and automation solutions.Collaboration: Proven teamwork in cross-functional settings.Engineering: Experience with modern development tools such as VS Code / Copilot, Cursor, Devin AI and/or Replit.",
+      "url": "https://www.linkedin.com/jobs/view/4177569558",
+      "tier": 1,
+      "days_before_conversion": 236,
+      "meta": {
+        "keyword": "Devin"
+      }
+    },
+    {
+      "id": "6efe720049f0897d",
+      "slug": "litera",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-04-17",
+      "title": "Job post: Senior Site Reliability Engineer",
+      "quote": "Contribute to planning and strategy with his/her ideas Document procedures for logging and monitoring systems Mentor less experienced engineers in implementing their user stories and defect resolutions Participate in an on-call Rotation, drive incident resolution and improve platform resiliency",
+      "url": "https://www.linkedin.com/jobs/view/4209166310",
+      "tier": 1,
+      "days_before_conversion": 198,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "b394134227aad6be",
+      "slug": "litera",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-05-27",
+      "title": "Job post: SDET Director",
+      "quote": "SDET Director",
+      "url": "https://www.linkedin.com/jobs/view/4236013332",
+      "tier": 1,
+      "days_before_conversion": 158,
+      "meta": {
+        "keyword": "SDET"
+      }
+    },
+    {
+      "id": "aac2a388879f306f",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "company page post by Litera ()",
+      "quote": "With his deep #legaltech expertise and passion for enhancing customer experience, Avaneesh is ready to guide Litera in integrating #GenAI and transforming the legal experience.",
+      "url": "https://www.linkedin.com/posts/literaai_litera-appoints-new-ceo-avaneesh-marwaha-activity-7254173827734155266-qg4P",
+      "tier": 1,
+      "days_before_conversion": 96,
+      "meta": {
+        "reactions": 314
+      }
+    },
+    {
+      "id": "17c4335b9d7e217b",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Litera ()",
+      "quote": "\ud83d\udce2 This is the next evolution of agentic AI in legal.",
+      "url": "https://www.linkedin.com/posts/literaai_big-news-from-litera-say-hello-to-lito-activity-7353771629446844416-yzq8",
+      "tier": 1,
+      "days_before_conversion": 82,
+      "meta": {
+        "reactions": 304
+      }
+    },
+    {
+      "id": "333a3be85f65a495",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-11",
+      "title": "company page post by Litera ()",
+      "quote": "\u201cCynthia\u2019s leadership will be instrumental in taking Litera to new heights as we expand our GenAI capabilities and continue to deliver exceptional value to our clients.\u201d said CEO Avaneesh Marwaha.",
+      "url": "https://www.linkedin.com/posts/literaai_exciting-news-litera-is-thrilled-to-welcome-activity-7285304742644219904-SULn",
+      "tier": 1,
+      "days_before_conversion": 51,
+      "meta": {
+        "reactions": 205
+      }
+    },
+    {
+      "id": "5349939175621264",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-08",
+      "title": "company page post by Litera ()",
+      "quote": "Turn firm experience into deal-winning insights with GenAI built for legal.",
+      "url": "https://www.linkedin.com/posts/literaai_unlock-deal-intelligence-with-foundation-activity-7351552111781810179-AhpA",
+      "tier": 1,
+      "days_before_conversion": 85,
+      "meta": {
+        "reactions": 90
+      }
+    },
+    {
+      "id": "1fe92f63e0b5d90e",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-13",
+      "title": "company page post by Litera ()",
+      "quote": "Proud moment \u2014 Litera is featured in the latest Legaltech Hub GenAI Legal Tech Map among the generative-AI legal tech solutions reshaping the industry!",
+      "url": "https://www.linkedin.com/posts/literaai_proud-moment-litera-is-featured-in-the-ugcPost-7381735539051368448-ZX4K",
+      "tier": 1,
+      "days_before_conversion": 19,
+      "meta": {
+        "reactions": 86
+      }
+    },
+    {
+      "id": "765b6497a92b3917",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "company page post by Litera ()",
+      "quote": "\ud83d\ude80 GenAI-driven knowledge discovery in natural language with Lattice",
+      "url": "https://www.linkedin.com/posts/literaai_litera-company-update-at-iltacon-2024-with-activity-7233828125116104705-HP_t",
+      "tier": 1,
+      "days_before_conversion": 96,
+      "meta": {
+        "reactions": 74
+      }
+    },
+    {
+      "id": "3858cdbcd5ea0e32",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-10",
+      "title": "company page post by Litera ()",
+      "quote": "Litera has just unleashed the next evolution of Kira, now turbocharged with a cutting-edge suite of GenAI services.",
+      "url": "https://www.linkedin.com/posts/literaai_iltacon25-activity-7355598666771881984-0N5w",
+      "tier": 1,
+      "days_before_conversion": 52,
+      "meta": {
+        "reactions": 65
+      }
+    },
+    {
+      "id": "7b8ff75a0c1c617e",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-01",
+      "title": "company page post by Litera ()",
+      "quote": "Read all about Litera enhancing Kira with more GenAI features!",
+      "url": "https://www.linkedin.com/posts/literaai_legaltechtalk-legaltech-legal-activity-7356281387533950979-eYX8",
+      "tier": 1,
+      "days_before_conversion": 61,
+      "meta": {
+        "reactions": 35
+      }
+    },
+    {
+      "id": "ff5de7de2a871a10",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-28",
+      "title": "company page post by Litera ()",
+      "quote": "Catch Adam Ryan at #ILTACON25 speaking on AI Agents in the Legal Space!",
+      "url": "https://www.linkedin.com/posts/literaai_iltacon25-activity-7341482942952521728-kwhS",
+      "tier": 1,
+      "days_before_conversion": 96,
+      "meta": {
+        "reactions": 34
+      }
+    },
+    {
+      "id": "a3ea8add0e9a5cde",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "company page post by Litera ()",
+      "quote": "\ud83d\ude80 Transform the legal experience with Litera's Smart GenAI!",
+      "url": "https://www.linkedin.com/posts/literaai_litera-add-in-teaser-3-activity-7285331157687123968-_HmQ",
+      "tier": 1,
+      "days_before_conversion": 97,
+      "meta": {
+        "reactions": 32
+      }
+    },
+    {
+      "id": "c42eed7814126586",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-15",
+      "title": "company page post by Litera ()",
+      "quote": "Despite the surge in agentic AI tools, 76% of UK legal professionals are wary of inaccuracies and misinformation from public-access platforms.",
+      "url": "https://www.linkedin.com/posts/literaai_despite-the-surge-in-agentic-ai-tools-76-activity-7379139532845400064-R_bO",
+      "tier": 1,
+      "days_before_conversion": 17,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "5aef77f4977ee67d",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-26",
+      "title": "company page post by Litera ()",
+      "quote": "\u26a1 Litera streamlines your tech stack with GenAI-powered workflows, seamless integrations, and firm insights\u2014boosting quality, cutting write-offs, and keeping you focused.",
+      "url": "https://www.linkedin.com/posts/literaai_were-revolutionizing-the-legal-experience-ugcPost-7294755582606004224-gcPd",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "reactions": 28
+      }
+    },
+    {
+      "id": "6fefce400eec597e",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Dennis Garcia (Vice President & General Counsel)",
+      "quote": "Over the coming weeks, my colleagues will be sharing insightful videos that highlight the different ways we use this high-powered GenAI tool.",
+      "url": "https://www.linkedin.com/posts/denniscgarcia_im-excited-to-launch-an-initiative-from-activity-7264631055972732928-9xfU",
+      "tier": 1,
+      "days_before_conversion": 79,
+      "meta": {
+        "reactions": 126
+      }
+    },
+    {
+      "id": "bfa2ce31115bee0e",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by Avaneesh Marwaha (CEO)",
+      "quote": "Enter Litera's Lito\u2014our new agentic-AI assistant.",
+      "url": "https://www.linkedin.com/posts/avaneeshmarwaha_the-foundation-of-maniacal-client-service-ugcPost-7364653578860363776-WnjZ",
+      "tier": 1,
+      "days_before_conversion": 47,
+      "meta": {
+        "reactions": 111
+      }
+    },
+    {
+      "id": "ac2620003571a2ef",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-08",
+      "title": "employee post by Kibi M. (Software Engineer)",
+      "quote": "I\u2019ll be contributing to their growing AI-focused engineering team and acting as a tech lead for virtualized AI agents, helping ensure the quality, structure, and maintainability of the code being produced.",
+      "url": "https://www.linkedin.com/posts/kibi12_newjob-fullstackengineer-ai-activity-7345502919141531650-W554",
+      "tier": 1,
+      "days_before_conversion": 85,
+      "meta": {
+        "reactions": 73
+      }
+    },
+    {
+      "id": "3fd11dbcdde94106",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-16",
+      "title": "employee post by Samuel Smolkin (Strategic Advisor)",
+      "quote": "#legaltech #docautomation #genAI #OfficeAndDragons #lawfirms",
+      "url": "https://www.linkedin.com/posts/samuelsmolkin_litera-acquires-office-dragons-expanding-activity-7267545575577812994-NrqZ",
+      "tier": 1,
+      "days_before_conversion": 46,
+      "meta": {
+        "reactions": 61
+      }
+    },
+    {
+      "id": "3ba0e3407482f4e2",
+      "slug": "litera",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Manish Pakhale (AI Product Owner)",
+      "quote": "From shipping 0\u21921 products \ud83d\ude80 to experimenting with GenAI & NLP capabilities \ud83e\udd16, it\u2019s been a wild and rewarding ride!",
+      "url": "https://www.linkedin.com/posts/manish-pakhale_productmanagement-genai-nlp-activity-7318477426714382336-d1bT",
+      "tier": 1,
+      "days_before_conversion": 93,
+      "meta": {
+        "reactions": 52
+      }
+    },
+    {
+      "id": "201243c00537b917",
+      "slug": "litera",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-08",
+      "title": "Cynthia Gumbert (Chief Marketing Officer) mentions Devin",
+      "quote": "So proud to be working with Greg Ingino and Litera's engineering team who are setting the industry standard for the engineering team of the future, alongside devin.ai.",
+      "url": "https://www.linkedin.com/posts/cynthiagumbert_customers-litera-activity-7366184180965068801-BZ_T",
+      "tier": 1,
+      "days_before_conversion": 54,
+      "meta": {}
+    },
+    {
+      "id": "0ef0da83638a0aa2",
+      "slug": "litera",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-11",
+      "title": "Meghan Van Den Berg (Revenue Operations Manager) mentions Devin",
+      "quote": "In our recent Litera case study, Devin demonstrated remarkable value\u2014streamlining refactors, boosting efficiency, and significantly cutting costs.",
+      "url": "https://www.linkedin.com/posts/meghan-van-den-berg_customers-litera-activity-7366255747329961984-McYP",
+      "tier": 1,
+      "days_before_conversion": 51,
+      "meta": {}
+    },
+    {
+      "id": "93e0e2cafca4ce9e",
+      "slug": "litera",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "This is going to be the future of development.",
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0217018d673329f7",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: QE Evolution: autonomous AI agents for quality engineering",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "242efbbb3180fb44",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Test strategy creation",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f99a743028e85d96",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Test case development",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "32ae73914ae85400",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Test execution",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "3d6fe1c02512164b",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Automated script creation",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b55a66a766d9669a",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Automation triage",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c00b70d413aee2e4",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: DevOps automation",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0f40abf051ed57d4",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: SRE agents",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a2821bc7d9aac6f5",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Migration of 32-bit to 64-bit codebases",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4649407ff9e284e7",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: High-volume bug triage",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6fb90d0174f2ff4f",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Requirements validation of feature requests and bug reports",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "05bfd00c30fe172f",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Auto-scaling Jira task feeding to Devin",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d7005233a471b66d",
+      "slug": "litera",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-01",
+      "title": "Use case: Live adoption and productivity dashboard",
+      "quote": null,
+      "url": "https://devin.ai/customers/litera",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Rory Taylor",
+      "title": "Sr. Director, Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rory-taylor-6a329521"
+    },
+    {
+      "name": "Nikhil Deshpande",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/nikhil-deshpande-13ba777"
+    },
+    {
+      "name": "Greg Ingino",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2023-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/gregingino"
+    },
+    {
+      "name": "Tyler Rhodes",
+      "title": "Vice President Product and Engineering Operations",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/tylerrhodesdenver"
+    },
+    {
+      "name": "Dennis Garcia",
+      "title": "Vice President & General Counsel",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-09-01",
+      "role": "blocker",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/denniscgarcia"
+    },
+    {
+      "name": "Jon Lidaka",
+      "title": "VP, Software Engineering",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.82,
+      "url": "https://www.linkedin.com/in/lidaka"
+    },
+    {
+      "name": "Rim Yoo",
+      "title": "VP, Software Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/rimyoo"
+    },
+    {
+      "name": "Bill Block",
+      "title": "SVP, AI, Innovation and Architecture",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-09-01",
+      "role": "technical_evaluator",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/wblock"
+    },
+    {
+      "name": "Excel Comparison",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/excelcomparison"
+    },
+    {
+      "name": "Darren Fay",
+      "title": "Vice President, Operations",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/darren-fay"
+    },
+    {
+      "name": "George K.",
+      "title": "VP, Corporate Development",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-05-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/georgeku"
+    },
+    {
+      "name": "Priyanka Singh",
+      "title": "EVP, Operations and Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-04-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/priyanka-singh-8355212"
+    },
+    {
+      "name": "Lisa Conicelli",
+      "title": "VP, Global Support",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/lisaconicelli"
+    },
+    {
+      "name": "Justin Nuzum",
+      "title": "SVP, Support and Services",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/justin-nuzum"
+    },
+    {
+      "name": "Gina McCullough",
+      "title": "Vice President of Professional Services",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-10-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/gina-mccullough-31706b45"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "CTO",
+      "Acting Director of Quality",
+      "VP of Quality Engineering"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "QE Evolution: autonomous AI agents for quality engineering",
+      "Test strategy creation",
+      "Test case development",
+      "Test execution",
+      "Automated script creation",
+      "Automation triage",
+      "DevOps automation",
+      "SRE agents",
+      "Migration of 32-bit to 64-bit codebases",
+      "High-volume bug triage",
+      "Requirements validation of feature requests and bug reports",
+      "Auto-scaling Jira task feeding to Devin",
+      "Live adoption and productivity dashboard"
+    ],
+    "pains_before": [
+      "Engineering work fragmented across specialized groups (quality engineering, DevOps, site reliability, development)",
+      "Cross-team dependencies delayed bug fixes, testing, and deployments",
+      "QE bottlenecks emerged",
+      "130 quality engineers stretched across dozens of products",
+      "Minor fixes could sit in the backlog for weeks",
+      "Competitive pressure demanded faster delivery of features and AI-driven enhancements",
+      "QE under constant strain"
+    ],
+    "outcomes": [
+      "40% increased test coverage",
+      "93% faster regression cycles",
+      "10X team output",
+      "5x productivity improvements in some workflows",
+      "Five major products launched in three weeks",
+      "Multi-month projects such as 32-bit to 64-bit conversions now finish in weeks",
+      "High-volume bug triage runs autonomously end-to-end",
+      "Active Devin usage more than doubled within 30 days, reaching 90+ engineers",
+      "QE staff moved into agent builder, optimization, SRE, and DevOps roles",
+      "An employee rose from QE individual contributor to acting Director of Quality"
+    ],
+    "why_quotes": [
+      "This is going to be the future of development."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Within 30 days, active Devin usage more than doubled to 90+ engineers",
+    "url": "https://devin.ai/customers/litera"
+  },
+  "narrative": {
+    "why_they_bought": "Devin was likely bought well before the Nov-2025 case-study proxy. March 2025 job posts already staff 'teams of virtual developers using Cognition AI's Devin' [8a3ddd40c52504de][c4e03e7f4dfaa854]. These followed a February mandate to evaluate and govern AI coding tools [d2d92adcb4c63e55]. The core pain was quality engineering: 130 QEs stretched thin and weeks-long backlogs. An SDET Director hire [b394134227aad6be] and test-framework asks [12323613b54d7190] fit this. Stated use cases are QE-heavy [0217018d673329f7][4649407ff9e284e7], plus a 32-to-64-bit migration [a2821bc7d9aac6f5]. An AI-agent tech lead joined by August [ac2620003571a2ef], and the CMO publicly cited the partnership in September [201243c00537b917]. The many GenAI company posts are product marketing and weak buying evidence.",
+    "top_signal_event_ids": [
+      "8a3ddd40c52504de",
+      "c4e03e7f4dfaa854",
+      "d2d92adcb4c63e55",
+      "b394134227aad6be",
+      "ac2620003571a2ef",
+      "201243c00537b917",
+      "0217018d673329f7"
+    ],
+    "buying_center_pattern": "Champions per the case study are the CTO, the VP of Quality Engineering, and an Acting Director of Quality (promoted from QE IC). The case study names no signer. The CTO is the probable economic buyer, but this is inferred from the graph, not stated. Engineering directors and VPs of Software Engineering are tagged as champions without direct evidence. The VP & General Counsel is flagged as a blocker by role only; no data shows actual blocking, and his post concerns internal GenAI tool use. The SVP, AI, Innovation and Architecture joined in Sep 2025, likely after adoption, so his evaluator role is post hoc.",
+    "approach_order": [
+      "CTO",
+      "VP of Quality Engineering / SDET Director",
+      "Director of Software Engineering / AI enablement lead (e.g. AI Software Composer)",
+      "SVP AI & Architecture (technical evaluation)",
+      "General Counsel (security/legal review)"
+    ],
+    "lookalike_hint": "A lookalike would be a legal-tech vendor on .NET/Azure DevOps with a large, stretched QE org across many products. Before buying it would show: job posts naming Copilot, Cursor, or dev agents; a role chartered to evaluate and govern AI coding tools; SDET or quality leadership hiring; legacy modernization debt such as 32-bit code; and a CEO-level GenAI product push creating delivery pressure."
+  },
+  "credits": 0.0,
+  "errors": []
+}

@@ -1,0 +1,931 @@
+{
+  "slug": "itau",
+  "name": "Itau Unibanco",
+  "domain": "itau.com.br",
+  "industry": "banking",
+  "industry_crustdata": "Banking",
+  "employee_range": "10001+",
+  "company_id": 1035913,
+  "conversion_date": "2025-09-01",
+  "window_start": "2024-09-01",
+  "devin_first_mention": "2025-07-26",
+  "events": [
+    {
+      "id": "db48dc2247107795",
+      "slug": "itau",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Headcount 108661 -> 111496 (+2.6%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 2.6
+      }
+    },
+    {
+      "id": "ce009bae53462278",
+      "slug": "itau",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Engineering headcount 9647 -> 9885 (+2.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 2.5
+      }
+    },
+    {
+      "id": "d8c6a76f25469e39",
+      "slug": "itau",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-09-01",
+      "title": "Information Technology headcount 6557 -> 6687 (+2.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 2.0
+      }
+    },
+    {
+      "id": "1ed8eb01acd775d6",
+      "slug": "itau",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-02-27",
+      "title": "Funding: post_ipo_debt (1000000000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 186,
+      "meta": {}
+    },
+    {
+      "id": "fb26eef967cb364e",
+      "slug": "itau",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Ricardo Coelho de Sousa: Head of AI Architecture | Technology Superintendent",
+      "quote": "Head of AI Architecture | Technology Superintendent",
+      "url": "https://www.linkedin.com/in/rcsousa1",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "195f501bcc318c5f",
+      "slug": "itau",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Marcio Abdullatif: CIO | Superintendente de Tecnologia - Meios de Pgto e Conex\u00e3o Ita\u00fa",
+      "quote": "CIO | Superintendente de Tecnologia - Meios de Pgto e Conex\u00e3o Ita\u00fa",
+      "url": "https://www.linkedin.com/in/marcio-abdulla",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "b962b194c63e35c7",
+      "slug": "itau",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Thiago Morais: Head of Tech Platforms | AIOPs, Cloud, Architecture, Resilience and Quality Engineering",
+      "quote": "Head of Tech Platforms | AIOPs, Cloud, Architecture, Resilience and Quality Engineering",
+      "url": "https://www.linkedin.com/in/thiagooliveira",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "004df1e66b93bdc9",
+      "slug": "itau",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Vanessa Bina: Superintendente de Tecnologia | Community CIO",
+      "quote": "Superintendente de Tecnologia | Community CIO",
+      "url": "https://www.linkedin.com/in/vanessa-bina-007562120",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "500ef3bc2b8d3ff2",
+      "slug": "itau",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Mario Sangenis: Partner | Head of IT Infrastructure and Operations | CTO",
+      "quote": "Partner | Head of IT Infrastructure and Operations | CTO",
+      "url": "https://www.linkedin.com/in/mariosangenis",
+      "tier": 2,
+      "days_before_conversion": 123,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "b459e75c1213cd60",
+      "slug": "itau",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Claudio Aires: Head of Product & Data \u2013 Generative AI Platform",
+      "quote": "Head of Product & Data \u2013 Generative AI Platform",
+      "url": "https://www.linkedin.com/in/claudio-aires-794387114",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "4f536b46e455eb09",
+      "slug": "itau",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-09-26",
+      "title": "Job post: Analista de Pol\u00edticas de Cr\u00e9dito Sr \ud83e\udde1\ud83d\ude80",
+      "quote": "Desej\u00e1vel conhecimento de SAS, Excel, linguagem SQL e ferramentas da AWS (Athena, QuickSight).Boa capacidade anal\u00edtica.Boa comunica\u00e7\u00e3o verbal e escrita.Bom relacionamento com pares e \u00e1reas parceiras.Capacidade de influenciar a tomada de decis\u00e3o, com mindset de protagonismo e transforma\u00e7",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-pol%C3%ADticas-de-cr%C3%A9dito-sr-%F0%9F%A7%A1%F0%9F%9A%80-at-ita%C3%BA-unibanco-4034549453",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "baef4faee3d0e650",
+      "slug": "itau",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2024-10-11",
+      "title": "Job post: PESSOA ENGENHEIRA DE SOFTWARE BACK-END SR [TECH LEAD] [H\u00cdBRIDO EM S\u00c3O PAULO]",
+      "quote": "No que voc\u00ea precisa mandar bem?Consumo e tratamento de APIs, focado em interpreta\u00e7\u00e3o de payloads, endpoints e retornosJava, ou NET, ou Node.jsExperi\u00eancia com plataforma Low-codeAWSSQS/SNSKafkaObservability (DataDog, Grafana, Splunk)CloudWatchRESTful com Node.js , Constru\u00e7\u00e3o de APIsWebhooksHandleBars",
+      "url": "https://br.linkedin.com/jobs/view/pessoa-engenheira-de-software-back-end-sr-tech-lead-h%C3%ADbrido-em-s%C3%A3o-paulo-at-ita%C3%BA-unibanco-4045539898",
+      "tier": 1,
+      "days_before_conversion": 325,
+      "meta": {
+        "keyword": "Datadog"
+      }
+    },
+    {
+      "id": "1ceec2893297f829",
+      "slug": "itau",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2024-10-19",
+      "title": "Job post: Analista de Produtos Digitais SR",
+      "quote": "Tecnologia: SAS , SQL , python , pacote office",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-produtos-digitais-sr-at-ita%C3%BA-unibanco-4054202361",
+      "tier": 1,
+      "days_before_conversion": 317,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "025237f661addf04",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "company page post by Ita\u00fa Unibanco ()",
+      "quote": "J\u00e1 s\u00e3o\u00a0mais de 500 projetos com GenAI, sendo\u00a0100 deles j\u00e1 em uso.",
+      "url": "https://www.linkedin.com/posts/itau_febrabantech2025-ugcPost-7338683864040595456-_I2A",
+      "tier": 1,
+      "days_before_conversion": 20,
+      "meta": {
+        "reactions": 1179
+      }
+    },
+    {
+      "id": "4096ab49da20d577",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Ricardo Guerra (CIO)",
+      "quote": "Entre os nossos lan\u00e7amentos, destacamos a cria\u00e7\u00e3o da solu\u00e7\u00e3o Intelig\u00eancia Ita\u00fa, que anunciamos nacionalmente no final de novembro e que consiste no desenvolvimento de uma plataforma de GenAI para produtos customer facing.",
+      "url": "https://www.linkedin.com/posts/ricardo-guerra-a6b159_n%C3%A3o-%C3%A9-de-hoje-que-estamos-falando-sobre-grandes-ugcPost-7270450795148427264-E9Vo",
+      "tier": 1,
+      "days_before_conversion": 36,
+      "meta": {
+        "reactions": 3729
+      }
+    },
+    {
+      "id": "a9938d9a3fee8e1c",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Glaucia Lemos (AI Transformation Lead | Engineering Specialist II @ Ita\u00fa Agro Varejo)",
+      "quote": "\u2022 Especialista em GenAI / Backend / Fullstack",
+      "url": "https://www.linkedin.com/posts/glaucialemos_oportunidades-techjobs-engenhariadesoftware-activity-7353772050999652352-kiiA",
+      "tier": 1,
+      "days_before_conversion": 21,
+      "meta": {
+        "reactions": 2880
+      }
+    },
+    {
+      "id": "ea559e6b1282fcd4",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "employee post by Glaucia Lemos (AI Transformation Lead | Engineering Specialist II @ Ita\u00fa Agro Varejo)",
+      "quote": "+ GenAI Aplications com uso do LangChain.js, Arquitetura RAG, MCP, Agents",
+      "url": "https://www.linkedin.com/posts/glaucialemos_opentowork-ugcPost-7350651673058381827-AuxK",
+      "tier": 1,
+      "days_before_conversion": 21,
+      "meta": {
+        "reactions": 1824
+      }
+    },
+    {
+      "id": "7b4e6c8cdc248fcd",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Glaucia Lemos (AI Transformation Lead | Engineering Specialist II @ Ita\u00fa Agro Varejo)",
+      "quote": "\ud83d\udd39\u00a0Projetos com GenAI \u2013 tenho experi\u00eancia pr\u00e1tica com:",
+      "url": "https://www.linkedin.com/posts/glaucialemos_opentowork-javascript-typescript-activity-7338589527214546946-0Pe2",
+      "tier": 1,
+      "days_before_conversion": 19,
+      "meta": {
+        "reactions": 1227
+      }
+    },
+    {
+      "id": "099261dff214e4c2",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Cintia Camargo (Dir Cr\u00e9dito e Recupera\u00e7\u00e3o PME)",
+      "quote": "Falamos muito de centralidade no cliente, dados e analytics, GenAI, estrat\u00e9gia e lideran\u00e7a.",
+      "url": "https://www.linkedin.com/posts/cintia-camargo_itauempresas-dcr-jogandojunto-ugcPost-7331838313428860929-eq6e",
+      "tier": 1,
+      "days_before_conversion": 31,
+      "meta": {
+        "reactions": 652
+      }
+    },
+    {
+      "id": "11c3483e40a6760e",
+      "slug": "itau",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "employee post by Bruno Santos Silva (Senior Software Engineering)",
+      "quote": "Cost: Up to 35% infrastructure cost reduction in high-concurrency systems.",
+      "url": "https://www.linkedin.com/posts/brunoss_jvm-performance-and-cost-differences-java-activity-7339689619958947840-NtH_",
+      "tier": 1,
+      "days_before_conversion": 18,
+      "meta": {
+        "reactions": 607
+      }
+    },
+    {
+      "id": "93107abf638ca651",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Priscila Rocha (Superintendente Sistemas - Pricing, Plataf Cross e Jornada Comercial, Arquitetura, PCI (REDE e BUPJ))",
+      "quote": "E, claro, um carinho especial a quem esteve comigo ( Renato Bressan e Gabriel Pegorelli ) no painel sobre Developer Experience \u2014 um tema que falou diretamente sobre cuidar de quem cuida da transforma\u00e7\u00e3o digital, e de como a IA ajuda nas pr\u00e1ticas de desenvolvimento!",
+      "url": "https://www.linkedin.com/posts/priscilasrocha_semanadetecnologia-transformaaexaetodigital-activity-7316404771408506881-uH8O",
+      "tier": 1,
+      "days_before_conversion": 31,
+      "meta": {
+        "reactions": 517
+      }
+    },
+    {
+      "id": "2e28a9591adae3ed",
+      "slug": "itau",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-04",
+      "title": "employee post by Bruno Passianotto (Principal Software Engineer)",
+      "quote": "Por fim agradecer e me despedir do time do GRBE e da Comunidade  Plataforma Mainframe e Solu\u00e7\u00f5es de Integra\u00e7\u00e3o, onde foi minha casa nesses \u00faltimos 11 anos, sentirei saudades!",
+      "url": "https://www.linkedin.com/posts/bruno-passianotto-17694360_itauunibanco-ituber-mainframe-activity-7337596097898409984-rj9F",
+      "tier": 1,
+      "days_before_conversion": 28,
+      "meta": {
+        "reactions": 501
+      }
+    },
+    {
+      "id": "3310d02950996eab",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-30",
+      "title": "employee post by Maria Eduarda Bianchini (Analista de Engenharia de TI Jr)",
+      "quote": "#AWSSummit #AWS #GenAI #Inova\u00e7\u00e3o #Tecnologia #MulheresNaTecnologia #Networking",
+      "url": "https://www.linkedin.com/posts/maria-eduarda-bianchini_awssummit-aws-genai-activity-7361513097301233664-Fusx",
+      "tier": 1,
+      "days_before_conversion": 2,
+      "meta": {
+        "reactions": 464
+      }
+    },
+    {
+      "id": "1b8bd89728168102",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-09-02",
+      "title": "employee post by Claudia Haddad (Superintendente de TI)",
+      "quote": "Selamos o compromisso estrat\u00e9gico da nossa \u00e1rea, explorando pilares super relevantes dentro da disciplina de engenharia como Influ\u00eancia Tech, Pessoas, Plataforma como Produto, Reuso, Dados, GenAI e Qualidade!",
+      "url": "https://www.linkedin.com/posts/clau-haddad_inovaaexaeto-transformaaexaeto-vamosdeturma-activity-7168411192720277504-JVF0",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "reactions": 422
+      }
+    },
+    {
+      "id": "ae5afb376176c553",
+      "slug": "itau",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Douglas Suryan (Community CIO | Superintendente de Tecnologia)",
+      "quote": "Os temas que me dediquei a aprofundar foram moderniza\u00e7\u00e3o de aplica\u00e7\u00f5es Mainframe, Estrat\u00e9gias relacionadas a arquitetura e uso de dados e aplica\u00e7\u00e3o de Intelig\u00eancia Artificial.",
+      "url": "https://www.linkedin.com/posts/douglassuryan_inteligaeanciaartificial-tecnologia-aws-activity-7276667317680304128--yVF",
+      "tier": 1,
+      "days_before_conversion": 30,
+      "meta": {
+        "reactions": 404
+      }
+    },
+    {
+      "id": "b8d150de0d6cdc37",
+      "slug": "itau",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-05",
+      "title": "employee post by Carlos Vaccaro (Cadu) (Gerente de Engenharia de Plataforma de Dados)",
+      "quote": "#GenAI",
+      "url": "https://www.linkedin.com/posts/carloseduardosilvavaccaro_engenhariadedados-engenhariadeanalytics-genai-activity-7340534272958562304-559N",
+      "tier": 1,
+      "days_before_conversion": 27,
+      "meta": {
+        "reactions": 379
+      }
+    },
+    {
+      "id": "576cf45c94dfc0a3",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-07-26",
+      "title": "T\u00e1bata Brollo (Chapter Lead) mentions Devin",
+      "quote": "Ferramentas como o Devin j\u00e1 est\u00e3o sendo usadas para automatizar tarefas que antes eram feitas por desenvolvedores humanos.",
+      "url": "https://www.linkedin.com/posts/tabatadelbrollo_a-intelig%C3%AAncia-artificial-no-desenvolvimento-activity-7300246240611430400--q3i",
+      "tier": 1,
+      "days_before_conversion": 37,
+      "meta": {}
+    },
+    {
+      "id": "e480848f58b289d8",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-04",
+      "title": "Andr\u00e9 Felipe dos Santos (Especialista de Produtos AP II | Product Manager II) mentions Devin",
+      "quote": "Isso j\u00e1 \u00e9 realidade com solu\u00e7\u00f5es como Devin, AutoGPT e Open Interpreter.",
+      "url": "https://www.linkedin.com/posts/andr%C3%A9-felipe-dos-santos-12799b81_ia-aut%C3%B4noma-e-os-agentes-de-decis%C3%A3o-o-futuro-activity-7333979624361578498-ELMW",
+      "tier": 1,
+      "days_before_conversion": 28,
+      "meta": {}
+    },
+    {
+      "id": "b4330971bc922f13",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-26",
+      "title": "Marcia Castagna (Senior Software Engineer) mentions Devin",
+      "quote": "Conclu\u00edda a trilha sobre a ferramenta Devin, uma poderosa ferramenta aut\u00f4noma de assistente de IA criada pela Cognition Labs.",
+      "url": "https://www.linkedin.com/posts/marciacastagna_itau-engenheiro-virtual-devinpdf-activity-7334346708736184320-7J_u",
+      "tier": 1,
+      "days_before_conversion": 6,
+      "meta": {}
+    },
+    {
+      "id": "cf726fca02f01d01",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-08",
+      "title": "Kerollainy Gomes (Engenheira de Software Pleno) mentions Devin",
+      "quote": "Essa jornada foi essencial para aprofundar meu entendimento sobre o funcionamento do\u00a0Devin, a IA desenvolvedora do Ita\u00fa, e aprender a utilizar\u00a0prompts de forma estrat\u00e9gica\u00a0para otimizar o desenvolvimento de c\u00f3digo em diversos cen\u00e1rios.",
+      "url": "https://www.linkedin.com/posts/kerollainy-gomes_engenhariati-devin-inteligenciaartificial-activity-7363237826739527680-fmeI",
+      "tier": 1,
+      "days_before_conversion": -7,
+      "meta": {}
+    },
+    {
+      "id": "51932ca6ddf6d0f2",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-09-17",
+      "title": "Paulo Adriano Carvalho (DevOps | Digital Transformation | Coordinator) mentions Devin",
+      "quote": "Desde setembro de 2024, quando tinha uma receita recorrente anual (ARR) de apenas US$ 1 milh\u00e3o com seu agente de codifica\u00e7\u00e3o Devin \u2014 anunciado como \"o primeiro engenheiro de software AI do mundo\" \u2014, a receita disparou para cerca de US$ 73 milh\u00f5es em junho de 2025.",
+      "url": "https://www.linkedin.com/posts/paulo-adriano-g-g-carvalho-1447b613_inteligenciaartificial-ia-startups-activity-7371140930751504384-QbTf",
+      "tier": 1,
+      "days_before_conversion": -16,
+      "meta": {}
+    },
+    {
+      "id": "9bc9afca3a772175",
+      "slug": "itau",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-01-03",
+      "title": "Jackeline Nascimento (Backend Software Engineer) mentions Devin",
+      "quote": "Hoje, utilizo principalmente o GitHub Copilot e o Devin IA.",
+      "url": "https://www.linkedin.com/posts/jackelinenascimento_engenhariadesoftware-inteligenciaartificial-activity-7409394849705017344-_FKp",
+      "tier": 1,
+      "days_before_conversion": -124,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "speed is the ultimate competitive advantage. AI is the critical enabler that allows us to dramatically accelerate our ability to respond to customer needs and deliver innovative solutions faster than ever before, securing a decisive market position for our customers and shareholders. And for that, Devin is an important strategic investment.",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "As people get familiar with Devin, they naturally expand how they collaborate with it",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "For us, the value is in helping our engineers learn faster, explore more paths, and unlock work that normally takes much longer\u201d",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Working with the Cognition team has been exceptional. Cognition has been able to address super-complex problems at outstanding speed and product quality, backed by a team that is technically outstanding.",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "We\u2019ve seen it handle problems we initially thought were too complex, especially for teams working across massive codebases where most other products struggle to absorb that amount of context.",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "ae61855e175481fb",
+      "slug": "itau",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "You have to think of it as a companion, not just a tool.",
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e357b9edae8c2647",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Understanding code and planning a change (institutional knowledge layer, documentation of 300,000+ repos)",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4925862a6a76ad2a",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Principal engineer architecture design",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "38839f904315f5c5",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: .NET to Java migration of 59 services",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "1e201e56cc96386a",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: SQL Server migration of 800 database objects",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d7fd0145e2d100f8",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: CNPJ compliance changes across legacy COBOL and other stacks",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cfdff8873f64d372",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Automated remediation of security vulnerabilities from SonarQube, Fortify and Veracode in CI/CD",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "3d155ea1ae0c4615",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: First-pass code review before a human engineer",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "455744f4ce5d591d",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Test writing and coverage improvement",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "aa570e0259413fe3",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Incident triage on legacy code paths",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "29a6b45b8ec12755",
+      "slug": "itau",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-09-01",
+      "title": "Use case: Building a frontend UI for an internal pricing calculator",
+      "quote": null,
+      "url": "https://devin.ai/customers/itau",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Edson Portilho MSc",
+      "title": "IT Executive | c CTO | Head of Product | IT Specialist III @Ita\u00fa Unibanco",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-01-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/ecportilho"
+    },
+    {
+      "name": "Douglas Suryan",
+      "title": "Community CIO | Superintendente de Tecnologia",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2020-01-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/douglassuryan"
+    },
+    {
+      "name": "Fabiana Yu",
+      "title": "Head of AI Product, GenAI in Investment Solutions",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-01-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/fabianayu"
+    },
+    {
+      "name": "Claudio Aires",
+      "title": "Head of Product & Data \u2013 Generative AI Platform",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/claudio-aires-794387114"
+    },
+    {
+      "name": "Lucas W.",
+      "title": "Chief Technology Architect",
+      "seniority": "CXO",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2026-05-01",
+      "role": "economic_buyer",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/lucasweng"
+    },
+    {
+      "name": "Mario Sangenis",
+      "title": "Partner | Head of IT Infrastructure and Operations | CTO",
+      "seniority": "CXO",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/mariosangenis"
+    },
+    {
+      "name": "Thiago Morais",
+      "title": "Head of Tech Platforms | AIOPs, Cloud, Architecture, Resilience and Quality Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/thiagooliveira"
+    },
+    {
+      "name": "Fernando Castro",
+      "title": "CIO | Director of Information Technology | Partner @ ita\u00fa Unibanco",
+      "seniority": "CXO",
+      "sub_department": "Vice President Leadership",
+      "start_date": "2022-02-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/fernando-castro-a950933a"
+    },
+    {
+      "name": "Ricardo Coelho de Sousa",
+      "title": "Head of AI Architecture | Technology Superintendent",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-09-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/rcsousa1"
+    },
+    {
+      "name": "Adriano Tchen",
+      "title": "Director of Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-06-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/adrianotchen"
+    },
+    {
+      "name": "Luiz Felipe Brito",
+      "title": "Head de Riscos Cyber",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-04-01",
+      "role": "blocker",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/luizfelipebrito"
+    },
+    {
+      "name": "Milena Mariano",
+      "title": "Head of AI Products & Design \u00b7 International Hub",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/milenamariano"
+    },
+    {
+      "name": "Lobn Gom",
+      "title": "Director of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/lobn-gom-5b1427266"
+    },
+    {
+      "name": "Zion Espinoza",
+      "title": "Director of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/zion-espinoza-79398b280"
+    },
+    {
+      "name": "sara wang",
+      "title": "Director of IT",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/sara-wang-32a981240"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Head of Ita\u00fa's Institute of Science and Technology",
+      "Head of Developer Experience of Ita\u00fa",
+      "Product Manager for Emerging Technologies at Ita\u00fa",
+      "Solutions Architect Lead"
+    ],
+    "economic_buyer_titles": [
+      "CTO at Ita\u00fa"
+    ],
+    "use_cases": [
+      "Understanding code and planning a change (institutional knowledge layer, documentation of 300,000+ repos)",
+      "Principal engineer architecture design",
+      ".NET to Java migration of 59 services",
+      "SQL Server migration of 800 database objects",
+      "CNPJ compliance changes across legacy COBOL and other stacks",
+      "Automated remediation of security vulnerabilities from SonarQube, Fortify and Veracode in CI/CD",
+      "First-pass code review before a human engineer",
+      "Test writing and coverage improvement",
+      "Incident triage on legacy code paths",
+      "Building a frontend UI for an internal pricing calculator"
+    ],
+    "pains_before": [
+      "Large-scale migrations were high-effort, repetitive, and blocked feature delivery, with months of engineering time at stake",
+      "Static analysis tools flagged high volumes of findings that security teams had to coordinate across many squads",
+      "Keeping documentation comprehensive and current across 300,000+ repos was a continual challenge",
+      "Architectural planning began with weeks of reverse-engineering, dependency tracing, and meetings",
+      "Code reviews consumed significant engineering time and slowed delivery",
+      "Incident triage was slow across thousands of services built over different technology generations",
+      "Test writing was hard to prioritize alongside time-sensitive work",
+      "A Treasury backend squad lacked available frontend engineers"
+    ],
+    "outcomes": [
+      "6x faster .NET to Java migration of 59 services, at 5x lower cost, consolidated into 9 services",
+      "5x faster SQL Server migration of 800 database objects",
+      "~70% of vulnerabilities resolved automatically",
+      "Test coverage doubled from ~50% to ~90+%",
+      "Principal engineers design architecture ~10x faster",
+      "20-30% increase in throughput and 10-15% reduction in cycle time across the bank",
+      "One squad delivered two releases in three months, double the original plan",
+      "Frontend feature shipped within one day",
+      "Incident triage consistently saving meaningful hours of investigation every month"
+    ],
+    "why_quotes": [
+      "speed is the ultimate competitive advantage. AI is the critical enabler that allows us to dramatically accelerate our ability to respond to customer needs and deliver innovative solutions faster than ever before, securing a decisive market position for our customers and shareholders. And for that, Devin is an important strategic investment.",
+      "As people get familiar with Devin, they naturally expand how they collaborate with it",
+      "For us, the value is in helping our engineers learn faster, explore more paths, and unlock work that normally takes much longer\u201d",
+      "Working with the Cognition team has been exceptional. Cognition has been able to address super-complex problems at outstanding speed and product quality, backed by a team that is technically outstanding.",
+      "We\u2019ve seen it handle problems we initially thought were too complex, especially for teams working across massive codebases where most other products struggle to absorb that amount of context.",
+      "You have to think of it as a companion, not just a tool."
+    ],
+    "prior_tools_tried": [
+      "Traditional A/B testing comparing teams using Devin against teams without it"
+    ],
+    "stated_timeline": "Within five months of rollout a waitlist of nearly 1,000 developers formed; nine months later Ita\u00fa and Cognition expanded Devin to everyone working with technology at the bank",
+    "url": "https://devin.ai/customers/itau"
+  },
+  "narrative": {
+    "why_they_bought": "Ita\\u00fa's stated reason is speed, with Devin framed as a 'strategic investment' [ae61855e175481fb]. The concrete drivers were legacy modernization: .NET-to-Java [38839f904315f5c5], SQL Server [1e201e56cc96386a], and COBOL/CNPJ compliance work [d7fd0145e2d100f8] across 300k+ repos [e357b9edae8c2647]. Security-finding backlogs [cfdff8873f64d372] added pressure. Mainframe modernization [ae5afb376176c553] and a bank-wide GenAI push [025237f661addf04] set the context, and engineering headcount stayed flat (+2.5%) [ce009bae53462278]. A caveat on timing: the date is a case-study proxy. A 5-month waitlist plus a 9-month expansion implies the purchase was roughly a year earlier, so most dated signals likely postdate the buy. The training track [b4330971bc922f13] reflects adoption, not intent.",
+    "top_signal_event_ids": [
+      "ae61855e175481fb",
+      "38839f904315f5c5",
+      "d7fd0145e2d100f8",
+      "e357b9edae8c2647",
+      "cfdff8873f64d372",
+      "ae5afb376176c553",
+      "025237f661addf04",
+      "ce009bae53462278",
+      "b4330971bc922f13"
+    ],
+    "buying_center_pattern": "Championed by the Head of the Institute of Science and Technology, the Head of Developer Experience, the Product Manager for Emerging Technologies, and the Solutions Architect Lead. Signed by the CTO. Validation came through A/B testing that compared teams with and without Devin. No blocker is identified in the data; security/risk review is plausible in banking but unevidenced. The Head of Product & Data for the GenAI Platform and the Head of AI Architecture appear in the current buying center, but their role in the original deal is unproven.",
+    "approach_order": [
+      "Head of Developer Experience",
+      "Head of Innovation / Science & Technology lab",
+      "Product Manager, Emerging Technologies",
+      "Solutions Architect Lead",
+      "Head of GenAI Platform",
+      "CTO"
+    ],
+    "lookalike_hint": "Look for a large bank with a sprawling legacy estate (mainframe/COBOL, .NET, SQL Server) and a public modernization agenda. It would show a formal GenAI program with hundreds of projects, a dedicated DevEx function or innovation institute, and flat engineering headcount against a heavy migration, compliance, and security backlog. It would also be willing to run a controlled A/B pilot before a rollout gated by a waitlist."
+  },
+  "credits": 4.0,
+  "errors": []
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "email",
+      "label": "email",
+      "type": "string"
+    },
+    {
+      "name": "firstname",
+      "label": "firstname",
+      "type": "string"
+    },
+    {
+      "name": "lastname",
+      "label": "lastname",
+      "type": "string"
+    },
+    {
+      "name": "jobtitle",
+      "label": "jobtitle",
+      "type": "string"
+    },
+    {
+      "name": "company",
+      "label": "company",
+      "type": "string"
+    },
+    {
+      "name": "hubspot_owner_id",
+      "label": "hubspot_owner_id",
+      "type": "string"
+    },
+    {
+      "name": "lifecyclestage",
+      "label": "lifecyclestage",
+      "type": "string"
+    },
+    {
+      "name": "hs_lead_status",
+      "label": "hs_lead_status",
+      "type": "string"
+    },
+    {
+      "name": "hs_email_optout",
+      "label": "hs_email_optout",
+      "type": "string"
+    },
+    {
+      "name": "hs_email_optout_reason",
+      "label": "hs_email_optout_reason",
+      "type": "string"
+    },
+    {
+      "name": "notes_last_contacted",
+      "label": "notes_last_contacted",
+      "type": "string"
+    },
+    {
+      "name": "notes_last_updated",
+      "label": "notes_last_updated",
+      "type": "string"
+    },
+    {
+      "name": "hs_last_sales_activity_timestamp",
+      "label": "hs_last_sales_activity_timestamp",
+      "type": "string"
+    },
+    {
+      "name": "hs_sales_email_last_replied",
+      "label": "hs_sales_email_last_replied",
+      "type": "string"
+    },
+    {
+      "name": "hs_sales_email_last_opened",
+      "label": "hs_sales_email_last_opened",
+      "type": "string"
+    },
+    {
+      "name": "hs_email_last_send_date",
+      "label": "hs_email_last_send_date",
+      "type": "string"
+    },
+    {
+      "name": "hs_sequences_is_enrolled",
+      "label": "hs_sequences_is_enrolled",
+      "type": "string"
+    },
+    {
+      "name": "hs_sequences_enrolled_count",
+      "label": "hs_sequences_enrolled_count",
+      "type": "string"
+    },
+    {
+      "name": "hs_latest_sequence_enrolled",
+      "label": "hs_latest_sequence_enrolled",
+      "type": "string"
+    },
+    {
+      "name": "hs_latest_sequence_enrolled_date",
+      "label": "hs_latest_sequence_enrolled_date",
+      "type": "string"
+    },
+    {
+      "name": "hs_linkedin_url",
+      "label": "hs_linkedin_url",
+      "type": "string"
+    },
+    {
+      "name": "associatedcompanyid",
+      "label": "associatedcompanyid",
+      "type": "string"
+    },
+    {
+      "name": "createdate",
+      "label": "createdate",
+      "type": "string"
+    },
+    {
+      "name": "lastmodifieddate",
+      "label": "lastmodifieddate",
+      "type": "string"
+    }
+  ]
+}

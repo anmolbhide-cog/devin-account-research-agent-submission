@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "001Hs00000Ford01",
+    "Name": "Ford Motor Company",
+    "Website": "https://www.ford.com",
+    "Domain__c": "ford.com",
+    "Type": "Prospect",
+    "Industry": "Automotive",
+    "NumberOfEmployees": 186000,
+    "Tier__c": 1,
+    "Named_Account__c": true,
+    "Owner": {"Id": "005Hs00000Jordan", "Name": "Jordan Lee", "Email": "jordan.lee@cognition.com"},
+    "LastActivityDate": "2026-10-02",
+    "Open_Support_Tickets__c": 0,
+    "Restrictions__c": [],
+    "Notes__c": "Named account. Discovery call 2026-10-02 with Platform Eng. Do not loop in marketing without Jordan.",
+    "CreatedDate": "2025-11-14T09:12:00Z",
+    "LastModifiedDate": "2026-10-03T18:40:00Z"
+  },
+  {
+    "Id": "001Hs00000Acme01",
+    "Name": "Acme Sample Co",
+    "Website": "https://acme-sample.com",
+    "Domain__c": "acme-sample.com",
+    "Type": "Prospect",
+    "Industry": "Software",
+    "NumberOfEmployees": 850,
+    "Tier__c": 3,
+    "Named_Account__c": false,
+    "Owner": null,
+    "LastActivityDate": null,
+    "Open_Support_Tickets__c": 0,
+    "Restrictions__c": [],
+    "Notes__c": "",
+    "CreatedDate": "2026-06-01T10:00:00Z",
+    "LastModifiedDate": "2026-06-01T10:00:00Z"
+  }
+]

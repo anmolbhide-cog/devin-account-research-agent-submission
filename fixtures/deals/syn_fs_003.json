@@ -1,0 +1,29 @@
+{
+  "deal_id": "SYN-FS-003",
+  "company": "Meridian Payments Group (fictional)",
+  "industry_group": "financial_services",
+  "closed_at": "2026-03-05",
+  "champion_title": "VP Developer Productivity",
+  "economic_buyer_title": "Divisional CTO, Payments",
+  "blocker_titles": [
+    "Director, AI Risk and Governance",
+    "Head of Information Security",
+    "Procurement Lead, Technology"
+  ],
+  "first_meeting_role": "VP Developer Productivity",
+  "meeting_sequence": [
+    "VP Developer Productivity",
+    "Director, AI Risk and Governance",
+    "Divisional CTO, Payments",
+    "Head of Information Security",
+    "Procurement Lead, Technology"
+  ],
+  "signals_before": [
+    "devex_platform_org",
+    "test_quality_push",
+    "headcount_acceleration",
+    "earnings_tech_forward"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

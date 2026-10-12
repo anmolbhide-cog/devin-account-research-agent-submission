@@ -1,0 +1,962 @@
+{
+  "slug": "mongodb",
+  "name": "MongoDB",
+  "domain": "mongodb.com",
+  "industry": "databases",
+  "industry_crustdata": "Software Development",
+  "employee_range": "5001-10000",
+  "company_id": 631388,
+  "conversion_date": "2026-06-01",
+  "window_start": "2025-06-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "e33e55ebc978e085",
+      "slug": "mongodb",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-06-01",
+      "title": "Headcount 7548 -> 8017 (+6.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 6.2
+      }
+    },
+    {
+      "id": "79b7585ce096cfeb",
+      "slug": "mongodb",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 2139 -> 2164 (+1.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Engineering",
+        "pct": 1.2
+      }
+    },
+    {
+      "id": "8be2b98d66a5638f",
+      "slug": "mongodb",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 519 -> 523 (+0.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.8
+      }
+    },
+    {
+      "id": "4aab58846f0aabea",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Chandransu Choudhury: VP, Enterprise Architecture",
+      "quote": "VP, Enterprise Architecture",
+      "url": "https://www.linkedin.com/in/chandransuchoudhury",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "d61e9d20d4f1224e",
+      "slug": "mongodb",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Valentina P.: Chief Compliance Officer",
+      "quote": "Chief Compliance Officer",
+      "url": "https://www.linkedin.com/in/vpoghosyan",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Regulatory & Environmental Compliance"
+      }
+    },
+    {
+      "id": "53c2f262973a7ff9",
+      "slug": "mongodb",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Yuan Lin: Director of Engineering, ML Inference Platform",
+      "quote": "Director of Engineering, ML Inference Platform",
+      "url": "https://www.linkedin.com/in/yuan-lin-b4bb10a",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1964a50eb326738e",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Walter T. Riemerschmid: Senior Director EMEA - Application Modernization Platform",
+      "quote": "Senior Director EMEA - Application Modernization Platform",
+      "url": "https://www.linkedin.com/in/walterriemerschmid",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "bd739f7f95fda590",
+      "slug": "mongodb",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Doug Bowers: Chief Information Security Officer",
+      "quote": "Chief Information Security Officer",
+      "url": "https://www.linkedin.com/in/dobowers",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "4bb1edf97a6f56a9",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Werner Otto: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/wotto",
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "6130e9cc2a144c6a",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Somil Jain: Managing Director/GM, Technology, Global Partners",
+      "quote": "Managing Director/GM, Technology, Global Partners",
+      "url": "https://www.linkedin.com/in/somiljain",
+      "tier": 2,
+      "days_before_conversion": 335,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "fba1e417d9d86495",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Donal Walsh: VP Product and Technology",
+      "quote": "VP Product and Technology",
+      "url": "https://www.linkedin.com/in/donal-walsh-7922393",
+      "tier": 2,
+      "days_before_conversion": 151,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Product Management Technical"
+      }
+    },
+    {
+      "id": "40c15d61652987ec",
+      "slug": "mongodb",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Deepa Gopinath: Chief Information Officer",
+      "quote": "Chief Information Officer",
+      "url": "https://www.linkedin.com/in/deepa-gopinath-a4685015",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "52268ccfbd0fc139",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Fred Hui: Sr. Director of Engineering",
+      "quote": "Sr. Director of Engineering",
+      "url": "https://www.linkedin.com/in/fredhui",
+      "tier": 2,
+      "days_before_conversion": 182,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "54b5759e686abc52",
+      "slug": "mongodb",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Monika Korolczuk: Sr Director, Internal AI",
+      "quote": "Sr Director, Internal AI",
+      "url": "https://www.linkedin.com/in/monikakorolczuk",
+      "tier": 2,
+      "days_before_conversion": 212,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "0ea800ed66cc81d5",
+      "slug": "mongodb",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Massimiliano Marcon: Director, Product Management, Agentic AI",
+      "quote": "Director, Product Management, Agentic AI",
+      "url": "https://www.linkedin.com/in/massimilianomarcon",
+      "tier": 2,
+      "days_before_conversion": 120,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "8c061193f4f374b4",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Isabel Rosa Lottchen Peters: Director of Engineering",
+      "quote": "Director of Engineering",
+      "url": "https://www.linkedin.com/in/isabelrlpeters",
+      "tier": 2,
+      "days_before_conversion": 304,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "f4a53ef2fa2082ff",
+      "slug": "mongodb",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Chris Bush: Director of Engineering, AI Builders Experience",
+      "quote": "Director of Engineering, AI Builders Experience",
+      "url": "https://www.linkedin.com/in/chbus",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "e51a4399cabf3de3",
+      "slug": "mongodb",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Christopher K.: Vice President, Global Enterprise Technology",
+      "quote": "Vice President, Global Enterprise Technology",
+      "url": "https://www.linkedin.com/in/christopher-k-650445175",
+      "tier": 2,
+      "days_before_conversion": 61,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "3fd539c3030760cd",
+      "slug": "mongodb",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Stephen G.: Director, Microsoft Alliance & Strategic Cloud Pursuits \u2013 DACH",
+      "quote": "Director, Microsoft Alliance & Strategic Cloud Pursuits \u2013 DACH",
+      "url": "https://www.linkedin.com/in/sgelardi",
+      "tier": 2,
+      "days_before_conversion": 273,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "9330a866a1f7e7e9",
+      "slug": "mongodb",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2025-06-02",
+      "title": "Job post: Senior Software Engineer, DBX",
+      "quote": "Develop and maintain these repositories:",
+      "url": "https://www.linkedin.com/jobs/view/4242869153",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "repositories"
+      }
+    },
+    {
+      "id": "c5683b8d49c81e31",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2025-06-03",
+      "title": "Job post: Enterprise Account Executive, Growth",
+      "quote": "With offices worldwide and nearly 60,000 customers\u2014including 75% of the Fortune 100 and AI-native startups\u2014relying on MongoDB for their most important applications, we\u2019re powering the next era of software.",
+      "url": "https://www.linkedin.com/jobs/view/4243880223",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "keyword": "AI-native"
+      }
+    },
+    {
+      "id": "f30b326ed044017d",
+      "slug": "mongodb",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-06-05",
+      "title": "Job post: Advisory Pre-Sales Solutions Architect (Public Sector)",
+      "quote": "Experience with database programming and data models Experience in data engineering or AI/ML projectsExperience in transforming legacy systems and platforms into modern, scalable, and efficient technology stacksExperience in SRE practicesProven ability to up-level the broader organization - for example by sharing best practices or creating reusable assetsA MongoDB CertificationA Cloud Provider Certification",
+      "url": "https://www.linkedin.com/jobs/view/4245518462",
+      "tier": 1,
+      "days_before_conversion": 361,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "29932870b164c246",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-18",
+      "title": "company page post by MongoDB ()",
+      "quote": "Now you can power agent memory and agentic RAG with MongoDB Atlas Vector Search directly in the n8n visual builder.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_mongodblocal-activity-7374411921938325504-I2KR",
+      "tier": 1,
+      "days_before_conversion": 226,
+      "meta": {
+        "reactions": 724
+      }
+    },
+    {
+      "id": "b096b3901c49cb52",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-26",
+      "title": "company page post by MongoDB ()",
+      "quote": "We\u2019re excited to announce our partnership with Moro Hub, a subsidiary of Digital DEWA, to drive app modernization in the Middle East.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_were-excited-to-announce-our-partnership-ugcPost-7297634735130849280-15Sa",
+      "tier": 1,
+      "days_before_conversion": 310,
+      "meta": {
+        "reactions": 589
+      }
+    },
+    {
+      "id": "1a965d1144453517",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-10-02",
+      "title": "company page post by MongoDB ()",
+      "quote": "Today we\u2019re excited to announce a new platform built to solve this challenge: the MongoDB Application Modernization Platform (AMP.).",
+      "url": "https://www.linkedin.com/posts/mongodbinc_introducing-the-mongodb-application-modernization-ugcPost-7373709799638802432-DLs8",
+      "tier": 1,
+      "days_before_conversion": 242,
+      "meta": {
+        "reactions": 517
+      }
+    },
+    {
+      "id": "d9cad5ec901b58e5",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-10",
+      "title": "company page post by MongoDB ()",
+      "quote": "But the research also revealed a cohort of leaders who are generating three times more digital revenue than their mainstream peers by successfully investing in strategic modernization programs.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_winning-in-the-age-of-ai-read-the-research-ugcPost-7449607400900157441-s3t7",
+      "tier": 1,
+      "days_before_conversion": 22,
+      "meta": {
+        "reactions": 369
+      }
+    },
+    {
+      "id": "10558c6a89857263",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-14",
+      "title": "company page post by MongoDB ()",
+      "quote": "Model Context Protocol (MCP) is a powerful open standard for connecting external data sources, tools, and cutting-edge Large Language Models (LLMs) for development with AI agents.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_introducing-the-mongodb-mcp-ugcPost-7323695256468627457-fKzz",
+      "tier": 1,
+      "days_before_conversion": 291,
+      "meta": {
+        "reactions": 358
+      }
+    },
+    {
+      "id": "3edff25ae6aad3bb",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-12-15",
+      "title": "company page post by MongoDB ()",
+      "quote": "Tomorrow's internet needs to work for AI agents.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_people-who-ship-episode-5-ugcPost-7396268392959262720-Bp28",
+      "tier": 1,
+      "days_before_conversion": 168,
+      "meta": {
+        "reactions": 350
+      }
+    },
+    {
+      "id": "4d41d8dbbbb3a57e",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-07",
+      "title": "company page post by MongoDB ()",
+      "quote": "The future of development is agentic.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_mongodb-mcp-is-now-ga-ugcPost-7379470208832487424-M9z4",
+      "tier": 1,
+      "days_before_conversion": 237,
+      "meta": {
+        "reactions": 329
+      }
+    },
+    {
+      "id": "c4d7702241dcec62",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-09-29",
+      "title": "company page post by MongoDB ()",
+      "quote": "\u2728 The MongoDB Application Modernization Platform (AMP): An end-to-end approach helping enterprises modernize legacy systems for the AI era.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_thats-a-wrap-on-local-nyc-ugcPost-7374202830590689280-jvSv",
+      "tier": 1,
+      "days_before_conversion": 245,
+      "meta": {
+        "reactions": 327
+      }
+    },
+    {
+      "id": "75f94f40e91cb6de",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-10-09",
+      "title": "company page post by MongoDB ()",
+      "quote": "She chatted with us about the launch of the MongoDB Application Modernization Platform (AMP), the surprising industry that is moving fast to modernize, and her advice for women leaders in tech.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_mongodblocal-ugcPost-7374840317902012416-WIcb",
+      "tier": 1,
+      "days_before_conversion": 235,
+      "meta": {
+        "reactions": 314
+      }
+    },
+    {
+      "id": "f227434797ef8fa4",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-03",
+      "title": "company page post by MongoDB ()",
+      "quote": "Together with $rankFusion, you have even more control to deliver accurate, semantically rich results \u2014 whether you\u2019re building smarter search, powering RAG, or enabling next-gen AI agents.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_new-in-our-native-hybrid-search-experience-ugcPost-7376287088121434112-qQw3",
+      "tier": 1,
+      "days_before_conversion": 241,
+      "meta": {
+        "reactions": 298
+      }
+    },
+    {
+      "id": "c847c52da06a32df",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-07",
+      "title": "company page post by MongoDB ()",
+      "quote": "Most AI agents don\u2019t fail in production; they fail long before they ever reach it.",
+      "url": "https://www.linkedin.com/posts/mongodbinc_start-building-ai-agents-that-deliver-roi-ugcPost-7404233428201664512-zHTB",
+      "tier": 1,
+      "days_before_conversion": 145,
+      "meta": {
+        "reactions": 278
+      }
+    },
+    {
+      "id": "1430c19953950f3a",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-15",
+      "title": "employee post by Michelle Lawson (Forward Deployed AI Engineering Intern)",
+      "quote": "\ud83c\udf38 Agentic evaluations",
+      "url": "https://www.linkedin.com/posts/michelle-o-lawson_openaidevday-openai-ai-activity-7381698713452273665-sktf",
+      "tier": 1,
+      "days_before_conversion": 229,
+      "meta": {
+        "reactions": 2363
+      }
+    },
+    {
+      "id": "41093169c48720c5",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-15",
+      "title": "employee post by \ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb Mikiko B. (Staff AI Engineer)",
+      "quote": "- Why: Complex tasks need specialized AI agents working together",
+      "url": "https://www.linkedin.com/posts/mikikobazeley_aiengineering-machinelearning-techcareers-activity-7360713828357001216-36Dn",
+      "tier": 1,
+      "days_before_conversion": 259,
+      "meta": {
+        "reactions": 1356
+      }
+    },
+    {
+      "id": "ff631d35bc8ebed6",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "employee post by Erica Volini (Chief Customer Officer)",
+      "quote": "All aligned with our winning formula of AI Agents + Data + Workflow.",
+      "url": "https://www.linkedin.com/posts/ericavolini_one-year-after-i-joined-servicenow-i-was-activity-7290032410002407424-GzPY",
+      "tier": 1,
+      "days_before_conversion": 272,
+      "meta": {
+        "reactions": 1293
+      }
+    },
+    {
+      "id": "c659ed2ec21b57c1",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Pablo Stern (Chief Product Officer (CPO), AI and Emerging Products)",
+      "quote": "I had the opportunity to join Amit Zavery on stage with Kellie Romack and Ben de Bont to share how we\u2019re solving the most pressing challenges for CIOs and CISOs \u2013 and how AI agents are becoming a critical enabler for IT and Security.",
+      "url": "https://www.linkedin.com/posts/pablostern_servicenow-servicenowsko-saleskickoff-activity-7288664593869021185-f7cw",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 861
+      }
+    },
+    {
+      "id": "e805ad087cf813d6",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-02",
+      "title": "employee post by Erica Volini (Chief Customer Officer)",
+      "quote": "In this #GenAI moment, there is no room for silos or walls or barriers to working together because it will take the collective 'we' to bring the ServiceNow mission of \"putting AI to work for people\" into action.",
+      "url": "https://www.linkedin.com/posts/ericavolini_genai-activity-7239605162707722241-SmF_",
+      "tier": 1,
+      "days_before_conversion": 272,
+      "meta": {
+        "reactions": 645
+      }
+    },
+    {
+      "id": "5e1851a1197145ec",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-12-29",
+      "title": "employee post by Gustavo Loewe (Senior Vice President, EMEA)",
+      "quote": "Led by experts like Lloyd Hares, Katrien Pagnaer \ud83d\ude80, Faizan Khan, Joerg Schmuecker and Brad Jacobs, we delved into critical topics such as Executive Relationships, Cultivating a Culture of Innovation, Application Modernization Platform, and MongoDB in the world of #AI.",
+      "url": "https://www.linkedin.com/posts/gustavoloewe_ai-mdbemea30-strongertogether-ugcPost-7400230158537949185-5u2S",
+      "tier": 1,
+      "days_before_conversion": 154,
+      "meta": {
+        "reactions": 630
+      }
+    },
+    {
+      "id": "6264420fa3fad90b",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Pablo Stern (Chief Product Officer (CPO), AI and Emerging Products)",
+      "quote": "These AI agents glean insights and reasoning from your technology estate, plus execute workflows, completing meaningful work.",
+      "url": "https://www.linkedin.com/posts/pablostern_know25-putaitoworkforpeople-autonomousit-ugcPost-7325947880777621504-4fSC",
+      "tier": 1,
+      "days_before_conversion": 292,
+      "meta": {
+        "reactions": 553
+      }
+    },
+    {
+      "id": "eeefeb1c5c840a25",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Pablo Stern (Chief Product Officer (CPO), AI and Emerging Products)",
+      "quote": "Our AI agents can learn, reason, and act autonomously.",
+      "url": "https://www.linkedin.com/posts/pablostern_know25-putaitoworkforpeople-autonomousit-activity-7326608342619934720-GTlo",
+      "tier": 1,
+      "days_before_conversion": 304,
+      "meta": {
+        "reactions": 524
+      }
+    },
+    {
+      "id": "dcc00e1d32d9e307",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Aman Kumar (Senior Director, Professional Services)",
+      "quote": "I\u2019m excited to announce that I have taken on a new role as Senior Director, APAC Professional Services - Application Modernisation at MongoDB!",
+      "url": "https://www.linkedin.com/posts/aman-kumar-98576956_im-excited-to-announce-that-i-have-taken-activity-7246061091133239296-_R0R",
+      "tier": 1,
+      "days_before_conversion": 302,
+      "meta": {
+        "reactions": 497
+      }
+    },
+    {
+      "id": "e0ef3d662d95f442",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-06",
+      "title": "employee post by Edidiong Asikpo (Developer Advocate, Community)",
+      "quote": "The MongoDB Agentic Evolution Hackathon in collaboration with Cerebral Valley is happening today \ud83d\udd25",
+      "url": "https://www.linkedin.com/posts/edidiong-asikpo_mongodb-hackathon-activity-7456270614471880704-DyG1",
+      "tier": 1,
+      "days_before_conversion": 26,
+      "meta": {
+        "reactions": 477
+      }
+    },
+    {
+      "id": "f6233eb060f29df6",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "news",
+      "date": "2025-09-05",
+      "title": "What Is Application Modernization | MongoDB",
+      "quote": "* A legacy database is often overlooked in application modernization but it can cause bottlenecks if not modernized with the rest of the system.\n* AI is changing how fast modernization can happen; new tools can now rewrite legacy code and generate tests on their own, which dramatically shortens mode",
+      "url": "https://www.mongodb.com/resources/basics/application-modernization",
+      "tier": 3,
+      "days_before_conversion": 269,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "913c12d364b63241",
+      "slug": "mongodb",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2025-10-15",
+      "title": "Infosys Global Partnership With MongoDB Technology",
+      "quote": "* **Streamline the development of AI applications:** MongoDB Atlas unifies\n  operational, analytical, and generative AI data services to streamline building AI-enriched\n  applications.\n* For more information, visit **MongoDB's website** : <https://www.mongodb.com/solutions/use-cases>\n\n## Infosys + M",
+      "url": "https://www.infosys.com/about/alliances/mongodb.html",
+      "tier": 3,
+      "days_before_conversion": 229,
+      "meta": {
+        "si": "Infosys"
+      }
+    },
+    {
+      "id": "4c83e64945b5fbc6",
+      "slug": "mongodb",
+      "cls": "outsourcing_spend",
+      "source": "news",
+      "date": "2026-04-28",
+      "title": "TCS Named 2021 MongoDB Global System Integrator Partner of the Year",
+      "quote": "What are you looking for?\n\n##### Top Results\n\nMost Recent\n\nMost Recent Oldest first\n\nShowing\n\n10\n\n20 30 40\n\nPrevious\n\n01 \\- 07\n\n02 03 04\n\nNext\n\n* PRESS RELEASE\n\n# TCS Named 2021 MongoDB Global System Integrator Partner of the Year\n\nShare TCS Named 2021 MongoDB Global System Integrator Partner of the",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-named-mongodb-global-system-integrator-partner-year",
+      "tier": 3,
+      "days_before_conversion": 34,
+      "meta": {
+        "si": "TCS"
+      }
+    },
+    {
+      "id": "9e638e3cf9a094c5",
+      "slug": "mongodb",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-09-17",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000197/main-investorday2025pres.htm",
+      "tier": 1,
+      "days_before_conversion": 257,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "07dc087e06d77fdc",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-06-04",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000116/mdb-43025xex991xrelease.htm",
+      "tier": 1,
+      "days_before_conversion": 362,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "f8232cc6bdd2fb20",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-08-26",
+      "title": "8-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000176/mdb-73125xex991xrelease.htm",
+      "tier": 1,
+      "days_before_conversion": 279,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "d4c818292ba17f00",
+      "slug": "mongodb",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-12-02",
+      "title": "8-K/A mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828025054569/a8-kaexhibit991revised.htm",
+      "tier": 1,
+      "days_before_conversion": 181,
+      "meta": {
+        "form": "8-K/A"
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Will Kruse",
+      "title": "VP of Security Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-04-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/williamkruse"
+    },
+    {
+      "name": "Shihan Yu",
+      "title": "Senior Director, Security Engineering",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2019-08-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/shihanyu"
+    },
+    {
+      "name": "Parth Shah",
+      "title": "Director of Engineering, AI Platform",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-04-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/parth-shah-42bb1019"
+    },
+    {
+      "name": "David Fern\u00e1ndez Albo",
+      "title": "Director, Site Reliability Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-08-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/deibyz"
+    },
+    {
+      "name": "Justin Stallard",
+      "title": "Director, Site Reliability Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-09-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/justinstallard"
+    },
+    {
+      "name": "Asya Kamsky",
+      "title": "Principal Engineer, Office of the CTO",
+      "seniority": "CXO",
+      "sub_department": "R&D and Innovation Engineering",
+      "start_date": "2012-04-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/asya999"
+    },
+    {
+      "name": "Geary Eppley",
+      "title": "Director of Engineering, AI Inference",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/gearyeppley"
+    },
+    {
+      "name": "Mira Carey",
+      "title": "Senior Vice President of Engineering - Core Database Platform & Developer Interfaces",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mira-carey-756b5018"
+    },
+    {
+      "name": "Yuan Lin",
+      "title": "Director of Engineering, ML Inference Platform",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/yuan-lin-b4bb10a"
+    },
+    {
+      "name": "Kevin Pytlar",
+      "title": "Director of Engineering, Atlas Clusters",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-07-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/kevin-pytlar-2a8a6622"
+    },
+    {
+      "name": "James Kovacs",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-11-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jkovacs"
+    },
+    {
+      "name": "Werner Otto",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/wotto"
+    },
+    {
+      "name": "Rakesh Ravindran",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rmravindran"
+    },
+    {
+      "name": "Fred Hui",
+      "title": "Sr. Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/fredhui"
+    },
+    {
+      "name": "Alexander Neben",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-02-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/alexander-neben-096994a3"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin. There is no case study, no named champion, and the conversion date is approximate. The most plausible driver is MongoDB's own modernization push: it launched its Application Modernization Platform [1a965d1144453517][c4d7702241dcec62] and published that AI tools now rewrite legacy code and generate tests [f6233eb060f29df6]. That suggests an agentic coding engine may serve delivery work, not only internal use. Agentic-development messaging [4d41d8dbbbb3a57e][10558c6a89857263] and a Sr Director, Internal AI hire [54b5759e686abc52] point to internal adoption. Flat engineering headcount (+1.2%) [79b7585ce096cfeb] fits a productivity motive. Caution: several 'employee posts' quote ServiceNow, not MongoDB [c659ed2ec21b57c1][ff631d35bc8ebed6], so they are excluded.",
+    "top_signal_event_ids": [
+      "1a965d1144453517",
+      "f6233eb060f29df6",
+      "c4d7702241dcec62",
+      "54b5759e686abc52",
+      "79b7585ce096cfeb",
+      "4d41d8dbbbb3a57e",
+      "40c15d61652987ec",
+      "bd739f7f95fda590"
+    ],
+    "buying_center_pattern": "This pattern is inferred from title fit, not observed deal evidence. Likely champions are the Director of Engineering, AI Platform; the Directors of Site Reliability Engineering; and the SVP Engineering for Core Database Platform & Developer Interfaces, with the Sr Director, Internal AI as a probable internal sponsor. The likely economic sign-off is the Office of the CTO (Principal Engineer), possibly together with the new Chief Information Officer. Likely blockers are the VP and Senior Director of Security Engineering, joined by a CISO hired about 61 days before conversion [bd739f7f95fda590] and a new Chief Compliance Officer [d61e9d20d4f1224e]. None of these roles is confirmed as having participated.",
+    "approach_order": [
+      "Sr Director, Internal AI / Director of Engineering, AI Platform",
+      "Director, Site Reliability Engineering",
+      "SVP Engineering, Core Platform & Developer Interfaces",
+      "Office of the CTO / Chief Information Officer",
+      "VP Security Engineering / CISO"
+    ],
+    "lookalike_hint": "A database or infrastructure vendor that is productizing legacy-modernization offerings, such as a modernization platform or SI partnerships with firms like Infosys or TCS, and publicly promoting agentic development (an MCP server, hackathons). Expect to see internal-AI leadership hires while engineering headcount stays roughly flat. New security and compliance executives arriving shortly before purchase suggest a security review will gate the deal."
+  },
+  "credits": 0.0,
+  "errors": []
+}

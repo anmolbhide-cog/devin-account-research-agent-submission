@@ -1,0 +1,39 @@
+{
+  "total": 2,
+  "results": [
+    {
+      "id": "3001",
+      "properties": {
+        "dealname": "Ford Platform Eng pilot",
+        "dealstage": "qualifiedtobuy",
+        "pipeline": "default",
+        "amount": "250000",
+        "closedate": "2026-12-15T00:00:00Z",
+        "createdate": "2026-09-20T00:00:00Z",
+        "hubspot_owner_id": "102",
+        "hs_is_closed": "false",
+        "hs_is_closed_won": "false",
+        "hs_is_closed_lost": "false",
+        "hs_next_step": "Security review"
+      },
+      "archived": false
+    },
+    {
+      "id": "3002",
+      "properties": {
+        "dealname": "Ford DevEx 2025",
+        "dealstage": "closedlost",
+        "pipeline": "default",
+        "amount": "90000",
+        "closedate": "2025-11-30T00:00:00Z",
+        "createdate": "2025-06-01T00:00:00Z",
+        "hubspot_owner_id": "101",
+        "hs_is_closed": "true",
+        "hs_is_closed_won": "false",
+        "hs_is_closed_lost": "true",
+        "closed_lost_reason": "budget"
+      },
+      "archived": false
+    }
+  ]
+}

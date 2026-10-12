@@ -1,0 +1,1828 @@
+[
+ {
+  "id": "7763d78a93229ab5",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "156625",
+  "via": "Sairam Gokul (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/sairam-gokul-53070ab9",
+  "via_name": "Sairam Gokul",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/138d584d67a07518.jpg",
+  "via_email": "sairam.gokul@scotiabank.com",
+  "via_phone": null,
+  "route": "Reach Suresh Kandula through Sairam Gokul. They comment on each other's posts (2 comments, 2 replies, 4 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Suresh trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.75,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_principal-architect-industrial-systems-activity-7495956209548582912-5QKW?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Sairam Gokul reaction on Suresh Kandula's post: We are hiring! Ford is hiring a Principal Architect, Industrial Systems — and it might be the most consequential EA seat in automotive right now. Someone who can hold a …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_is-innovation-stalling-in-popular-non-ai-activity-7489102876728807424-p7dN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Sairam Gokul reaction on Suresh Kandula's post: Is innovation stalling in popular non-AI open-source frameworks? So I ran the full git tree analysis of the Top-25 frameworks' feature and patch releases historically, with the ChatGPT launch as …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_in-context-learning-zero-shot-ml-ontology-based-activity-7487024028851875840-0eTs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Sairam Gokul reaction on Suresh Kandula's post: Zero Shot ML or Tabular ML - This is the most exciting update since AutoML in Machine learning. Based on recent releases by Google Research - TabFM and TimesFM- these …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_in-context-learning-zero-shot-ml-ontology-based-activity-7487024028851875840-0eTs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Sairam Gokul comment on Suresh Kandula's post: Agreed. Established models will remain part of operations, while TabFM and TimesFM are compelling for insights, trends, and studies as their benchmarks improve.\nI also agree that semantic access alone is not the outcome. The real measure is whether end ",
+    "observed_at": "2026-08-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_in-context-learning-zero-shot-ml-ontology-based-activity-7487024028851875840-0eTs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Suresh Kandula reply on Sairam Gokul's post: Sairam Gokul established models are part of operations, no they won’t go away. These are for insights, trends, and studies and the benchmarks are only getting better. Just throwing a bunch of data out to agents via  semantic layer is no good, if the end u",
+    "observed_at": "2026-08-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_is-innovation-stalling-in-popular-non-ai-activity-7489102876728807424-p7dN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Sairam Gokul comment on Suresh Kandula's post: This made me curious whether steady output is becoming concentrated among fewer maintainers. A quick check using equal periods around ChatGPT's launch shows Angular as a strong example: release activity was almost unchanged and commits increased slightl",
+    "observed_at": "2026-08-02",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "bc5a713aec10efef",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "156625",
+  "via": "Annyce Davis (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/annycedavis",
+  "via_name": "Annyce Davis",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/2a8706b6583edae4.jpg",
+  "via_email": "davisa@washpost.com",
+  "via_phone": "+1 202-253-7211",
+  "route": "Reach Suresh Kandula through Annyce Davis. They comment on each other's posts (1 comment, 1 reply, 7 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Suresh trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.75,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_principal-architect-industrial-systems-activity-7495956209548582912-5QKW?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Annyce Davis reaction on Suresh Kandula's post: We are hiring! Ford is hiring a Principal Architect, Industrial Systems — and it might be the most consequential EA seat in automotive right now. Someone who can hold a …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_avoid-knowledge-atrophy-in-ai-sdlc-break-skills-activity-7489748444375552000-Fdx1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Annyce Davis reaction on Suresh Kandula's post: Every software engineer wants to be in their own \"Flow State\" - Goldilocks between skills and challenges - as described by Psychologist Mihaly. AI SDLC disrupts this flow state and …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_avoid-knowledge-atrophy-in-ai-sdlc-break-skills-activity-7489748444375552000-Fdx1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Annyce Davis comment on Suresh Kandula's post: Really enjoyed this article. The 3-minute drill feels like a great way to shift developers from just accepting AI-generated code to actually reasoning about it.\n\nMy only question is whether that's enough to prevent knowledge atrophy over time. I'm not w",
+    "observed_at": "2026-08-03",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_avoid-knowledge-atrophy-in-ai-sdlc-break-skills-activity-7489748444375552000-Fdx1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Suresh Kandula reply on Annyce Davis's post: Annyce Davis I don’t know if 3 minutes is enough. You can make changes as you feel, but to answer some of the probes I have added it will take a lot long longer than 3 minutes, just the thinking time, let alone commenting on it. I rushed to finish and mis",
+    "observed_at": "2026-08-03",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_inversion-of-control-in-multi-agent-solutions-activity-7471680718105051137-0aTC?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Annyce Davis reaction on Suresh Kandula's post: Sometimes you know, History repeats itself. That is true with all design patterns. Most multi-agent conversational AI tools follow the parent-child model. This doesn't scale well after a dozen sub-agents, …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/nsk_agentic-co-worker-pattern-deep-dive-possible-activity-7464523230754525185-_V5T?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "Annyce Davis reaction on Suresh Kandula's post: Need to build a reliable AI co-worker that can take over your work for a few weeks and ask follow-up questions when needed? We need a long-term, durable, deterministic, and …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "8e79b73c15ebafbb",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "177266375",
+  "via": "Prathyusha D. (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/pdavuluru",
+  "via_name": "Prathyusha D.",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/9b469230af1d240c.jpg",
+  "via_email": "2prathyusha.davuluri@gmail.com",
+  "via_phone": "+1 337-315-7809",
+  "route": "Reach Madhu Lokanath through Prathyusha D.. They comment on each other's posts (3 comments, 1 reply, 23 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Madhu trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.727,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. reaction on Madhu Lokanath's post: Packing my bags for AI4 in Vegas — first time attending, and honestly can't wait to learn from some incredible people in the AI space this week. What nobody mentions …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_hiring-aiengineering-engineeringmanager-activity-7486430829993304065-f3Wl?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. reaction on Madhu Lokanath's post: We're hiring an AI Engineering Manager We just want someone reasonable. Here's the deal: you've shipped AI products to actual production — not just notebooks that work great until someone …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. comment on Madhu Lokanath's post: Nice!! Looking forward to your insights!!",
+    "observed_at": "2026-08-03",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_fordcareers-aiengineer-michigantech-activity-7477805826892824576-cWho?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. reaction on Madhu Lokanath's post: There is a vast difference between knowing how to drive a vehicle and knowing how to architect the powertrain. In the AI landscape today, many have learned to drive, but …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_we-have-a-new-dev-opportunity-within-my-group-activity-7457536902426988545-Tp2Z?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. reaction on Madhu Lokanath's post: We’re building real AI products at Ford: the kind that are already in production, already making decisions, and already creating measurable impact. If you’re a Generative AI Engineer who wants …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_hiring-aiengineering-nammabengaluru-activity-7452199489043320833-a0Jt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Prathyusha D. reaction on Madhu Lokanath's post: Hiring: AI Engineering Manager | Ford | Namma Bengaluru Okay Bangalore network — this one’s for you. 👀 We’re building something seriously cool at Ford’s AI Engineering team, and I …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "f0e690bdaea12bd4",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "177266375",
+  "via": "Koty Velivela (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/koty-velivela-a3a23a12",
+  "via_name": "Koty Velivela",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/46730fa3e5615df0.jpg",
+  "via_email": "vkoteswa@ford.com",
+  "via_phone": null,
+  "route": "Reach Madhu Lokanath through Koty Velivela. They comment on each other's posts (1 comment, 1 reply, 20 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Madhu trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.727,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: Packing my bags for AI4 in Vegas — first time attending, and honestly can't wait to learn from some incredible people in the AI space this week. What nobody mentions …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_fordcareers-aiengineer-michigantech-activity-7477805826892824576-cWho?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: There is a vast difference between knowing how to drive a vehicle and knowing how to architect the powertrain. In the AI landscape today, many have learned to drive, but …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_we-have-a-new-dev-opportunity-within-my-group-activity-7457536902426988545-Tp2Z?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: We’re building real AI products at Ford: the kind that are already in production, already making decisions, and already creating measurable impact. If you’re a Generative AI Engineer who wants …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_hiring-aiengineering-nammabengaluru-activity-7452199489043320833-a0Jt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: Hiring: AI Engineering Manager | Ford | Namma Bengaluru Okay Bangalore network — this one’s for you. 👀 We’re building something seriously cool at Ford’s AI Engineering team, and I …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ford-gemba-leadership-activity-7442177865707659264-zHnh?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: The Day Gemba Changed How I See Opportunities Two years ago, I flew to Melbourne, Florida with my colleague Koty Velivela to understand a prior approval process that looked simple …",
+    "observed_at": "2026-04-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_i-used-to-think-intelligence-lived-in-the-activity-7433152685958230017-FihR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Koty Velivela reaction on Madhu Lokanath's post: I used to think intelligence lived in the brain. Working with AI made me rethink that. Maybe it’s less about neurons or silicon and more about how patterns are structured. …",
+    "observed_at": "2026-03-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "6f0aed14623512f3",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "177266375",
+  "via": "Nikhil  Nandoskar (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/nikhil-nandoskar",
+  "via_name": "Nikhil  Nandoskar",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": null,
+  "via_email": "nnandoskar@ford.com",
+  "via_phone": null,
+  "route": "Reach Madhu Lokanath through Nikhil  Nandoskar. They comment on each other's posts (1 comment, 1 reply, 16 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Madhu trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.709,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: Packing my bags for AI4 in Vegas — first time attending, and honestly can't wait to learn from some incredible people in the AI space this week. What nobody mentions …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_hiring-aiengineering-engineeringmanager-activity-7486430829993304065-f3Wl?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: We're hiring an AI Engineering Manager We just want someone reasonable. Here's the deal: you've shipped AI products to actual production — not just notebooks that work great until someone …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_hiring-aiengineering-nammabengaluru-activity-7452199489043320833-a0Jt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: Hiring: AI Engineering Manager | Ford | Namma Bengaluru Okay Bangalore network — this one’s for you. 👀 We’re building something seriously cool at Ford’s AI Engineering team, and I …",
+    "observed_at": "2026-05-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ford-gemba-leadership-activity-7442177865707659264-zHnh?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: The Day Gemba Changed How I See Opportunities Two years ago, I flew to Melbourne, Florida with my colleague Koty Velivela to understand a prior approval process that looked simple …",
+    "observed_at": "2026-04-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_i-used-to-think-intelligence-lived-in-the-activity-7433152685958230017-FihR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: I used to think intelligence lived in the brain. Working with AI made me rethink that. Maybe it’s less about neurons or silicon and more about how patterns are structured. …",
+    "observed_at": "2026-03-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_this-past-sunday-thousands-of-ford-employees-activity-7397917626145992704-kGyr?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Nikhil  Nandoskar reaction on Madhu Lokanath's post: Exciting times at Ford! Seeing our new World Headquarters officially open is a powerful reminder of what makes this 100+ year old company so special. We continue to reinvent ourselves, …",
+    "observed_at": "2025-12-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "61937972561bbc51",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "177266375",
+  "via": "Julie St. John (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/juliestjohn",
+  "via_name": "Julie St. John",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/ddd1dd8267d52179.jpg",
+  "via_email": "julie@p3rsuit.com",
+  "via_phone": "+1 248-435-7050",
+  "route": "Reach Madhu Lokanath through Julie St. John. They comment on each other's posts (4 comments, 2 replies, 18 reactions, latest Jun 2026).",
+  "suggested_ask": "You and Madhu trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.709,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/juliestjohn_mitsloan-artificialintelligence-generativeai-activity-7466556144610697219-l7e_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Madhu Lokanath reaction on Julie St. John's post: 🎓 Excited to share that I've completed MIT Sloan Executive Education's program, Artificial Intelligence: Implications for Business Strategy. Over the past several months, I explored topics including: 🤖 Machine Learning …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/juliestjohn_ccna-introduction-to-networks-was-issued-activity-7408845687804588032-Bwbe?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSarp4B4SXz4xB_TFURMxxWFzvrdI7wHWI",
+    "quote": "Madhu Lokanath reaction on Julie St. John's post: Happy to share that I earned the CCNA: Introduction to Networks badge from Cisco! 🎉🌐 It was a great refresher (and deep dive) into networking fundamentals like IPs, routing, switching, …",
+    "observed_at": "2026-01-12",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_leadership-growth-reflection-activity-7382790249535459328-dJsc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Julie St. John reaction on Madhu Lokanath's post: The Two Homes We All Carry Every time I go back home, someone eventually asks: “So… when are you moving back?” I used to explain. Then I used to defend. …",
+    "observed_at": "2025-11-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ford-google-leadershiplessons-activity-7360614717050011648-stQQ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Julie St. John reaction on Madhu Lokanath's post: The Sofa We Still Haven’t Bought and the Lesson I Brought Home Some lessons you learn at work. The best ones you bring home. At #Ford, I’ve been lucky to …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_brewedbystoriesandai-activity-7335273673647423489-MT9d?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Julie St. John reaction on Madhu Lokanath's post: #BrewedByStoriesAndAI ☕🧠 Money, Memory & My Morning Coffee ☕ Every morning I check the markets (including my tiny piece of Bitcoin 🤑) while sipping coffee. And somehow, without fail, I …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_brewedbystoriesandai-aiinreallife-newdadchronicles-activity-7333801312536432643-CqQ8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Julie St. John reaction on Madhu Lokanath's post: #BrewedByStoriesAndAI 📸 It’s 6:23 AM. I want that coffee — the one my friend Sankarsh Aekbote offered me with his glorious espresso machine. ☕️ Ever since I visited his place, …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "fcfa31c63f5fd91f",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "2332775",
+  "via": "Mukta (Mook-tah) S. (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/msachd",
+  "via_name": null,
+  "via_title": "Technical Product Manager",
+  "via_photo_url": null,
+  "via_email": "msachdeva@ford.com",
+  "via_phone": null,
+  "route": "Reach Cynthia Gumbs through Mukta (Mook-tah) S.. They comment on each other's posts (3 comments, 2 replies, 8 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Cynthia trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.694,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_volunteer-weareford-technology-activity-7485779053627535360-5AG6",
+    "quote": "Mukta (Mook-tah) S. reaction on Cynthia Gumbs's post: This is one of my favorite #MCWT events and so proud that #Ford is a sponsor. I’m always inspired by the young people and the excellent questions they ask of …",
+    "observed_at": "2026-08-18",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_mcwt-fordmotorcompany-womenofford-activity-7468498051519848449-e3or",
+    "quote": "Mukta (Mook-tah) S. comment on Cynthia Gumbs's post: Thank you Cynthia for your leadership and the flawless execution, the day of!  It was a day of great energy and learning from the special speakers and panelists at ECS! Well coordinated for sure!",
+    "observed_at": "2026-06-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_mcwt-fordmotorcompany-womenofford-activity-7468498051519848449-e3or",
+    "quote": "Cynthia Gumbs reply on Mukta (Mook-tah) S.'s post: Mukta (Mook-tah) S. thank you so much. And thanks for volunteering and the rest/hydration reminders!",
+    "observed_at": "2026-06-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_we-often-overlook-how-profoundly-a-boss-activity-7457939870506860544-4pV6",
+    "quote": "Mukta (Mook-tah) S. reaction on Cynthia Gumbs's post: This is so true… and I am grateful.",
+    "observed_at": "2026-05-20",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_iamremarkable-promptengineering-ai-activity-7454674500136218624-n_VZ",
+    "quote": "Mukta (Mook-tah) S. reaction on Cynthia Gumbs's post: #IAmRemarkable I’ve been told more than once that I make AI relatable. I’m claiming that today, because it’s true and it took me a while to say it out loud …",
+    "observed_at": "2026-05-20",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_iamremarkable-promptengineering-ai-activity-7454674500136218624-n_VZ",
+    "quote": "Mukta (Mook-tah) S. comment on Cynthia Gumbs's post: YES! You are remarkable Cynthia Gumbs !!! We all have been saying so for so long and so glad to see you own it! You go Cynthia! 🥳",
+    "observed_at": "2026-04-30",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "43f1dbf05245fba1",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "2332775",
+  "via": "Sharmishta Roy (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/sharmishtaroy",
+  "via_name": "Sharmishta Roy",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/8ee96f3f2bdcc648.jpg",
+  "via_email": "sroy23@ford.com",
+  "via_phone": "2676067448",
+  "route": "Reach Cynthia Gumbs through Sharmishta Roy. They comment on each other's posts (5 comments, 3 replies, 21 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Cynthia trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.694,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_weareford-nbmbaa-pivot-activity-7508654024083083265-IrR1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Sharmishta Roy reaction on Cynthia Gumbs's post: Excited to be attending my first NBMBAA conference and representing Ford. See you there! #weareFord #NBMBAA #Pivot",
+    "observed_at": "2026-09-25",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/sharmishtaroy_ai-data-manufacturing-activity-7505920186252709888-qX9P?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Cynthia Gumbs reaction on Sharmishta Roy's post: An energizing few days in India — connecting with the people and partners turning data, AI and innovation into real impact across manufacturing. Great to spend time at Ford Business …",
+    "observed_at": "2026-09-18",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/sharmishtaroy_how-software-defined-vehicles-are-reshaping-activity-7497419964182704128-ooup?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Cynthia Gumbs reaction on Sharmishta Roy's post: Pleased to share the recording of my recent Reuters Events: Automotive webinar on Software-Defined Vehicles, alongside leaders from JLR and Stellantis. We discussed how software-defined architectures, OTA capabilities, AI, and …",
+    "observed_at": "2026-09-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/sharmishtaroy_reutersevents-automotiveusa2026-automotiveindustry-activity-7475169810021163008-qr1Q?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Cynthia Gumbs reaction on Sharmishta Roy's post: I am thrilled to announce that I will be speaking at Reuters Events: Automotive USA 2026 on October 27th and 28th! Reuters Events: Automotive Reuters has long set the gold …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_mcwt-fordmotorcompany-womenofford-activity-7468498051519848449-e3or",
+    "quote": "Sharmishta Roy reaction on Cynthia Gumbs's post: For years, I sat in the audience at the Michigan Council of Women in Technology Foundation (MCWT) Executive Connection Summit. I always walked away energized. Between the incredible keynotes, the …",
+    "observed_at": "2026-06-19",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/sharmishtaroy_mcwt-womenintech-leadership-activity-7467738257406091264-GRXU?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Cynthia Gumbs reaction on Sharmishta Roy's post: What an incredible evening at the Michigan Council of Women in Technology Foundation (MCWT) Executive Connection Summit VIP Reception! It was inspiring to connect with so many talented women in …",
+    "observed_at": "2026-06-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "80bb543b54026b69",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "2332775",
+  "via": "Jill Ditner (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/jill-ditner-79438410",
+  "via_name": "Jill Ditner",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/fdd9c048a52f53d3.jpg",
+  "via_email": "jkardel@ford.com",
+  "via_phone": "+17348373256",
+  "route": "Reach Cynthia Gumbs through Jill Ditner. They comment on each other's posts (1 comment, 1 reply, 7 reactions, latest Sep 2026).",
+  "suggested_ask": "You and Cynthia trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.668,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_weareford-nbmbaa-pivot-activity-7508654024083083265-IrR1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Jill Ditner reaction on Cynthia Gumbs's post: Excited to be attending my first NBMBAA conference and representing Ford. See you there! #weareFord #NBMBAA #Pivot",
+    "observed_at": "2026-09-25",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_promptingisdead-genai-promptengineering-activity-7493128332402905088-pTzg",
+    "quote": "Jill Ditner reaction on Cynthia Gumbs's post: This week I’ve been bouncing between different AI tools, and it’s turned into a kind of game: which tool for which job, what context does it need, iterating on the …",
+    "observed_at": "2026-08-18",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_mcwt-fordmotorcompany-womenofford-activity-7468498051519848449-e3or",
+    "quote": "Jill Ditner reaction on Cynthia Gumbs's post: For years, I sat in the audience at the Michigan Council of Women in Technology Foundation (MCWT) Executive Connection Summit. I always walked away energized. Between the incredible keynotes, the …",
+    "observed_at": "2026-06-19",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_iamremarkable-promptengineering-ai-activity-7454674500136218624-n_VZ",
+    "quote": "Jill Ditner reaction on Cynthia Gumbs's post: #IAmRemarkable I’ve been told more than once that I make AI relatable. I’m claiming that today, because it’s true and it took me a while to say it out loud …",
+    "observed_at": "2026-05-20",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_iamremarkable-promptengineering-ai-activity-7454674500136218624-n_VZ",
+    "quote": "Jill Ditner comment on Cynthia Gumbs's post: YEEEEES!!!!! Own it, my friend!!!! 👏🏼",
+    "observed_at": "2026-04-30",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/cynthiagumbs_iamremarkable-promptengineering-ai-activity-7454674500136218624-n_VZ",
+    "quote": "Cynthia Gumbs reply on Jill Ditner's post: Jill Ditner ❤️❤️❤️🙏🏽",
+    "observed_at": "2026-04-30",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "6062d592fde7338f",
+  "account_domain": "ford.com",
+  "type": "colleague_bridge",
+  "target_contact_id": "177266375",
+  "via": "Saurabh Tayde (colleague at Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/saurabh-tayde",
+  "via_name": "Saurabh Tayde",
+  "via_title": "colleague at Ford Motor Company",
+  "via_photo_url": "/faces/f867171c1e7c3951.jpg",
+  "via_email": "saurabh.tayde@t-systems.com",
+  "via_phone": "+91 99608 67433",
+  "route": "Reach Madhu Lokanath through Saurabh Tayde. They comment on each other's posts (4 comments, 1 reply, 14 reactions, latest Aug 2026).",
+  "suggested_ask": "You and Madhu trade notes on LinkedIn; would you forward a short note on what we are doing with autonomous engineering?",
+  "score": 0.629,
+  "reciprocity": true,
+  "evidence": [
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: Packing my bags for AI4 in Vegas — first time attending, and honestly can't wait to learn from some incredible people in the AI space this week. What nobody mentions …",
+    "observed_at": "2026-08-10",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_fordcareers-aiengineer-michigantech-activity-7477805826892824576-cWho?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: There is a vast difference between knowing how to drive a vehicle and knowing how to architect the powertrain. In the AI landscape today, many have learned to drive, but …",
+    "observed_at": "2026-07-11",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_i-used-to-think-intelligence-lived-in-the-activity-7433152685958230017-FihR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: I used to think intelligence lived in the brain. Working with AI made me rethink that. Maybe it’s less about neurons or silicon and more about how patterns are structured. …",
+    "observed_at": "2026-03-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_gartneritsymposium-ai-leadership-activity-7389240827673239552-TJpF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: You grab your phone to send a message and 20 minutes later, you’re scrolling reels you don’t even remember clicking on. There’s actually a word for this: Enshitification. I learned …",
+    "observed_at": "2025-11-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_leadership-growth-reflection-activity-7382790249535459328-dJsc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: The Two Homes We All Carry Every time I go back home, someone eventually asks: “So… when are you moving back?” I used to explain. Then I used to defend. …",
+    "observed_at": "2025-11-13",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   },
+   {
+    "source": "crustdata.social_post",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ford-google-leadershiplessons-activity-7360614717050011648-stQQ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Saurabh Tayde reaction on Madhu Lokanath's post: The Sofa We Still Haven’t Bought and the Lesson I Brought Home Some lessons you learn at work. The best ones you bring home. At #Ford, I’ve been lucky to …",
+    "observed_at": "2025-10-09",
+    "retrieved_at": "2026-10-09T23:58:36+00:00",
+    "extractor": "ara.researchers.warm_paths:colleague_routes"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "4de31b2fafc12a9f",
+  "account_domain": "ford.com",
+  "type": "mutual_connection",
+  "target_contact_id": "3579806",
+  "via": "Priya Raghunathan (Director, Cloud Platform Engineering, Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Ask Priya, one of your connections, whether they work with Martyn Wiltshire: Priya Raghunathan (Director, Cloud Platform Engineering) works at Ford Motor Company in a similar area to Martyn Wiltshire (VP Cloud Platform Engineering Operations).",
+  "suggested_ask": "Hi Priya, I think you may know Martyn at Ford Motor Company. Would you be open to a short intro to Martyn Wiltshire? I am working with Ford Motor Company engineering leaders on autonomous coding agents and think 20 minutes comparing notes would be useful to them.",
+  "score": 0.45,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "rep_network:anmol",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+    "quote": "Priya Raghunathan, Director, Cloud Platform Engineering at Ford Motor Company, connected 14 Mar 2025",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/martynwiltshire",
+    "quote": "Martyn Wiltshire: VP Cloud Platform Engineering Operations at Ford Motor Company since 2023-05-01",
+    "observed_at": "2023-05-01",
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": {
+   "name": "Priya Raghunathan",
+   "url": "https://www.linkedin.com/in/priya-raghunathan-7a21b3/",
+   "photo_url": null,
+   "headline": "Director, Cloud Platform Engineering",
+   "basis": "colleague_at_account",
+   "in_rep_network": true,
+   "why": "Priya Raghunathan (Director, Cloud Platform Engineering) works at Ford Motor Company in a similar area to Martyn Wiltshire (VP Cloud Platform Engineering Operations)",
+   "post_url": null,
+   "at": null
+  },
+  "proxy_label": "Likely mutual: your connection works there too. Not a confirmed connection."
+ },
+ {
+  "id": "19d543d1a8400490",
+  "account_domain": "ford.com",
+  "type": "mutual_connection",
+  "target_contact_id": "15154851",
+  "via": "Marcus Oyelaran (Senior Manager Developer Experience, Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/marcus-oyelaran/",
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Ask Marcus, one of your connections, whether they work with Parshuram Limaye: Marcus Oyelaran (Senior Manager Developer Experience) works at Ford Motor Company in a similar area to Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience).",
+  "suggested_ask": "Hi Marcus, I think you may know Parshuram at Ford Motor Company. Would you be open to a short intro to Parshuram Limaye? I am working with Ford Motor Company engineering leaders on autonomous coding agents and think 20 minutes comparing notes would be useful to them.",
+  "score": 0.36,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "rep_network:anmol",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/marcus-oyelaran/",
+    "quote": "Marcus Oyelaran, Senior Manager Developer Experience at Ford Motor Company, connected 02 Nov 2023",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/parshuramlimaye",
+    "quote": "Parshuram Limaye: SVP - Global Head of Cloud Transformation, SRE and Developer Experience at Ford Motor Company since 2023-09-01",
+    "observed_at": "2023-09-01",
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": {
+   "name": "Marcus Oyelaran",
+   "url": "https://www.linkedin.com/in/marcus-oyelaran/",
+   "photo_url": null,
+   "headline": "Senior Manager Developer Experience",
+   "basis": "colleague_at_account",
+   "in_rep_network": true,
+   "why": "Marcus Oyelaran (Senior Manager Developer Experience) works at Ford Motor Company in a similar area to Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience)",
+   "post_url": null,
+   "at": null
+  },
+  "proxy_label": "Likely mutual: your connection works there too. Not a confirmed connection."
+ },
+ {
+  "id": "efab4ad9aebbb6b7",
+  "account_domain": "ford.com",
+  "type": "mutual_connection",
+  "target_contact_id": "15154851",
+  "via": "Elena Vasquez-Toro (Staff Software Engineer, SRE Observability, Ford Motor Company)",
+  "via_url": "https://www.linkedin.com/in/elenavasqueztoro/",
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Ask Elena, one of your connections, whether they work with Parshuram Limaye: Elena Vasquez-Toro (Staff Software Engineer, SRE Observability) works at Ford Motor Company in a similar area to Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience).",
+  "suggested_ask": "Hi Elena, I think you may know Parshuram at Ford Motor Company. Would you be open to a short intro to Parshuram Limaye? I am working with Ford Motor Company engineering leaders on autonomous coding agents and think 20 minutes comparing notes would be useful to them.",
+  "score": 0.325,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "rep_network:anmol",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/elenavasqueztoro/",
+    "quote": "Elena Vasquez-Toro, Staff Software Engineer, SRE Observability at Ford Motor Company, connected 21 Jun 2026",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/parshuramlimaye",
+    "quote": "Parshuram Limaye: SVP - Global Head of Cloud Transformation, SRE and Developer Experience at Ford Motor Company since 2023-09-01",
+    "observed_at": "2023-09-01",
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.mutuals"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": {
+   "name": "Elena Vasquez-Toro",
+   "url": "https://www.linkedin.com/in/elenavasqueztoro/",
+   "photo_url": null,
+   "headline": "Staff Software Engineer, SRE Observability",
+   "basis": "colleague_at_account",
+   "in_rep_network": true,
+   "why": "Elena Vasquez-Toro (Staff Software Engineer, SRE Observability) works at Ford Motor Company in a similar area to Parshuram Limaye (SVP - Global Head of Cloud Transformation, SRE and Developer Experience)",
+   "post_url": null,
+   "at": null
+  },
+  "proxy_label": "Likely mutual: your connection works there too. Not a confirmed connection."
+ },
+ {
+  "id": "29e2e14656b0aacf",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": null,
+  "via": "Spartan Carrier Group",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Ford Motor Company engineers (Michell Pavageau, Vijayent K.) react to Spartan Carrier Group's company posts; ask the Spartan Carrier Group partner team which of their account contacts at Ford Motor Company they would introduce.",
+  "suggested_ask": "Which of your Ford Motor Company contacts would be open to a joint session on autonomous engineering?",
+  "score": 0.18,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_truckhead-drop-a-loadof-driver-interviews-activity-7488310725866835968-b906",
+    "quote": "Vijayent K. (Principal Cyber Security Engineer @ Ford Motor Company | Enterprise AI Security, Cloud Security, Application Security, Privacy) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_truckhead-drop-a-loadof-driver-interviews-activity-7488278241812873218-M6B9",
+    "quote": "Vijayent K. (Principal Cyber Security Engineer @ Ford Motor Company | Enterprise AI Security, Cloud Security, Application Security, Privacy) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_just-another-tool-full-interview-with-activity-7488266687415513088-uRny",
+    "quote": "Michell Pavageau (Finance professional | AI & BI applied to decision-making | Clarity over complexity.) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_httpslnkdinespg6qtp-every-wednesday-activity-7488217658379702272-N3xG",
+    "quote": "Vijayent K. (Principal Cyber Security Engineer @ Ford Motor Company | Enterprise AI Security, Cloud Security, Application Security, Privacy) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_httpslnkdinespg6qtp-while-9500-cdl-activity-7488215848587976704-dzWm",
+    "quote": "Vijayent K. (Principal Cyber Security Engineer @ Ford Motor Company | Enterprise AI Security, Cloud Security, Application Security, Privacy) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   },
+   {
+    "source": "crustdata.social_post_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/spartan-carrier-group_why-not-self-certified-cdls-via-recta-activity-7487923424712028160-NiTX",
+    "quote": "Michell Pavageau (Finance professional | AI & BI applied to decision-making | Clarity over complexity.) reacted to a Spartan Carrier Group post",
+    "observed_at": "2026-07-29",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_reverse_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "003391b5748e532d",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "Google",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Google (a dev-tools vendor) people engaged with Parshuram Limaye's posts: Christopher Ricci (engineer), Susana R. (engineer). Ask the Google team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.16,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Christopher Ricci (Cloud Customer Engineering at Google) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Susana R. (Infrastructure Engineer @ Google | Architecting Scalable Cloud Foundations for Enterprise IT.) comment on Parshuram Limaye's post",
+    "observed_at": "2026-04-23",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "592494dfae9da620",
+  "account_domain": "ford.com",
+  "type": "profile_similarity",
+  "target_contact_id": "156625",
+  "via": "Suresh Kandula (Chief Technology Officer, Integrated Services)",
+  "via_url": "https://www.linkedin.com/in/nsk",
+  "via_name": null,
+  "via_title": "Chief Technology Officer, Integrated Services",
+  "via_photo_url": "/faces/24c22dc8449e02bd.jpg",
+  "via_email": "nkandula@ford.com",
+  "via_phone": "+12019213125",
+  "route": "Reach Suresh directly and open with what you share: you both are based in New York; you both post about hiring; you both have worked in business consulting and services; you both list Financial Analysis as a skill.",
+  "suggested_ask": "Hi Suresh, fellow New York local here, now on the Cognition side. Would you be open to 20 minutes comparing notes on how Ford Motor Company is using AI in engineering, no pitch unless it is useful?",
+  "score": 0.112,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nsk",
+    "quote": "you: New York City Metropolitan Area; them: New York, New York, United States",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nsk",
+    "quote": "you post on 'Hiring content talent'; they post on 'Hiring for senior engineering leadership roles'",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nsk",
+    "quote": "industry on both work histories: Business Consulting and Services",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.similarity"
+   },
+   {
+    "source": "crustdata.person_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/in/nsk",
+    "quote": "skills on both profiles: Financial Analysis",
+    "observed_at": null,
+    "retrieved_at": "2026-10-09T02:53:29+00:00",
+    "extractor": "ara.reps.similarity"
+   }
+  ],
+  "reasons": [
+   "You both are based in New York",
+   "You both post about hiring",
+   "You both have worked in business consulting and services",
+   "You both list Financial Analysis as a skill"
+  ],
+  "similarity": 0.204,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "9c979730598055af",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "Google Cloud",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Google Cloud (a dev-tools vendor) people engaged with Parshuram Limaye's posts: Raj Grover (engineering leader). Ask the Google Cloud team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.084,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Brian Polick (Key Account Executive at Google Cloud) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Raj Grover (Head of AI Customer Outcome Engineering @ Google Cloud | Automotive, Digital Transformation) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "21180e8533782760",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "UKG",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "UKG (a vendor) people engaged with Parshuram Limaye's posts: Satyajit Maity (engineer), Vijay Singh (engineer). Ask the UKG team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.074,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Karen Rivera (Global Talent Acquisition Partner at UKG | Former Co Chair of UKG Unidos ERG | Diversity & Equity Champion | Career Matchmaker | Unicorn Hunter | GTM | Marketing | Presales | SASS Tech) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Vijay Singh (Architect / Sr Staff Software Engineer at UKG | Multi-Cloud Solution Architect | Google | AWS | Azure | Network Infrastructure & Security | Automation | Kubernetes) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Satyajit Maity (Staff Cloud Engineer at UKG) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "45ba6a80c695b806",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "177266375",
+  "via": "ai4",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Madhu Lokanath posted about ai4; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about ai4; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.074,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/madhulokanath_ai4-artificialintelligence-activity-7489768344347115520-_lm8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADqZawgBY3FfVvoEgBKqJtsJiSkGrwuyEGo",
+    "quote": "Packing my bags for AI4 in Vegas — first time attending, and honestly can't wait to learn from some incredible people in the AI space this week. What nobody mentions in the onboarding email: registration apparently comes with a complimentary",
+    "observed_at": "2026-08-09",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "69e3bd791e945fc3",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Lear Innovation Ventures",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Lear Innovation Ventures (a vendor) people engaged with Suresh Kandula's posts: Sumanth Muthyala (engineering leader). Ask the Lear Innovation Ventures team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.073,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Sumanth Muthyala (UX Innovation Engineering Manager at Lear Innovation Ventures) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "12e30f45c9a74650",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "2266543",
+  "via": "Stealth AI Startup",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Stealth AI Startup (a vendor) people engaged with Hadi Saab, Parshuram Limaye's posts: Jaber A. (engineer), NandaKiran Velaga (engineer). Ask the Stealth AI Startup team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Hadi Saab at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.071,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/activity-7466206798463799298-yoof?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGAe0uQBrMHwnEeaQxMg3HiP2dIDbzsA9h4",
+    "quote": "Jaber A. (Founder @ Stealth AI Startup | Innovating Tomorrow’s Workforce | SDV, Release Management, TPM, SQA & AI Strategy | Architecting High-Demand Talent Ecosystems) reaction on Hadi Saab's post",
+    "observed_at": "2026-06-10",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "NandaKiran Velaga (Founder at Stealth AI Startup) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "158e8cb44b15e0fc",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "15154851",
+  "via": "googlenext26",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Parshuram Limaye posted about googlenext26; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about googlenext26; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.064,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+    "quote": "I’m honored to be at #GoogleNext26 in Las Vegas this week to join a panel of incredible leaders for a deep dive into \"C-Suite Change Agents: How to Model the AI-First Culture.\" Ford views data and artificial intelligence as core",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/andy-c-0912561a_ai-transformation-doesnt-happen-in-isolation-activity-7451887289896648704-lC0g?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+    "quote": "AI transformation doesn’t happen in isolation, it starts with leadership. I’ve seen firsthand how embedding AI into the core of how we operate - from creativity to operations, requires more than tools. It requires mindset, sponsorship, and a willingness to",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "ec363f89a0233c3b",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "NTT DATA",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "NTT DATA (a vendor) people engaged with Parshuram Limaye's posts: Alok Mohapatra (engineer). Ask the NTT DATA team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.063,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Alok Mohapatra (Senior Director @ NTT DATA, Inc. | Driving Strategic Growth And Large Deals) comment on Parshuram Limaye's post",
+    "observed_at": "2026-04-23",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "02224f9604bb7d7b",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "KPMG",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "KPMG (a vendor) people engaged with Parshuram Limaye's posts: Deval M. Desai (engineer). Ask the KPMG team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.063,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Deval M. Desai (Senior Director at KPMG | 30+ Years in Automotive & Industrial Manufacturing | Strategy, M&A, AI Transformation | Patent Holder | Ex-Magna VP) comment on Parshuram Limaye's post",
+    "observed_at": "2026-04-24",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "1ebf159389c205da",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "General Motors",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "General Motors (a vendor) people engaged with Suresh Kandula's posts: Mir Sami (engineer). Ask the General Motors team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Mir Sami (App Framework Integration Engineer at General Motors) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "b901a5c405b85ef8",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Aquent & Skill.com",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Aquent & Skill.com (a vendor) people engaged with Suresh Kandula's posts: Patricia Price (engineer). Ask the Aquent & Skill.com team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Patricia Price (Building High-Achieving Teams at Aquent & Skill.com | Automotive & Manufacturing Workforce Solutions | AI-Driven Talent Curation | Servant Leadership) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "5ff871d2d829d107",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Kubernetes, Observability, DevSecOps",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Kubernetes, Observability, DevSecOps (a vendor) people engaged with Suresh Kandula's posts: Mohammad Ali (engineer). Ask the Kubernetes, Observability, DevSecOps team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Mohammad Ali (Senior SRE | Lead Platform Engineer | Kubernetes, Observability, DevSecOps | Ford Motor Company) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "002b67fad78291b7",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Bosch",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Bosch (a vendor) people engaged with Suresh Kandula's posts: Victor Huerta (engineer). Ask the Bosch team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Victor Huerta (Software Project Manager Sr. at Bosch) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "4d1072e1e0c845e7",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Complete Data Quality",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Complete Data Quality (a vendor) people engaged with Suresh Kandula's posts: Antonio Amorin (engineer). Ask the Complete Data Quality team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Antonio Amorin (President & Data System Programmer at Complete Data Quality) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "21f61928f594085c",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Java",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Java (a vendor) people engaged with Suresh Kandula's posts: Aby Sebastin (engineer). Ask the Java team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Aby Sebastin (Senior Full Stack Engineer | 8+ Years | Java · Spring Boot · Spring AI · React | RAG & LLM Agents | GCP | Prompt Engineering) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "22479051781e6d12",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "156625",
+  "via": "Capgemini",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Capgemini (a vendor) people engaged with Suresh Kandula's posts: Prasad Kulkarni (engineer). Ask the Capgemini team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Suresh Kandula at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.058,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/satya-injeti-2351847_sr-engineering-manager-activity-7511203552132796416-3TVz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE8jokIBk9ZMSePJ8t2manwIw1RtqkvVGwQ",
+    "quote": "Prasad Kulkarni (Director at Capgemini, TOGAF 9 Certified, SRE Foundation Certified, Certified ScrumMaster®, Next Gen Apps Mgmt., Legacy/Mainframe Modernization, Microsoft Certified : Azure Fundamentals) reaction on Suresh Kandula's post",
+    "observed_at": "2026-10-01",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "c246a973f2b28170",
+  "account_domain": "ford.com",
+  "type": "vendor_cluster",
+  "target_contact_id": "15154851",
+  "via": "GitLab",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "GitLab (a dev-tools vendor) people engaged with Parshuram Limaye's posts: Debbie Kostielney, MBA (engineer). Ask the GitLab team covering Ford Motor Company to put us in the same room, or reference the shared thread when reaching out.",
+  "suggested_ask": "Would you introduce us to Parshuram Limaye at Ford Motor Company, or co-host a working session on autonomous engineering with them?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 2,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_googlenext26-weareford-googlenext26-activity-7452863218630381568-q6yq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACzVOxoBjKuqGNvEVAYDV_UgCPR3BjoBJZM",
+    "quote": "Debbie Kostielney, MBA (Empowering enterprises to deliver secure software faster with GitLab's AI-powered DevSecOps Platform) reaction on Parshuram Limaye's post",
+    "observed_at": "2026-05-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_forward_cluster"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "923a245d2f2a75c1",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "2266543",
+  "via": "ces2026",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Hadi Saab posted about ces2026; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about ces2026; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.056,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/hadisaab_fords-simple-vision-for-smart-tech-make-activity-7414851892523978752-KRXh?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+    "quote": "At CES 2026 and inspired by Ford’s vision for smarter, more accessible mobility. Doug Field, Jae Park, Sammy Omari, and Paul Costa just shared how Ford is democratizing advanced vehicle tech. More 👇🏽",
+    "observed_at": "2026-01-11",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "e9eb66d616f6ad02",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "175914658",
+  "via": "msignite",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Uma Arjunan posted about msignite; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about msignite; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.054,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/uarjunan_msignite-activity-7395930553444683776-EE9s?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "Looking forward to the discussions with Steve Dispensa & John I. at MS Ignite. #MSIgnite",
+    "observed_at": "2025-12-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/dispensa_msignite-activity-7395905582597246976-_F6M?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "We’re just days away from Ignite, and San Francisco sets the perfect stage. This city is home to the Golden Gate Bridge, a bold idea that many thought couldn’t be built. When it opened in 1937, it wasn’t just steel",
+    "observed_at": "2025-12-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/uarjunan_msignite-activity-7386127963890663424-oJdt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "Join Steve Dispensa, John I. and me at the Microsoft Ignite 2025 panel on Nov 17th for a discussion on \"How AI has changed Security Strategy\". As AI reshapes the threat landscape, it’s also redefining how we design for trust,",
+    "observed_at": "2025-11-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/dispensa_msignite-activity-7385982312141946880-Sug9?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "Security strategy is being reshaped by AI, and we’re diving into what that really means. Join Uma Arjunan, John I., and me on November 17 at the Microsoft Ignite pre-day for a powerful discussion: How AI Has Changed Security Strategy.",
+    "observed_at": "2025-11-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "dd619d71b8ae3ad8",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "175914658",
+  "via": "microsoftignite",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Uma Arjunan posted about microsoftignite; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about microsoftignite; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.053,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/uarjunan_msignite-activity-7386127963890663424-oJdt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "Join Steve Dispensa, John I. and me at the Microsoft Ignite 2025 panel on Nov 17th for a discussion on \"How AI has changed Security Strategy\". As AI reshapes the threat landscape, it’s also redefining how we design for trust,",
+    "observed_at": "2025-11-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   },
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/dispensa_msignite-activity-7385982312141946880-Sug9?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWuOqUB6ruOoUxRrFAruz_eabFTIiGbvYo",
+    "quote": "Security strategy is being reshaped by AI, and we’re diving into what that really means. Join Uma Arjunan, John I., and me on November 17 at the Microsoft Ignite pre-day for a powerful discussion: How AI Has Changed Security Strategy.",
+    "observed_at": "2025-11-12",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ },
+ {
+  "id": "dd6a1a26d465a7b3",
+  "account_domain": "ford.com",
+  "type": "shared_community",
+  "target_contact_id": "15154851",
+  "via": "splunkconf25",
+  "via_url": null,
+  "via_name": null,
+  "via_title": null,
+  "via_photo_url": null,
+  "via_email": null,
+  "via_phone": null,
+  "route": "Parshuram Limaye posted about splunkconf25; reference it in the opener or meet them at the next edition rather than cold.",
+  "suggested_ask": "You wrote about splunkconf25; which of the agentic-engineering sessions there matched what your teams are trying?",
+  "score": 0.051,
+  "reciprocity": false,
+  "evidence": [
+   {
+    "source": "crustdata.social_post_list_live",
+    "tier": 1,
+    "url": "https://www.linkedin.com/posts/parshuramlimaye_ford-splunkconf25-futureofmobility-activity-7372023412216528896-h2A6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEpBbhUBOV5JoKd3sQzyUqWCjGY4geGTg-k",
+    "quote": "I had an incredible time speaking at Splunk.Conf25 — my very first .Conf as both a participant and guest speaker — in the product keynote by Kamal Hathi, diving into how we’re driving the future of mobility at Ford Motor",
+    "observed_at": "2025-10-08",
+    "retrieved_at": "2026-10-09T23:54:10+00:00",
+    "extractor": "ara.researchers.warm_paths:_shared_community"
+   }
+  ],
+  "reasons": [],
+  "similarity": null,
+  "connector": null,
+  "proxy_label": null
+ }
+]

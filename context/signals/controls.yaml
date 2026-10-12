@@ -1,0 +1,140 @@
+# Industry-and-size lookalikes of Devin customers, one per customer, picked by ara/signals/controls.py the way
+# backtest.py picks them (same Crustdata industry and employee range, largest first). conversion_date_proxy is the
+# paired customer's date. Never a customer; a control that mentions Devin is flagged in its dossier and excluded.
+version: 1
+controls:
+- slug: ctrl-phonepe-com
+  name: PhonePe
+  domain: phonepe.com
+  crustdata_company_id: 5729
+  paired_with: nubank
+  conversion_date_proxy: '2025-06-01'
+  industry: Financial Services
+  employee_range: 5001-10000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-hdfc-bank-in
+  name: HDFC Bank
+  domain: hdfc.bank.in
+  crustdata_company_id: 1914
+  paired_with: itau
+  conversion_date_proxy: '2025-09-01'
+  industry: Banking
+  employee_range: 10001+
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-gm-com
+  name: General Motors
+  domain: gm.com
+  crustdata_company_id: 5722
+  paired_with: mercedes
+  conversion_date_proxy: '2026-04-27'
+  industry: Motor Vehicle Manufacturing
+  employee_range: 10001+
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-tatamotors-com
+  name: Tata Motors
+  domain: tatamotors.com
+  crustdata_company_id: 5038
+  paired_with: rvtech
+  conversion_date_proxy: '2026-03-01'
+  industry: Motor Vehicle Manufacturing
+  employee_range: 10001+
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-safran-group-com
+  name: Safran
+  domain: safran-group.com
+  crustdata_company_id: 923300
+  paired_with: geaerospace
+  conversion_date_proxy: '2026-02-01'
+  industry: Aviation and Aerospace Component Manufacturing
+  employee_range: 10001+
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-iciciprulife-com
+  name: ICICI Prudential Life Insurance Company Limited
+  domain: iciciprulife.com
+  crustdata_company_id: 2043
+  paired_with: ramp
+  conversion_date_proxy: '2025-05-01'
+  industry: Financial Services
+  employee_range: 1001-5000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-arihantcapital-com
+  name: Arihant Capital Markets Ltd
+  domain: arihantcapital.com
+  crustdata_company_id: 339
+  paired_with: bilt
+  conversion_date_proxy: '2024-12-01'
+  industry: Financial Services
+  employee_range: 201-500
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-hike-in
+  name: Hike
+  domain: hike.in
+  crustdata_company_id: 5740
+  paired_with: angellist
+  conversion_date_proxy: '2025-08-01'
+  industry: Technology, Information and Internet
+  employee_range: 51-200
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-axis-bank-in
+  name: Axis Bank Limited
+  domain: axis.bank.in
+  crustdata_company_id: 492
+  paired_with: ebanx
+  conversion_date_proxy: '2026-07-22'
+  industry: Financial Services
+  employee_range: 501-1000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-infoedge-in
+  name: Info Edge India Ltd
+  domain: infoedge.in
+  crustdata_company_id: 2196
+  paired_with: ripple
+  conversion_date_proxy: '2025-10-01'
+  industry: Technology, Information and Internet
+  employee_range: 1001-5000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-hdfc-com
+  name: HDFC Limited
+  domain: hdfc.com
+  crustdata_company_id: 1912
+  paired_with: fefundinfo
+  conversion_date_proxy: '2026-01-01'
+  industry: Financial Services
+  employee_range: 1001-5000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-airbnb-com
+  name: Airbnb
+  domain: airbnb.com
+  crustdata_company_id: 631480
+  paired_with: comarch
+  conversion_date_proxy: '2026-03-01'
+  industry: Software Development
+  employee_range: 5001-10000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-66degrees-com
+  name: 66degrees
+  domain: 66degrees.com
+  crustdata_company_id: 1105720
+  paired_with: litera
+  conversion_date_proxy: '2025-11-01'
+  industry: Artificial Intelligence
+  employee_range: 501-1000
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-dlink-com
+  name: D-Link India Limited
+  domain: dlink.com
+  crustdata_company_id: 1097
+  paired_with: evinova
+  conversion_date_proxy: '2026-02-01'
+  industry: Software Development
+  employee_range: 201-500
+  source: backtest pairing (hierarchy.json)
+- slug: ctrl-publicismedia-at
+  name: Publicis Media
+  domain: publicismedia.at
+  crustdata_company_id: 14613
+  paired_with: wpp
+  conversion_date_proxy: '2026-05-01'
+  industry: Advertising Services
+  employee_range: 10001+
+  source: company_search industry='Advertising Services' size='10001+', largest first

@@ -1,0 +1,914 @@
+{
+ "domain": "capitalone.com",
+ "org_id": 26,
+ "slug": "capital-one",
+ "name": "Capital One",
+ "sumble_url": "https://sumble.com/l/org/57TXS6xsaa",
+ "employee_count": 68402,
+ "industry": "Finance and Insurance",
+ "jobs_count": 71594,
+ "teams_count": 7199,
+ "people_count": 68402,
+ "tags": [],
+ "stack": [
+  {
+   "key": "scm",
+   "label": "Source control",
+   "note": "Devin opens PRs natively in GitHub, GitLab, Bitbucket and Azure DevOps; Perforce, SVN and TFS need a mirror.",
+   "items": [
+    {
+     "name": "GitHub",
+     "slug": "github",
+     "jobs": 501,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": true
+    },
+    {
+     "name": "GitLab",
+     "slug": "gitlab",
+     "jobs": 24,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/YNCbWuT3zUH1/jobs",
+     "devin_relevant": true,
+     "integrates": true
+    }
+   ]
+  },
+  {
+   "key": "ci_cd",
+   "label": "CI/CD",
+   "note": "Devin runs the existing pipeline on every PR it opens; no new CI to adopt.",
+   "items": [
+    {
+     "name": "Jenkins",
+     "slug": "jenkins",
+     "jobs": 776,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "GitHub Actions",
+     "slug": null,
+     "jobs": 8,
+     "people": null,
+     "category": "CI/CD",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "ai_coding",
+   "label": "AI coding tools",
+   "note": "Already paying for AI coding: position Devin as the agent that finishes tickets end to end, alongside or instead of IDE assistants.",
+   "items": [
+    {
+     "name": "Claude Code",
+     "slug": "claude-code",
+     "jobs": 135,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/UvK98BND2FCw/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Windsurf",
+     "slug": "windsurf",
+     "jobs": 71,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/j0eNrDbEtEfI/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "GitHub Copilot",
+     "slug": "github-copilot",
+     "jobs": 41,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/KE0YfBG2Way7/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Cursor",
+     "slug": "cursor",
+     "jobs": 12,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/WpPHDWVyFKAS/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "legacy",
+   "label": "Legacy and mainframe",
+   "note": "Migration work (COBOL, mainframe, SAS, old frameworks) is Devin's strongest proof point: parallel sessions, human review per PR.",
+   "items": [
+    {
+     "name": "Mainframe",
+     "slug": "mainframe",
+     "jobs": 73,
+     "people": null,
+     "category": "job post mentions",
+     "url": "https://sumble.com/l/org/WpPHDWVyFaB9/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "VB.NET",
+     "slug": null,
+     "jobs": 25,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "COBOL",
+     "slug": null,
+     "jobs": 21,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/ZuQ5SLq3pjsU/jobs",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "IBM DB2",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Database Technologies",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "SAS",
+     "slug": null,
+     "jobs": 3,
+     "people": null,
+     "category": "Commercial Data Science",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "languages",
+   "label": "Languages and frameworks",
+   "note": "The codebases Devin would work in.",
+   "items": [
+    {
+     "name": "Python",
+     "slug": "python",
+     "jobs": 3292,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Java",
+     "slug": null,
+     "jobs": 964,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Golang",
+     "slug": null,
+     "jobs": 365,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Swift",
+     "slug": "swift",
+     "jobs": 291,
+     "people": null,
+     "category": "Mobile Development Technologies",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft C#",
+     "slug": null,
+     "jobs": 262,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Kotlin",
+     "slug": "kotlin",
+     "jobs": 260,
+     "people": null,
+     "category": "Mobile Development Technologies",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Node.js",
+     "slug": null,
+     "jobs": 155,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "React Native",
+     "slug": null,
+     "jobs": 59,
+     "people": null,
+     "category": "Mobile Development Technologies",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft PowerShell",
+     "slug": null,
+     "jobs": 51,
+     "people": null,
+     "category": "Programming Languages and Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Android",
+     "slug": null,
+     "jobs": 25,
+     "people": null,
+     "category": "Mobile Development Technologies",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "cloud",
+   "label": "Cloud and infrastructure",
+   "note": "Infrastructure-as-code and cloud migrations are repo work Devin can take.",
+   "items": [
+    {
+     "name": "AWS",
+     "slug": "aws",
+     "jobs": 13979,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "GCP",
+     "slug": null,
+     "jobs": 22,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Azure",
+     "slug": null,
+     "jobs": 14,
+     "people": null,
+     "category": "Cloud Vendor",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "observability",
+   "label": "Observability",
+   "note": "Alert-to-PR triage: Devin can pick up incidents from these tools.",
+   "items": [
+    {
+     "name": "Splunk",
+     "slug": "splunk",
+     "jobs": 204,
+     "people": null,
+     "category": "Security Information and Event Management (SIEM)",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "quality",
+   "label": "Code quality and security",
+   "note": "Scanner findings and test gaps are a ready backlog for Devin (remediation PRs, test generation).",
+   "items": [
+    {
+     "name": "Artifactory",
+     "slug": "artifactory",
+     "jobs": 441,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Sonar",
+     "slug": "sonar",
+     "jobs": 88,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "JFrog",
+     "slug": null,
+     "jobs": 9,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Qualys",
+     "slug": null,
+     "jobs": 8,
+     "people": null,
+     "category": "Security and Vulnerability Management",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "SonarQube",
+     "slug": null,
+     "jobs": 5,
+     "people": null,
+     "category": "Static Application Security Testing (SAST)",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "ai_platform",
+   "label": "AI and ML platforms",
+   "note": "An internal LLM platform means AI governance exists; bring the security and deployment story early.",
+   "items": [
+    {
+     "name": "PyTorch",
+     "slug": "pytorch",
+     "jobs": 1006,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "HuggingFace",
+     "slug": "huggingface",
+     "jobs": 970,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "LangChain",
+     "slug": null,
+     "jobs": 235,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "XGBoost",
+     "slug": null,
+     "jobs": 55,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "scikit-learn",
+     "slug": null,
+     "jobs": 26,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "GCP Vertex AI",
+     "slug": null,
+     "jobs": 12,
+     "people": null,
+     "category": "Machine Learning Platforms and Tools",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "AWS Bedrock",
+     "slug": null,
+     "jobs": 10,
+     "people": null,
+     "category": "Machine Learning Platforms and Tools",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Ray",
+     "slug": null,
+     "jobs": 5,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "TensorFlow",
+     "slug": null,
+     "jobs": 4,
+     "people": null,
+     "category": "Machine Learning Frameworks",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  },
+  {
+   "key": "data",
+   "label": "Data platform",
+   "note": "Warehouse and ETL migrations (SQL translation) are parallelizable Devin work.",
+   "items": [
+    {
+     "name": "Spark",
+     "slug": "spark",
+     "jobs": 2430,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Hive",
+     "slug": "hive",
+     "jobs": 1411,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "Snowflake",
+     "slug": "snowflake",
+     "jobs": 602,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": true,
+     "integrates": null
+    },
+    {
+     "name": "PySpark",
+     "slug": null,
+     "jobs": 206,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Databricks",
+     "slug": null,
+     "jobs": 188,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Hadoop",
+     "slug": null,
+     "jobs": 96,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Apache Beam",
+     "slug": null,
+     "jobs": 33,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Presto",
+     "slug": null,
+     "jobs": 18,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Flink",
+     "slug": null,
+     "jobs": 18,
+     "people": null,
+     "category": "Big Data Processing and Analytics",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    },
+    {
+     "name": "Microsoft Fabric",
+     "slug": null,
+     "jobs": 16,
+     "people": null,
+     "category": "Cloud Data Warehouse",
+     "url": "https://sumble.com/l/org/57TXS6xsaa",
+     "devin_relevant": false,
+     "integrates": null
+    }
+   ]
+  }
+ ],
+ "other_functions": {
+  "Product & Design": [
+   "Jira",
+   "Figma",
+   "Microsoft Visio",
+   "Lucidchart",
+   "Optimizely"
+  ],
+  "Information Technology": [
+   "Microsoft Excel",
+   "Microsoft PowerPoint",
+   "Zoom",
+   "Microsoft Skype",
+   "ServiceNow",
+   "MuleSoft"
+  ],
+  "Sales": [
+   "Salesforce",
+   "Groove",
+   "ZoomInfo"
+  ],
+  "Marketing": [
+   "Salesforce Marketing Cloud",
+   "Google Analytics",
+   "Sprinklr",
+   "Brandwatch",
+   "Contentful",
+   "Optimizely"
+  ],
+  "Finance": [
+   "OneStream",
+   "ACBS",
+   "Oracle",
+   "Coupa",
+   "Tally"
+  ],
+  "HR": [
+   "Workday",
+   "Oracle Taleo",
+   "Workday Recruiting",
+   "Docebo",
+   "ADP"
+  ],
+  "Support": [
+   "AWS Connect",
+   "UserTesting.com",
+   "Google Forms"
+  ],
+  "Legal": [
+   "DocuSign CLM",
+   "DocuSign",
+   "Reveal",
+   "Actimize",
+   "LexisNexis"
+  ]
+ },
+ "highlights": [
+  "Source control Devin plugs into: GitHub (501 job posts), GitLab (24 job posts).",
+  "AI coding tools already named in job posts: Claude Code (135), GitHub Copilot (41), Cursor (12). Displacement or expansion angle.",
+  "Existing Devin/Windsurf footprint: Windsurf (71 job posts).",
+  "Legacy estate to migrate: Mainframe (73), VB.NET (25), COBOL (21), IBM DB2 (3).",
+  "CI Devin's PRs would run through: Jenkins, GitHub Actions.",
+  "4 recent job posts name Devin-relevant tools (Bitbucket, Claude Code, Windsurf)."
+ ],
+ "teams": [
+  {
+   "name": "Enterprise Platforms Technology (EPTech)",
+   "url": "https://sumble.com/l/team/zlI6cTCB5A",
+   "jobs": 109,
+   "path": [],
+   "technologies": [
+    "AWS",
+    "Python",
+    "Java",
+    "SQL",
+    "Golang",
+    "Docker",
+    "Kubernetes",
+    "Scala"
+   ]
+  },
+  {
+   "name": "Intelligent Foundations and Experiences (IFX) team",
+   "url": "https://sumble.com/l/team/sSs52Ilt5c",
+   "jobs": 58,
+   "path": [],
+   "technologies": [
+    "Python",
+    "Java",
+    "Golang",
+    "Scala",
+    "Vector Database",
+    "PyTorch",
+    "HuggingFace",
+    "AWS Ultraclusters"
+   ]
+  },
+  {
+   "name": "Cloud Operations Resilience Engineering (CORE) Technology division",
+   "url": "https://sumble.com/l/team/11yakWjlRh",
+   "jobs": 49,
+   "path": [],
+   "technologies": [
+    "AWS",
+    "Python",
+    "Docker",
+    "Golang",
+    "SQL",
+    "Java",
+    "Kubernetes",
+    "GCP"
+   ]
+  },
+  {
+   "name": "Risk Tech",
+   "url": "https://sumble.com/l/team/q5UWQPJvwb",
+   "jobs": 48,
+   "path": [],
+   "technologies": [
+    "AWS",
+    "Java",
+    "Python",
+    "SQL",
+    "TypeScript",
+    "JavaScript",
+    "Golang",
+    "GCP"
+   ]
+  },
+  {
+   "name": "Capital One Software Studio",
+   "url": "https://sumble.com/l/team/6iYbRLcTNl",
+   "jobs": 48,
+   "path": [],
+   "technologies": [
+    "AWS",
+    "Java",
+    "Azure",
+    "GCP",
+    "Python",
+    "Swift",
+    "Kotlin",
+    "Golang"
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Full-stack Engineer 4 (TypeScript, Python, AWS)",
+   "url": "https://sumble.com/l/job/7I8e9ONJwVAh",
+   "posted": "2026-10-09",
+   "location": null,
+   "technologies": [
+    "AWS",
+    "Bitbucket",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Golang",
+    "Java",
+    "JavaScript",
+    "Kubernetes",
+    "Microsoft C#",
+    "Node",
+    "Node.js",
+    "Python",
+    "Rust",
+    "Scala",
+    "TypeScript"
+   ],
+   "matched": [
+    "Bitbucket"
+   ],
+   "teams": [],
+   "description": "Full-stack Engineer 4 (Node, TypeScript, AWS)\nDo you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? At Capital One, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. We are seeking \nFull-stack Software Engineers\n who are passionate about leveraging cutting-edge open source frameworks and emerging technologies. In this role, you’ll be at the forefront of driving a major transformation across Capital One.\nWhat You’ll Do: \nLead a portfolio of diverse technology projects and a team of developers with deep experience in distributed microservices, and full stack systems to create solutions that help meet regulatory needs for the company\nShare your passion for staying on top of tech trends, experimenting with and learning new technologies, participating in internal & external technology communities, mentoring other members of the engineering community\nCollaborate with digital product managers, and deliver robust cloud-based solutions that drive powerful experiences to help millions of Americans achieve financial empowerment\nUtilize programming languages like Java, Scala, Python, Go, Node.js, JavaScript and TypeScript, Open Source RDBMS and NoSQL databases, Container Orchestration services including Docker and Kubernetes, and a variety of AWS tools and services\nProvide technical leadership and direction across Agile teams, setting standards for design, development, and operational excellence\nPartner with architects to define service boundaries, integration patterns, and reusable frameworks\nProactively identify areas for improvement, implementing targeted refactoring and contributing to efforts that reduce technical debt and enhance system performance\nInfluence long-term technology strategy through evaluation of emerging tools and practices in a ‘you build it, you own it’ environment\nBasic Qualifications: \nBachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering)\nAt least 4 years of experience in software engineering (Internship experience does not apply)\nAt least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies\nPreferred Qualifications:\nMaster’s Degree in Computer Science or a related field\n7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala \n3+ years of experience with database and database management systems\n3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies\n4+ years of experience contributing to open source frameworks\n3+ years of experience with front-end JavaScript or TypeScript frameworks\n4+ years of experience creating synchronous and asynchronous APIs\n3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks\n3+ years of experience using Git-based version-control systems (e.g., Git, GitHub, Bitbucket)\n3+ years of experience troubleshooting technical issues within cloud environments\nExperience leveraging modern AI-based coding tools and IDE copilots \n1+ year of experience mentoring engineers and driving professional development within technical teams\n1+ year of experience leveraging observability to identify and optimize performance bottlenecks in distributed systems\nExperience with interactive AI tooling to accelerate productivity, utilizing capabilities beyond basic code completion\nExperience leading cross-functional engineering efforts or large-scale technical initiatives\nExperience establishing and enforcing coding standards and design patterns across teams\nAt this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an employer). \nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.\nMcLean, VA: $197,300 - $225,100 for Full-stack Engineer 4\nCandidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.\nThis role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan.\nCapital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website. Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level.\nThis role is expected to accept applications for a minimum of 5 business days.\nNo agencies please. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws. Capital One promotes a drug-free workplace. Capital One will consider for employment qualified applicants with a criminal history in a manner consistent with the requirements of applicable laws regarding criminal background inquiries, including, to the extent applicable, Article 23-A of the New York Correction Law; San Francisco, California Police Code Article 49, Sections 4901-4920; New York City’s Fair Chance Act; Philadelphia’s Fair Criminal Records Screening Act; and other applicable federal, state, and local laws and regulations regarding criminal background inquiries.\nIf you have visited our website in search of information on employment opportunities or to apply for a position, and you require an accommodation, please contact Capital One Recruiting at 1-800-304-9102 or via email at RecruitingAccommodation@capitalone.com. All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.\nFor technical support or questions about Capital One's recruiting process, please send an email to Careers@capitalone.com\nCapital One does not provide, endorse nor guarantee and is not liable for third-party products, services, educational tools or other information available through this site.\nCapital One Financial is made up of several different entities. Please note that any position posted in Canada is for Capital One Canada, any position posted in the United Kingdom is for Capital One Europe and any position posted in the Philippines is for Capital One Philippines Service Corp. (COPSSC)."
+  },
+  {
+   "title": "staff full-stack engineer",
+   "url": "https://sumble.com/l/job/igjlqGx0BA17",
+   "posted": "2026-10-09",
+   "location": null,
+   "technologies": [
+    "AWS",
+    "Azure",
+    "Claude Code",
+    "GCP",
+    "Golang",
+    "Java",
+    "JavaScript",
+    "Microsoft C#",
+    "Python",
+    "Rust",
+    "Scala",
+    "TypeScript",
+    "Windsurf"
+   ],
+   "matched": [
+    "Claude Code",
+    "Windsurf"
+   ],
+   "teams": [
+    "Digital Payments team",
+    "Global Payment Network (GPN) Digital Payments Technology organization"
+   ],
+   "description": "As a Staff Engineer at Capital One, you will be part of a community of technical experts working to define the future of banking in the cloud. You will work alongside our talented team of developers, machine learning experts, product managers and people leaders. Our Staff Engineers are leading experts in their domains, helping devise practical and reusable solutions to complex problems. You will drive innovation at multiple levels, helping optimize business outcomes while delivering strong technology solutions.\nAt Capital One, we believe diversity of thought strengthens our ability to influence, collaborate and provide the most innovative solutions across organizational boundaries. You will promote a culture of engineering excellence and strike the right balance between lending expertise and providing an inclusive environment where the ideas of others can be heard and championed. You will lead the way in creating next-generation talent for Capital One Tech, mentoring engineers and actively recruiting to keep building our community.\nStaff Engineers are expected to lead through technical contribution. You will operate as a trusted advisor for our key technologies, platforms and capability domains, creating clear and concise communications, code samples, blog posts and other materials to share knowledge both inside and outside the organization. You will specialize in a particular subject area, but your input and impact will be sought and expected throughout the organization.\nThe Global Payment Network (GPN) Digital Payments Technology organization designs, builds, and operates the mission-critical systems and infrastructure that seamlessly power complex money movement across domestic and international rails. We build and operate a high-volume, low-latency, and highly resilient distributed ecosystem that is simultaneously secure, performant, accurate, and nimble. The Digital Payments team provides a tokenization platform that is critical in enabling secure commerce both online and with devices including ApplePay and GooglePay. Digital Payments are a rapidly evolving space with constant innovation in how consumers pay.\nThis team operates with a startup mindset backed by enterprise scale. We are 100% cloud-native, deeply committed to engineering excellence, and aggressive in adopting cutting-edge AI tooling (including Claude Code, Windsurf, and custom AI agents) to dramatically accelerate our development lifecycle. You’ll be working hands-on with Senior Lead Engineers that are building the resilient, ultra-low-latency backbone of future global commerce.\nWhat You’ll Do:\nArticulate and evangelize a bold technical vision for your domain\nDecompose complex problems into practical and operational solutions\nEnsure the quality of technical design and implementation\nServe as an authoritative expert on non-functional system characteristics, such as performance, scalability and operability\nContinue learning and injecting advanced technical knowledge into our community\nHandle several projects simultaneously, balancing your time to maximize impact\nAct as a role model and mentor within the tech community, helping to coach and strengthen the technical expertise and know-how of our engineering and product community\nDrive modernization of monolithic systems into microservice architectures and event-driven platforms\nCollaborate with senior engineering and architecture leaders to define long-term platform strategy and API standards\nServe as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers. \nLead cross-divisional projects and impacts that promote technological best practices and enhancements\nBasic Qualifications:\nBachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering)\nAt least 7 years of experience in all of the following:\nSoftware engineering and solution architecture\nEnterprise architecture and design patterns\nCloud computing (AWS, Microsoft Azure, Google Cloud)\nData architecture\nPreferred Qualifications:\nMaster’s Degree in Computer Science or Software Engineering\n10+ years of experience in all of the following:\nSoftware engineering and solution architecture\nEnterprise architecture and design patterns\nWeb technologies (JavaScript, TypeScript and SPA frameworks)\nDesigning and building distributed HPC and ML systems \nCloud computing (AWS, Microsoft Azure, Google Cloud)\nData architecture\n10+ years of professional experience coding in commonly used languages like Go, Java, JavaScript/Typescript, Python, Rust, C#, Scala \n8+ years of experience with database and database management systems\n10+ years of professional experience in the full lifecycle of system development, from conception through architecture, implementation, testing, deployment and production support\n8+ years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies\n10+ years of experience with Networking protocols and integration with third party distributed systems\n5+ years of experience mentoring senior engineers and driving professional development within technical teams\n2+ years of experience leading cross-domain architectural reviews and establishing coding and design standards\nExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges\nCapital One will consider sponsoring a new qualified applicant for employment authorization for this position.\nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.\nChicago, IL: $244,700 - $279,200 for Staff Full-stack Engineer\nMcLean, VA: $269,100 - $307,200 for Staff Full-stack Engineer\nPlano, TX: $244,700 - $279,200 for Staff Full-stack Engineer\nRichmond, VA: $244,700 - $279,200 for Staff Full-stack Engineer\nRiverwoods, IL: $244,700 - $279,200 for Staff Full-stack Engineer\nCandidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.\nThis role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan.\nCapital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website. Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level.\nThis role is expected to accept applications for a minimum of 5 business days.\nNo agencies please. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws. Capital One promotes a drug-free workplace. Capital One will consider for employment qualified applicants with a criminal history in a manner consistent with the requirements of applicable laws regarding criminal background inquiries, including, to the extent applicable, Article 23-A of the New York Correction Law; San Francisco, California Police Code Article 49, Sections 4901-4920; New York City’s Fair Chance Act; Philadelphia’s Fair Criminal Records Screening Act; and other applicable federal, state, and local laws and regulations regarding criminal background inquiries.\nIf you have visited our website in search of information on employment opportunities or to apply for a position, and you require an accommodation, please contact Capital One Recruiting at 1-800-304-9102 or via email at RecruitingAccommodation@capitalone.com. All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.\nFor technical support or questions about Capital One's recruiting process, please send an email to Careers@capitalone.com\nCapital One does not provide, endorse nor guarantee and is not liable for third-party products, services, educational tools or other information available through this site.\nCapital One Financial is made up of several different entities. Please note that any position posted in Canada is for Capital One Canada, any position posted in the United Kingdom is for Capital One Europe and any position posted in the Philippines is for Capital One Philippines Service Corp. (COPSSC)."
+  },
+  {
+   "title": "staff full-stack engineer",
+   "url": "https://sumble.com/l/job/cnPVRVrtlNdh",
+   "posted": "2026-10-09",
+   "location": null,
+   "technologies": [
+    "AWS",
+    "Azure",
+    "Claude Code",
+    "GCP",
+    "Golang",
+    "Java",
+    "JavaScript",
+    "Microsoft C#",
+    "Python",
+    "Rust",
+    "Scala",
+    "TypeScript",
+    "Windsurf"
+   ],
+   "matched": [
+    "Claude Code",
+    "Windsurf"
+   ],
+   "teams": [
+    "Digital Payments team",
+    "Global Payment Network (GPN) Digital Payments Technology organization"
+   ],
+   "description": "As a Staff Engineer at Capital One, you will be part of a community of technical experts working to define the future of banking in the cloud. You will work alongside our talented team of developers, machine learning experts, product managers and people leaders. Our Staff Engineers are leading experts in their domains, helping devise practical and reusable solutions to complex problems. You will drive innovation at multiple levels, helping optimize business outcomes while delivering strong technology solutions.\nAt Capital One, we believe diversity of thought strengthens our ability to influence, collaborate and provide the most innovative solutions across organizational boundaries. You will promote a culture of engineering excellence and strike the right balance between lending expertise and providing an inclusive environment where the ideas of others can be heard and championed. You will lead the way in creating next-generation talent for Capital One Tech, mentoring engineers and actively recruiting to keep building our community.\nStaff Engineers are expected to lead through technical contribution. You will operate as a trusted advisor for our key technologies, platforms and capability domains, creating clear and concise communications, code samples, blog posts and other materials to share knowledge both inside and outside the organization. You will specialize in a particular subject area, but your input and impact will be sought and expected throughout the organization.\nThe Global Payment Network (GPN) Digital Payments Technology organization designs, builds, and operates the mission-critical systems and infrastructure that seamlessly power complex money movement across domestic and international rails. We build and operate a high-volume, low-latency, and highly resilient distributed ecosystem that is simultaneously secure, performant, accurate, and nimble. The Digital Payments team provides a tokenization platform that is critical in enabling secure commerce both online and with devices including ApplePay and GooglePay. Digital Payments are a rapidly evolving space with constant innovation in how consumers pay.\nThis team operates with a startup mindset backed by enterprise scale. We are 100% cloud-native, deeply committed to engineering excellence, and aggressive in adopting cutting-edge AI tooling (including Claude Code, Windsurf, and custom AI agents) to dramatically accelerate our development lifecycle. You’ll be working hands-on with Senior Lead Engineers that are building the resilient, ultra-low-latency backbone of future global commerce.\nWhat You’ll Do:\nArticulate and evangelize a bold technical vision for your domain\nDecompose complex problems into practical and operational solutions\nEnsure the quality of technical design and implementation\nServe as an authoritative expert on non-functional system characteristics, such as performance, scalability and operability\nContinue learning and injecting advanced technical knowledge into our community\nHandle several projects simultaneously, balancing your time to maximize impact\nAct as a role model and mentor within the tech community, helping to coach and strengthen the technical expertise and know-how of our engineering and product community\nDrive modernization of monolithic systems into microservice architectures and event-driven platforms\nCollaborate with senior engineering and architecture leaders to define long-term platform strategy and API standards\nServe as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers. \nLead cross-divisional projects and impacts that promote technological best practices and enhancements\nBasic Qualifications:\nBachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering)\nAt least 7 years of experience in all of the following:\nSoftware engineering and solution architecture\nEnterprise architecture and design patterns\nCloud computing (AWS, Microsoft Azure, Google Cloud)\nData architecture\nPreferred Qualifications:\nMaster’s Degree in Computer Science or Software Engineering\n10+ years of experience in all of the following:\nSoftware engineering and solution architecture\nEnterprise architecture and design patterns\nWeb technologies (JavaScript, TypeScript and SPA frameworks)\nDesigning and building distributed HPC and ML systems \nCloud computing (AWS, Microsoft Azure, Google Cloud)\nData architecture\n10+ years of professional experience coding in commonly used languages like Go, Java, JavaScript/Typescript, Python, Rust, C#, Scala \n8+ years of experience with database and database management systems\n10+ years of professional experience in the full lifecycle of system development, from conception through architecture, implementation, testing, deployment and production support\n8+ years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies\n10+ years of experience with Networking protocols and integration with third party distributed systems\n5+ years of experience mentoring senior engineers and driving professional development within technical teams\n2+ years of experience leading cross-domain architectural reviews and establishing coding and design standards\nExpertise in the strategic application of agentic AI coding tools to solve systemic development challenges\nCapital One will consider sponsoring a new qualified applicant for employment authorization for this position.\nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.\nChicago, IL: $244,700 - $279,200 for Staff Full-stack Engineer\nMcLean, VA: $269,100 - $307,200 for Staff Full-stack Engineer\nPlano, TX: $244,700 - $279,200 for Staff Full-stack Engineer\nRichmond, VA: $244,700 - $279,200 for Staff Full-stack Engineer\nRiverwoods, IL: $244,700 - $279,200 for Staff Full-stack Engineer\nCandidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.\nThis role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan.\nCapital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website. Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level.\nThis role is expected to accept applications for a minimum of 5 business days.\nNo agencies please. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws. Capital One promotes a drug-free workplace. Capital One will consider for employment qualified applicants with a criminal history in a manner consistent with the requirements of applicable laws regarding criminal background inquiries, including, to the extent applicable, Article 23-A of the New York Correction Law; San Francisco, California Police Code Article 49, Sections 4901-4920; New York City’s Fair Chance Act; Philadelphia’s Fair Criminal Records Screening Act; and other applicable federal, state, and local laws and regulations regarding criminal background inquiries.\nIf you have visited our website in search of information on employment opportunities or to apply for a position, and you require an accommodation, please contact Capital One Recruiting at 1-800-304-9102 or via email at RecruitingAccommodation@capitalone.com. All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.\nFor technical support or questions about Capital One's recruiting process, please send an email to Careers@capitalone.com\nCapital One does not provide, endorse nor guarantee and is not liable for third-party products, services, educational tools or other information available through this site.\nCapital One Financial is made up of several different entities. Please note that any position posted in Canada is for Capital One Canada, any position posted in the United Kingdom is for Capital One Europe and any position posted in the Philippines is for Capital One Philippines Service Corp. (COPSSC)."
+  },
+  {
+   "title": "Full Stack Software Engineer 4 -  Go, Python, Java, AWS",
+   "url": "https://sumble.com/l/job/urtckYhqigS7",
+   "posted": "2026-10-08",
+   "location": null,
+   "technologies": [
+    "AWS",
+    "Bitbucket",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Golang",
+    "Java",
+    "JavaScript",
+    "Kubernetes",
+    "Node.js",
+    "Python",
+    "Scala",
+    "TypeScript"
+   ],
+   "matched": [
+    "Bitbucket"
+   ],
+   "teams": [],
+   "description": "Full Stack Software Engineer 4 - Go, Python, Java, AWS\nDo you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? At Capital One, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. We are seeking \nFull-stack Software Engineers\n who are passionate about leveraging cutting-edge open source frameworks and emerging technologies. In this role, you’ll be at the forefront of driving a major transformation across Capital One.\nWhat You’ll Do: \nLead a portfolio of diverse technology projects and a team of developers with deep experience in distributed microservices, and full stack systems to create solutions that help meet regulatory needs for the company\nShare your passion for staying on top of tech trends, experimenting with and learning new technologies, participating in internal & external technology communities, mentoring other members of the engineering community\nCollaborate with digital product managers, and deliver robust cloud-based solutions that drive powerful experiences to help millions of Americans achieve financial empowerment\nUtilize programming languages like Java, Scala, Python, Go, Node.js, JavaScript and TypeScript, Open Source RDBMS and NoSQL databases, Container Orchestration services including Docker and Kubernetes, and a variety of AWS tools and services\nProvide technical leadership and direction across Agile teams, setting standards for design, development, and operational excellence\nPartner with architects to define service boundaries, integration patterns, and reusable frameworks\nProactively identify areas for improvement, implementing targeted refactoring and contributing to efforts that reduce technical debt and enhance system performance\nInfluence long-term technology strategy through evaluation of emerging tools and practices in a ‘you build it, you own it’ environment\nBasic Qualifications: \nBachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering)\nAt least 4 years of experience in software engineering (Internship experience does not apply)\nAt least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies\nPreferred Qualifications:\nMaster’s Degree in Computer Science or a related field\n7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala \n3+ years of experience with database and database management systems\n3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies\n4+ years of experience contributing to open source frameworks\n3+ years of experience with front-end JavaScript or TypeScript frameworks\n4+ years of experience creating synchronous and asynchronous APIs\n3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks\n3+ years of experience using Git-based version-control systems (e.g., Git, GitHub, Bitbucket)\n3+ years of experience troubleshooting technical issues within cloud environments\nExperience leveraging modern AI-based coding tools and IDE copilots \n1+ year of experience mentoring engineers and driving professional development within technical teams\n1+ year of experience leveraging observability to identify and optimize performance bottlenecks in distributed systems\nExperience with interactive AI tooling to accelerate productivity, utilizing capabilities beyond basic code completion\nExperience leading cross-functional engineering efforts or large-scale technical initiatives\nExperience establishing and enforcing coding standards and design patterns across teams\nAt this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an employer). \nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.\nMcLean, VA: $197,300 - $225,100 for Full-stack Engineer 4\nRichmond, VA: $179,400 - $204,700 for Full-stack Engineer 4\nCandidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.\nThis role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan.\nCapital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website. Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level.\nThis role is expected to accept applications for a minimum of 5 business days.\nNo agencies please. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws. Capital One promotes a drug-free workplace. Capital One will consider for employment qualified applicants with a criminal history in a manner consistent with the requirements of applicable laws regarding criminal background inquiries, including, to the extent applicable, Article 23-A of the New York Correction Law; San Francisco, California Police Code Article 49, Sections 4901-4920; New York City’s Fair Chance Act; Philadelphia’s Fair Criminal Records Screening Act; and other applicable federal, state, and local laws and regulations regarding criminal background inquiries.\nIf you have visited our website in search of information on employment opportunities or to apply for a position, and you require an accommodation, please contact Capital One Recruiting at 1-800-304-9102 or via email at RecruitingAccommodation@capitalone.com. All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.\nFor technical support or questions about Capital One's recruiting process, please send an email to Careers@capitalone.com\nCapital One does not provide, endorse nor guarantee and is not liable for third-party products, services, educational tools or other information available through this site.\nCapital One Financial is made up of several different entities. Please note that any position posted in Canada is for Capital One Canada, any position posted in the United Kingdom is for Capital One Europe and any position posted in the Philippines is for Capital One Philippines Service Corp. (COPSSC)."
+  }
+ ],
+ "people": [
+  {
+   "name": "Awah Teh",
+   "title": "CTO & Head of Data Platforms",
+   "linkedin_url": "https://www.linkedin.com/in/awahteh",
+   "sumble_url": "https://sumble.com/l/person/xugR93JZXpW6ZzAbQ",
+   "contact_id": null
+  },
+  {
+   "name": "Catherine McGarvey",
+   "title": "SVP Developer Experience",
+   "linkedin_url": "https://www.linkedin.com/in/catherine-mcgarvey-8ab3247",
+   "sumble_url": "https://sumble.com/l/person/mNlGPYAS4gsL8L3yU",
+   "contact_id": null
+  },
+  {
+   "name": "Chelsea Krueger",
+   "title": "SVP, Card Technology Platforms",
+   "linkedin_url": "https://www.linkedin.com/in/chelsea-krueger-915a69",
+   "sumble_url": "https://sumble.com/l/person/Od2DTdF7R2smJViug",
+   "contact_id": null
+  },
+  {
+   "name": "Sabry Tozin",
+   "title": "Executive Vice President, Enterprise Platforms",
+   "linkedin_url": "https://www.linkedin.com/in/sabtozin",
+   "sumble_url": "https://sumble.com/l/person/h4hQkTG1PfXIQXMjb",
+   "contact_id": null
+  },
+  {
+   "name": "Aaron Jackson",
+   "title": "Vice President || Divisional Chief Architect",
+   "linkedin_url": "https://www.linkedin.com/in/ajaxx",
+   "sumble_url": "https://sumble.com/l/person/T4VrmCU9eShHX7mZX",
+   "contact_id": null
+  }
+ ],
+ "signals": [],
+ "brief": null,
+ "skipped": {
+  "org_signals": "budget: org_signals: estimated 40 credits exceeds the remaining run budget 0 (ARA_SUMBLE_BUDGET=0)",
+  "brief": "off by default (50 credits; ARA_SUMBLE_BRIEF=1); HTTP 403 on this key"
+ },
+ "credits_used": 147.0,
+ "credits_by_step": {
+  "resolve": 1.0,
+  "tech_stack": 71.0,
+  "tool_counts": 16.0,
+  "jobs": 20.0,
+  "job_titles": 4.0,
+  "teams": 15.0,
+  "people": 15.0,
+  "people_names": 5.0
+ },
+ "credits_remaining": 186,
+ "retrieved_at": "2026-10-10T19:46:44+00:00"
+}

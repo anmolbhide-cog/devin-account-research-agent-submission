@@ -1,0 +1,464 @@
+{
+  "slug": "modal",
+  "name": "Modal",
+  "domain": "modal.com",
+  "industry": "AI infrastructure",
+  "industry_crustdata": "Software Development",
+  "employee_range": "51-200",
+  "company_id": 1045944,
+  "conversion_date": "2025-11-15",
+  "window_start": "2024-11-15",
+  "devin_first_mention": "2026-08-05",
+  "events": [
+    {
+      "id": "6339bcccd27a67ba",
+      "slug": "modal",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-10",
+      "title": "Headcount 65 -> 108 (+66.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 5,
+      "meta": {
+        "pct": 66.2
+      }
+    },
+    {
+      "id": "a58669328c6a9139",
+      "slug": "modal",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 27 -> 54 (+100.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 14,
+      "meta": {
+        "function": "Engineering",
+        "pct": 100.0
+      }
+    },
+    {
+      "id": "d9419199bc3c9654",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-14",
+      "title": "company page post by Modal ()",
+      "quote": "Just a regular Thursday powering AI at Meta's containerized execution environments for agentic RL \ud83e\udee1",
+      "url": "https://www.linkedin.com/posts/modal-labs_just-a-regular-thursday-powering-ai-at-metas-activity-7377007592436322304-MxcU",
+      "tier": 1,
+      "days_before_conversion": 32,
+      "meta": {
+        "reactions": 65
+      }
+    },
+    {
+      "id": "97508833a3fb48f4",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "company page post by Modal ()",
+      "quote": "The #IA40 are the top private companies building with #AI and #GenAI that will shape our future.",
+      "url": "https://www.linkedin.com/posts/modal-labs_ia40-ai-genai-activity-7238935665697075201-0mkG",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "819310220f2bd4a7",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Eric Hansander (Member of Technical Staff)",
+      "quote": "Three years ago, Rebecka Storm and I set out to build a data platform with a developer experience so seamless that it lets data teams forget about cloud infrastructure.",
+      "url": "https://www.linkedin.com/posts/erichansander_thrilled-to-announce-that-twirl-has-been-activity-7333555920544714757-AM8L",
+      "tier": 1,
+      "days_before_conversion": 104,
+      "meta": {
+        "reactions": 538
+      }
+    },
+    {
+      "id": "c59469ecd7c85cca",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Rebecka Storm (Member of Technical Staff)",
+      "quote": "They care about developer experience just as much as we do, and from the very first conversations with Erik Bernhardsson and Akshat Bubna, it's been clear that we're aligned on the same goal: making data work easy.",
+      "url": "https://www.linkedin.com/posts/rebeckastorm_big-news-twirl-has-been-acquired-by-modal-activity-7333556026044010499-Pamr",
+      "tier": 1,
+      "days_before_conversion": 101,
+      "meta": {
+        "reactions": 510
+      }
+    },
+    {
+      "id": "8250d2f2a6ab50af",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Charles Frye (Member of Technical Staff)",
+      "quote": "The message is clear: NVIDIA recognizes that accessibility and developer experience are now as important as raw performance.",
+      "url": "https://www.linkedin.com/posts/charles-frye-38654abb_cuda-python-gpu-activity-7310026345479131136-yQRC",
+      "tier": 1,
+      "days_before_conversion": 94,
+      "meta": {
+        "reactions": 244
+      }
+    },
+    {
+      "id": "5ddb11a701f83701",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Akshat Bubna (Co-Founder & CTO)",
+      "quote": "We built the prototype for Modal Sandboxes in late 2023, when the first wave of \"AI agents\" started cropping up.",
+      "url": "https://www.linkedin.com/posts/akshat-bubna-188885103_modal-sandboxes-are-generally-available-activity-7287549347855020032-ULUx",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "reactions": 116
+      }
+    },
+    {
+      "id": "0111a4fb75f1a75e",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Rebecka Storm (Member of Technical Staff)",
+      "quote": "The best lawyers suggest ways to limit risk, and the best IT departments boost developer productivity by asking what they need.",
+      "url": "https://www.linkedin.com/posts/rebeckastorm_i-think-data-teams-can-learn-a-lot-from-hr-activity-7228724450005811201-aTEu",
+      "tier": 1,
+      "days_before_conversion": 101,
+      "meta": {
+        "reactions": 48
+      }
+    },
+    {
+      "id": "6e07613c83cc747a",
+      "slug": "modal",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-06",
+      "title": "employee post by Rebecka Storm (Member of Technical Staff)",
+      "quote": "We're obviously very proud of this \u2014 reducing the number of rows in your codebase makes a huge difference for efficiency and maintainability.",
+      "url": "https://www.linkedin.com/posts/rebeckastorm_dataengineering-codeefficiency-activity-7230171421958635520-PZxi",
+      "tier": 1,
+      "days_before_conversion": 101,
+      "meta": {
+        "reactions": 46
+      }
+    },
+    {
+      "id": "dbffb8dd9c20b17a",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Tom Elliott (Member of Technical Staff)",
+      "quote": "Finished Ian Nowland and Camille Fournier's Platform Engineering book over the holiday.",
+      "url": "https://www.linkedin.com/posts/telliott1984_finished-ian-nowland-and-camille-fourniers-activity-7269727169512148994-A7ro",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "reactions": 43
+      }
+    },
+    {
+      "id": "dd5027a821355bd3",
+      "slug": "modal",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-11",
+      "title": "employee post by Adam Azzam (Member of Product Staff)",
+      "quote": "- MCP's reality: AI agents are everywhere, with dynamic addresses",
+      "url": "https://www.linkedin.com/posts/adam-azzam_why-mcp-bet-on-dynamic-client-registration-activity-7370863263380832256-efKA",
+      "tier": 1,
+      "days_before_conversion": 35,
+      "meta": {
+        "reactions": 30
+      }
+    },
+    {
+      "id": "27da5a598a107aa9",
+      "slug": "modal",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-08-05",
+      "title": "Modal () mentions Devin",
+      "quote": "Co-founder and CEO of Cognition, Scott Wu, is taking the stage for a keynote at Runtime.",
+      "url": "https://www.linkedin.com/posts/modal-labs_co-founder-and-ceo-of-cognition-scott-wu-ugcPost-7490424641862221824--v-r",
+      "tier": 1,
+      "days_before_conversion": -263,
+      "meta": {}
+    },
+    {
+      "id": "5dbd5724760f7da6",
+      "slug": "modal",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-08-09",
+      "title": "Modal () mentions Devin",
+      "quote": "Cognition's Devin is no different.",
+      "url": "https://www.linkedin.com/posts/modal-labs_every-engineer-needs-a-devbox-tailor-made-activity-7485437725505007616-tf-k",
+      "tier": 1,
+      "days_before_conversion": -267,
+      "meta": {}
+    },
+    {
+      "id": "0fbb43c2a5c1e963",
+      "slug": "modal",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-08-16",
+      "title": "Lucy Zhang (Applied AI Architect) mentions Devin",
+      "quote": "You set up Devin for your team; productivity quickly goes up.",
+      "url": "https://www.linkedin.com/posts/lucy-zhang1_its-time-to-give-your-agent-a-gpu-you-activity-7485474301316468736-ETyR",
+      "tier": 1,
+      "days_before_conversion": -274,
+      "meta": {}
+    },
+    {
+      "id": "c9f8545b2ecd31d1",
+      "slug": "modal",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Customer on why they chose Devin",
+      "quote": "The combination of Datadog MCP + code tracing + user steering is very effective for understanding what's happened, what should have happened, and if there's an issue. It saves me multiple hours of context gathering every day.",
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f478697b9a570ad2",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Triaging incoming alerts in Slack and investigating incidents before an engineer opens the thread",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0d0cc108e8b31445",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Support investigations of customer problems",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0a467dda816ba1e0",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Hardening CI by reviewing failures and opening draft PRs to fix flaky tests",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9b5882073610607e",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Keeping runnable documentation code examples working",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "b5ff7025c6b25320",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Reviewing pull requests and finding niche bugs",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "00cd4e6384e45f0e",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Answering technical questions for sales opportunities using codebase context",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0c5ff2a81a3d6ced",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Updating landing pages, in-app upsell workflows, and conference website",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "12d83388a0465604",
+      "slug": "modal",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-11-15",
+      "title": "Use case: Querying CRM over MCP for operational questions",
+      "quote": null,
+      "url": "https://devin.ai/customers/modal",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Akshat Bubna",
+      "title": "Co-Founder & CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-08-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/akshat-bubna-188885103"
+    },
+    {
+      "name": "Erik Bernhardsson",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/erikbern"
+    },
+    {
+      "name": "Hugh Killingbeck-Jones",
+      "title": "VP International",
+      "seniority": "Vice President",
+      "sub_department": "Government Policy & Relations",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/hughkj"
+    },
+    {
+      "name": "David Dorman",
+      "title": "VP Marketing / Growth",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-11-01",
+      "role": "champion",
+      "fit": 0.09,
+      "url": "https://www.linkedin.com/in/davedorman"
+    },
+    {
+      "name": "Justin Dignelli",
+      "title": "Vice President of Sales",
+      "seniority": "Vice President",
+      "sub_department": "Sales & Marketing Leadership",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.08,
+      "url": "https://www.linkedin.com/in/justindignelli"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Head of Support Engineering",
+      "member of technical staff",
+      "GTM engineer"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Triaging incoming alerts in Slack and investigating incidents before an engineer opens the thread",
+      "Support investigations of customer problems",
+      "Hardening CI by reviewing failures and opening draft PRs to fix flaky tests",
+      "Keeping runnable documentation code examples working",
+      "Reviewing pull requests and finding niche bugs",
+      "Answering technical questions for sales opportunities using codebase context",
+      "Updating landing pages, in-app upsell workflows, and conference website",
+      "Querying CRM over MCP for operational questions"
+    ],
+    "pains_before": [
+      "Modal's distributed-systems complexity meant tools built for web application code were not a good fit, so it adopted AI coding tools later than most companies its size",
+      "Flaky tests and environmental failures stalled the merge queue",
+      "Fixing broken documentation examples landed on DevRel and cost roughly half a day a week",
+      "Support engineers spent hours gathering context on customer problems",
+      "Another AI review bot ran alongside Devin on pull requests and was turned off because engineers found Devin's reviews more useful"
+    ],
+    "outcomes": [
+      "Devin produces a useful early investigation on roughly 80% of incidents",
+      "Saves multiple hours of context gathering every day for support investigations",
+      "CI queue lag target success rose from 80% to 95%",
+      "Broken documentation examples are fixed automatically by Devin sessions that open PRs",
+      "Go-to-market changes ship without waiting on engineering"
+    ],
+    "why_quotes": [
+      "The combination of Datadog MCP + code tracing + user steering is very effective for understanding what's happened, what should have happened, and if there's an issue. It saves me multiple hours of context gathering every day."
+    ],
+    "prior_tools_tried": [
+      "Another AI review bot (alongside Devin on pull requests, turned off)"
+    ],
+    "stated_timeline": "Modal started using Devin day to day about six months ago, once it was good enough for systems work.",
+    "url": "https://devin.ai/customers/modal"
+  },
+  "narrative": {
+    "why_they_bought": "Modal adopted Devin late, by its own account, because generic AI coding tools didn't fit its distributed-systems codebase. It moved to day-to-day use roughly six months before the case study, once Devin was good enough for systems work. The strongest evidence is operational: alert/incident triage in Slack [f478697b9a570ad2] and support investigations, where Datadog MCP plus code tracing saves hours of context gathering daily [c9f8545b2ecd31d1][0d0cc108e8b31445]. CI flakiness [0a467dda816ba1e0] and docs upkeep [9b5882073610607e] add to this. Engineering headcount doubling (27->54) just before conversion [a58669328c6a9139][6339bcccd27a67ba] plausibly raised the triage load. The pre-conversion LinkedIn 'mandate' posts are mostly generic AI-infra marketing and are weak signals. The conversion date is a proxy.",
+    "top_signal_event_ids": [
+      "c9f8545b2ecd31d1",
+      "f478697b9a570ad2",
+      "0a467dda816ba1e0",
+      "a58669328c6a9139",
+      "6339bcccd27a67ba",
+      "0d0cc108e8b31445"
+    ],
+    "buying_center_pattern": "Championed bottom-up by the Head of Support Engineering, members of technical staff, and a GTM engineer (per case study). No economic buyer is named in the case study; the Co-Founder & CTO is the likely signer (fit 0.91) but this is unconfirmed. No blocker is documented, though a competing AI review bot was displaced on PRs. Current VP-level sales/marketing titles have low fit and no evidence of involvement.",
+    "approach_order": [
+      "Head of Support Engineering / support engineers",
+      "Members of technical staff owning CI and on-call",
+      "GTM / DevRel engineer",
+      "Co-Founder & CTO (economic buyer)"
+    ],
+    "lookalike_hint": "An AI-infra company with a complex distributed-systems codebase would likely show: rapid engineering headcount growth (around 2x), heavy on-call/alert volume and support context-gathering load, flaky CI stalling merge queues, and runnable docs examples breaking. It may also have an observability MCP (e.g. Datadog) already in place and a history of skepticism toward web-app-oriented AI coding tools. Public 'AI-native' posts alone are weak predictors."
+  },
+  "credits": 11.15,
+  "errors": []
+}

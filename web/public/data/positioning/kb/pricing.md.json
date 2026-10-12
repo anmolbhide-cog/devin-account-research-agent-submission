@@ -1,0 +1,4 @@
+{
+ "name": "pricing.md",
+ "content": "# Pricing (https://devin.ai/pricing ; https://docs.devin.ai/admin/billing/self-serve.md ; https://docs.devin.ai/admin/billing/enterprise.md)\n\n| plan | price | notes |\n|---|---|---|\n| Free | $0 | |\n| Pro | $20/mo | |\n| Max | $200/mo | |\n| Teams | $80/mo minimum + $40/mo per full seat | up to 200 users |\n| Enterprise | custom, billed in ACUs | \"stricter adherence to task planning and end-to-end testing\"; org-level ACU limits and per-user caps via usage tiers |\n\n- Legacy Core and Team plans retired 2026-04-14 (https://cognition.com/blog/new-self-serve-plans-for-devin).\n- Devin Fusion: \"Frontier Performance at 60% Lower Cost\", 2026-06-29 (https://docs.devin.ai/llms.txt).\n\n## Do not cite\n- Per-ACU dollar prices.\n- \"1 ACU = 15 minutes\".\nThese are not on official pages. In outreach, do not quote pricing at all unless the prospect asked; point to https://devin.ai/pricing.\n"
+}

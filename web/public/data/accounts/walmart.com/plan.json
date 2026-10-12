@@ -1,0 +1,1302 @@
+{
+ "domain": "walmart.com",
+ "account": {
+  "name": "Walmart",
+  "domain": "walmart.com"
+ },
+ "rep": "anmol",
+ "generated_at": "2026-10-11T22:19:08+00:00",
+ "summary": "Walmart job posts describe an AI-first approach to how software is built, AI-assisted tooling for data engineering productivity, and a new team tasked with reducing toil. Start with Justin and Prakash through Antonio, our colleague who used to work at Walmart, then go to Aniket and Sonia through their Walmart connections, with Jeffrey through Swati.",
+ "why_now": [
+  {
+   "id": "526327e6eb1f0f1a",
+   "text": "AI-native engineering mandate: Job post '(IND) DISTINGUISHED, DATA SCIENTIST' mentions AI-first. 'AI-first approach to both our products and how we build them' hints at AI-native engineering, though in a data science job post.",
+   "headline": "Distinguished Data Scientist role calls for AI-first building",
+   "so_what": "Leadership is setting reusable AI patterns and standards for how products are built, not just what ships.",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2650131",
+   "date": "2026-10-05",
+   "cls": "ai_native_mandate",
+   "strength": 2,
+   "quote": "Partnering across Business, Product, Engineering, and Data Science, this leader will architect scalable AI solutions, establish reusable patterns and standards, mentor senior technical talent, and help transform complex governance workflows into intelligent, proactive, measurable capabilities while ",
+   "deal_evidence": {
+    "cls": "ai_native_mandate",
+    "seen_in": 55,
+    "of": 64,
+    "lift": 1.4,
+    "median_lead_days": 102,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "EBANX",
+      "event_date": "2026-07-10",
+      "days_before_buy": 12,
+      "title": "company page post by EBANX ()",
+      "url": "https://www.linkedin.com/posts/ebanx_ebanx-payments-activity-7480332762126692352-Eg5H",
+      "quote": "That's the problem our Data & AI Engineering team set out to solve with Obi and Zenith, two specialized AI agents built to help EBANX teams navigate complex operational and financial questions using natural language."
+     },
+     {
+      "customer": "Ramp",
+      "event_date": "2024-08-01",
+      "days_before_buy": 273,
+      "title": "employee post by Nicolas Machado (Product)",
+      "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+      "quote": "This is a prime example of how customer feedback shapes our developer experience."
+     },
+     {
+      "customer": "Odyssey Logistics",
+      "event_date": "2026-07-10",
+      "days_before_buy": 75,
+      "title": "company page post by Odyssey Logistics ()",
+      "url": "https://www.linkedin.com/posts/odyssey-logistics-technology_employee-spotlight-faizeh-hatami-activity-7475925320336924672-P76O",
+      "quote": "At Odyssey, she has helped build and deliver solutions across agentic AI, predictive modeling, and optimization projects — work defined by one consistent standard: does it create real impact for the business?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "52a7ab85ba728706",
+   "text": "Developer experience or platform org: Job post 'Senior, Data Engineer' mentions Engineering Productivity. Job explicitly asks to 'leverage AI-assisted development tools (code generation, automated debugging)' to 'improve engineering productivity', shows AI coding adoption appetite.",
+   "headline": "Senior Data Engineer role asks for AI code generation tools",
+   "so_what": "Data pipeline teams are expected to use AI-assisted coding and debugging to raise engineering productivity.",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Senior--Data-Engineer_R-2560824",
+   "date": "2026-10-05",
+   "cls": "devex_platform_org",
+   "strength": 2,
+   "quote": "Leverage AI-assisted development tools (e.g., code generation, automated debugging, and optimization tools) to accelerate data pipeline development and improve engineering productivity.",
+   "deal_evidence": {
+    "cls": "devex_platform_org",
+    "seen_in": 19,
+    "of": 64,
+    "lift": 1.27,
+    "median_lead_days": 213,
+    "label": "weak",
+    "examples": [
+     {
+      "customer": "Nvidia",
+      "event_date": "2026-06-01",
+      "days_before_buy": 99,
+      "title": "Arun Gupta: Director, Open Source Ecosystem and Developer Platform",
+      "url": "https://www.linkedin.com/in/arunpgupta",
+      "quote": "Director, Open Source Ecosystem and Developer Platform"
+     },
+     {
+      "customer": "Elevance Health",
+      "event_date": "2025-10-01",
+      "days_before_buy": 243,
+      "title": "Caleb Chandrabose: Senior Director of Container Platform Engineering & Custom Cloud Native Solutions",
+      "url": "https://www.linkedin.com/in/caleb-chandrabose",
+      "quote": "Senior Director of Container Platform Engineering & Custom Cloud Native Solutions"
+     },
+     {
+      "customer": "Fiserv",
+      "event_date": "2025-08-01",
+      "days_before_buy": 300,
+      "title": "Aditya A.: Senior Director Enterprise Architecture - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/in/adianand",
+      "quote": "Senior Director Enterprise Architecture - Cloud & Platform Engineering"
+     }
+    ]
+   }
+  },
+  {
+   "id": "153959e393f57b21",
+   "text": "On-call toil: Job post 'Senior Manager, Software Engineering' mentions toil. Senior engineering manager to 'reduce toil' and 'improve engineering velocity' for a newly formed team building standards.",
+   "headline": "New engineering team hiring a manager to reduce toil",
+   "so_what": "A newly formed team is building delivery process and standards from scratch while cutting repetitive work.",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior-Manager--Software-Engineering_R-2647653",
+   "date": "2026-09-25",
+   "cls": "oncall_toil",
+   "strength": 2,
+   "quote": "Champion DevOps, platform engineering, and automation best practices to improve engineering velocity, reduce toil, and support continuous delivery for a newly formed team building process and standards from scratch.",
+   "deal_evidence": {
+    "cls": "oncall_toil",
+    "seen_in": 25,
+    "of": 64,
+    "lift": null,
+    "median_lead_days": 339,
+    "label": null,
+    "examples": [
+     {
+      "customer": "Wayfair",
+      "event_date": "2025-10-14",
+      "days_before_buy": 230,
+      "title": "employee post by Sangam Sharma (Lead - Early careers and Campus - India)",
+      "url": "https://www.linkedin.com/posts/sangam-talent_techtalk-bits-bphc-ugcPost-7380898693421596672-Kier",
+      "quote": "#Techtalk #BITS #BPHC #Campushiring #Campusrecruitment #Universityrelations #2026placements #Internship #SDE #Devops #SRE #Java #Python #hiring #India #Innovation #AI #GenAI #Wayfair #WayfairIndia #Culture #Impact #Growth #Development #Hyderabad #Bengaluru"
+     },
+     {
+      "customer": "Airbyte",
+      "event_date": "2025-08-13",
+      "days_before_buy": 110,
+      "title": "company page post by Airbyte ()",
+      "url": "https://www.linkedin.com/posts/airbytehq_dataengineering-airbyte-opensource-activity-7244359980219293696-wG5t",
+      "quote": "Join other data-driven companies like Datadog, TUI, Perplexity.ai, Monday, and Calendly who trust Airbyte for mission-critical pipelines."
+     },
+     {
+      "customer": "Goldman Sachs",
+      "event_date": "2024-08-06",
+      "days_before_buy": 339,
+      "title": "employee post by Sharanya Sisodia (Cloud Security Associate)",
+      "url": "https://www.linkedin.com/posts/sharanyasisodia_aws-networking-cloudsecurity-activity-7207880159436099584-vY53",
+      "quote": "I also got demos from Lacework, Tenable, Datadog, and others, gaining a closer look at how these vendors secure our cloud environments."
+     }
+    ]
+   }
+  }
+ ],
+ "targets": [
+  {
+   "contact_id": "845371",
+   "name": "Jeffrey Jiang",
+   "title": "CIO/Senior Director Of Technology, Walmart(沃尔玛) GS",
+   "role": "economic_buyer",
+   "linkedin": "https://www.linkedin.com/in/jeffrey-jiang-8715652",
+   "email": null,
+   "photo": null,
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Swati Aggarwal",
+    "via_title": "Product Leader",
+    "via_company": "Mayo Clinic",
+    "via_linkedin": "https://www.linkedin.com/in/swati-aggarwal/",
+    "relationship": "Swati Aggarwal worked at Walmart as Sr. Manager, Product Management until 2025-08; you have been connected on LinkedIn since Aug 2025. Likely to know Jeffrey: Sr. Manager, Product Management there; 38 months; left 2025-08; both technology roles.",
+    "strength": "medium",
+    "ask": "Ask Swati whether they still know Jeffrey Jiang (CIO/Senior Director Of Technology, Walmart(沃尔玛) GS), or who is closest to them at Walmart, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Swati for the intro first, then email Jeffrey if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "AI-first engineering",
+     "body": "Hi Jeffrey,\n\nA recent Walmart posting describes an AI-first approach to both the products and how they are built. That second half is where most teams find the harder work: deciding which engineering tasks an agent can own end to end.\n\nI work at Cognition, which makes Devin, an autonomous AI software engineer that takes tickets and opens pull requests for review. Teams often start with backlog work like migrations and test coverage.\n\nWould it be useful to compare notes on where AI-first building is landing in your group?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Jeffrey, Walmart's recent postings describe an AI-first approach to how software is built. I work at Cognition on Devin, an AI software engineer that takes tickets and opens PRs for review. Curious where that AI-first push is showing up for your teams. Happy to connect."
+    },
+    "intro_request": {
+     "body": "Hi Swati, hope Mayo Clinic is treating you well. Would you be open to introducing me to Jeffrey Jiang at Walmart, if you know him from your time there? Here is a blurb you can forward:\n\nAnmol at Cognition works on Devin, an autonomous AI software engineer that opens PRs for review.\nWalmart's AI-first push on how software is built seemed like a fit to compare notes.\n\nThanks either way."
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "2216169",
+   "name": "Justin Hunthrop",
+   "title": "Senior Director of Engineering",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/jhunthrop",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e9d8c613677a6d524f07d3506d7da29dbaa1088f13b0cc14e145328a6322c03e.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Antonio López Ruiz",
+    "via_title": "Forward Deployed Engineer, Cognition; ex-Walmart",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/antoniolruiz",
+    "relationship": "Antonio López Ruiz is your colleague at Cognition and used to work at Walmart.",
+    "strength": "medium",
+    "ask": "Ask Antonio whether they still know Justin Hunthrop (Senior Director of Engineering), or who is closest to them at Walmart, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Antonio for the intro first, then email Justin if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Toil on new teams",
+     "body": "Hi Justin,\n\nAntonio on our team used to work at Walmart, which is partly why I am writing. A recent Walmart posting is for a manager to reduce toil and improve velocity on a newly formed team building standards from scratch.\n\nAt Cognition we make Devin, an autonomous AI software engineer. Teams hand it repetitive work like CI fixes, dependency upgrades and test gaps, and review the pull requests it opens.\n\nIs toil reduction something your org is measuring this year?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Justin, my colleague Antonio used to work at Walmart. I'm at Cognition on Devin, an AI software engineer that takes repetitive tickets like CI fixes and upgrades and opens PRs for review. Saw Walmart is building a new team focused on reducing toil. Would be glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Antonio, could you introduce me to Justin Hunthrop, Senior Director of Engineering at Walmart, if you know him? Blurb to forward:\n\nAnmol works with me at Cognition on Devin, which takes repetitive engineering tickets and opens PRs for review.\nWalmart's recent toil-reduction and velocity hiring seemed worth a conversation.\n\nThanks!"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "4155078",
+   "name": "Prakash Venkatakrishnan",
+   "title": "Distinguished Technical Architect(Director)",
+   "role": "technical_evaluator",
+   "linkedin": "https://www.linkedin.com/in/prakash-venkatakrishnan-137b9785",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/963c8bc6e1e064c5e4765b1f25568d822a0e502f6e7939ca13798a62124b1899.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Antonio López Ruiz",
+    "via_title": "Forward Deployed Engineer, Cognition; ex-Walmart",
+    "via_company": "Cognition",
+    "via_linkedin": "https://www.linkedin.com/in/antoniolruiz",
+    "relationship": "Antonio López Ruiz is your colleague at Cognition and used to work at Walmart.",
+    "strength": "medium",
+    "ask": "Ask Antonio whether they still know Prakash Venkatakrishnan (Distinguished Technical Architect(Director)), or who is closest to them at Walmart, and for a short intro.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Antonio for the intro first, then email Prakash if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "Reusable AI patterns",
+     "body": "Hi Prakash,\n\nAntonio on our team used to work at Walmart. A recent Walmart posting talks about establishing reusable patterns and standards for an AI-first approach to how software is built.\n\nI work at Cognition on Devin, an autonomous AI software engineer that works in your repos and opens pull requests in GitHub Enterprise or GitLab for human review. Architects usually care most about how an agent fits existing standards and review gates.\n\nHow are you thinking about guardrails for agent-written code?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Prakash, my colleague Antonio used to work at Walmart. I'm at Cognition on Devin, an AI software engineer that opens PRs for review. Walmart's postings mention reusable AI patterns and standards for how software is built, and I'd value an architect's view on that. Happy to connect."
+    },
+    "intro_request": {
+     "body": "Hi Antonio, would you introduce me to Prakash Venkatakrishnan, Distinguished Technical Architect at Walmart, if you know him? Blurb to forward:\n\nAnmol works with me at Cognition on Devin, an AI software engineer that opens PRs for human review.\nHe'd like an architect's view on standards for agent-written code at Walmart.\n\nThanks!"
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "845316",
+   "name": "Aniket P Athawale",
+   "title": "VP, Head of Engineering, In-Store Tech",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/aniketathawale",
+   "email": null,
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/a66e23fd500b5950686d62079aaf260888d52dd8155a34eb02a77995efa3452f.jpg",
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Gary Singh",
+    "via_title": "Senior Manager, Operations - Last Mile Delivery",
+    "via_company": "Walmart",
+    "via_linkedin": "https://www.linkedin.com/in/gary-singh1/",
+    "relationship": "Gary Singh works at Walmart as Senior Manager, Operations - Last Mile Delivery; you have been connected on LinkedIn since Aug 2019. Likely to know Aniket: Senior Manager, Operations - Last Mile Delivery there; 26 months; still there; a different part of the company from the target.",
+    "strength": "medium",
+    "ask": "Ask Gary for a short intro to Aniket P Athawale (VP, Head of Engineering, In-Store Tech); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Gary for the intro first, then email Aniket if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "In-store engineering backlog",
+     "body": "Hi Aniket,\n\nWalmart's recent postings describe an AI-first approach to how software is built and a new team focused on reducing toil and improving velocity.\n\nI work at Cognition on Devin, an autonomous AI software engineer. Engineering groups give it scoped tickets like upgrades, bug fixes and test coverage, and review the pull requests it opens.\n\nFor In-Store Tech, is there a category of backlog work your teams keep pushing down the list?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Aniket, I'm at Cognition working on Devin, an AI software engineer that takes scoped tickets and opens PRs for review. Walmart's postings point to an AI-first approach to how software is built, and I'm curious how that looks in In-Store Tech. Would be glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Gary, it's been a while since we connected. Would you be comfortable introducing me to Aniket Athawale in In-Store Tech, if you know him? Blurb to forward:\n\nAnmol at Cognition works on Devin, an AI software engineer that takes scoped tickets and opens PRs for review.\nHe'd like to hear how In-Store Tech is approaching AI-first engineering.\n\nNo worries if not."
+    },
+    "voiced_by": null
+   }
+  },
+  {
+   "contact_id": "1139386",
+   "name": "Sonia Wadhawan",
+   "title": "VP, Strategic Partnerships & BD - AI Acceleration, Product & Design",
+   "role": "champion",
+   "linkedin": "https://www.linkedin.com/in/soniaw",
+   "email": null,
+   "photo": null,
+   "evidence": null,
+   "route": {
+    "type": "warm",
+    "via_name": "Gurmeher Bhasin",
+    "via_title": "AI Software Engineer",
+    "via_company": "Walmart Global Tech",
+    "via_linkedin": "https://www.linkedin.com/in/gurmeher/",
+    "relationship": "Gurmeher Bhasin works at Walmart as AI Software Engineer; you have been connected on LinkedIn since Dec 2025. Likely to know Sonia: AI Software Engineer there; 6 months; still there; same area as the target.",
+    "strength": "medium",
+    "ask": "Ask Gurmeher for a short intro to Sonia Wadhawan (VP, Strategic Partnerships & BD - AI Acceleration, Product & Design); offer to write the two-line blurb they forward.",
+    "through_rep": null
+   },
+   "prior_touches": [],
+   "last_touch_days": null,
+   "next_step": "No outreach on record yet. Ask Gurmeher for the intro first, then email Sonia if it stalls.",
+   "followers": [],
+   "drafts": {
+    "email": {
+     "subject": "AI acceleration partners",
+     "body": "Hi Sonia,\n\nWalmart's recent postings describe an AI-first approach to how products are built, and data engineering roles now ask for AI code generation and debugging tools.\n\nI work at Cognition on Devin, an autonomous AI software engineer that takes tickets and opens pull requests for review. It works alongside tools teams already use, like Copilot.\n\nGiven your AI Acceleration remit, is engineering tooling part of the partnerships you evaluate?\n\nAnmol"
+    },
+    "linkedin": {
+     "body": "Hi Sonia, I'm at Cognition working on Devin, an AI software engineer that takes tickets and opens PRs for review. Walmart's postings point to an AI-first approach to how software is built, which seems close to your AI Acceleration work. Would be glad to connect."
+    },
+    "intro_request": {
+     "body": "Hi Gurmeher, would you be open to introducing me to Sonia Wadhawan in AI Acceleration, if you know her? Blurb to forward:\n\nAnmol at Cognition works on Devin, an AI software engineer that takes tickets and opens PRs for review.\nHe'd like to learn whether engineering tooling fits Sonia's partnership work.\n\nThanks either way."
+    },
+    "voiced_by": null
+   }
+  }
+ ],
+ "steps": [
+  {
+   "order": 1,
+   "when": "Day 1",
+   "action": "Send Swati the intro request for Jeffrey (CIO/Senior Director Of Technology, Walmart(沃尔玛) GS)",
+   "target_contact_id": "845371"
+  },
+  {
+   "order": 2,
+   "when": "Day 1",
+   "action": "Send Antonio the intro request for Justin (Senior Director of Engineering)",
+   "target_contact_id": "2216169"
+  },
+  {
+   "order": 3,
+   "when": "Day 2",
+   "action": "Ask Andrew Foong (Vice President of Engineering at Eight Sleep), a Devin customer, whether they know anyone on Walmart's engineering side",
+   "target_contact_id": null
+  },
+  {
+   "order": 4,
+   "when": "Day 3",
+   "action": "Send Antonio the intro request for Prakash (Distinguished Technical Architect(Director))",
+   "target_contact_id": "4155078"
+  },
+  {
+   "order": 5,
+   "when": "Day 3",
+   "action": "Send Gary the intro request for Aniket (VP, Head of Engineering, In-Store Tech)",
+   "target_contact_id": "845316"
+  },
+  {
+   "order": 6,
+   "when": "Day 5",
+   "action": "If Swati has not replied, nudge once; if the intro stalls, email Jeffrey directly",
+   "target_contact_id": "845371"
+  },
+  {
+   "order": 7,
+   "when": "Day 5",
+   "action": "If Antonio has not replied, nudge once; if the intro stalls, email Justin directly",
+   "target_contact_id": "2216169"
+  },
+  {
+   "order": 8,
+   "when": "Day 5",
+   "action": "Send Gurmeher the intro request for Sonia (VP, Strategic Partnerships & BD - AI Acceleration, Product & Design)",
+   "target_contact_id": "1139386"
+  },
+  {
+   "order": 9,
+   "when": "Day 7",
+   "action": "If Antonio has not replied, nudge once; if the intro stalls, email Prakash directly",
+   "target_contact_id": "4155078"
+  },
+  {
+   "order": 10,
+   "when": "Day 7",
+   "action": "If Gary has not replied, nudge once; if the intro stalls, email Aniket directly",
+   "target_contact_id": "845316"
+  }
+ ],
+ "stack": {
+  "source": "sumble",
+  "url": "https://sumble.com/l/org/WXPHDWVyFO",
+  "highlights": [
+   "Source control Devin plugs into: GitLab (6 job posts), GitHub Enterprise (6 job posts).",
+   "Also on Perforce: plan a mirror for those repos.",
+   "AI coding tools already named in job posts: GitHub Copilot (126), Cursor (50), Claude Code (24). Displacement or expansion angle.",
+   "Existing Devin/Windsurf footprint: Windsurf (7 job posts)."
+  ],
+  "groups": [
+   {
+    "key": "scm",
+    "label": "Source control",
+    "items": [
+     {
+      "name": "GitLab",
+      "jobs": 6,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "GitHub Enterprise",
+      "jobs": 6,
+      "integrates": true,
+      "devin_relevant": true
+     },
+     {
+      "name": "Perforce",
+      "jobs": 1,
+      "integrates": false,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "ai_coding",
+    "label": "AI coding tools",
+    "items": [
+     {
+      "name": "GitHub Copilot",
+      "jobs": 126,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Cursor",
+      "jobs": 50,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Claude Code",
+      "jobs": 24,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Windsurf",
+      "jobs": 7,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "legacy",
+    "label": "Legacy and mainframe",
+    "items": [
+     {
+      "name": "VB.NET",
+      "jobs": 37,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Teradata",
+      "jobs": 27,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Mainframe",
+      "jobs": 20,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "SAS",
+      "jobs": 11,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "COBOL",
+      "jobs": 4,
+      "integrates": null,
+      "devin_relevant": true
+     }
+    ]
+   },
+   {
+    "key": "languages",
+    "label": "Languages and frameworks",
+    "items": [
+     {
+      "name": "Java",
+      "jobs": 2387,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Python",
+      "jobs": 2193,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "React",
+      "jobs": 1018,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "Node.js",
+      "jobs": 535,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "React Native",
+      "jobs": 421,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   },
+   {
+    "key": "cloud",
+    "label": "Cloud and infrastructure",
+    "items": [
+     {
+      "name": "Azure",
+      "jobs": 782,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "GCP",
+      "jobs": 639,
+      "integrates": null,
+      "devin_relevant": true
+     },
+     {
+      "name": "AWS",
+      "jobs": 91,
+      "integrates": null,
+      "devin_relevant": false
+     },
+     {
+      "name": "Oracle Cloud",
+      "jobs": 3,
+      "integrates": null,
+      "devin_relevant": false
+     }
+    ]
+   }
+  ],
+  "retrieved_at": "2026-10-10"
+ },
+ "people": {
+  "845371": {
+   "name": "Jeffrey Jiang",
+   "title": "CIO/Senior Director Of Technology, Walmart(沃尔玛) GS",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/jeffrey-jiang-8715652",
+   "photo": null,
+   "kind": "target",
+   "contact_id": "845371",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Jeffrey on LinkedIn yet; Jeffrey is CIO/Senior Director Of Technology, Walmart(沃尔玛) GS at Walmart.",
+   "why_relevant": "Jeffrey is CIO/Senior Director Of Technology, Walmart(沃尔玛) GS at Walmart, the economic buyer this plan targets; the way in is through Swati Aggarwal.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "CIO/Senior Director Of Technology, Walmart(沃尔玛) GS at Walmart since 2016-06-01 | persona keyword: /chief information officer|\\bcio\\b/",
+     "url": "https://www.linkedin.com/in/jeffrey-jiang-8715652",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "economic_buyer title pattern 'CIO' /chief information officer|\\bcio\\b/ weight 0.25 (evidence; 6 customers, 0 synthetic)",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:retail_and_consumer"
+    }
+   ]
+  },
+  "in/swati-aggarwal": {
+   "name": "Swati Aggarwal",
+   "title": "Product Leader",
+   "company": "Mayo Clinic",
+   "linkedin": "https://www.linkedin.com/in/swati-aggarwal/",
+   "photo": "https://media.licdn.com/dms/image/v2/D5603AQFqqGUIdXA1Hg/profile-displayphoto-crop_800_800/B56Zvd0.2uIUAI-/0/1768953212754?e=1792022400&v=beta&t=q0QUOXDklfZqgAjfAM8l2nt7OQfQzGnmNShPaXzWHhk",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2025-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2025; Swati is Product Leader at Mayo Clinic.",
+   "why_relevant": "Swati used to work at Walmart and may still know who is close to Jeffrey there.",
+   "relations": [
+    {
+     "to": "845371",
+     "kind": "former_colleague",
+     "text": "Used to work at Walmart, where Jeffrey is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Product Leader at Mayo Clinic, connected 27 Aug 2025",
+     "url": "https://www.linkedin.com/in/swati-aggarwal/",
+     "date": "2025-08-27",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "2216169": {
+   "name": "Justin Hunthrop",
+   "title": "Senior Director of Engineering",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/jhunthrop",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e9d8c613677a6d524f07d3506d7da29dbaa1088f13b0cc14e145328a6322c03e.jpg",
+   "kind": "target",
+   "contact_id": "2216169",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Justin on LinkedIn yet; Justin is Senior Director of Engineering at Walmart.",
+   "why_relevant": "Justin is Senior Director of Engineering at Walmart, the champion this plan targets; the way in is through Antonio López Ruiz.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Senior Director of Engineering at Walmart since 2026-07-01 | persona keyword: /head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(software )?engineering|director[, ]+(of )?(sof",
+     "url": "https://www.linkedin.com/in/jhunthrop",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP / Head of Engineering' /(vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head of (software|technology)/ weight 1.00 (evi",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:retail_and_consumer"
+    }
+   ]
+  },
+  "in/antoniolruiz": {
+   "name": "Antonio López Ruiz",
+   "title": "Forward Deployed Engineer, Cognition; ex-Walmart",
+   "company": "Cognition",
+   "linkedin": "https://www.linkedin.com/in/antoniolruiz",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/064593356427bd916a760b1d6303028539f6bdc12f4892d20a4331e0e12a9424.jpg",
+   "kind": "colleague",
+   "contact_id": null,
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "Antonio López Ruiz is your colleague at Cognition.",
+   "why_relevant": "Antonio used to work at Walmart and can say who still owes them a favour there.",
+   "relations": [
+    {
+     "to": "2216169",
+     "kind": "former_colleague",
+     "text": "Used to work at Walmart, where Justin is now",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "4155078",
+     "kind": "former_colleague",
+     "text": "Used to work at Walmart, where Prakash is now",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Antonio López Ruiz: Forward Deployed Engineer at Cognition; previously Data Scientist at Walmart",
+     "url": "https://www.linkedin.com/in/antoniolruiz",
+     "date": "2018-08-01",
+     "source": "crustdata.person_search"
+    }
+   ]
+  },
+  "4155078": {
+   "name": "Prakash Venkatakrishnan",
+   "title": "Distinguished Technical Architect(Director)",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/prakash-venkatakrishnan-137b9785",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/963c8bc6e1e064c5e4765b1f25568d822a0e502f6e7939ca13798a62124b1899.jpg",
+   "kind": "target",
+   "contact_id": "4155078",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Prakash on LinkedIn yet; Prakash is Distinguished Technical Architect(Director) at Walmart.",
+   "why_relevant": "Prakash is Distinguished Technical Architect(Director) at Walmart, the technical evaluator this plan targets; the way in is through Antonio López Ruiz.",
+   "relations": [],
+   "evidence": [
+    {
+     "text": "Distinguished Technical Architect(Director) at Walmart since 2022-01-01 | persona keyword: /chief software architect|chief architect|enterprise architect|solutions? architect|software architect|principal architect|techni",
+     "url": "https://www.linkedin.com/in/prakash-venkatakrishnan-137b9785",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "Just finished the course “Human Resources: Leadership and Strategic Impact” by John Boudreau! Check it out: https://lnkd.in/d7z3PZFD #strategichumanresourcesleadership.",
+     "url": "https://www.linkedin.com/posts/prakash-venkatakrishnan-137b9785_certificateofcompletionhuman-resources-leadership-activity-6847242024702246912-ma6a?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADYeG1IB0nlRp25Mkf2Cy6d1uiA4Or7MlRI",
+     "date": "2021-10-11",
+     "source": "crustdata.social_post_list_live"
+    }
+   ]
+  },
+  "845316": {
+   "name": "Aniket P Athawale",
+   "title": "VP, Head of Engineering, In-Store Tech",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/aniketathawale",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/a66e23fd500b5950686d62079aaf260888d52dd8155a34eb02a77995efa3452f.jpg",
+   "kind": "target",
+   "contact_id": "845316",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Aniket on LinkedIn yet; Aniket is VP, Head of Engineering, In-Store Tech at Walmart.",
+   "why_relevant": "Aniket is VP, Head of Engineering, In-Store Tech at Walmart, the champion this plan targets; the way in is through Gary Singh.",
+   "relations": [
+    {
+     "to": "in/gary-singh1",
+     "kind": "works_with",
+     "text": "Works at Walmart with Gary Singh, who can introduce you",
+     "count": null,
+     "last_at": null
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Viral Patel comment on Aniket P Athawale's post: Thanks Aniket. DMed you with relevant information",
+     "url": "https://www.linkedin.com/posts/aniketathawale_im-hiring-backend-java-ios-and-android-activity-7318063865961795584-TITw?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC5zKmIBnjDKMB6hfGiqfGhgyPLkz8Rumxk",
+     "date": "2025-04-21",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "VP, Head of Engineering, In-Store Tech at Walmart since 2026-05-01 | persona keyword: /head of (software )?engineering|vp[, ]+(of )?(software )?engineering|vice president[, ]+(of )?(software )?engineering|director[, ]+(o",
+     "url": "https://www.linkedin.com/in/aniketathawale",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'VP / Head of Engineering' /(vp|svp|vice president|head|director)[, ]+(of )?(global )?(software |product )?engineering|engineering (leader|lead|head)|head of (software|technology)/ weight 1.00 (evi",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:retail_and_consumer"
+    }
+   ]
+  },
+  "in/gary-singh1": {
+   "name": "Gary Singh",
+   "title": "Senior Manager, Operations - Last Mile Delivery",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/gary-singh1/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/16c68ade596c7c4151a39ed033359ebbb5c7fb22e2ea1ac3865d8db16dc6bfed.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2019-08",
+   "how_known": "You have been connected on LinkedIn since Aug 2019; Gary is Senior Manager, Operations - Last Mile Delivery at Walmart.",
+   "why_relevant": "Gary works at Walmart as Senior Manager, Operations - Last Mile Delivery and can introduce you to Aniket.",
+   "relations": [
+    {
+     "to": "845316",
+     "kind": "works_with",
+     "text": "Works at Walmart with Aniket (VP, Head of Engineering, In-Store Tech)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/andrewfoong",
+     "kind": "former_colleague",
+     "text": "Both worked at Amazon (until Aug 2025): Andrew",
+     "count": null,
+     "last_at": "2025-08"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: Senior Manager, Operations - Last Mile Delivery at Walmart, connected 04 Aug 2019",
+     "url": "https://www.linkedin.com/in/gary-singh1/",
+     "date": "2019-08-04",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "1139386": {
+   "name": "Sonia Wadhawan",
+   "title": "VP, Strategic Partnerships & BD - AI Acceleration, Product & Design",
+   "company": "Walmart",
+   "linkedin": "https://www.linkedin.com/in/soniaw",
+   "photo": null,
+   "kind": "target",
+   "contact_id": "1139386",
+   "known_by": null,
+   "connected_since": null,
+   "how_known": "No one at Cognition is connected to Sonia on LinkedIn yet; Sonia is VP, Strategic Partnerships & BD - AI Acceleration, Product & Design at Walmart.",
+   "why_relevant": "Sonia is VP, Strategic Partnerships & BD - AI Acceleration, Product & Design at Walmart, the champion this plan targets; the way in is through Gurmeher Bhasin.",
+   "relations": [
+    {
+     "to": "in/gurmeher",
+     "kind": "works_with",
+     "text": "Works at Walmart with Gurmeher Bhasin, who can introduce you",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "in/gurmeher",
+     "kind": "former_colleague",
+     "text": "Both worked at Google (until May 2026): Gurmeher",
+     "count": null,
+     "last_at": "2026-05"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Sunil Kumar Suvarna comment on Sonia Wadhawan's post: Great idea. A customer clone using their past purchases and open data of Walmart catalogues and prices is a great use case for personal AI agent. See this requirement",
+     "url": "https://www.linkedin.com/posts/soniaw_introducing-personal-agent-protocol-activity-7514032799637762048-IZPP?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFNSJysBHA2YmfyfMRSJPRo_7MO9dTCVjIE",
+     "date": "2026-10-09",
+     "source": "crustdata.social_post"
+    },
+    {
+     "text": "VP, Strategic Partnerships & BD - AI Acceleration, Product & Design at Walmart since 2026-08-01 | persona keyword: /applied ai|ai engineering|\\bai (platform|enablement|transformation|acceleration)\\b|generative ai|\\bgenai",
+     "url": "https://www.linkedin.com/in/soniaw",
+     "date": null,
+     "source": "crustdata.person_search"
+    },
+    {
+     "text": "champion title pattern 'Applied AI / AI CoE lead' /applied ai|ai (center|centre) of excellence|\\bai coe\\b|head of ai|ai engineering|generative ai|\\bgenai\\b|enterprise ai|ai (platform|enablement|transformation|acceleratio",
+     "url": null,
+     "date": "2026-10-08",
+     "source": "archetype:retail_and_consumer"
+    }
+   ]
+  },
+  "in/gurmeher": {
+   "name": "Gurmeher Bhasin",
+   "title": "AI Software Engineer",
+   "company": "Walmart Global Tech",
+   "linkedin": "https://www.linkedin.com/in/gurmeher/",
+   "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/298676501bfdf5ce1732ebe8531e17fabe99aad1fc7d7e77ccb50bfef1ccacd3.jpg",
+   "kind": "connector",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2025-12",
+   "how_known": "You have been connected on LinkedIn since Dec 2025; Gurmeher is AI Software Engineer at Walmart Global Tech.",
+   "why_relevant": "Gurmeher works at Walmart as AI Software Engineer and can introduce you to Sonia.",
+   "relations": [
+    {
+     "to": "1139386",
+     "kind": "works_with",
+     "text": "Works at Walmart with Sonia (VP, Strategic Partnerships & BD - AI Acceleration, Product & Design)",
+     "count": null,
+     "last_at": null
+    },
+    {
+     "to": "1139386",
+     "kind": "former_colleague",
+     "text": "Both worked at Google (until May 2026): Sonia",
+     "count": null,
+     "last_at": "2026-05"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "In your LinkedIn connections: AI Software Engineer at Walmart Global Tech, connected 29 Dec 2025",
+     "url": "https://www.linkedin.com/in/gurmeher/",
+     "date": "2025-12-29",
+     "source": "rep_network:anmol"
+    }
+   ]
+  },
+  "in/andrewfoong": {
+   "name": "Andrew Foong",
+   "title": "Vice President of Engineering",
+   "company": "Eight Sleep",
+   "linkedin": "https://www.linkedin.com/in/andrewfoong/",
+   "photo": "https://media.licdn.com/dms/image/v2/C5603AQGv1jyUoktRcA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1550720257619?e=1792022400&v=beta&t=XauMzbDGFdwayWfiC3KxvYW3S7krBKmK6eI4pAjAJKw",
+   "kind": "bridge",
+   "contact_id": null,
+   "known_by": {
+    "rep": "anmol",
+    "name": "Anmol"
+   },
+   "connected_since": "2026-06",
+   "how_known": "You have been connected on LinkedIn since Jun 2026; Andrew is Vice President of Engineering at Eight Sleep.",
+   "why_relevant": "Andrew is Vice President of Engineering at Eight Sleep, a Devin customer (case study, Sep 2025); Andrew can speak to Devin first-hand and may know someone on Walmart's engineering side.",
+   "relations": [
+    {
+     "to": null,
+     "kind": "customer_of_devin",
+     "text": "Eight Sleep is a Devin customer (case study, Sep 2025)",
+     "count": null,
+     "last_at": "2025-09"
+    },
+    {
+     "to": "in/gary-singh1",
+     "kind": "former_colleague",
+     "text": "Both worked at Amazon (until Aug 2025): Gary",
+     "count": null,
+     "last_at": "2025-08"
+    }
+   ],
+   "evidence": [
+    {
+     "text": "Eight Sleep is a Devin customer (consumer hardware)",
+     "url": "https://devin.ai/customers/eight-sleep",
+     "date": "2025-09-01",
+     "source": "context/customers.yaml"
+    },
+    {
+     "text": "In your LinkedIn connections: Vice President of Engineering at Eight Sleep, connected 17 Jun 2026",
+     "url": "https://www.linkedin.com/in/andrewfoong/",
+     "date": "2026-06-17",
+     "source": "rep_network:anmol"
+    }
+   ]
+  }
+ },
+ "mentions": [
+  {
+   "text": "Prakash Venkatakrishnan",
+   "key": "4155078"
+  },
+  {
+   "text": "Antonio López Ruiz",
+   "key": "in/antoniolruiz"
+  },
+  {
+   "text": "Aniket P Athawale",
+   "key": "845316"
+  },
+  {
+   "text": "Justin Hunthrop",
+   "key": "2216169"
+  },
+  {
+   "text": "Gurmeher Bhasin",
+   "key": "in/gurmeher"
+  },
+  {
+   "text": "Swati Aggarwal",
+   "key": "in/swati-aggarwal"
+  },
+  {
+   "text": "Sonia Wadhawan",
+   "key": "1139386"
+  },
+  {
+   "text": "Jeffrey Jiang",
+   "key": "845371"
+  },
+  {
+   "text": "Andrew Foong",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Gary Singh",
+   "key": "in/gary-singh1"
+  },
+  {
+   "text": "Gurmeher",
+   "key": "in/gurmeher"
+  },
+  {
+   "text": "Jeffrey",
+   "key": "845371"
+  },
+  {
+   "text": "Antonio",
+   "key": "in/antoniolruiz"
+  },
+  {
+   "text": "Prakash",
+   "key": "4155078"
+  },
+  {
+   "text": "Justin",
+   "key": "2216169"
+  },
+  {
+   "text": "Aniket",
+   "key": "845316"
+  },
+  {
+   "text": "Andrew",
+   "key": "in/andrewfoong"
+  },
+  {
+   "text": "Swati",
+   "key": "in/swati-aggarwal"
+  },
+  {
+   "text": "Sonia",
+   "key": "1139386"
+  },
+  {
+   "text": "Gary",
+   "key": "in/gary-singh1"
+  }
+ ],
+ "hubspot": {
+  "connected": false,
+  "source": "fake",
+  "error": null
+ },
+ "ins": [
+  {
+   "rep": "anmol",
+   "name": "Anmol Bhide",
+   "yours": true,
+   "connections": [
+    {
+     "name": "Gary Singh",
+     "title": "Senior Manager, Operations - Last Mile Delivery",
+     "linkedin": "https://www.linkedin.com/in/gary-singh1/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/16c68ade596c7c4151a39ed033359ebbb5c7fb22e2ea1ac3865d8db16dc6bfed.jpg",
+     "connected_since": "2019-08",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.8,
+     "vouch_reason": "Senior Manager, Operations - Last Mile Delivery there; 26 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "2610951",
+      "name": "Jason ODell",
+      "title": "Vice President, Security Operations"
+     }
+    },
+    {
+     "name": "Gurmeher Bhasin",
+     "title": "AI Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/gurmeher/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/298676501bfdf5ce1732ebe8531e17fabe99aad1fc7d7e77ccb50bfef1ccacd3.jpg",
+     "connected_since": "2025-12",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.36,
+     "vouch_reason": "AI Software Engineer there; 6 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "3705068",
+      "name": "Amol Neurgaonkar",
+      "title": "Senior Director of Software Engineering"
+     }
+    },
+    {
+     "name": "Kireeti Chilakamarry",
+     "title": "Software Engineer",
+     "linkedin": "https://www.linkedin.com/in/kchilaka/",
+     "photo": null,
+     "connected_since": "2022-12",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.36,
+     "vouch_reason": "Software Engineer there; 8 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "3705068",
+      "name": "Amol Neurgaonkar",
+      "title": "Senior Director of Software Engineering"
+     }
+    },
+    {
+     "name": "Ramakanth Putta",
+     "title": "Princpal software engineer",
+     "linkedin": "https://www.linkedin.com/in/ramakanthd92/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/87921edf21a931b84dc7677351dd6f709ec5592c7f39ab602ca29b6bb44b1ce5.jpg",
+     "connected_since": "2026-06",
+     "former": false,
+     "left": null,
+     "can_vouch": true,
+     "vouch_score": 0.36,
+     "vouch_reason": "Princpal software engineer there; 1 months; still there; same area as the target",
+     "vouch_for": {
+      "contact_id": "3705068",
+      "name": "Amol Neurgaonkar",
+      "title": "Senior Director of Software Engineering"
+     }
+    },
+    {
+     "name": "Leona Chen",
+     "title": "Director - Marketplace Growth, Lawn & Garden",
+     "linkedin": "https://www.linkedin.com/in/leonawchen/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/2f41f25ca3a9c3b3b6d7feed8fa17afde8b9b953ec51e1deafad1661b52eb130.jpg",
+     "connected_since": "2019-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.27,
+     "vouch_reason": "Director - Marketplace Growth, Lawn & Garden there; 4 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Aditya Hegday",
+     "title": "Senior Analyst Energy Development",
+     "linkedin": "https://www.linkedin.com/in/adityahegday/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/da6e968573c66a6f864c0fb0755770789c3f2c56416c41ea0506f7098ffaf9a0.jpg",
+     "connected_since": "2020-08",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Senior Analyst Energy Development there; 14 months; still there; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "James Li",
+     "title": "Intern",
+     "linkedin": "https://www.linkedin.com/in/james-li-997439246/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/7c680dee2fd23f58dd73668a71d0b694bbde84a558468a21192254b73212560a.jpg",
+     "connected_since": "2024-01",
+     "former": false,
+     "left": null,
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Swati Aggarwal",
+     "title": "Sr. Manager, Product Management",
+     "linkedin": "https://www.linkedin.com/in/swati-aggarwal/",
+     "photo": null,
+     "connected_since": "2025-08",
+     "former": true,
+     "left": "2025-08",
+     "can_vouch": true,
+     "vouch_score": 0.54,
+     "vouch_reason": "Sr. Manager, Product Management there; 38 months; left 2025-08; both technology roles",
+     "vouch_for": {
+      "contact_id": "845371",
+      "name": "Jeffrey Jiang",
+      "title": "CIO/Senior Director Of Technology, Walmart(沃尔玛) GS"
+     }
+    },
+    {
+     "name": "Kyle Han",
+     "title": "Data Science Consultant",
+     "linkedin": "https://www.linkedin.com/in/kylehan0/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/f8d3ef80d6dc3be71f21c6f98c2014f7ecd3c6f428e47f69829f13ce12603d6b.jpg",
+     "connected_since": "2024-10",
+     "former": true,
+     "left": "2025-12",
+     "can_vouch": false,
+     "vouch_score": 0.29,
+     "vouch_reason": "Data Science Consultant there; 4 months; left 2025-12; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Rohan Singh",
+     "title": "Software Engineering",
+     "linkedin": "https://www.linkedin.com/in/rohan-singh9/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/c8e64f88b5c93119d5b65d382c24e60296679e59f1c9457ad3846be90aef6d6e.jpg",
+     "connected_since": "2026-07",
+     "former": true,
+     "left": "2024-05",
+     "can_vouch": false,
+     "vouch_score": 0.25,
+     "vouch_reason": "Software Engineering there; 3 months; left 2024-05; same area as the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Mark Nour",
+     "title": "ML Engineer",
+     "linkedin": "https://www.linkedin.com/in/marknour/",
+     "photo": null,
+     "connected_since": "2024-07",
+     "former": true,
+     "left": "2024-05",
+     "can_vouch": false,
+     "vouch_score": 0.2,
+     "vouch_reason": "ML Engineer there; 9 months; left 2024-05; both technology roles",
+     "vouch_for": null
+    },
+    {
+     "name": "Derek Zhang",
+     "title": "Corporate Finance",
+     "linkedin": "https://www.linkedin.com/in/derekzhang7/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/526854c45cb4f12c504264a51e8ab1f2b1329c14ba485a48f1a4955cb76901d1.jpg",
+     "connected_since": "2026-04",
+     "former": true,
+     "left": "2025-01",
+     "can_vouch": false,
+     "vouch_score": 0.15,
+     "vouch_reason": "Corporate Finance there; 0 months; left 2025-01; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Angela Zhang",
+     "title": "Creative Producer Intern",
+     "linkedin": "https://www.linkedin.com/in/angela-zh4ng/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/1dce2765a04a25819e05fdc78b3fe4e2c91f1f237eb50a466d5125f00323a836.jpg",
+     "connected_since": "2022-10",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Creative Producer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Arjun Dawar",
+     "title": "Strategy & Planning Intern",
+     "linkedin": "https://www.linkedin.com/in/arjundawar/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/472bbccc042445b5f7a5581da848460b7ddd66468cb05fc5473f38c1a3df1545.jpg",
+     "connected_since": "2020-03",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Strategy & Planning Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Jake Mok",
+     "title": "Software Engineer Intern",
+     "linkedin": "https://www.linkedin.com/in/jake-mok/",
+     "photo": null,
+     "connected_since": "2023-04",
+     "former": true,
+     "left": "2023-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Software Engineer Intern)",
+     "vouch_for": null
+    },
+    {
+     "name": "Stephen Hung",
+     "title": "AI/ML Engineering Intern",
+     "linkedin": "https://www.linkedin.com/in/stephen-h-hung/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/e83ff8e66c4660649e2609fc2cf3644e52c00b49136f6dfbd8edc986264e5715.jpg",
+     "connected_since": "2025-03",
+     "former": true,
+     "left": "2026-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (AI/ML Engineering Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 5
+  },
+  {
+   "rep": "aarushi",
+   "name": "Aarushi",
+   "yours": false,
+   "connections": [
+    {
+     "name": "George Mao",
+     "title": "Senior Category Buyer II",
+     "linkedin": "https://www.linkedin.com/in/george-mao/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/b465e3ec2a27e3d5eb82ba21a2011e3556bbeba51850095d738798503c20f8a9.jpg",
+     "connected_since": "2025-05",
+     "former": true,
+     "left": "2019-10",
+     "can_vouch": false,
+     "vouch_score": 0.08,
+     "vouch_reason": "Senior Category Buyer II there; 3 months; left 2019-10; a different part of the company from the target",
+     "vouch_for": null
+    },
+    {
+     "name": "Douglas Sandler",
+     "title": "Product Management Intern",
+     "linkedin": "https://www.linkedin.com/in/douglas-sandler/",
+     "photo": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/ed4cad7a84c8dda70b66d841a7c566e3147588043217fe04287b4fb193a4738f.jpg",
+     "connected_since": "2025-09",
+     "former": true,
+     "left": "2024-08",
+     "can_vouch": false,
+     "vouch_score": 0.0,
+     "vouch_reason": "a student or intern role there (Product Management Intern)",
+     "vouch_for": null
+    }
+   ],
+   "can_vouch": 0
+  }
+ ]
+}

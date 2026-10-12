@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "channel": "C0123456789",
+  "ts": "1791500000.000100",
+  "message": {
+    "text": "ARA brief",
+    "type": "message",
+    "ts": "1791500000.000100",
+    "bot_id": "B0123"
+  }
+}

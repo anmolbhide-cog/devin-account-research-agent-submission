@@ -1,0 +1,1238 @@
+{
+  "slug": "fiserv",
+  "name": "Fiserv",
+  "domain": "fiserv.com",
+  "industry": "fintech infrastructure",
+  "industry_crustdata": "IT Services and IT Consulting",
+  "employee_range": "10001+",
+  "company_id": 681164,
+  "conversion_date": "2026-05-28",
+  "window_start": "2025-05-28",
+  "devin_first_mention": "2025-08-19",
+  "events": [
+    {
+      "id": "83da931e67bc288a",
+      "slug": "fiserv",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-05-25",
+      "title": "Headcount 32608 -> 33487 (+2.7%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 2.7
+      }
+    },
+    {
+      "id": "243cbbb54d37c5fd",
+      "slug": "fiserv",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 7067 -> 7435 (+5.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "function": "Engineering",
+        "pct": 5.2
+      }
+    },
+    {
+      "id": "2fda9c3c74b8945a",
+      "slug": "fiserv",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 6534 -> 6567 (+0.5%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.5
+      }
+    },
+    {
+      "id": "212e99aa83c4f3d3",
+      "slug": "fiserv",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Milind Nagnur: Chief Technology Officer, FIG",
+      "quote": "Chief Technology Officer, FIG",
+      "url": "https://www.linkedin.com/in/nagnur",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "1b97d4e1af6e9a50",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Sajeev Nair: Senior Director Software Development",
+      "quote": "Senior Director Software Development",
+      "url": "https://www.linkedin.com/in/sajeevsnair",
+      "tier": 2,
+      "days_before_conversion": 300,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "9afbee05b5669828",
+      "slug": "fiserv",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Ninish Ukkan: CIO - Digital & Financial Services",
+      "quote": "CIO - Digital & Financial Services",
+      "url": "https://www.linkedin.com/in/ninish-ukkan-442b644",
+      "tier": 2,
+      "days_before_conversion": 116,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Digital & Social Media Marketing"
+      }
+    },
+    {
+      "id": "773a1f64a855c734",
+      "slug": "fiserv",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-11-01",
+      "title": "Ganesh Venkataraman: SVP, CIO Digital Payments",
+      "quote": "SVP, CIO Digital Payments",
+      "url": "https://www.linkedin.com/in/ganesh-venkataraman-6399363",
+      "tier": 2,
+      "days_before_conversion": 208,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "b921217d14bc4181",
+      "slug": "fiserv",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Michael Wynston: Senior Director | Cloud Network Engineering, Operations & Architecture",
+      "quote": "Senior Director | Cloud Network Engineering, Operations & Architecture",
+      "url": "https://www.linkedin.com/in/michaelwynston",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "75f64fb41740835c",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Venkatesan Marichamy: Senior Director Information Technology",
+      "quote": "Senior Director Information Technology",
+      "url": "https://www.linkedin.com/in/venkatesan-marichamy-143444102",
+      "tier": 2,
+      "days_before_conversion": 331,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "94c34ae8fc2e99e3",
+      "slug": "fiserv",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Brianna Zielenski: Director Cyber Risk & Controls",
+      "quote": "Director Cyber Risk & Controls",
+      "url": "https://www.linkedin.com/in/bzielenski",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "8b270eb2cb2dbc82",
+      "slug": "fiserv",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Brett Goode: CIO - Core Account Processing",
+      "quote": "CIO - Core Account Processing",
+      "url": "https://www.linkedin.com/in/brett-goode-5756478",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "574d60b47611d8e2",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Brent Stains: VP AI Security Protection, Expert Engineer",
+      "quote": "VP AI Security Protection, Expert Engineer",
+      "url": "https://www.linkedin.com/in/bstains",
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "041a6b4e45b41214",
+      "slug": "fiserv",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Vandana D.: Director, Cyber Network Security",
+      "quote": "Director, Cyber Network Security",
+      "url": "https://www.linkedin.com/in/vandana-dhillon",
+      "tier": 2,
+      "days_before_conversion": 178,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "695746e15362ae84",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Luis Arturo Diaz: Director of Enterprise Architecture for Fintech and Payments Solutions",
+      "quote": "Director of Enterprise Architecture for Fintech and Payments Solutions",
+      "url": "https://www.linkedin.com/in/luis-arturo-diaz-fs",
+      "tier": 2,
+      "days_before_conversion": 361,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "2753dc72aea1aac6",
+      "slug": "fiserv",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Ambrish Verma: Senior Vice President, Head of AI and Data Products",
+      "quote": "Senior Vice President, Head of AI and Data Products",
+      "url": "https://www.linkedin.com/in/ambrishverma",
+      "tier": 2,
+      "days_before_conversion": 147,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "00471d99897fbafd",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Jeff Taranto: Vice President, Software Development",
+      "quote": "Vice President, Software Development",
+      "url": "https://www.linkedin.com/in/jeff-taranto-6034633",
+      "tier": 2,
+      "days_before_conversion": 331,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "8a14b667062836d3",
+      "slug": "fiserv",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Altair Haque: Sr Director - Site Reliability Engg (SRE)",
+      "quote": "Sr Director - Site Reliability Engg (SRE)",
+      "url": "https://www.linkedin.com/in/altair-haque-a7b68b3",
+      "tier": 2,
+      "days_before_conversion": 239,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "8101553caa3f8c58",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Daniel Cantor: Vice President of Network Product Engineering & Infrastructure Automation",
+      "quote": "Vice President of Network Product Engineering & Infrastructure Automation",
+      "url": "https://www.linkedin.com/in/danielcantor1973",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "b17271cbfd1a369e",
+      "slug": "fiserv",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Perry Carr: Director Information Security",
+      "quote": "Director Information Security",
+      "url": "https://www.linkedin.com/in/perry-carr-aab55586",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "36b5980b133c129f",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Brian Wohlers: Director of Software Development",
+      "quote": "Director of Software Development",
+      "url": "https://www.linkedin.com/in/brianwohlers",
+      "tier": 2,
+      "days_before_conversion": 331,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "f3dbd18e8253562a",
+      "slug": "fiserv",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Aditya A.: Senior Director Enterprise Architecture - Cloud & Platform Engineering",
+      "quote": "Senior Director Enterprise Architecture - Cloud & Platform Engineering",
+      "url": "https://www.linkedin.com/in/adianand",
+      "tier": 2,
+      "days_before_conversion": 300,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "549953995db1f5ec",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-05-01",
+      "title": "Leart Sapunxhiu: Director of Network Engineering",
+      "quote": "Director of Network Engineering",
+      "url": "https://www.linkedin.com/in/lsapunxhiu",
+      "tier": 2,
+      "days_before_conversion": 27,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "568c511f92f26eaa",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Franklin Cabral: Director of Network Engineering",
+      "quote": "Director of Network Engineering",
+      "url": "https://www.linkedin.com/in/franklin-cabral-48663213",
+      "tier": 2,
+      "days_before_conversion": 239,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "f795f047af891c9e",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Joe Mendez: Director - Network & Cloud Products, Risk and Controls",
+      "quote": "Director - Network & Cloud Products, Risk and Controls",
+      "url": "https://www.linkedin.com/in/joemendez87",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Network & Telecoms Engineering"
+      }
+    },
+    {
+      "id": "73d168d1c1a33320",
+      "slug": "fiserv",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2026-03-01",
+      "title": "Eric Rehe: Head of Agentic AI Product - Financial Solutions",
+      "quote": "Head of Agentic AI Product - Financial Solutions",
+      "url": "https://www.linkedin.com/in/eric-rehe-2ba5a322",
+      "tier": 2,
+      "days_before_conversion": 88,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "8880c06ec1c5ed53",
+      "slug": "fiserv",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Amit Desai: Senior Director Information Technology",
+      "quote": "Senior Director Information Technology",
+      "url": "https://www.linkedin.com/in/amit-desai-70a2b46",
+      "tier": 2,
+      "days_before_conversion": 331,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "b7df0f92bbb0d8fb",
+      "slug": "fiserv",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Richard Pooley: Deputy Chief Compliance Officer",
+      "quote": "Deputy Chief Compliance Officer",
+      "url": "https://www.linkedin.com/in/richard-pooley-8a557821",
+      "tier": 2,
+      "days_before_conversion": 269,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "47fe302eece1e936",
+      "slug": "fiserv",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-10-01",
+      "title": "Venkat Bollimuntha: Sr. Principal Container Platforms Architect/ Sr. Director",
+      "quote": "Sr. Principal Container Platforms Architect/ Sr. Director",
+      "url": "https://www.linkedin.com/in/bollimuntha",
+      "tier": 2,
+      "days_before_conversion": 239,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "a0348e3b0205f04c",
+      "slug": "fiserv",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-28",
+      "title": "Job post: Virtualization Engineer",
+      "quote": "Fiserv emphasizes in-person collaboration to help you grow your career while shaping the future of fintech, this role is on-site Monday through FridayThis role requires being on-call during non-standard and/or overnight hours on a rotational basisThis role requires use of a computer and audio equipment",
+      "url": "https://www.linkedin.com/jobs/view/4239585874",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "ed363986e359fe6d",
+      "slug": "fiserv",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-28",
+      "title": "Job post: Senior Storage Engineer",
+      "quote": "backup recovery, business continuity, and disaster recoveryAssist in improving storage engineering team productivity and execution with continued deployment of IT Infrastructure Library (ITIL) common processes, interfaces, tools, and automationManage the maintenance of data storage solutions by, utilizing IBM Flash enterprise class storage, , Pure/Flashblade, InfiniDat, EMC Isilon,NetApp NAS, SAN fabric (Cisco, Brocade) infrastructure, EMC storage arraysRotational on-call supporting storage operations",
+      "url": "https://www.linkedin.com/jobs/view/4239585916",
+      "tier": 1,
+      "days_before_conversion": 365,
+      "meta": {
+        "keyword": "on-call"
+      }
+    },
+    {
+      "id": "8881113ef737e4a0",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-29",
+      "title": "Job post: Senior Audit Director (Fintech) ",
+      "quote": "What would be great to haveAdvanced degree in related areas such as public accounting or financial services industry, Risk Management, Compliance Management, Accounting, Information Systems/Technology,Experience in analysis, data analysis, data visualization, mathematics, statistical data mining, or data sciencePrevious experience with one or more of the following: SAS Software, Tableau, Power BI, Alteryx, or other data analysis tools",
+      "url": "https://www.linkedin.com/jobs/view/4237621267",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "SAS"
+      }
+    },
+    {
+      "id": "d81660626fd49bab",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-29",
+      "title": "Job post: Enterprise Solution Architect",
+      "quote": "Knowledge in mainframe operations is preferred.Exceptional communication and presentation skills, emotional intelligence, with the ability to listen, advise, empathize and explain to varied audiences, at all levels.Exceptional analytical skills and the ability to see the connections between layers of business operationsBachelor\u2019s degree.",
+      "url": "https://www.linkedin.com/jobs/view/4237687344",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "mainframe"
+      }
+    },
+    {
+      "id": "2d931979c4fa443a",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-29",
+      "title": "Job post: Enterprise Technical Architect",
+      "quote": "Any working experience working with any other payment solutions including mainframe environment would be of advantage;",
+      "url": "https://www.linkedin.com/jobs/view/4237686385",
+      "tier": 1,
+      "days_before_conversion": 364,
+      "meta": {
+        "keyword": "mainframe"
+      }
+    },
+    {
+      "id": "7cb1eb158ba5d401",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "jobs",
+      "date": "2025-05-30",
+      "title": "Job post: Senior System Analyst - VisionPLUS",
+      "quote": "What you will need to have:\u00b7 6+ years of experience in application development using CICS, COBOL, Java, and MicroFocus.\u00b7 6+ years of experience with mainframe file systems such as VSAM / IAM.\u00b7 6+ years of experience with scheduling tools such as CA-7 or Control-M.\u00b7 6+ years of experience with file transmission tools like FTP and Connect Direct.",
+      "url": "https://www.linkedin.com/jobs/view/4238083099",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "keyword": "COBOL"
+      }
+    },
+    {
+      "id": "f3f0fa375208d00a",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-28",
+      "title": "company page post by Fiserv ()",
+      "quote": "\"agentOS represents an important step toward helping financial institutions deploy AI agents in a secure, governed, and scalable way.",
+      "url": "https://www.linkedin.com/posts/fiserv_today-fiserv-launched-agentos-the-operating-activity-7460647960956137472-r0zp",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {
+        "reactions": 1394
+      }
+    },
+    {
+      "id": "c24b022796187a01",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-01-16",
+      "title": "company page post by Fiserv ()",
+      "quote": "Fiserv today announced an expanded partnership with Mastercard to advance trusted agentic commerce for merchants.",
+      "url": "https://www.linkedin.com/posts/fiserv_fiserv-and-mastercard-partner-to-advance-activity-7408876786173886465-z18a",
+      "tier": 1,
+      "days_before_conversion": 132,
+      "meta": {
+        "reactions": 620
+      }
+    },
+    {
+      "id": "51309f7889dff622",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-10-18",
+      "title": "company page post by Fiserv ()",
+      "quote": "Andrew Gelb gave a deep dive into our investments in payments, core modernization, and digital solutions.",
+      "url": "https://www.linkedin.com/posts/fiserv_general-session-monday-recap-ugcPost-7378556326903304192-aEVb",
+      "tier": 1,
+      "days_before_conversion": 222,
+      "meta": {
+        "reactions": 394
+      }
+    },
+    {
+      "id": "868028b71e6fa438",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-02",
+      "title": "company page post by Fiserv ()",
+      "quote": "Don\u2019t miss their sponsor session, \u201cBring Your Business Up to AI Speed,\u201d featuring insights from Carlo Appugliese (Watson X) and Sharon Fortune-Bowden (IBM) on unlocking the power of generative AI, building a strong data strategy, and boosting AI performance and security.",
+      "url": "https://www.linkedin.com/posts/fiserv_fiservmovesmore-powermoves-aitransformation-activity-7373797851744882688-ic9d",
+      "tier": 1,
+      "days_before_conversion": 238,
+      "meta": {
+        "reactions": 313
+      }
+    },
+    {
+      "id": "b07c09a58a163ec7",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by Fiserv ()",
+      "quote": "How do you use generative AI safely and responsibly?",
+      "url": "https://www.linkedin.com/posts/fiserv_forum-2024-generative-ai-ugcPost-7247680217312305152-4Md5",
+      "tier": 1,
+      "days_before_conversion": 290,
+      "meta": {
+        "reactions": 244
+      }
+    },
+    {
+      "id": "d70549fbd56aa4ec",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2026-03-12",
+      "title": "company page post by Fiserv ()",
+      "quote": "Learn about a more streamlined approach to core modernization in this byline by Dudley White for BizTech Magazine: https://fisv.co/4aNENTg",
+      "url": "https://www.linkedin.com/posts/fiserv_at-fiserv-we-put-clients-first-by-modernizing-activity-7431732172018888704-KzPI",
+      "tier": 1,
+      "days_before_conversion": 77,
+      "meta": {
+        "reactions": 222
+      }
+    },
+    {
+      "id": "a134d4565232b456",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-03",
+      "title": "employee post by Milind Nagnur (Chief Technology Officer, FIG)",
+      "quote": "To enable such a culture shift, foundational capabilities such as millions of metrics per minute of observability across the entire IT estate were necessary and were built in-house, as a consequence of setting up our own in-house platform engineering teams .",
+      "url": "https://www.linkedin.com/posts/nagnur_as-we-come-to-the-close-of-a-remarkable-year-activity-7279805393994694657-jHV9",
+      "tier": 1,
+      "days_before_conversion": 298,
+      "meta": {
+        "reactions": 1988
+      }
+    },
+    {
+      "id": "f758d3218e63f294",
+      "slug": "fiserv",
+      "cls": "security_backlog",
+      "source": "posts",
+      "date": "2025-08-01",
+      "title": "employee post by Milind Nagnur (Chief Technology Officer, FIG)",
+      "quote": "When we embarked upon our ambitious technology modernization journey at Kotak, we set out with an aspirational goal to fortify our core and modernize our banking platform.",
+      "url": "https://www.linkedin.com/posts/nagnur_when-we-embarked-upon-our-ambitious-technology-activity-7296550894546898944-BecJ",
+      "tier": 1,
+      "days_before_conversion": 300,
+      "meta": {
+        "reactions": 1774
+      }
+    },
+    {
+      "id": "964b54835dbda26a",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-10-10",
+      "title": "employee post by Sanjay Saraf (Chief Product Officer - Fiserv Merchant Services)",
+      "quote": "- Agentic Commerce\u00a0\u2013 AI-driven experiences that make commerce smarter and more intuitive",
+      "url": "https://www.linkedin.com/posts/sanjay-saraf-1562b32_fiserv-clover-omnichannel-activity-7376127651498885121-zEZP",
+      "tier": 1,
+      "days_before_conversion": 230,
+      "meta": {
+        "reactions": 1168
+      }
+    },
+    {
+      "id": "c56a21d29e8caecd",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Karthick Krishnan (Vice President Information Technology)",
+      "quote": "Mainframe developers in chennai",
+      "url": "https://www.linkedin.com/posts/kkart_were-hiring-in-fiserv-chennai-and-pune-for-activity-7313412702817660929-Z_RR",
+      "tier": 1,
+      "days_before_conversion": 288,
+      "meta": {
+        "reactions": 645
+      }
+    },
+    {
+      "id": "c37502443d65bad9",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-03",
+      "title": "employee post by Jay Moran (Distinguished Engineer | SVP of PlatEng | Chief Infrastructure Architect)",
+      "quote": "I wanted to offer my endorsement for Platform Engineering and their training and certifications.",
+      "url": "https://www.linkedin.com/posts/jaycmoran_platformasaproduct-idp-platformengineering-activity-7364777833262448641-ku7Z",
+      "tier": 1,
+      "days_before_conversion": 267,
+      "meta": {
+        "reactions": 543
+      }
+    },
+    {
+      "id": "641a4a709846fe44",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-05-06",
+      "title": "employee post by Sachin Kulkarni (President Fiserv Global Services)",
+      "quote": "As enterprises move to a hybrid of humans and AI agents, over time, cost arbitrage may not be the \u2018moat\u2019 for GCCs.",
+      "url": "https://www.linkedin.com/posts/sachinrkulkarni_nasscom-pune-gcc-activity-7448273606930812928-odEG",
+      "tier": 1,
+      "days_before_conversion": 22,
+      "meta": {
+        "reactions": 510
+      }
+    },
+    {
+      "id": "9e1aa51873dccfcb",
+      "slug": "fiserv",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-19",
+      "title": "s G. (IT Consultant) mentions Devin",
+      "quote": "Goldman Sachs doesn't have to hire a $180,000 software engineer\u2014meet Devin, its new AI-powered worker | Fortune https://lnkd.in/dCePiEYN",
+      "url": "https://www.linkedin.com/posts/activity-7351123837666656258-ORj6",
+      "tier": 1,
+      "days_before_conversion": 282,
+      "meta": {}
+    },
+    {
+      "id": "21d120eb234fbf4d",
+      "slug": "fiserv",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-12-14",
+      "title": "Ch Sandeep (Lead :Agentic Ai Engineer) mentions Devin",
+      "quote": "This is why agent frameworks like LangGraph, Devin, and GPT-o1 matter.",
+      "url": "https://www.linkedin.com/posts/sandeep-chevuri_ai-agi-machinelearning-activity-7398178276294430720-DcMo",
+      "tier": 1,
+      "days_before_conversion": 165,
+      "meta": {}
+    },
+    {
+      "id": "df14ae84a860a735",
+      "slug": "fiserv",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-05-30",
+      "title": "Modernization as a Catalyst for Transformation | Fiserv",
+      "quote": "\u201cFear-based concerns, such as rising costs, complexity and risks associated with legacy systems\u201d are the primary reasons application leaders are driven to pursue modernization, Gartner reports.\n\nReframing the challenge\n\n\u201cFear-based concerns, such as rising costs, complexity and risks associated with",
+      "url": "https://www.fiserv.com/en/insights/articles-and-blogs/modernization-as-a-catalyst.html",
+      "tier": 3,
+      "days_before_conversion": 363,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "cb65bbc3e3690ec2",
+      "slug": "fiserv",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-01-19",
+      "title": "Core Banking Modernization: 4 Technologies Shaping the Future of Financial Services | Fiserv",
+      "quote": "Fiserv orange logo Menu icon\nInvestments in microservices, open APIs and cloud infrastructure are enabling progressive modernization of financial institutions\u2019 core operating systems as use cases for AI develop.\nThe way banks and credit unions think about core operating systems \u2013 and benefit from up",
+      "url": "https://www.fiserv.com/en/insights/articles-and-blogs/core-banking-modernization-4-technologies-shaping-the-future-of-financial-services.html",
+      "tier": 3,
+      "days_before_conversion": 129,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "251f35c835f79549",
+      "slug": "fiserv",
+      "cls": "existing_devin_footprint",
+      "source": "news",
+      "date": "2026-05-28",
+      "title": "Fiserv and Cognition Partner to Modernize Banking Technology and Bring New Capabilities to Clients Faster - Fiserv, Inc.",
+      "quote": "data=Zhy9rqlj7p2O3LsfpJCEPVBu0B5FM4F0jOD3f8mgFeNrJhhJXEqS4LCodvrGfLWr48hVspQ_AN-Qf0dFIlz8lg==) (NASDAQ: FISV), a leading global provider of payments and financial technology, and Cognition, the AI agent lab, today announced a strategic partnership to deploy Cognition\u2019s AI software engineer, Devin, t",
+      "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-and-cognition-partner-modernize-banking-technology-and",
+      "tier": 3,
+      "days_before_conversion": 0,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "2b4d6de9bf1e410e",
+      "slug": "fiserv",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-01-08",
+      "title": "Fiserv Collaborates with Microsoft to Accelerate AI-Driven Innovation - Fiserv, Inc.",
+      "quote": "&index=1&md5=57669cf1ce80e8eb0a5c53949b773075) (NASDAQ: FISV), a leading global provider of payments and financial services technology, today announced a strategic collaboration with Microsoft to accelerate innovation by further embedding AI into Fiserv development platforms and empowering its globa",
+      "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-collaborates-microsoft-accelerate-ai-driven-innovation",
+      "tier": 3,
+      "days_before_conversion": 140,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "993a75aa5ea6fc07",
+      "slug": "fiserv",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2026-05-14",
+      "title": "Fiserv Forms Strategic Collaboration with OpenAI to Bring AI to How Fiserv Serves Financial Institutions - Fiserv, Inc.",
+      "quote": "\"Financial institutions are dealing with operational challenges that have outpaced what conventional software can solve. This collaboration with OpenAI lets us bring frontier AI directly into our platforms and products and how we serve our clients \u2013 so our clients see real, tangible differences in t",
+      "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-forms-strategic-collaboration-openai-bring-ai-how-fiserv",
+      "tier": 3,
+      "days_before_conversion": 14,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "282e09229a949f04",
+      "slug": "fiserv",
+      "cls": "existing_devin_footprint",
+      "source": "news",
+      "date": "2026-05-28",
+      "title": "Fiserv and Cognition Partner to Modernize Banking Technology and Bring New Capabilities to Clients Faster - Fiserv, Inc.",
+      "quote": "NASDAQ: FISV $53.78 \\+ 0.72 (+1.36%)\n\n# Release Details\n\nNewsroom\n\n* News Releases\n* Media Assets\n* Events\n* Presentations\n\n## Fiserv and Cognition Partner to Modernize Banking Technology and Bring New Capabilities to Clients Faster\n\nMay 28, 2026\n\nPDF Version\n\n### Cognition's Devin expected to accel",
+      "url": "http://investors.fiserv.com/news-releases/news-release-details/fiserv-and-cognition-partner-modernize-banking-technology-and",
+      "tier": 3,
+      "days_before_conversion": 0,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "0d669f182fb4fc3e",
+      "slug": "fiserv",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2026-04-26",
+      "title": "Fiserv Solutions Layoffs 2026 | Layoff Today",
+      "quote": "Company Overview\n\nFS\n\n# Fiserv Solutions\n\nSector: Technology\n\nSubscribe For Updates\n\nFiserv is a global organization with more than 13,000 clients and 21,000 associates worldwide and takes pride in its mission to enable clients to achieve best-in-class results. The company is highly regarded for its",
+      "url": "https://layoff.today/company/fiserv-solutions",
+      "tier": 3,
+      "days_before_conversion": 32,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "edfd68524de85d61",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-05-05",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000014/fisvq126earningsrelease.htm",
+      "tier": 1,
+      "days_before_conversion": 23,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "7d16f4889fec4f7d",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-02-10",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000006/fisv4q25earningsrelease.htm",
+      "tier": 1,
+      "days_before_conversion": 107,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "4621f196ad86cfaa",
+      "slug": "fiserv",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-08-12",
+      "title": "8-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312525179106/d12309dex41.htm",
+      "tier": 1,
+      "days_before_conversion": 289,
+      "meta": {
+        "form": "8-K"
+      }
+    },
+    {
+      "id": "dd960c0e54c95051",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-02-19",
+      "title": "10-K mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 98,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "babc342e028f0f8a",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2026-05-06",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000018/fisv-20260331.htm",
+      "tier": 1,
+      "days_before_conversion": 22,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "9b3ef273b05be4d7",
+      "slug": "fiserv",
+      "cls": "ai_native_mandate",
+      "source": "filings",
+      "date": "2025-10-30",
+      "title": "10-Q mentions \"artificial intelligence\" \"software development\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835425000171/fisv-20250930.htm",
+      "tier": 1,
+      "days_before_conversion": 210,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "b9841af6c4aa45b3",
+      "slug": "fiserv",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Customer on why they chose Devin",
+      "quote": "Speed matters more than ever in banking, and our clients are counting on us to deliver. With Devin, we can accelerate modernization of the platforms our clients run their business on, ship new capabilities faster, and free our teams to focus on the work that matters most",
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "97b5e7e14102d13f",
+      "slug": "fiserv",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Use case: Modernizing core banking technology and core platform modernization",
+      "quote": null,
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6963775e94e281e9",
+      "slug": "fiserv",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Use case: Accelerating release cycles and shipping new capabilities to financial institution clients faster",
+      "quote": null,
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "4b64d76c4590b8a4",
+      "slug": "fiserv",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Use case: Expanding automated testing and strengthening quality checks",
+      "quote": null,
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7052619acbb5d9ec",
+      "slug": "fiserv",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Use case: Improving platform resilience",
+      "quote": null,
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "316a8c8b3b123fc7",
+      "slug": "fiserv",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-05-28",
+      "title": "Use case: Governance and security controls for AI-assisted development",
+      "quote": null,
+      "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Parth Shah",
+      "title": "Senior Director, Platform Engineering",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-04-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/pshahoh"
+    },
+    {
+      "name": "Anne Peterson",
+      "title": "SVP, Cybersecurity Risk and Deputy CISO",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2022-06-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/anne-peterson-4501949"
+    },
+    {
+      "name": "Alvin Cho",
+      "title": "VP of Engineering & Product, Enterprise AI Platforms & Experiences, Innovation & Transformation",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/alvincho"
+    },
+    {
+      "name": "Antara Dutta",
+      "title": "Vice President, Core Transformation and AI Enablement",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/antaradutta"
+    },
+    {
+      "name": "Senthil Kumar Ranganathan",
+      "title": "Vice President - AI Transformation",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/senthil-kumar-ranganathan"
+    },
+    {
+      "name": "Luis Arturo Diaz",
+      "title": "Director of Enterprise Architecture for Fintech and Payments Solutions",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2025-06-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/luis-arturo-diaz-fs"
+    },
+    {
+      "name": "Fillipe Tardelli",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-06-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/fillipetardelli"
+    },
+    {
+      "name": "Deepak Choudhary",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/deepak-choudhary-csm-ssm-popm-a5a41a9"
+    },
+    {
+      "name": "Ganesh Venkataraman",
+      "title": "SVP, CIO Digital Payments",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-11-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/ganesh-venkataraman-6399363"
+    },
+    {
+      "name": "Milind Nagnur",
+      "title": "Chief Technology Officer, FIG",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-05-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/nagnur"
+    },
+    {
+      "name": "Dennis Hurst",
+      "title": "Vice President of Application Security",
+      "seniority": "Vice President",
+      "sub_department": "Operational Security Services",
+      "start_date": "2026-06-01",
+      "role": "blocker",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/dennishurst"
+    },
+    {
+      "name": "Ninish Ukkan",
+      "title": "CIO - Digital & Financial Services",
+      "seniority": "CXO",
+      "sub_department": "Digital & Social Media Marketing",
+      "start_date": "2026-02-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/ninish-ukkan-442b644"
+    },
+    {
+      "name": "Vamsi Poondla",
+      "title": "VP, Software Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Mechanical & Electrical Engineering",
+      "start_date": "2023-11-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/poondla"
+    },
+    {
+      "name": "Sajeev Nair",
+      "title": "Senior Director Software Development",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-08-01",
+      "role": "champion",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/sajeevsnair"
+    },
+    {
+      "name": "Michael Wynston",
+      "title": "Senior Director | Cloud Network Engineering, Operations & Architecture",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2026-01-01",
+      "role": "technical_evaluator",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/michaelwynston"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [
+      "Co-President of Fiserv"
+    ],
+    "use_cases": [
+      "Modernizing core banking technology and core platform modernization",
+      "Accelerating release cycles and shipping new capabilities to financial institution clients faster",
+      "Expanding automated testing and strengthening quality checks",
+      "Improving platform resilience",
+      "Governance and security controls for AI-assisted development"
+    ],
+    "pains_before": [
+      "Modernization is among the most significant and historically slowest initiatives in financial services",
+      "Slow time for new capabilities to reach financial institutions and their customers"
+    ],
+    "outcomes": [
+      "Shortened time for new capabilities to reach financial institutions and their customers",
+      "Faster shipping of new capabilities to clients",
+      "More consistent releases",
+      "Extended engineering capacity so teams can focus on high-quality improvements"
+    ],
+    "why_quotes": [
+      "Speed matters more than ever in banking, and our clients are counting on us to deliver. With Devin, we can accelerate modernization of the platforms our clients run their business on, ship new capabilities faster, and free our teams to focus on the work that matters most"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://www.globenewswire.com/news-release/2026/05/28/3302992/0/en/Fiserv-and-Cognition-Partner-to-Modernize-Banking-Technology-and-Bring-New-Capabilities-to-Clients-Faster.html"
+  },
+  "narrative": {
+    "why_they_bought": "Fiserv bought Devin to speed core banking modernization and shorten release cycles [b9841af6c4aa45b3][97b5e7e14102d13f][6963775e94e281e9]. The precondition was a large legacy estate: COBOL/CICS/VSAM roles and mainframe developer hiring [7cb1eb158ba5d401][c56a21d29e8caecd]. AI leadership grew, with a Head of AI and an agentic AI product lead [2753dc72aea1aac6][73d168d1c1a33320]. A Microsoft AI-in-development deal [2b4d6de9bf1e410e] and an OpenAI deal [993a75aa5ea6fc07] suggest a multi-vendor AI push, not a single bet. Engineering headcount rose only 5.2% [243cbbb54d37c5fd], and a services leader said cost arbitrage is fading [641a4a709846fe44]. Evidence of the deal itself is thin. The CTO, FIG posts [f758d3218e63f294][a134d4565232b456] describe a prior employer, and no named champion exists.",
+    "top_signal_event_ids": [
+      "b9841af6c4aa45b3",
+      "97b5e7e14102d13f",
+      "7cb1eb158ba5d401",
+      "c56a21d29e8caecd",
+      "2b4d6de9bf1e410e",
+      "993a75aa5ea6fc07",
+      "2753dc72aea1aac6",
+      "641a4a709846fe44",
+      "8b270eb2cb2dbc82",
+      "316a8c8b3b123fc7"
+    ],
+    "buying_center_pattern": "Signer: the Co-President of Fiserv is the only economic buyer named in the release. No champion is named in the case study. The inferred champions are VP Core Transformation & AI Enablement, VP Engineering & Product for Enterprise AI Platforms, and Senior Director Platform Engineering. These are model-assigned roles, not confirmed. The likely technical evaluator is Director of Enterprise Architecture for Fintech & Payments [695746e15362ae84]. Divisional economic buyers are probably SVP CIO Digital Payments [773a1f64a855c734] and CIO Core Account Processing [8b270eb2cb2dbc82]. The CTO, FIG joined only 27 days before the announcement [212e99aa83c4f3d3], so he is likely a late sponsor rather than the originator. Likely blockers were SVP Cybersecurity Risk/Deputy CISO and the Deputy Chief Compliance Officer [b7df0f92bbb0d8fb], plus newer cyber-risk directors [94c34ae8fc2e99e3][b17271cbfd1a369e]. The 'governance and security controls' use case [316a8c8b3b123fc7] suggests security concerns were addressed rather than avoided. The 'VP AI Transformation' start date falls after conversion, so ignore it.",
+    "approach_order": [
+      "VP Core Transformation / AI Enablement (champion)",
+      "Senior Director Platform Engineering (champion)",
+      "Director Enterprise Architecture (technical evaluator)",
+      "Deputy CISO / Cyber Risk & Compliance (blocker\u2014engage early on governance)",
+      "Divisional CIO (Core Account Processing / Digital Payments) (economic buyer)",
+      "Co-President / CTO (executive signer)"
+    ],
+    "lookalike_hint": "A fintech or core-processing vendor would show several signals before buying: sustained COBOL/CICS/mainframe hiring alongside public 'core modernization' messaging in filings and events; new AI product and AI-transformation VP roles; hyperscaler or frontier-model AI partnerships announced months earlier; and roughly flat engineering headcount. Expect a security and compliance leadership build-out beforehand, so pitch governed, auditable agent workflows."
+  },
+  "credits": 17.25,
+  "errors": []
+}

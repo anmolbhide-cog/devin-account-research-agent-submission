@@ -1,0 +1,31 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "Opportunity"
+      },
+      "Id": "006xx9",
+      "Name": "Acme Sample rollout",
+      "StageName": "Closed Won",
+      "Amount": 120000.0,
+      "CloseDate": "2026-10-05",
+      "OwnerId": "005Hs0000Jordan",
+      "Owner": {
+        "attributes": {
+          "type": "User"
+        },
+        "Email": "jordan.lee@cognition.com"
+      },
+      "AccountId": "001Hs00000Acme01",
+      "Account": {
+        "attributes": {
+          "type": "Account"
+        },
+        "Name": "Acme Sample",
+        "Website": "https://acme-sample.com"
+      }
+    }
+  ]
+}

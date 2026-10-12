@@ -1,0 +1,177 @@
+{
+  "slug": "belluna",
+  "name": "Belluna",
+  "domain": "belluna.co.jp",
+  "industry": "retail",
+  "industry_crustdata": "Retail",
+  "employee_range": "501-1000",
+  "company_id": 4647380,
+  "conversion_date": "2025-10-01",
+  "window_start": "2024-10-01",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "696e5b39ac3994b5",
+      "slug": "belluna",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-09-29",
+      "title": "Headcount 29 -> 34 (+17.2%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 2,
+      "meta": {
+        "pct": 17.2
+      }
+    },
+    {
+      "id": "8158517194574394",
+      "slug": "belluna",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-10-01",
+      "title": "Information Technology headcount 1 -> 1 (+0.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.0
+      }
+    },
+    {
+      "id": "2bc36d0697e4839d",
+      "slug": "belluna",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin\u3068\u3044\u3046\u81ea\u5f8b\u578bAI\u30a8\u30f3\u30b8\u30cb\u30a2\u306e\u5c0e\u5165\u306b\u3042\u305f\u308a\u3001\u6280\u8853\u691c\u8a3c\u306b\u3068\u3069\u307e\u3089\u305a\u3001\u5f53\u793e\u306e\u30b7\u30b9\u30c6\u30e0\u69cb\u9020\u3084\u958b\u767a\u30fb\u4fdd\u5b88\u30d7\u30ed\u30bb\u30b9\u3092\u7406\u89e3\u3057\u305f\u4e0a\u3067\u3001\u3055\u307e\u3056\u307e\u306a\u30e6\u30fc\u30b9\u30b1\u30fc\u30b9\u306b\u5bfe\u3057\u3001\u300eDevin\u306e\u80fd\u529b\u3092\u6700\u5927\u9650\u306b\u5f15\u304d\u51fa\u3059\u6700\u9069\u306a\u6d3b\u7528\u65b9\u6cd5\u300f\u3092\u3054\u6307\u5357\u3044\u305f\u3060\u304d\u307e\u3057\u305f\u3002",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "70a1460bcaac5947",
+      "slug": "belluna",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: \u57fa\u5e79\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306e\u4fdd\u5b88\u30fb\u904b\u7528\u306b\u304a\u3051\u308b\u30b7\u30b9\u30c6\u30e0\u89e3\u6790\u3068\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u4f5c\u6210",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0e11efb1c3c81501",
+      "slug": "belluna",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: \u30b7\u30b9\u30c6\u30e0\u6539\u4fee\u306e\u5f71\u97ff\u7bc4\u56f2\u306e\u7279\u5b9a",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "a197f0f79cef1fca",
+      "slug": "belluna",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: \u5b9f\u88c5\u30fb\u30c6\u30b9\u30c8",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cb0cbb6472d662f8",
+      "slug": "belluna",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: \u30ea\u30d5\u30a1\u30af\u30bf\u30ea\u30f3\u30b0\u3084\u6027\u80fd\u6539\u5584",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5103305567c7f2e8",
+      "slug": "belluna",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-10-01",
+      "title": "Use case: \u7279\u5b9a\u306e\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306b\u304a\u3051\u308b\u8abf\u67fb\u3084\u8a2d\u8a08\u66f8\u4f5c\u6210",
+      "quote": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [],
+  "case_study": {
+    "champion_titles": [
+      "\u60c5\u5831\u30b7\u30b9\u30c6\u30e0\u672c\u90e8 IT\u4f01\u753b\u5ba4 \u5ba4\u9577"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "\u57fa\u5e79\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306e\u4fdd\u5b88\u30fb\u904b\u7528\u306b\u304a\u3051\u308b\u30b7\u30b9\u30c6\u30e0\u89e3\u6790\u3068\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u4f5c\u6210",
+      "\u30b7\u30b9\u30c6\u30e0\u6539\u4fee\u306e\u5f71\u97ff\u7bc4\u56f2\u306e\u7279\u5b9a",
+      "\u5b9f\u88c5\u30fb\u30c6\u30b9\u30c8",
+      "\u30ea\u30d5\u30a1\u30af\u30bf\u30ea\u30f3\u30b0\u3084\u6027\u80fd\u6539\u5584",
+      "\u7279\u5b9a\u306e\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306b\u304a\u3051\u308b\u8abf\u67fb\u3084\u8a2d\u8a08\u66f8\u4f5c\u6210"
+    ],
+    "pains_before": [
+      "\u9577\u5e74\u306e\u6539\u4fee\u306b\u3088\u308a\u57fa\u5e79\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306e\u5185\u90e8\u69cb\u9020\u304c\u8907\u96d1\u5316",
+      "\u4e8b\u696d\u591a\u89d2\u5316\u306b\u3088\u308a\u30b7\u30b9\u30c6\u30e0\u6570\u304c\u5897\u52a0\u3057\u4fdd\u5b88\u30fb\u904b\u7528\u306e\u8ca0\u8377\u304c\u4e0a\u6607",
+      "\u4e00\u90e8\u30b7\u30b9\u30c6\u30e0\u304cCOBOL\u7b49\u306e\u6280\u8853\u8005\u78ba\u4fdd\u304c\u56f0\u96e3\u306a\u8a00\u8a9e\u3067\u69cb\u7bc9\u3055\u308c\u3066\u3044\u305f",
+      "\u6280\u8853\u7684\u8ca0\u50b5\u3084\u4fdd\u5b88\u306e\u5c5e\u4eba\u5316\u304c\u9855\u5728\u5316",
+      "\u9650\u3089\u308c\u305f\u4eba\u54e1\u3067\u30d3\u30b8\u30cd\u30b9\u30cb\u30fc\u30ba\u306b\u5bfe\u5fdc\u3059\u308b\u5fc5\u8981\u304c\u3042\u3063\u305f"
+    ],
+    "outcomes": [
+      "\u30c8\u30e9\u30a4\u30a2\u30eb\u904b\u7528\u3067\u7279\u5b9a\u306e\u696d\u52d9\u30b7\u30b9\u30c6\u30e0\u306e\u8abf\u67fb\u3084\u8a2d\u8a08\u66f8\u4f5c\u6210\u306e\u4f5c\u696d\u6642\u9593\u3092\u7d043\u5272\uff0829%\uff09\u524a\u6e1b",
+      "\u4f5c\u696d\u306e\u5c5e\u4eba\u6027\u306e\u8efd\u6e1b",
+      "\u54c1\u8cea\u306e\u5e73\u6e96\u5316",
+      "Devin\u306e\u6d3b\u7528\u7bc4\u56f2\u3092\u62e1\u5927\u3059\u308b\u4e88\u5b9a"
+    ],
+    "why_quotes": [
+      "Devin\u3068\u3044\u3046\u81ea\u5f8b\u578bAI\u30a8\u30f3\u30b8\u30cb\u30a2\u306e\u5c0e\u5165\u306b\u3042\u305f\u308a\u3001\u6280\u8853\u691c\u8a3c\u306b\u3068\u3069\u307e\u3089\u305a\u3001\u5f53\u793e\u306e\u30b7\u30b9\u30c6\u30e0\u69cb\u9020\u3084\u958b\u767a\u30fb\u4fdd\u5b88\u30d7\u30ed\u30bb\u30b9\u3092\u7406\u89e3\u3057\u305f\u4e0a\u3067\u3001\u3055\u307e\u3056\u307e\u306a\u30e6\u30fc\u30b9\u30b1\u30fc\u30b9\u306b\u5bfe\u3057\u3001\u300eDevin\u306e\u80fd\u529b\u3092\u6700\u5927\u9650\u306b\u5f15\u304d\u51fa\u3059\u6700\u9069\u306a\u6d3b\u7528\u65b9\u6cd5\u300f\u3092\u3054\u6307\u5357\u3044\u305f\u3060\u304d\u307e\u3057\u305f\u3002"
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "2025\u5e7410\u6708\u3088\u308a\u30c8\u30e9\u30a4\u30a2\u30eb\u904b\u7528\u3092\u5b9f\u65bd\uff1b\u30c8\u30e9\u30a4\u30a2\u30eb\u7d50\u679c\u3092\u53d7\u3051\u3066Devin\u306e\u6d3b\u7528\u7bc4\u56f2\u3092\u62e1\u5927\u4e88\u5b9a",
+    "url": "https://prtimes.jp/main/html/rd/p/000000046.000116275.html"
+  },
+  "narrative": {
+    "why_they_bought": "Thin evidence: one partner-issued press release (ULS) covering an October 2025 trial, not a confirmed purchase. Stated pains were legacy core business systems made complex by years of modification, partly in COBOL, with technical debt, key-person dependency and limited staff. The trial targeted system analysis and documentation for core-system maintenance [70a1460bcaac5947], impact analysis of changes [0e11efb1c3c81501], implementation and testing [a197f0f79cef1fca], refactoring [cb0cbb6472d662f8], and investigation and design docs [5103305567c7f2e8]. It reported about 29% time saved on that last item. The why-quote credits ULS's guided enablement more than Devin itself [2bc36d0697e4839d]. Headcount signals [696e5b39ac3994b5][8158517194574394] look mis-scoped (34 total staff, 1 in IT) and should be ignored.",
+    "top_signal_event_ids": [
+      "2bc36d0697e4839d",
+      "70a1460bcaac5947",
+      "0e11efb1c3c81501",
+      "5103305567c7f2e8",
+      "a197f0f79cef1fca",
+      "cb0cbb6472d662f8"
+    ],
+    "buying_center_pattern": "Champion: Head of IT Planning Office, Information Systems Division (\u60c5\u5831\u30b7\u30b9\u30c6\u30e0\u672c\u90e8 IT\u4f01\u753b\u5ba4 \u5ba4\u9577). Signer: not disclosed; no economic buyer is named. Blockers: none recorded. The SI partner (ULS) appears to have driven the evaluation and the publicity, so it acted as a de facto co-champion. The buying center beyond the champion is unknown.",
+    "approach_order": [
+      "SI/consulting partner already embedded in the account",
+      "Head of IT Planning within Information Systems Division",
+      "Core-system maintenance/operations leads",
+      "Information Systems Division head (likely budget owner, unconfirmed)"
+    ],
+    "lookalike_hint": "A Japanese diversified retailer or mail-order retailer would likely show these signs before buying: an aging core business system with COBOL or other hard-to-staff legacy code; a system count that has grown with business diversification; public talk of technical debt, key-person dependency (\u5c5e\u4eba\u5316) or missing documentation; a lean in-house IT team; and an existing SI partner able to run a guided trial. Expect the deal to enter as a trial focused on documentation and impact analysis before any coding work. Headcount growth is not a reliable signal here."
+  },
+  "credits": 2.0,
+  "errors": []
+}

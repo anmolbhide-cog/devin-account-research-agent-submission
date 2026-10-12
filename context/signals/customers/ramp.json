@@ -1,0 +1,527 @@
+{
+  "slug": "ramp",
+  "name": "Ramp",
+  "domain": "ramp.com",
+  "industry": "fintech",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "1001-5000",
+  "company_id": 689494,
+  "conversion_date": "2025-05-01",
+  "window_start": "2024-05-01",
+  "devin_first_mention": "2024-08-03",
+  "events": [
+    {
+      "id": "289d4cc34a42fbfa",
+      "slug": "ramp",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-04-28",
+      "title": "Headcount 919 -> 6317 (+587.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 3,
+      "meta": {
+        "pct": 587.4
+      }
+    },
+    {
+      "id": "f7b6b8180ae56316",
+      "slug": "ramp",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Engineering headcount 247 -> 326 (+32.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 32.0
+      }
+    },
+    {
+      "id": "29cfe939a133749c",
+      "slug": "ramp",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-05-01",
+      "title": "Information Technology headcount 58 -> 80 (+37.9%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 37.9
+      }
+    },
+    {
+      "id": "93441ffb4db81f2c",
+      "slug": "ramp",
+      "cls": "applied_ai_team",
+      "source": "jobs",
+      "date": "2024-05-11",
+      "title": "Job post: Senior Product Designer | Applied AI",
+      "quote": "Senior Product Designer | Applied AI",
+      "url": "https://www.linkedin.com/jobs/view/senior-product-designer-applied-ai-at-ramp-3923217102",
+      "tier": 1,
+      "days_before_conversion": 355,
+      "meta": {
+        "keyword": "Applied AI"
+      }
+    },
+    {
+      "id": "02869f5c23e65b96",
+      "slug": "ramp",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-07-18",
+      "title": "Job post: Senior Analytics Engineer",
+      "quote": "Strong knowledge of SQL (preferably Redshift, Snowflake, BigQuery) and how to write efficient SQL queriesFamiliarity with BI tools (preferably Looker, Mode, Tableau or equivalent) and experience distributing data insights via reports and dashboardsTrack record of shipping high quality products and features at scaleAbility to thrive in a fast-paced, constantly improving, start-up environment that focuses on solving problems with iterative technical",
+      "url": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-ramp-3976015170",
+      "tier": 1,
+      "days_before_conversion": 287,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "d0cc31ac4d5e484f",
+      "slug": "ramp",
+      "cls": "outsourcing_spend",
+      "source": "jobs",
+      "date": "2024-07-24",
+      "title": "Job post: Senior Business Systems Engineer (Salesforce)",
+      "quote": "Design, develop, test, and deploy applications on the Salesforce platformMake cognizant decisions on utilizing out-of-the-box automation vs customizationsWork closely with leaders in the business tech and cross-functional teams to deliver solutions focussed on solving business problemsHands-on developing applications utilizing Apex, Visualforce, Aura, Triggers, and REST APIsWork on VS Code, Github, and CICD processes to maintain code sanityWrite technical specifications documents,",
+      "url": "https://www.linkedin.com/jobs/view/senior-business-systems-engineer-salesforce-at-ramp-3961365394",
+      "tier": 1,
+      "days_before_conversion": 281,
+      "meta": {
+        "keyword": "Cognizant"
+      }
+    },
+    {
+      "id": "92374d34611eaf8d",
+      "slug": "ramp",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-07-24",
+      "title": "Job post: Senior Business Systems Engineer (Salesforce)",
+      "quote": "and working knowledge of synchronous/asynchronous methods, streaming APIs, and publish/subscribe design patterns and architectural patternsSolid understanding of version control processes (check-in/checkout/merge/pull etc.) Experience in GitHub/Bitbucket and branching strategy is a plusSolid understanding or implementation knowledge of CI/CD processesUnderstanding Salesforce governance limits and code coverageFollow unit-testing best practices and be capable of coding for positive/negative scenariosExcellent verbal and written communication skills",
+      "url": "https://www.linkedin.com/jobs/view/senior-business-systems-engineer-salesforce-at-ramp-3961365394",
+      "tier": 1,
+      "days_before_conversion": 281,
+      "meta": {
+        "keyword": "Bitbucket"
+      }
+    },
+    {
+      "id": "58e4bcada4053662",
+      "slug": "ramp",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-07-25",
+      "title": "Job post: Staff Data Scientist | Product",
+      "quote": "applications of ML techniques to business problemsStrong knowledge of SQL (preferably Redshift, Snowflake, BigQuery)Proven leadership and a track record of shipping improvements with growth and product organizationsStrong perspective on the experimentation lifecycle (hypothesis generation, experimental design, implementation, statistical analysis, A/B testing best practices)Ability to thrive in a fast-paced, constantly improving, start-up environment that focuses on solving problems with iterative technical",
+      "url": "https://www.linkedin.com/jobs/view/staff-data-scientist-product-at-ramp-3984232804",
+      "tier": 1,
+      "days_before_conversion": 280,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "dda72d84fe04c6c1",
+      "slug": "ramp",
+      "cls": "data_platform_migration",
+      "source": "jobs",
+      "date": "2024-08-14",
+      "title": "Job post: Staff Applied Scientist | Credit Risk",
+      "quote": "working with large datasets in Python, Strong knowledge of SQL (preferably Redshift, Snowflake, BigQuery)Strong python experience (numpy, pandas, sklearn, pytorch etc.) across exploratory data analysis, predictive modeling, and applications of ML techniquesStrong communication: the ability to bridge technical methodology to meaningful data narratives to drive company decisions and strategyTrack record of shipping high quality data products in production and at",
+      "url": "https://www.linkedin.com/jobs/view/staff-applied-scientist-credit-risk-at-ramp-4001754915",
+      "tier": 1,
+      "days_before_conversion": 260,
+      "meta": {
+        "keyword": "Snowflake"
+      }
+    },
+    {
+      "id": "e097d9f206db1942",
+      "slug": "ramp",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-01",
+      "title": "employee post by Nicolas Machado (Product)",
+      "quote": "This is a prime example of how customer feedback shapes our developer experience.",
+      "url": "https://www.linkedin.com/posts/machado-nicolas_ycombinator-datamapping-etl-activity-7224808789810585602-HZSa",
+      "tier": 1,
+      "days_before_conversion": 273,
+      "meta": {
+        "reactions": 35
+      }
+    },
+    {
+      "id": "823af2f2482a0cf8",
+      "slug": "ramp",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-03",
+      "title": "Eric Glyman (Co-Founder, Co-CEO) mentions Devin",
+      "quote": "A subtly profound line from Jiro Dreams of Sushi stuck with the Ramp team: \u201cTo make delicious food, you must eat delicious food.\u201d Neal Wu has the raw horsepower to make a profound impact anywhere, whether at a company like Ramp or now Cognition (Devin).",
+      "url": "https://www.linkedin.com/posts/eglyman_a-subtly-profound-line-from-jiro-dreams-of-activity-7174484035501522944-IQJV",
+      "tier": 1,
+      "days_before_conversion": 271,
+      "meta": {}
+    },
+    {
+      "id": "171f1aa3a84c27a0",
+      "slug": "ramp",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-09-13",
+      "title": "Edward Li (Software Engineering Intern) mentions Devin",
+      "quote": "(Think Devin, but for generating functional mockups and prototypes) \ud83d\ude80",
+      "url": "https://www.linkedin.com/posts/edwardjxli_produhacks-ubcbiztech-entrepreneurship-activity-7181304477428117505-NcAu",
+      "tier": 1,
+      "days_before_conversion": 230,
+      "meta": {}
+    },
+    {
+      "id": "cc13b701d3f1886a",
+      "slug": "ramp",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-07-30",
+      "title": "Ian Tracey (Senior Staff Software Engineer, Applied AI) mentions Devin",
+      "quote": "After spending a month with Devin, one of the most hyped AI tools in agentic development, here are my thoughts.",
+      "url": "https://www.linkedin.com/posts/itracey_is-ai-going-to-take-your-dev-job-after-activity-7285471304265170944-jgjV",
+      "tier": 1,
+      "days_before_conversion": -90,
+      "meta": {}
+    },
+    {
+      "id": "decad20fd05b647b",
+      "slug": "ramp",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "It can take several days to remove a single feature flag. We've tried scripting it in the past, but only Devin can comprehensively remove the feature flag PLUS fix any breaking tests or other dependencies. In the past month alone this has saved us over 1000 engineering hours.",
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "decad20fd05b647b",
+      "slug": "ramp",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Having Devin be the first eyes on every Airflow error is a massive time-saver. Half of the time we can merge Devin's PR as-is, which saves hours of debugging. Even when the solution isn't perfect, Devin's change almost always brings us to the solution much faster anyway.",
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "decad20fd05b647b",
+      "slug": "ramp",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin helped automate the process of reducing our test suite local runtime by an entire minute. For every single engineer on the team, that's up to 20 minutes of dev time back every single day.",
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "0ccf38fc62f15c15",
+      "slug": "ramp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Use case: Feature flag removal",
+      "quote": null,
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "2321fd31ef8058f9",
+      "slug": "ramp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Use case: Automated Airflow error resolution",
+      "quote": null,
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9bb2ecb9fb57d2d7",
+      "slug": "ramp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Use case: Slow test optimization",
+      "quote": null,
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7f12ee39a6b7322d",
+      "slug": "ramp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Use case: Legacy endpoint documentation",
+      "quote": null,
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "7a2569a3388cc0f8",
+      "slug": "ramp",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-05-01",
+      "title": "Use case: Backlog technical debt tasks",
+      "quote": null,
+      "url": "https://devin.ai/customers/ramp/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Arman Vaziri",
+      "title": "Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-09-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/armanvaziri"
+    },
+    {
+      "name": "Rahul Sengottuvelu",
+      "title": "CTO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-06-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/rahul-gs"
+    },
+    {
+      "name": "Marc Atiyeh",
+      "title": "Head of AI Partnerships",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-08-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/marcatiyeh"
+    },
+    {
+      "name": "Karim Atiyeh",
+      "title": "Co-Founder, Co-CEO Ramp",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2019-03-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/karimatiyeh"
+    },
+    {
+      "name": "William Petrie",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/william-petrie-595b943a"
+    },
+    {
+      "name": "Melissa Montgomery",
+      "title": "VP, Controller",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/melissa-montgomery-8a36b08"
+    },
+    {
+      "name": "Ian Macomber",
+      "title": "VP, Data",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2026-03-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/ian-macomber"
+    },
+    {
+      "name": "Diego Zaks",
+      "title": "VP Design",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2023-04-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/diegozaks"
+    },
+    {
+      "name": "Colin Kennedy",
+      "title": "Chief Business Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-02-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/colinkennedypartnerships"
+    },
+    {
+      "name": "Jacob Wallenberg",
+      "title": "VP, International",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/jacob-wallenberg-3485a446"
+    },
+    {
+      "name": "George Bonaci",
+      "title": "VP of Growth & Demand Gen",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/georgebonaci"
+    },
+    {
+      "name": "Michael Cohen",
+      "title": "VP of Partnerships",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2021-11-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/mbcohen"
+    },
+    {
+      "name": "Shannon Kelly",
+      "title": "Editor in Chief",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/shannon-kelly-34316b342"
+    },
+    {
+      "name": "Eric Glyman",
+      "title": "Co-Founder, Co-CEO",
+      "seniority": "CXO",
+      "sub_department": "Founder & Entrepreneurship Leadership",
+      "start_date": "2019-03-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/eglyman"
+    },
+    {
+      "name": "Susu Wang",
+      "title": "Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": ""
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Software Engineer",
+      "Staff Software Engineer"
+    ],
+    "economic_buyer_titles": [
+      "Head of Applied AI"
+    ],
+    "use_cases": [
+      "Feature flag removal",
+      "Automated Airflow error resolution",
+      "Slow test optimization",
+      "Legacy endpoint documentation",
+      "Backlog technical debt tasks"
+    ],
+    "pains_before": [
+      "Technical debt accumulation took engineering time away from product execution",
+      "Feature flag removal takes several days per flag and is hard to script",
+      "Platform Engineering manually debugged a handful of Airflow errors every morning",
+      "Slow test suite reduced developer velocity",
+      "Backlog of over 100 slow tests and over 500 undocumented endpoints"
+    ],
+    "outcomes": [
+      "150 complex feature flags removed in a month, saving thousands of engineering hours",
+      "Over 1000 engineering hours saved in the past month on feature flag removal",
+      "Up to 80 merged PRs per week",
+      "Over 10,000 hours saved each month on rote tasks",
+      "Average bug-to-PR time of 8 minutes for Airflow errors",
+      "Half of Airflow errors can be merged as-is, saving hours of debugging",
+      "Up to 20 minutes of dev time saved per engineer each day from test suite optimization",
+      "Thousands of hours of engineering work saved in technical debt cleanup"
+    ],
+    "why_quotes": [
+      "It can take several days to remove a single feature flag. We've tried scripting it in the past, but only Devin can comprehensively remove the feature flag PLUS fix any breaking tests or other dependencies. In the past month alone this has saved us over 1000 engineering hours.",
+      "Having Devin be the first eyes on every Airflow error is a massive time-saver. Half of the time we can merge Devin's PR as-is, which saves hours of debugging. Even when the solution isn't perfect, Devin's change almost always brings us to the solution much faster anyway.",
+      "Devin helped automate the process of reducing our test suite local runtime by an entire minute. For every single engineer on the team, that's up to 20 minutes of dev time back every single day."
+    ],
+    "prior_tools_tried": [
+      "Scripting feature flag removal",
+      "Experimentation before adopting Devin (unspecified)"
+    ],
+    "stated_timeline": "",
+    "url": "https://devin.ai/customers/ramp/"
+  },
+  "narrative": {
+    "why_they_bought": "Ramp bought to clear rote technical debt. Feature-flag removal took days per flag and resisted scripting [decad20fd05b647b][0ccf38fc62f15c15]. Platform Engineering hand-debugged Airflow errors every morning [2321fd31ef8058f9], and slow tests dragged velocity [9bb2ecb9fb57d2d7]. Pre-purchase evidence is thin. There is an Applied AI function [93441ffb4db81f2c]. The Co-CEO publicly praised an ex-Ramp engineer joining Cognition [823af2f2482a0cf8], a warm relationship rather than a buying signal. Engineering grew 32% [f7b6b8180ae56316]. The 'outsourcing' tag is a false positive, matching 'cognizant decisions' [d0cc31ac4d5e484f]. The Snowflake job posts are generic [02869f5c23e65b96]. The total headcount jump looks like a data error [289d4cc34a42fbfa]. All outcome figures are vendor case-study claims.",
+    "top_signal_event_ids": [
+      "decad20fd05b647b",
+      "0ccf38fc62f15c15",
+      "2321fd31ef8058f9",
+      "9bb2ecb9fb57d2d7",
+      "93441ffb4db81f2c",
+      "823af2f2482a0cf8",
+      "f7b6b8180ae56316"
+    ],
+    "buying_center_pattern": "Champions were hands-on engineers: a Software Engineer and a Staff Software Engineer, likely in Platform Engineering given the Airflow use case. The signer was the Head of Applied AI. The data names no blocker. The Co-CEO's public tie to a Cognition engineer suggests executive goodwill, but there is no evidence of executive sign-off. The current buying-center list has start dates after conversion and does not explain the purchase.",
+    "approach_order": [
+      "Staff Software Engineer (Platform/Infra)",
+      "Software Engineer owning tech-debt backlog",
+      "Head of Applied AI",
+      "CTO / Director of Engineering"
+    ],
+    "lookalike_hint": "Look for a fast-growing fintech with three traits. First, an established Applied AI team or job titles that say 'Applied AI'. Second, double-digit engineering headcount growth. Third, visible maintenance pain: large feature-flag inventories, daily Airflow or data-pipeline breakages, slow CI/test suites, and undocumented legacy endpoints. Prior scripting attempts at tech-debt cleanup and founder-level ties to the AI-dev ecosystem are supporting, but weak, indicators."
+  },
+  "credits": 0.0,
+  "errors": []
+}

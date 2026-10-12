@@ -1,0 +1,962 @@
+{
+  "slug": "geaerospace",
+  "name": "GE Aerospace",
+  "domain": "geaerospace.com",
+  "industry": "aerospace",
+  "industry_crustdata": "Aviation and Aerospace Component Manufacturing",
+  "employee_range": "10001+",
+  "company_id": 1137033,
+  "conversion_date": "2026-02-01",
+  "window_start": "2025-02-01",
+  "devin_first_mention": "2026-06-02",
+  "events": [
+    {
+      "id": "6b7abbdcd4e20bed",
+      "slug": "geaerospace",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-01-26",
+      "title": "Headcount 103242 -> 109901 (+6.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 6.4
+      }
+    },
+    {
+      "id": "6efb2da7c510b4a5",
+      "slug": "geaerospace",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Engineering headcount 12063 -> 13111 (+8.7%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Engineering",
+        "pct": 8.7
+      }
+    },
+    {
+      "id": "988b3710e12b034d",
+      "slug": "geaerospace",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-11-01",
+      "title": "Information Technology headcount 2356 -> 2610 (+10.8%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 92,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 10.8
+      }
+    },
+    {
+      "id": "81ef81bc611346b7",
+      "slug": "geaerospace",
+      "cls": "funding_event",
+      "source": "funding",
+      "date": "2025-07-22",
+      "title": "Funding: post_ipo_debt (2009400000.0 total)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 194,
+      "meta": {}
+    },
+    {
+      "id": "39777b1797ca95ea",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "David Spangler: Chief Information Officer (CIO), Propulsion & Additive Technologies",
+      "quote": "Chief Information Officer (CIO), Propulsion & Additive Technologies",
+      "url": "https://www.linkedin.com/in/davidcspangler",
+      "tier": 2,
+      "days_before_conversion": 245,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "59146309b26cbbc3",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2026-01-01",
+      "title": "Shilpa Gupta: Chief Technology Officer - India, GE Aerospace | JFWTC Site Leader",
+      "quote": "Chief Technology Officer - India, GE Aerospace | JFWTC Site Leader",
+      "url": "https://www.linkedin.com/in/gupta-shilpa",
+      "tier": 2,
+      "days_before_conversion": 31,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "a7abe276abc9d0c4",
+      "slug": "geaerospace",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Shyamala Grover: Senior Director, Technical Product Management - Direct Sourcing, Supplier Experience and Analytics",
+      "quote": "Senior Director, Technical Product Management - Direct Sourcing, Supplier Experience and Analytics",
+      "url": "https://www.linkedin.com/in/shyamala-grover",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Product Management Technical"
+      }
+    },
+    {
+      "id": "62e2f5074f9f204e",
+      "slug": "geaerospace",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Nathaniel Gale: Defense Chief Inspector - Regulatory and Compliance",
+      "quote": "Defense Chief Inspector - Regulatory and Compliance",
+      "url": "https://www.linkedin.com/in/nathaniel-gale-44310b237",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e8f7c97ee8cec813",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Jeff Schwab: Chief Information Officer - Customer Experience",
+      "quote": "Chief Information Officer - Customer Experience",
+      "url": "https://www.linkedin.com/in/jeff-schwab",
+      "tier": 2,
+      "days_before_conversion": 306,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "f935be77fb61cc89",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Jason Hemak: Chief Information Officer, MRO Digital Products",
+      "quote": "Chief Information Officer, MRO Digital Products",
+      "url": "https://www.linkedin.com/in/jhemak",
+      "tier": 2,
+      "days_before_conversion": 365,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "e33bb883cf4f7ae7",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-09-01",
+      "title": "Perry Shah: CTO - Commercial Engines and Services",
+      "quote": "CTO - Commercial Engines and Services",
+      "url": "https://www.linkedin.com/in/perryshah",
+      "tier": 2,
+      "days_before_conversion": 153,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "bd8ad702651948cb",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Alf Cherry: CIO, Commercial Engines & Services",
+      "quote": "CIO, Commercial Engines & Services",
+      "url": "https://www.linkedin.com/in/alf-cherry-bbb09a6",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "368275397e146a2c",
+      "slug": "geaerospace",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-08-01",
+      "title": "Nate Ingles: CFO, Procurement & Supplier Management",
+      "quote": "CFO, Procurement & Supplier Management",
+      "url": "https://www.linkedin.com/in/inglesnate",
+      "tier": 2,
+      "days_before_conversion": 184,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Procurement & Purchasing"
+      }
+    },
+    {
+      "id": "aecbfe562ee40fdc",
+      "slug": "geaerospace",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Jennifer Rayman: CFO, Indirect Procurement",
+      "quote": "CFO, Indirect Procurement",
+      "url": "https://www.linkedin.com/in/jenniferrayman",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Procurement & Purchasing"
+      }
+    },
+    {
+      "id": "0312b1993f0a527d",
+      "slug": "geaerospace",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Umar Shafique: Senior Engineer and Controlled Title Holder - Chief Engineering",
+      "quote": "Senior Engineer and Controlled Title Holder - Chief Engineering",
+      "url": "https://www.linkedin.com/in/umarshafique",
+      "tier": 2,
+      "days_before_conversion": 337,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "f222168984bdfb1b",
+      "slug": "geaerospace",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-02-01",
+      "title": "Kerin Humphrey: Senior Director - Technical Product Management",
+      "quote": "Senior Director - Technical Product Management",
+      "url": "https://www.linkedin.com/in/kerin-humphrey-0820617",
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Product Management Technical"
+      }
+    },
+    {
+      "id": "46b1abd7d310d92f",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Kieu Nguyen: Chief Information Officer Commercial & Service Agreement Operations",
+      "quote": "Chief Information Officer Commercial & Service Agreement Operations",
+      "url": "https://www.linkedin.com/in/kieu-nguyen-b085b24",
+      "tier": 2,
+      "days_before_conversion": 276,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "a2611ad6c528abe4",
+      "slug": "geaerospace",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Evan Graves: Chief Information Officer, Avionics & Power",
+      "quote": "Chief Information Officer, Avionics & Power",
+      "url": "https://www.linkedin.com/in/evan-graves-518b0137",
+      "tier": 2,
+      "days_before_conversion": 62,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "076f52cfa7420395",
+      "slug": "geaerospace",
+      "cls": "test_quality_push",
+      "source": "jobs",
+      "date": "2025-03-11",
+      "title": "Job post: Special Process Owner \u2013 Heat Treatment",
+      "quote": "Master degree at Aerospace, Powerplant or Material engineering degree,prior experience in area of Production or Service,prior experience in manufacturing composite products,3D modeling in NX, Solid Edge, Catia or equivalent,experience with 3D printing technology,experience in product, new product implementation and/or quality engineering,understating and practical use of Aviation Regulatory system and nomenclature, OEM Engine Shop Manuals/AMM or other Aviation related technical documentation",
+      "url": "https://www.linkedin.com/jobs/view/4182108712",
+      "tier": 1,
+      "days_before_conversion": 327,
+      "meta": {
+        "keyword": "quality engineering"
+      }
+    },
+    {
+      "id": "82ddb87af8ca4c19",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-11",
+      "title": "company page post by GE Aerospace ()",
+      "quote": "We developed this new generative AI platform in partnership with Microsoft, and it\u2019s changing the way we work.",
+      "url": "https://www.linkedin.com/posts/geaerospace_at-ge-aerospace-every-employee-has-a-powerful-activity-7244072043086778369-dpN1",
+      "tier": 1,
+      "days_before_conversion": 174,
+      "meta": {
+        "reactions": 1117
+      }
+    },
+    {
+      "id": "1c2c85501b79f073",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-07",
+      "title": "company page post by GE Aerospace ()",
+      "quote": "Hear from Jayanth as he talks about the incredible potential of Generative AI to help solve complex challenges even before they arise.",
+      "url": "https://www.linkedin.com/posts/geaerospace_artificialintelligence-ai-geaerospaceinindia-ugcPost-7244188116759011328-xHYs",
+      "tier": 1,
+      "days_before_conversion": 178,
+      "meta": {
+        "reactions": 599
+      }
+    },
+    {
+      "id": "927aee673c13d4ab",
+      "slug": "geaerospace",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-10-11",
+      "title": "company page post by GE Aerospace ()",
+      "quote": "At this year\u2019s MRO Asia-Pacific by Aviation Week Network, GE Aerospace was represented by David Harper, Fleet Support Director, Customer Experience who joined the panel discussion on \u201cAI Beyond the Buzzword: Delivering Real Efficiency Gains in Aviation\u201d.",
+      "url": "https://www.linkedin.com/posts/geaerospace_geaerospaceinapac-mroap-futureofflight-ugcPost-7379489765680881664-xdRQ",
+      "tier": 1,
+      "days_before_conversion": 113,
+      "meta": {
+        "reactions": 99
+      }
+    },
+    {
+      "id": "6852345108468870",
+      "slug": "geaerospace",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-07",
+      "title": "employee post by Amy Gowder (President and CEO Defense and Systems)",
+      "quote": "Army's modernization efforts.",
+      "url": "https://www.linkedin.com/posts/ugcPost-7281828282281435137-tQL5",
+      "tier": 1,
+      "days_before_conversion": 178,
+      "meta": {
+        "reactions": 591
+      }
+    },
+    {
+      "id": "69fa300c0a711b01",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-09-17",
+      "title": "employee post by David Burns (Chief Information Officer)",
+      "quote": "Partnering with Microsoft, GE Aerospace is excited to embrace the next evolution that is now happening with generative AI, or ChatGPT, with launch of AI Wingmate.",
+      "url": "https://www.linkedin.com/posts/david-andrew-burns_ge-partners-with-microsoft-to-bring-new-ai-activity-7244042604370153472-zJDV",
+      "tier": 1,
+      "days_before_conversion": 137,
+      "meta": {
+        "reactions": 443
+      }
+    },
+    {
+      "id": "d00434ddb0ace688",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-30",
+      "title": "employee post by Anton Groom (Chief Data & AI Officer)",
+      "quote": "My team & I will focus on deepening collaboration on AI,\u00a0GenAI and Agentic AI activities while working with colleagues across the company to ensure we meet our high ethical standards and focus on reducing risk.",
+      "url": "https://www.linkedin.com/posts/anton-groom-988a17_i-am-looking-forward-to-continuing-our-efforts-activity-7336828010039320576-XV0t",
+      "tier": 1,
+      "days_before_conversion": 186,
+      "meta": {
+        "reactions": 437
+      }
+    },
+    {
+      "id": "80f1995cbb32f1ef",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-05",
+      "title": "employee post by Luis Corral (Director - Edison and Learning)",
+      "quote": "#Aerospace #AI #Creativity #Innovation  #GenerativeAI #GenAI",
+      "url": "https://www.linkedin.com/posts/luisrcorral_innae2025-aerospace-ai-activity-7379689299589570560-QnPk",
+      "tier": 1,
+      "days_before_conversion": 88,
+      "meta": {
+        "reactions": 305
+      }
+    },
+    {
+      "id": "de6288613f78ad43",
+      "slug": "geaerospace",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2025-08-13",
+      "title": "employee post by Jess Salzbrun (Chief Information Officer, Defense & Systems)",
+      "quote": "The ideal candidate has strong Defense industry experience, familiarity with secure infrastructure modernization programs, and is a customer-driven, culture-first leader.",
+      "url": "https://www.linkedin.com/posts/jsalzbrun_geaerospace-hiring-activity-7323367611218505728-XlER",
+      "tier": 1,
+      "days_before_conversion": 172,
+      "meta": {
+        "reactions": 286
+      }
+    },
+    {
+      "id": "6025152f36ff862e",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Luis Corral (Director - Edison and Learning)",
+      "quote": "We created thoughtful AI Agents with the help of Google Gemini.",
+      "url": "https://www.linkedin.com/posts/luisrcorral_artificialintelligence-designthinking-innovation-activity-7268491982115606528-CHxy",
+      "tier": 1,
+      "days_before_conversion": 183,
+      "meta": {
+        "reactions": 206
+      }
+    },
+    {
+      "id": "a6738b99ffaf8778",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-07",
+      "title": "employee post by Sujan Shirol (Senior Data Scientist)",
+      "quote": "#datascientist #genai #llm #opentowork #nlp",
+      "url": "https://www.linkedin.com/posts/sujan-shirol_datascientist-genai-llm-activity-7229917934335209473-ILq7",
+      "tier": 1,
+      "days_before_conversion": 178,
+      "meta": {
+        "reactions": 142
+      }
+    },
+    {
+      "id": "a686f3399c60f30c",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Shivam Bhargava (Senior Technical Product Manager (Logistics, Customs and Transportation))",
+      "quote": "This immersive training, designed for future digital technology leaders, provided me with the unique opportunity to explore cutting-edge technologies like Generative AI, thanks to Ryan, and gain deep insights into Cybersecurity with Alex Smith.",
+      "url": "https://www.linkedin.com/posts/shivam-bhargava_grateful-geproud-digitaltransformation-activity-7243165947497246720-xEOm",
+      "tier": 1,
+      "days_before_conversion": 183,
+      "meta": {
+        "reactions": 130
+      }
+    },
+    {
+      "id": "55971648d37fb565",
+      "slug": "geaerospace",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-07-31",
+      "title": "employee post by Michal Woelke (Senior Engineer Section Manager \u2013 Repair Development)",
+      "quote": "\u2705 Both agreements include comprehensive maintenance and repair services, ensuring operational efficiency and long-term support for Ethiopian Airlines\u2019 growing fleet.",
+      "url": "https://www.linkedin.com/posts/michal-woelke_genx-genx-ge9x-activity-7329593139055267840-cPOu",
+      "tier": 1,
+      "days_before_conversion": 185,
+      "meta": {
+        "reactions": 123
+      }
+    },
+    {
+      "id": "e16aeccfac0db575",
+      "slug": "geaerospace",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2025-08-12",
+      "title": "employee post by Kylie Wolfe (CES Income Statement FP&A)",
+      "quote": "I also reconciled\u00a0800+ customer account discrepancies\u00a0by using SAP Customer Interaction Center (CIC), Account Management Portal (AMP), and an Install Calendar Excel sheet to track installations, identify errors, and improve billing accuracy\u2014collaborating closely with internal teams to boost operational efficiency.",
+      "url": "https://www.linkedin.com/posts/kylie-wolfe123_as-my-summer-internship-at-cintas-comes-to-activity-7360824148442370048-eG2b",
+      "tier": 1,
+      "days_before_conversion": 173,
+      "meta": {
+        "reactions": 108
+      }
+    },
+    {
+      "id": "67cbc9d6f837f09f",
+      "slug": "geaerospace",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-08-02",
+      "title": "employee post by Shivam Bhargava (Senior Technical Product Manager (Logistics, Customs and Transportation))",
+      "quote": "\ud83d\udd39 AI agents are here, but only as good as the trusted data behind them",
+      "url": "https://www.linkedin.com/posts/shivam-bhargava_gartnerda-dataanalytics-ai-activity-7336011446822092801-91-m",
+      "tier": 1,
+      "days_before_conversion": 183,
+      "meta": {
+        "reactions": 88
+      }
+    },
+    {
+      "id": "4fe91c771c2031bc",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-02",
+      "title": "Susana Pola (Technical Talent Acquisition Leader Mexico and CALA) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/susana-pola-077988b1_did-you-know-ge-aerospace-is-investing-in-activity-7465850979184197632-JwR7",
+      "tier": 1,
+      "days_before_conversion": -121,
+      "meta": {}
+    },
+    {
+      "id": "647a27d40bfa26fb",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-03",
+      "title": "Sara Ripsam (Talent Acquisition Lead) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/sararipsam_did-you-know-ge-aerospace-is-investing-in-activity-7467221396927131648-0NoG",
+      "tier": 1,
+      "days_before_conversion": -122,
+      "meta": {}
+    },
+    {
+      "id": "7f3ba075404533ee",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-04",
+      "title": "Joyce Koh (Talent Acquisition Leader - Asia and MENAT) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/joyce-koh-293a9a7_did-you-know-ge-aerospace-is-investing-in-activity-7465977944184721408-IRT-",
+      "tier": 1,
+      "days_before_conversion": -123,
+      "meta": {}
+    },
+    {
+      "id": "a13d14f68745a090",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-05",
+      "title": "Allison Olden (Talent Acquisition Leader) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/activity-7467950750292267009-3zi0",
+      "tier": 1,
+      "days_before_conversion": -124,
+      "meta": {}
+    },
+    {
+      "id": "b2fbb1f861757424",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-06",
+      "title": "Disha Shah (HR Specialist- Sourcing and Recruiting) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/disha-shah-711999b8_did-you-know-ge-aerospace-is-investing-in-activity-7466423421606952960-eT_h",
+      "tier": 1,
+      "days_before_conversion": -125,
+      "meta": {}
+    },
+    {
+      "id": "7a30349ce2a7aa2e",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-06",
+      "title": "Colleen Nielsen Johnson (America's Talent Acquisition Leader) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/colleenjohnsonphr_did-you-know-ge-aerospace-is-investing-in-activity-7468048149652213760-TGVR",
+      "tier": 1,
+      "days_before_conversion": -125,
+      "meta": {}
+    },
+    {
+      "id": "6a6fa63233d9f057",
+      "slug": "geaerospace",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-06",
+      "title": "Misti Vadnais (Executive Recruiter - Technology) mentions Devin",
+      "quote": "Meet Devin, Manufacturing Manager in Norwich!",
+      "url": "https://www.linkedin.com/posts/misti-vadnais_did-you-know-ge-aerospace-is-investing-in-activity-7467206541163601921-PZjd",
+      "tier": 1,
+      "days_before_conversion": -125,
+      "meta": {}
+    },
+    {
+      "id": "e57aaa4cf059f65c",
+      "slug": "geaerospace",
+      "cls": "efficiency_pressure",
+      "source": "news",
+      "date": "2025-09-18",
+      "title": "Ge Aerospace Layoffs Impact Industry Growth and Job Markets",
+      "quote": "Contents\n\nShare On\n\n[](https://www.facebook.com/sharer/sharer.php?u=https://www.cgaa.org/article/ge-aerospace-layoffs) [](https://twitter.com/share?url=https://www.cgaa.org/article/ge-aerospace-layoffs&text=Ge%20Aerospace%20Layoffs%20Impact%20Industry%20Growth%20and%20Job%20Markets)\n\nTable of Conten",
+      "url": "https://www.cgaa.org/article/ge-aerospace-layoffs",
+      "tier": 3,
+      "days_before_conversion": 136,
+      "meta": {
+        "si": null
+      }
+    },
+    {
+      "id": "337726065430c1be",
+      "slug": "geaerospace",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2026-01-29",
+      "title": "10-K mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+      "tier": 1,
+      "days_before_conversion": 3,
+      "meta": {
+        "form": "10-K"
+      }
+    },
+    {
+      "id": "caf76bf2ab89f41b",
+      "slug": "geaerospace",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-04-23",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000073/gev-20250331.htm",
+      "tier": 1,
+      "days_before_conversion": 284,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "e28dfcbd6c484b07",
+      "slug": "geaerospace",
+      "cls": "modernization_program",
+      "source": "filings",
+      "date": "2025-10-22",
+      "title": "10-Q mentions \"modernization\"",
+      "quote": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000160/gev3q2025form10-q.pdf",
+      "tier": 1,
+      "days_before_conversion": 102,
+      "meta": {
+        "form": "10-Q"
+      }
+    },
+    {
+      "id": "7619d0e7ec61a3f4",
+      "slug": "geaerospace",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "It's just such a force multiplier.",
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "d000cb07f0cbfc58",
+      "slug": "geaerospace",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "You helped us craft a process, and then we gradually rolled it out.",
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e777b7ec71dc8c44",
+      "slug": "geaerospace",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "The unlock is amazing.",
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "095dbcbab8d343b9",
+      "slug": "geaerospace",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Legacy code modernization",
+      "quote": null,
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "bb8799bc03b7dcf2",
+      "slug": "geaerospace",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: Generating user stories grounded in the existing codebase from complex feature requests",
+      "quote": null,
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "6c370026ac698dca",
+      "slug": "geaerospace",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-02-01",
+      "title": "Use case: End-to-end software development lifecycle work including development, testing, and deployment handoffs",
+      "quote": null,
+      "url": "https://devin.ai/customers/geaerospace",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Nick O.",
+      "title": "Director of Cybersecurity",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2026-08-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/nick-o-8b5b6349"
+    },
+    {
+      "name": "Anil Natogi",
+      "title": "Senior Director - Enterprise Architecture",
+      "seniority": "Director",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2022-05-01",
+      "role": "technical_evaluator",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/anil-natogi-3b355710"
+    },
+    {
+      "name": "Amruta Gawde",
+      "title": "Director of Cyber Security",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2024-03-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/amrutagawde"
+    },
+    {
+      "name": "Melis Sever",
+      "title": "Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2024-03-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/melissever"
+    },
+    {
+      "name": "Anita Bidari",
+      "title": "Director Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-09-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/anita-bidari-88b98b1"
+    },
+    {
+      "name": "Andy Brooks",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-01-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/andy-brooks-ge"
+    },
+    {
+      "name": "Matthew Allen",
+      "title": "Director, Software Engineering - Data Acquisition Systems",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-12-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/matthew-allen-96970a137"
+    },
+    {
+      "name": "Jon Dunsdon",
+      "title": "Chief Technology Officer, Digital",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2016-02-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/jondunsdon"
+    },
+    {
+      "name": "Mitch Highberger",
+      "title": "CTO Engineering Solution",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "1988-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/mitch-highberger-529423125"
+    },
+    {
+      "name": "Shilpa Gupta",
+      "title": "Chief Technology Officer - India, GE Aerospace | JFWTC Site Leader",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2026-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/gupta-shilpa"
+    },
+    {
+      "name": "Jess Salzbrun",
+      "title": "Chief Information Officer, Defense & Systems",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2023-04-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/jsalzbrun"
+    },
+    {
+      "name": "Don Moore",
+      "title": "Retired - Director of Engineering",
+      "seniority": "Director",
+      "sub_department": "Mechanical & Electrical Engineering",
+      "start_date": "2023-09-01",
+      "role": "champion",
+      "fit": 0.83,
+      "url": "https://www.linkedin.com/in/dlmoore922"
+    },
+    {
+      "name": "Sudhesh Srivastava",
+      "title": "Director Test CoE & Software Quality Assurance Engineering",
+      "seniority": "Director",
+      "sub_department": "Software Quality Assurance & Testing",
+      "start_date": "2024-09-01",
+      "role": "champion",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/sudhesh"
+    },
+    {
+      "name": "Ben Bryan",
+      "title": "Vice President of Engineering, Intergalactic section leader",
+      "seniority": "Vice President",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/ben-bryan-95569978"
+    },
+    {
+      "name": "Vikas Singh",
+      "title": "Director - Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-02-01",
+      "role": "champion",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/vikas-singh1"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "VP Product Management"
+    ],
+    "economic_buyer_titles": [
+      "President & General Manager, Software"
+    ],
+    "use_cases": [
+      "Legacy code modernization",
+      "Generating user stories grounded in the existing codebase from complex feature requests",
+      "End-to-end software development lifecycle work including development, testing, and deployment handoffs"
+    ],
+    "pains_before": [
+      "Growing customer demand for software features competing for limited engineering capacity",
+      "Days of translation work between product and engineering to produce user stories",
+      "Handoffs between developers, testers, and DevOps slowed delivery",
+      "One team was smaller than desired and constrained in what it could deliver"
+    ],
+    "outcomes": [
+      "Almost 2x output in capacity for user stories from a previously constrained team over three months",
+      "Engineers can reach more of the work customers are asking for",
+      "Engineers able to accomplish more, with Devin directing and reviewing work"
+    ],
+    "why_quotes": [
+      "It's just such a force multiplier.",
+      "You helped us craft a process, and then we gradually rolled it out.",
+      "The unlock is amazing."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Over the last three months",
+    "url": "https://devin.ai/customers/geaerospace"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is mostly the case study itself. One software team had too little engineering capacity for growing customer feature demand. Turning product requests into user stories took days, and handoffs between dev, test and DevOps slowed delivery [bb8799bc03b7dcf2][6c370026ac698dca]. The team reports almost 2x user-story output over three months ('force multiplier') [7619d0e7ec61a3f4]. Rollout was a co-designed, gradual process [d000cb07f0cbfc58]. A company-wide GenAI push provided air cover [82ddb87af8ca4c19][69fa300c0a711b01][d00434ddb0ace688]. Engineering and IT headcount grew 9-11% [6efb2da7c510b4a5][988b3710e12b034d], which points to capacity strain rather than cost cutting. Caveats: the 'modernization' filings are GE Vernova (CIK 1996810), not GE Aerospace. The 'Devin' mentions refer to a person, and the layoffs item is empty.",
+    "top_signal_event_ids": [
+      "7619d0e7ec61a3f4",
+      "bb8799bc03b7dcf2",
+      "d000cb07f0cbfc58",
+      "095dbcbab8d343b9",
+      "82ddb87af8ca4c19",
+      "69fa300c0a711b01",
+      "d00434ddb0ace688",
+      "6efb2da7c510b4a5",
+      "988b3710e12b034d"
+    ],
+    "buying_center_pattern": "Champion: VP Product Management, product-led and driven by the user-story bottleneck. Signer: President & General Manager, Software. Enterprise AI air cover came from the Chief Data & AI Officer [d00434ddb0ace688] and a CIO behind the Microsoft AI Wingmate rollout [69fa300c0a711b01]. No blocker is named in the data. Likely gatekeepers are newly hired procurement CFOs [368275397e146a2c][aecbfe562ee40fdc] and Directors of Cybersecurity, but their role is inferred, not evidenced. The wave of business-unit CIO hires [bd8ad702651948cb][39777b1797ca95ea][a2611ad6c528abe4] shows no documented link to this deal.",
+    "approach_order": [
+      "VP Product Management (champion)",
+      "Director Software Engineering (team-level validation)",
+      "President & General Manager, Software (economic buyer)",
+      "Chief Data & AI Officer / CIO (AI governance air cover)",
+      "Director of Cybersecurity (security review)",
+      "Procurement CFO (commercial sign-off)"
+    ],
+    "lookalike_hint": "Look for an aerospace or industrial OEM with a P&L-owning software business unit. It should have an enterprise GenAI program already live, often built with a hyperscaler, and public AI-ethics or risk language from a data/AI chief. Engineering and IT headcount should be rising while product leaders complain about feature backlog and slow product-to-engineering translation. Expect a small pilot team, a co-designed process and a gradual rollout. Do not over-weight filing keyword hits; verify the entity, since GE Vernova data was mis-attributed here."
+  },
+  "credits": 0.0,
+  "errors": []
+}

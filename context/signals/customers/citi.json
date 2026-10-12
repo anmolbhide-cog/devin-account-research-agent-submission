@@ -1,0 +1,854 @@
+{
+  "slug": "citi",
+  "name": "Citi",
+  "domain": "citi.com",
+  "industry": "banking",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "10001+",
+  "company_id": 680980,
+  "conversion_date": "2025-07-27",
+  "window_start": "2024-07-27",
+  "devin_first_mention": "2024-08-08",
+  "events": [
+    {
+      "id": "03bb3fd367d5370d",
+      "slug": "citi",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-21",
+      "title": "Headcount 180206 -> 184507 (+2.4%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 2.4
+      }
+    },
+    {
+      "id": "578c39ed922d2fef",
+      "slug": "citi",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Engineering headcount 12573 -> 12974 (+3.2%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.2
+      }
+    },
+    {
+      "id": "2fb64f4d5e85bb83",
+      "slug": "citi",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Information Technology headcount 16880 -> 17398 (+3.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 3.1
+      }
+    },
+    {
+      "id": "0666017fcea2a517",
+      "slug": "citi",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "David Morehouse II: Director, Engineering Excellence - Chief Technology Office",
+      "quote": "Director, Engineering Excellence - Chief Technology Office",
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Technology & Engineering Leadership"
+      }
+    },
+    {
+      "id": "d3bce55e8c5d9c87",
+      "slug": "citi",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Nikhil Gupta: SVP AI Platform Transformation, Engineering Enablement and Adoption",
+      "quote": "SVP AI Platform Transformation, Engineering Enablement and Adoption",
+      "url": "https://www.linkedin.com/in/nkhlgpt",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "2cf9f2d0f8c99d06",
+      "slug": "citi",
+      "cls": "devex_platform_org",
+      "source": "hires",
+      "date": "2025-12-01",
+      "title": "Lenny Leone: Platforms and Data Services Business Execution Head",
+      "quote": "Platforms and Data Services Business Execution Head",
+      "url": "https://www.linkedin.com/in/lenny-leone-ab570a41",
+      "tier": 2,
+      "days_before_conversion": -127,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cloud & DevOps Engineering"
+      }
+    },
+    {
+      "id": "2cfc86a6dab2a98c",
+      "slug": "citi",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Tung Nguyen: Chief Technology Officer",
+      "quote": "Chief Technology Officer",
+      "url": "https://www.linkedin.com/in/091258",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "73d2529833e0664b",
+      "slug": "citi",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Rushabh Patel: SVP, Gen AI Tech Lead",
+      "quote": "SVP, Gen AI Tech Lead",
+      "url": "https://www.linkedin.com/in/rushabhpatel5",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "190b7f139d28c02b",
+      "slug": "citi",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Vikas Singh: Vice President Generative AI",
+      "quote": "Vice President Generative AI",
+      "url": "https://www.linkedin.com/in/vikas-singh-568574a",
+      "tier": 2,
+      "days_before_conversion": 268,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "c33e139743f13e7c",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Daniel Walker: Branch Technology Enablement Manager, Sr Vice President",
+      "quote": "Branch Technology Enablement Manager, Sr Vice President",
+      "url": "https://www.linkedin.com/in/daniel-walker-b022776",
+      "tier": 2,
+      "days_before_conversion": 26,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "4280d0fe0af48956",
+      "slug": "citi",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Sharad Joshi: Managing Director, CTO, Infrastructure Controls, Technology Risk",
+      "quote": "Managing Director, CTO, Infrastructure Controls, Technology Risk",
+      "url": "https://www.linkedin.com/in/sharadjoshi",
+      "tier": 2,
+      "days_before_conversion": 56,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "d2ba5dd8dc59fa29",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-09-01",
+      "title": "DJ Atree: Vice President - Technology Data & Controls",
+      "quote": "Vice President - Technology Data & Controls",
+      "url": "https://www.linkedin.com/in/dhananjayatree",
+      "tier": 2,
+      "days_before_conversion": 329,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "1567fcbc1e3ebd93",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Ryan Freeland: Director, Technology Business Execution",
+      "quote": "Director, Technology Business Execution",
+      "url": "https://www.linkedin.com/in/ryan-freeland-2069053b",
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "887bbc62ebbb9f66",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Babu Kalaiselvan: Citi Director -Testing Senior Group Manager -TTS Services Mexico/LATAM Cluster Technology",
+      "quote": "Citi Director -Testing Senior Group Manager -TTS Services Mexico/LATAM Cluster Technology",
+      "url": "https://www.linkedin.com/in/babu-kalaiselvan-5ab77414",
+      "tier": 2,
+      "days_before_conversion": 238,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Quality Assurance & Testing"
+      }
+    },
+    {
+      "id": "ecb74fe6f58a4369",
+      "slug": "citi",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-05-01",
+      "title": "Flynn O'Shaughnessy: Senior Vice President, AI Marketing Workflow Automation",
+      "quote": "Senior Vice President, AI Marketing Workflow Automation",
+      "url": "https://www.linkedin.com/in/flynn-o-shaughnessy-1b428755",
+      "tier": 2,
+      "days_before_conversion": 87,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "1f1b82fea8fa6648",
+      "slug": "citi",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Emanuel Hulbin: VP, Information Security Officer - Global Wealth & Investments Data",
+      "quote": "VP, Information Security Officer - Global Wealth & Investments Data",
+      "url": "https://www.linkedin.com/in/emanuel-hulbin",
+      "tier": 2,
+      "days_before_conversion": 299,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "f9fecd959e5963b8",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Wendell Caesar: Vice President - Digital Software Engineer Sr. Analyst",
+      "quote": "Vice President - Digital Software Engineer Sr. Analyst",
+      "url": "https://www.linkedin.com/in/wendell-caesar-1bab0250",
+      "tier": 2,
+      "days_before_conversion": 268,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "R&D and Innovation Engineering"
+      }
+    },
+    {
+      "id": "df4d36137d8777a0",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Stephanie Hanson: Business Execution Lead for Tech COO - Director",
+      "quote": "Business Execution Lead for Tech COO - Director",
+      "url": "https://www.linkedin.com/in/stephanie-hanson-789610132",
+      "tier": 2,
+      "days_before_conversion": 268,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "ba9afb22e76fa695",
+      "slug": "citi",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Fahad Karim: VP - Lead Data Engineer",
+      "quote": "VP - Lead Data Engineer",
+      "url": "https://www.linkedin.com/in/fahad-karim-50012011",
+      "tier": 2,
+      "days_before_conversion": 207,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Data Engineering & Analytics"
+      }
+    },
+    {
+      "id": "e4baecec504a20bb",
+      "slug": "citi",
+      "cls": "applied_ai_team",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Ravi Joshi: Director | Head of Engineering and AI Transformation - Finance Technology",
+      "quote": "Director | Head of Engineering and AI Transformation - Finance Technology",
+      "url": "https://www.linkedin.com/in/jravi",
+      "tier": 2,
+      "days_before_conversion": 56,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Machine Learning & AI Engineering"
+      }
+    },
+    {
+      "id": "0d56b8481955eef1",
+      "slug": "citi",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Anthony M. Librera: Vice President - Cyber Governance, Controls, and Policy- Chief Information Security Office (CISO)",
+      "quote": "Vice President - Cyber Governance, Controls, and Policy- Chief Information Security Office (CISO)",
+      "url": "https://www.linkedin.com/in/anthony-m-librera-ms-cissp-ccsp-pmp%C2%AE-b783875b",
+      "tier": 2,
+      "days_before_conversion": 238,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "be5ce58ade42d942",
+      "slug": "citi",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2024-11-01",
+      "title": "Shawn D'sa: Vice President - CISO Risk & Control at Citi India",
+      "quote": "Vice President - CISO Risk & Control at Citi India",
+      "url": "https://www.linkedin.com/in/shawn-d-sa-77167620",
+      "tier": 2,
+      "days_before_conversion": 268,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "652f3372da75ce72",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-07-29",
+      "title": "company page post by Citi ()",
+      "quote": "Citi\u2019s Co-CIO Shadman Zafar recently shared his thoughts on why Generative AI will have an impact on how we work for decades to come.",
+      "url": "https://www.linkedin.com/posts/citi_why-citi-is-rolling-out-generative-ai-to-activity-7170780113746259971-ytWI",
+      "tier": 1,
+      "days_before_conversion": 363,
+      "meta": {
+        "reactions": 1825
+      }
+    },
+    {
+      "id": "9f0d34c2677fb9c5",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-08",
+      "title": "company page post by Citi ()",
+      "quote": "Generative AI represents the latest inflection point in the evolution of AI.",
+      "url": "https://www.linkedin.com/posts/citi_citi-activity-7105834117262438400-qZtE",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {
+        "reactions": 470
+      }
+    },
+    {
+      "id": "ed852832234ab9e4",
+      "slug": "citi",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2024-09-07",
+      "title": "company page post by Citi ()",
+      "quote": "She discussed how we are leveraging AI across hundreds of applications to enhance technology, reduce risks, and improve efficiency.",
+      "url": "https://www.linkedin.com/posts/citi_at-the-citi-digital-money-symposium-2024-activity-7219264621579227137-eSNW",
+      "tier": 1,
+      "days_before_conversion": 323,
+      "meta": {
+        "reactions": 349
+      }
+    },
+    {
+      "id": "5e7f479ac11f551b",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-13",
+      "title": "company page post by Citi ()",
+      "quote": "From generative AI to changes in financial institutions, we covered it all!",
+      "url": "https://www.linkedin.com/posts/citi_goodthingshappen-activity-7142581807983575040-dRtD",
+      "tier": 1,
+      "days_before_conversion": 348,
+      "meta": {
+        "reactions": 268
+      }
+    },
+    {
+      "id": "baac99d5cc01ea40",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "company page post by Citi ()",
+      "quote": "Citi Technology teams are growing at lightning speed and we're investing in that talent, including improving the developer experience and creating opportunities for broader industry recognition for our staff.",
+      "url": "https://www.linkedin.com/posts/citi_citi-application-developers-alex-ugcPost-7094633040588468224-f09i",
+      "tier": 1,
+      "days_before_conversion": 349,
+      "meta": {
+        "reactions": 49
+      }
+    },
+    {
+      "id": "7263da654352daee",
+      "slug": "citi",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-09-17",
+      "title": "company page post by Citi ()",
+      "quote": "As part of a multi-year modernization effort of our payments platforms, Citi Treasury and Trade Solutions is working with and has invested in Icon Solutions, a leading fintech provider of payments technology and consultancy services.",
+      "url": "https://www.linkedin.com/posts/citi_as-part-of-a-multi-year-modernization-effort-activity-7138153886845952001-uIaC",
+      "tier": 1,
+      "days_before_conversion": 313,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "535cd47f105a9330",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "company page post by Citi ()",
+      "quote": "The power consumption from GenAI chips will drive far more demand for data-center infrastructure.",
+      "url": "https://www.linkedin.com/posts/citi_the-power-consumption-from-genai-chips-will-activity-7202385910238261248--hHG",
+      "tier": 1,
+      "days_before_conversion": 349,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "9e290424f5f26611",
+      "slug": "citi",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-08-11",
+      "title": "company page post by Citi ()",
+      "quote": "\u201cWe\u2019re particularly proud to be part of Jordan\u2019s \u2018Economic Modernisation Vision\u2019 that sets the country\u2019s economic plan for 10 years and aims at addressing key challenges in the country, including unemployment, and we look forward to continuing to support the local economy in the years to come.\u201d",
+      "url": "https://www.linkedin.com/posts/citi_nour-g-jarrar-citi-country-officer-banking-activity-7206958530069676032-ZHXN",
+      "tier": 1,
+      "days_before_conversion": 350,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "bbb86dc550002cf6",
+      "slug": "citi",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-09-04",
+      "title": "company page post by Citi ()",
+      "quote": "The Kazakh railway network plays a critical role for the national and regional transportation system and Citi is looking forward to supporting the growth of KTZ\u2019s business and its fleet modernization program.",
+      "url": "https://www.linkedin.com/posts/citi_citi-is-proud-to-contribute-to-the-economic-activity-7221604997631782912-otQg",
+      "tier": 1,
+      "days_before_conversion": 326,
+      "meta": {
+        "reactions": 0
+      }
+    },
+    {
+      "id": "01c8f0c154dadcd4",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-13",
+      "title": "employee post by Tim Ryan (Head of Technology and Business Enablement)",
+      "quote": "This week, we kicked off our GenAI #upskilling journey at PwC and I could not be more #PwCProud of our investment to equip our people with knowledge and #skills for the future.",
+      "url": "https://www.linkedin.com/posts/timfryan_upskilling-pwcproud-skills-ugcPost-7098302769383575552-CaD4",
+      "tier": 1,
+      "days_before_conversion": 348,
+      "meta": {
+        "reactions": 1726
+      }
+    },
+    {
+      "id": "69422182e0e35c9d",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-27",
+      "title": "employee post by Tim Ryan (Head of Technology and Business Enablement)",
+      "quote": "Yesterday, we announced in American Banker, that our Citi developers are using Devin by Cognition; an Agentic AI tool designed to help developers code faster with more efficiency and consistency.",
+      "url": "https://www.linkedin.com/posts/timfryan_citi-is-rolling-out-agentic-ai-to-its-40000-activity-7350926672260415488-NMIf",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {
+        "reactions": 1087
+      }
+    },
+    {
+      "id": "17bec02b49bb5cf5",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-13",
+      "title": "employee post by Tim Ryan (Head of Technology and Business Enablement)",
+      "quote": "\ud83d\udca1 Excitement around GenAI is palpable as companies are investing in their people and their capabilities.",
+      "url": "https://www.linkedin.com/posts/timfryan_wef24-davos-ai-ugcPost-7153415632464543745-QjkG",
+      "tier": 1,
+      "days_before_conversion": 348,
+      "meta": {
+        "reactions": 1069
+      }
+    },
+    {
+      "id": "0b9512ecfdaa764a",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-07-26",
+      "title": "employee post by Joseph V. Bonanno Jr. (Head of Wealth Intelligence (Data, AI & Experience) | Citi Wealth)",
+      "quote": "#TeamCiti #WealthManagement #Innovation #DataAnalytics #Leadership #GenAI #WelcomeToTheTeam",
+      "url": "https://www.linkedin.com/posts/josephvbonannojr_teamciti-wealthmanagement-innovation-activity-7334073145387048960-J4EB",
+      "tier": 1,
+      "days_before_conversion": 1,
+      "meta": {
+        "reactions": 954
+      }
+    },
+    {
+      "id": "c40a4a1668166dd9",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-11",
+      "title": "employee post by Abhinav Kimothi (Senior Vice President)",
+      "quote": "#generatieveai #llmops #llms #retrievalaugmentedgeneration #gemini #genai",
+      "url": "https://www.linkedin.com/posts/abhinav-kimothi_retrieval-augmented-generation-a-simple-ugcPost-7153984212176400386-Pix4",
+      "tier": 1,
+      "days_before_conversion": 350,
+      "meta": {
+        "reactions": 630
+      }
+    },
+    {
+      "id": "22ffb6dd831b129d",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-07-31",
+      "title": "employee post by Bhagavathi S (Managing Director)",
+      "quote": "It was no surprise that questions on Generative AI centered the discussions.",
+      "url": "https://www.linkedin.com/posts/bhagavathi-s-097981126_citiindia-eygccconclave-gcc-ugcPost-7162500082766917632-DZec",
+      "tier": 1,
+      "days_before_conversion": 361,
+      "meta": {
+        "reactions": 602
+      }
+    },
+    {
+      "id": "bb665779410f90dd",
+      "slug": "citi",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-13",
+      "title": "employee post by Abhinav Kimothi (Senior Vice President)",
+      "quote": "About a year ago, I took this course \"Generative AI with LLMs\" offered by deeplearning[dot]ai in collaboration with AWS.",
+      "url": "https://www.linkedin.com/posts/abhinav-kimothi_genai-with-llms-ugcPost-7226089935781445633-tK5k",
+      "tier": 1,
+      "days_before_conversion": 348,
+      "meta": {
+        "reactions": 594
+      }
+    },
+    {
+      "id": "84d2c69a540fbd11",
+      "slug": "citi",
+      "cls": "efficiency_pressure",
+      "source": "posts",
+      "date": "2024-08-12",
+      "title": "employee post by Abhinav Kimothi (Senior Vice President)",
+      "quote": "\ud83d\udd35 Cost & efficiency - GPU, PEFT, LoRA, Quantization, etc.",
+      "url": "https://www.linkedin.com/posts/abhinav-kimothi_generative-ai-terminology-ugcPost-7182487833620672514-vM8u",
+      "tier": 1,
+      "days_before_conversion": 349,
+      "meta": {
+        "reactions": 573
+      }
+    },
+    {
+      "id": "ac5aeccb995c34b9",
+      "slug": "citi",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-08",
+      "title": "Dimas Gerardo M. (Head of NAM release team | AVP (Assistant Vice President)) mentions Devin",
+      "quote": "Hey Devin help me to code\u2026",
+      "url": "https://www.linkedin.com/posts/dimas-moreno-garrido_worlds-first-agi-software-engineer-just-shocked-activity-7175966711492308992-MgYh",
+      "tier": 1,
+      "days_before_conversion": 353,
+      "meta": {}
+    },
+    {
+      "id": "781d72c03ec85191",
+      "slug": "citi",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-07-27",
+      "title": "Tim Ryan (Head of Technology and Business Enablement) mentions Devin",
+      "quote": "Yesterday, we announced in American Banker, that our Citi developers are using Devin by Cognition; an Agentic AI tool designed to help developers code faster with more efficiency and consistency.",
+      "url": "https://www.linkedin.com/posts/timfryan_citi-is-rolling-out-agentic-ai-to-its-40000-activity-7350926672260415488-NMIf",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "f2c704ecf8378deb",
+      "slug": "citi",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2025-08-01",
+      "title": "Vibhor Rastogi (Managing Director at Citi Ventures) mentions Devin",
+      "quote": "From autonomous code agents like Cognition\u2019s Devin, to software engineering innovators like poolside, the paradigm is shifting fast.",
+      "url": "https://www.linkedin.com/posts/vibhorrastogi_why-software-is-eating-the-world-andreessen-activity-7342363141965496321-XA1S",
+      "tier": 1,
+      "days_before_conversion": -5,
+      "meta": {}
+    },
+    {
+      "id": "6186b2c335d2b9b2",
+      "slug": "citi",
+      "cls": "earnings_tech_forward",
+      "source": "news",
+      "date": "2025-01-16",
+      "title": "Citi deploys AI coding tools to 30K developers in modernization push | CIO Dive",
+      "quote": "menu\n* \n\nSearch\n\n## People also ask\n\n* Loading questions...\n\n* [IT Strategy](https://www.ciodive.com/topic/IT-Strategy/)\n* [Cloud](https://www.ciodive.com/topic/cloud/)\n* [Security](https://www.ciodive.com/topic/security/)\n* [Big Data](https://www.ciodive.com/topic/big-data/)\n* [AI](https://www.ciod",
+      "url": "https://www.ciodive.com/news/citi-bank-modernization-generative-ai-coding-assistant/737624",
+      "tier": 3,
+      "days_before_conversion": 192,
+      "meta": {
+        "si": null
+      }
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Nikhil Gupta",
+      "title": "SVP AI Platform Transformation, Engineering Enablement and Adoption",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/nkhlgpt"
+    },
+    {
+      "name": "Stefanos Piperoglou",
+      "title": "SVP, CTO Developer Enablement",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2020-07-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/stefanos-piperoglou-1bb79418"
+    },
+    {
+      "name": "Lalain Tariq",
+      "title": "Vice President - Platform Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2026-01-01",
+      "role": "champion",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/lalain-tariq"
+    },
+    {
+      "name": "Jan Rock",
+      "title": "Distinguished Lead Principal Software Engineer | SVP | Applied AI & Blockchain Research",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2021-10-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/janrock"
+    },
+    {
+      "name": "Vignesh Baskaran",
+      "title": "Senior Vice President at GenAI Engineering",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-06-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/vb865"
+    },
+    {
+      "name": "Gaurav Dagde",
+      "title": "Generative AI Engineer(VP)",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/gauravdagde"
+    },
+    {
+      "name": "Vikas Singh",
+      "title": "Vice President Generative AI",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2024-11-01",
+      "role": "champion",
+      "fit": 0.97,
+      "url": "https://www.linkedin.com/in/vikas-singh-568574a"
+    },
+    {
+      "name": "Pradeep Choudhury",
+      "title": "Lead Devops Engg Manager(Vice President)",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2022-01-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/pradeep-choudhury-pmp-3378925"
+    },
+    {
+      "name": "Anand Mohan",
+      "title": "Vice President at Citi | Senior Manager - DevOps & Support",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2023-03-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/anand-mohan-643b6522"
+    },
+    {
+      "name": "Javier Martinez",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2020-05-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/javier-martinez-602b6212a"
+    },
+    {
+      "name": "Arunava Chatterjee",
+      "title": "Executive Director of Ghost Black Operations & CEO & CTO",
+      "seniority": "CXO",
+      "sub_department": "Military & Defense Operations",
+      "start_date": "2019-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/arunava-chatterjee-2a4680167"
+    },
+    {
+      "name": "John D'Onofrio",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": "Career & Employment Services",
+      "start_date": "2006-06-01",
+      "role": "economic_buyer",
+      "fit": 0.88,
+      "url": "https://www.linkedin.com/in/johndonofrio"
+    },
+    {
+      "name": "Konstantinos Giantsios",
+      "title": "Head of AI Product & Projects @ Citi Innovation Labs",
+      "seniority": "Director",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2020-11-01",
+      "role": "adjacent",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/kgiant"
+    },
+    {
+      "name": "Gopal Alagiamanavalan",
+      "title": "SVP- Consumer Operations Technology | Gen AI Applications Engineering Manager | FDE AI Architect",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2026-07-01",
+      "role": "technical_evaluator",
+      "fit": 0.78,
+      "url": "https://www.linkedin.com/in/gopal-alagiamanavalan-7089813"
+    },
+    {
+      "name": "David Morehouse II",
+      "title": "Director, Engineering Excellence - Chief Technology Office",
+      "seniority": "CXO",
+      "sub_department": "Technology & Engineering Leadership",
+      "start_date": "2024-10-01",
+      "role": "champion",
+      "fit": 0.78,
+      "url": "https://www.linkedin.com/in/dave-morehouse-ii"
+    }
+  ],
+  "case_study": {
+    "url": "https://devin.ai/customers",
+    "note": "no customer-specific page"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin and mostly circumstantial. Citi had an established GenAI push [652f3372da75ce72][ed852832234ab9e4] and a multi-year payments modernization [7263da654352daee]. In January 2025 it rolled out AI coding assistants to 30K developers, though only the headline survives [6186b2c335d2b9b2]. In late 2024 it hired an SVP AI Platform Transformation/Engineering Enablement and a Director of Engineering Excellence in the CTO office [d3bce55e8c5d9c87][0666017fcea2a517], plausibly owners of an agentic follow-on. Engineering headcount grew only about 3% [578c39ed922d2fef], consistent with output-per-developer pressure. The only direct Devin proof is the Head of Technology and Business Enablement's post on the announcement [69422182e0e35c9d]. Several of that executive's earlier posts concern PwC, not Citi, so they are excluded.",
+    "top_signal_event_ids": [
+      "69422182e0e35c9d",
+      "6186b2c335d2b9b2",
+      "d3bce55e8c5d9c87",
+      "0666017fcea2a517",
+      "7263da654352daee",
+      "ed852832234ab9e4",
+      "578c39ed922d2fef"
+    ],
+    "buying_center_pattern": "No named champion appears in the data. The public voice was the Head of Technology and Business Enablement [69422182e0e35c9d]. The likely champion is the SVP AI Platform Transformation, Engineering Enablement and Adoption [d3bce55e8c5d9c87]. Likely economic buyers are the SVP, CTO Developer Enablement and the Chief Technology Officer, though the graph infers this and does not confirm it. Potential blockers are the VP-level CISO risk/control and cyber governance hires [be5ce58ade42d942][0d56b8481955eef1][1f1b82fea8fa6648]; there is no evidence they actually blocked anything. Note that several buying-center roles start after conversion and are irrelevant to the purchase.",
+    "approach_order": [
+      "SVP AI Platform / Engineering Enablement (champion)",
+      "Director Engineering Excellence, CTO Office",
+      "SVP CTO Developer Enablement (economic buyer)",
+      "CISO risk/control & cyber governance (pre-empt security review)",
+      "Chief Technology Officer (sign-off)",
+      "Head of Technology & Business Enablement (exec sponsor/announcer)"
+    ],
+    "lookalike_hint": "A large bank with an already-deployed copilot-style coding assistant at scale. It runs a named multi-year platform modernization (payments or core) and has recently created an AI platform/engineering-enablement leadership role in the CTO org. Engineering headcount is roughly flat, and it is adding CISO governance roles that will gate agentic tooling."
+  },
+  "credits": 18.3,
+  "errors": []
+}

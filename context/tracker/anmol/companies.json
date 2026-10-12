@@ -1,0 +1,32 @@
+[
+ {
+  "domain": "intuit.com",
+  "name": "Intuit",
+  "crustdata_company_id": 5750,
+  "cd_name": "Intuit",
+  "linkedin_url": "https://www.linkedin.com/company/intuit",
+  "fortune_rank": 297,
+  "industry": "Computer Software",
+  "tracked_at": "2026-10-10T20:28:49+00:00"
+ },
+ {
+  "domain": "crowncastle.com",
+  "name": "Crown Castle",
+  "crustdata_company_id": 682427,
+  "cd_name": "Crown Castle",
+  "linkedin_url": "https://www.linkedin.com/company/crown-castle",
+  "fortune_rank": 505,
+  "industry": "Real estate",
+  "tracked_at": "2026-10-10T20:28:50+00:00"
+ },
+ {
+  "domain": "crowdstrike.com",
+  "name": "CrowdStrike",
+  "crustdata_company_id": 631329,
+  "cd_name": "CrowdStrike",
+  "linkedin_url": "https://www.linkedin.com/company/crowdstrike",
+  "fortune_rank": 883,
+  "industry": "Computer Software",
+  "tracked_at": "2026-10-10T20:28:50+00:00"
+ }
+]

@@ -1,0 +1,69 @@
+{
+  "requestId": "r4",
+  "records": {
+    "totalRecords": 1,
+    "currentPageSize": 1,
+    "currentPageNumber": 0
+  },
+  "callTranscripts": [
+    {
+      "callId": "7782342274025937895",
+      "transcript": [
+        {
+          "speakerId": "6432345678555530067",
+          "topic": "Intro",
+          "sentences": [
+            {
+              "start": 4000,
+              "end": 9000,
+              "text": "Thanks for making time, both of you."
+            },
+            {
+              "start": 9100,
+              "end": 15000,
+              "text": "The plan is to understand what your platform team is carrying right now."
+            }
+          ]
+        },
+        {
+          "speakerId": "6432345678555530069",
+          "topic": "Pain",
+          "sentences": [
+            {
+              "start": 50000,
+              "end": 62000,
+              "text": "The big thing on my plate this half is a Java upgrade."
+            },
+            {
+              "start": 62100,
+              "end": 70000,
+              "text": "We are moving from Java 8 to 17 across roughly 120 services."
+            }
+          ]
+        },
+        {
+          "speakerId": "6432345678555530068",
+          "topic": "Pain",
+          "sentences": [
+            {
+              "start": 71000,
+              "end": 80000,
+              "text": "Developer experience rolls up to me and I want to understand whether this is real."
+            }
+          ]
+        },
+        {
+          "speakerId": "6432345678555530069",
+          "topic": "Ask",
+          "sentences": [
+            {
+              "start": 1700000,
+              "end": 1712000,
+              "text": "Can you send a scoped estimate for the whole upgrade by Friday the ninth?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "deal_id": "SYN-IND-001",
+  "company": "Stratham Aerospace Systems (fictional)",
+  "industry_group": "industrial_and_aerospace",
+  "closed_at": "2026-01-30",
+  "champion_title": "VP Software Platforms and Developer Experience",
+  "economic_buyer_title": "Chief Information Officer",
+  "blocker_titles": [
+    "Director, Export Control Compliance",
+    "Chief Information Security Officer",
+    "Director, Procurement"
+  ],
+  "first_meeting_role": "VP Software Platforms and Developer Experience",
+  "meeting_sequence": [
+    "VP Software Platforms and Developer Experience",
+    "Chief Information Officer",
+    "Director, Export Control Compliance",
+    "Chief Information Security Officer",
+    "Director, Procurement"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "devex_platform_org",
+    "earnings_tech_forward"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

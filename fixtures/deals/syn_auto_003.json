@@ -1,0 +1,27 @@
+{
+  "deal_id": "SYN-AUTO-003",
+  "company": "Veltrix Mobility (fictional)",
+  "industry_group": "automotive_and_mobility",
+  "closed_at": "2026-05-20",
+  "champion_title": "VP Cloud Engineering and SRE",
+  "economic_buyer_title": "Chief Information Officer",
+  "blocker_titles": [
+    "Director, Product Cybersecurity",
+    "Director, Strategic Sourcing"
+  ],
+  "first_meeting_role": "VP Cloud Engineering and SRE",
+  "meeting_sequence": [
+    "VP Cloud Engineering and SRE",
+    "Chief Information Officer",
+    "Director, Product Cybersecurity",
+    "Director, Strategic Sourcing"
+  ],
+  "signals_before": [
+    "modernization_program",
+    "headcount_flat",
+    "oncall_toil",
+    "efficiency_pressure"
+  ],
+  "source": "synthetic seed",
+  "note": "Fictional company and deal written to seed the industry archetype; weighted 0.5 of a real customer and always labelled synthetic."
+}

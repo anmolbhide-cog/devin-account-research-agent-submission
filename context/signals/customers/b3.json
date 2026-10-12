@@ -1,0 +1,375 @@
+{
+  "slug": "b3",
+  "name": "B3",
+  "domain": "b3.com.br",
+  "industry": "stock exchange",
+  "industry_crustdata": "Financial Services",
+  "employee_range": "1001-5000",
+  "company_id": 13560657,
+  "conversion_date": "2026-09-22",
+  "window_start": "2025-09-22",
+  "devin_first_mention": null,
+  "events": [
+    {
+      "id": "bfb5dc5d4488e26c",
+      "slug": "b3",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2026-09-11",
+      "title": "Headcount 4726 -> 4911 (+3.9%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 11,
+      "meta": {
+        "pct": 3.9
+      }
+    },
+    {
+      "id": "608b978b0004670c",
+      "slug": "b3",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Information Technology headcount 709 -> 712 (+0.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Information Technology",
+        "pct": 0.4
+      }
+    },
+    {
+      "id": "8d718acff50db1f3",
+      "slug": "b3",
+      "cls": "eng_headcount_acceleration",
+      "source": "headcount",
+      "date": "2026-08-01",
+      "title": "Engineering headcount 521 -> 564 (+8.3%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 52,
+      "meta": {
+        "function": "Engineering",
+        "pct": 8.3
+      }
+    },
+    {
+      "id": "b42ef11530dd135f",
+      "slug": "b3",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-04-01",
+      "title": "Camila Paulucio: Associate Director of Information Technology",
+      "quote": "Associate Director of Information Technology",
+      "url": "https://www.linkedin.com/in/camila-paulucio-28556260",
+      "tier": 2,
+      "days_before_conversion": 174,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "bf88fac9c86f0133",
+      "slug": "b3",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2026-02-06",
+      "title": "Job post: 7253 -Analista SRE J\u00fanior",
+      "quote": "7253 -Analista SRE J\u00fanior",
+      "url": "https://www.linkedin.com/jobs/view/4369929452",
+      "tier": 1,
+      "days_before_conversion": 228,
+      "meta": {
+        "keyword": "SRE"
+      }
+    },
+    {
+      "id": "68f735bc486fadea",
+      "slug": "b3",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2026-03-16",
+      "title": "employee post by Felipe Lima de Souza (Analisa de infraestrutura de TI S\u00eanior)",
+      "quote": "Um dos momentos mais marcantes dessa trajet\u00f3ria foi participar do projeto de erradica\u00e7\u00e3o do Mainframe, migrando o SNG para a cloud.",
+      "url": "https://www.linkedin.com/posts/felipe-lima-de-souza-7a6564b7_hoje-compartilho-uma-conquista-muito-especial-activity-7435499129419751424-iLIv",
+      "tier": 1,
+      "days_before_conversion": 190,
+      "meta": {
+        "reactions": 356
+      }
+    },
+    {
+      "id": "d4080bf3686cb534",
+      "slug": "b3",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2025-11-06",
+      "title": "employee post by Luiza Sangalli (AI Associate Director)",
+      "quote": "\ud83d\udc49 Um orquestrador de cria\u00e7\u00e3o de AI Agents dentro da pr\u00f3pria plataforma da OpenAI.",
+      "url": "https://www.linkedin.com/posts/luizasangalli_o-linkedin-virou-um-cemit%C3%A9rio-de-novo-activity-7380921674428276736-lKdb",
+      "tier": 1,
+      "days_before_conversion": 320,
+      "meta": {
+        "reactions": 307
+      }
+    },
+    {
+      "id": "583bcbcfe766d6b0",
+      "slug": "b3",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2026-04-17",
+      "title": "employee post by Eryvandro Soares de Matos (Gerente de Arquitetura e Developer Experience)",
+      "quote": "Agora inicio um novo cap\u00edtulo na B3, como gerente s\u00eanior, com foco em Arquitetura Corporativa e Developer Experience.",
+      "url": "https://www.linkedin.com/posts/eryvandromatos_fechando-um-ciclo-relevante-e-iniciando-activity-7443428257825234944-cnHR",
+      "tier": 1,
+      "days_before_conversion": 158,
+      "meta": {
+        "reactions": 281
+      }
+    },
+    {
+      "id": "5a4d3d494a5aec7a",
+      "slug": "b3",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Agente de engenharia de software Devin para grandes empresas com sistemas legados e extensas bases de c\u00f3digo",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "352a41d6bbf1668d",
+      "slug": "b3",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Integra\u00e7\u00e3o do Devin aos processos internos e \u00e0s bases de c\u00f3digo existentes por forward deployed engineers",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "9797433a80157ade",
+      "slug": "b3",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2026-09-22",
+      "title": "Use case: Ado\u00e7\u00e3o do Devin em bancos e, em etapa posterior, em varejo, ind\u00fastria e organiza\u00e7\u00f5es governamentais",
+      "quote": null,
+      "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Christian Coutinho",
+      "title": "CSO \u2013 Senior Information Security Associate Director",
+      "seniority": "CXO",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2023-11-01",
+      "role": "blocker",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/christian-coutinho"
+    },
+    {
+      "name": "Felipe de O. Angelo",
+      "title": "Head of IT Operations and Site Reliability Engineering (SRE)",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2025-06-01",
+      "role": "champion",
+      "fit": 0.86,
+      "url": "https://www.linkedin.com/in/feangelo"
+    },
+    {
+      "name": "Eduardo Farias",
+      "title": "Executive Director and CRCO (Chief Enterprise Risk and Compliance Officer)",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2021-05-01",
+      "role": "blocker",
+      "fit": 0.79,
+      "url": "https://www.linkedin.com/in/eduardolopesfarias"
+    },
+    {
+      "name": "Fabio Silva",
+      "title": "Managing Director - Software Engineering for Trading, Clearing, CSD Platforms",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2021-08-01",
+      "role": "champion",
+      "fit": 0.76,
+      "url": "https://www.linkedin.com/in/fabio-silva-30535a1b"
+    },
+    {
+      "name": "Marcelo Torres de Albuquerque",
+      "title": "Associate Director of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2025-02-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/marcelo-torres-albuquerque"
+    },
+    {
+      "name": "Camila Paulucio",
+      "title": "Associate Director of Information Technology",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2026-04-01",
+      "role": "champion",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/camila-paulucio-28556260"
+    },
+    {
+      "name": "Luiz Masag\u00e3o",
+      "title": "Vice President of Products & Clients",
+      "seniority": "Vice President",
+      "sub_department": "Product Management",
+      "start_date": "2024-10-01",
+      "role": "adjacent",
+      "fit": 0.4,
+      "url": "https://www.linkedin.com/in/luiz-masag\u00e3o-25ba441b"
+    },
+    {
+      "name": "Luis A G L.",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-02-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/luis-a-g-l-88978449"
+    },
+    {
+      "name": "Yefei Chen",
+      "title": "Chief Representative of Greater China",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/yefei-cynthia-chen-4a8a41193"
+    },
+    {
+      "name": "Yaretzi Ellis",
+      "title": "Co-Chief Executive Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/yaretzi-ellis-0427a5270"
+    },
+    {
+      "name": "Lucas Rabechini",
+      "title": "Vice President, Advisory Equities Committee",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": "2025-01-01",
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/lucas-rabechini-996b5014b"
+    },
+    {
+      "name": "Andre Milanez",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": "Financial Planning & Analysis",
+      "start_date": "2022-05-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/andre-milanez-3b609b30"
+    },
+    {
+      "name": "Club Investimento",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/club-investimento-304380248"
+    },
+    {
+      "name": "Cursos Trader Trader",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": null,
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/cursos-trader-trader-431943210"
+    },
+    {
+      "name": "Sherry Liu",
+      "title": "Chief Representative of Greater China",
+      "seniority": "CXO",
+      "sub_department": "General & Regional Management",
+      "start_date": "2025-05-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/sherry-liu0519"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Agente de engenharia de software Devin para grandes empresas com sistemas legados e extensas bases de c\u00f3digo",
+      "Integra\u00e7\u00e3o do Devin aos processos internos e \u00e0s bases de c\u00f3digo existentes por forward deployed engineers",
+      "Ado\u00e7\u00e3o do Devin em bancos e, em etapa posterior, em varejo, ind\u00fastria e organiza\u00e7\u00f5es governamentais"
+    ],
+    "pains_before": [
+      "Atender clientes de grande porte \u00e0 dist\u00e2ncia passou a exigir cada vez mais presen\u00e7a f\u00edsica",
+      "Equipes de engenharia dos Estados Unidos eram deslocadas regularmente ao Brasil para atender Ita\u00fa e Santander",
+      "Implanta\u00e7\u00e3o de agentes de IA em grandes corpora\u00e7\u00f5es n\u00e3o ocorre como a contrata\u00e7\u00e3o convencional de software na nuvem"
+    ],
+    "outcomes": [
+      "Nubank tornou-se o primeiro cliente enterprise da hist\u00f3ria da Cognition",
+      "Cognition conquistou mais de dez grandes clientes no Brasil, entre eles Nubank, Ita\u00fa, B3, Santander, Natura, iFood e Mercado Livre",
+      "No Santander, a opera\u00e7\u00e3o brasileira concentra mais usu\u00e1rios do Devin do que a Europa, segundo o executivo",
+      "Receita anualizada em ritmo corrente passou de US$ 492 milh\u00f5es para quase US$ 900 milh\u00f5es"
+    ],
+    "why_quotes": [],
+    "prior_tools_tried": [],
+    "stated_timeline": "",
+    "url": "https://businessmoment.com.br/cognition-brasil-escritorio-sao-paulo-devin/"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence is thin: B3 appears only in a list of Brazilian clients in Cognition's S\u00e3o Paulo office coverage [5a4d3d494a5aec7a][352a41d6bbf1668d][9797433a80157ade]. There are no B3-specific quotes, champions or buyers. The most plausible fit is legacy modernization, since staff described a mainframe-eradication project migrating SNG to cloud [68f735bc486fadea], and the coverage pitches Devin at large legacy codebases [5a4d3d494a5aec7a]. Supporting context includes a new senior manager for Architecture and Developer Experience [583bcbcfe766d6b0], visible AI-agent enthusiasm [d4080bf3686cb534], and engineering growing faster than IT [8d718acff50db1f3][608b978b0004670c]. Peer pressure from Brazilian banks already using Devin is likely, though this is inferred. The conversion date is approximate.",
+    "top_signal_event_ids": [
+      "68f735bc486fadea",
+      "583bcbcfe766d6b0",
+      "5a4d3d494a5aec7a",
+      "352a41d6bbf1668d",
+      "8d718acff50db1f3",
+      "d4080bf3686cb534"
+    ],
+    "buying_center_pattern": "Unconfirmed, because the case study names no titles. The inferred champions are the Managing Director of Software Engineering for Trading, Clearing and CSD Platforms; the Head of IT Operations and SRE; the Senior Manager of Architecture and Developer Experience; and the Associate Directors of IT. The likely signer is the CEO. The likely blockers are the CSO (Senior Information Security Associate Director) and the Executive Director/Chief Enterprise Risk and Compliance Officer, given regulated market-infrastructure constraints.",
+    "approach_order": [
+      "Senior Manager, Corporate Architecture & Developer Experience",
+      "Managing Director, Software Engineering (Trading/Clearing/CSD)",
+      "Head of IT Operations and SRE",
+      "CSO / Information Security Director",
+      "Chief Risk and Compliance Officer",
+      "CEO"
+    ],
+    "lookalike_hint": "Look for a regulated financial market infrastructure operator that shows these signals before buying: an active mainframe-to-cloud migration publicized by staff; a newly created Developer Experience or architecture leadership role; employees posting about AI agents; engineering headcount growing about 8% while IT headcount stays flat; SRE hiring; and local bank peers already using Devin. Expect a forward-deployed-engineer integration motion with a heavy security and compliance review."
+  },
+  "credits": 1.5,
+  "errors": []
+}

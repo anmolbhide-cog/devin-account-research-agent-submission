@@ -1,0 +1,8 @@
+{
+  "id": "2002",
+  "properties": {
+    "name": "Acme Sample",
+    "domain": "acme-sample.com",
+    "website": "https://acme-sample.com"
+  }
+}

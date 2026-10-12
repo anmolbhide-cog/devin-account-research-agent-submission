@@ -1,0 +1,276 @@
+{
+  "slug": "angellist",
+  "name": "AngelList",
+  "domain": "angellist.com",
+  "industry": "fintech",
+  "industry_crustdata": "Technology, Information and Internet",
+  "employee_range": "51-200",
+  "company_id": 631372,
+  "conversion_date": "2025-08-01",
+  "window_start": "2024-08-01",
+  "devin_first_mention": "2026-06-12",
+  "events": [
+    {
+      "id": "1a0e99351f0c24e8",
+      "slug": "angellist",
+      "cls": "headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-28",
+      "title": "Headcount 479 -> 495 (+3.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 4,
+      "meta": {
+        "pct": 3.3
+      }
+    },
+    {
+      "id": "573adf5818881548",
+      "slug": "angellist",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-08-01",
+      "title": "Engineering headcount 58 -> 60 (+3.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Engineering",
+        "pct": 3.4
+      }
+    },
+    {
+      "id": "ca95e064ca079c84",
+      "slug": "angellist",
+      "cls": "eng_headcount_cut",
+      "source": "headcount",
+      "date": "2025-08-01",
+      "title": "Information Technology headcount 13 -> 10 (-23.1%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -23.1
+      }
+    },
+    {
+      "id": "1c737a65ff25f29f",
+      "slug": "angellist",
+      "cls": "oncall_toil",
+      "source": "jobs",
+      "date": "2025-05-13",
+      "title": "Job post: Senior Infrastructure Engineer",
+      "quote": "Automate infrastructure using code (e.g., Pulumi, cdk8s, ArgoCD) to improve repeatability and reduce toil.",
+      "url": "https://jobs.lever.co/angellist/78bbf4c8-6f54-4fac-b12a-c86d934a510e",
+      "tier": 1,
+      "days_before_conversion": 80,
+      "meta": {
+        "keyword": "toil"
+      }
+    },
+    {
+      "id": "874d4685d639f19a",
+      "slug": "angellist",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2026-06-12",
+      "title": "Joseph R. (Senior Data Engineer) mentions Devin",
+      "quote": "Thanks, also, to Cognition for their great work with Devin.",
+      "url": "https://www.linkedin.com/posts/josephrothrock_joseph-r-had-been-at-angellist-for-two-months-activity-7461131308245622784-4CY-",
+      "tier": 1,
+      "days_before_conversion": -315,
+      "meta": {}
+    },
+    {
+      "id": "5b005cf99728fc4f",
+      "slug": "angellist",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-08-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "It really was much more like having a remote coworker rather than a sidebar in my IDE. Because Devin could see through multiple repositories the same way I could, it had better context on how to respond to my questions.",
+      "url": "https://devin.ai/customers/angellist",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "5b005cf99728fc4f",
+      "slug": "angellist",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-08-01",
+      "title": "Customer on why they chose Devin",
+      "quote": "Devin actually is the one who suggested an improved approach to this migration process. And I realized I had a really good partner here.",
+      "url": "https://devin.ai/customers/angellist",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "21b1da6e39e76d0c",
+      "slug": "angellist",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-08-01",
+      "title": "Use case: Redshift-to-Snowflake data warehouse migration",
+      "quote": null,
+      "url": "https://devin.ai/customers/angellist",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "af09c7e86255a24f",
+      "slug": "angellist",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-08-01",
+      "title": "Use case: Migration of 14,000 Metabase cards (BI layer) across 40+ collections to Snowflake",
+      "quote": null,
+      "url": "https://devin.ai/customers/angellist",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "692d909f348dd441",
+      "slug": "angellist",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-08-01",
+      "title": "Use case: Retargeting, rewriting, and validating Redshift-specific SQL and Metabase queries for Snowflake",
+      "quote": null,
+      "url": "https://devin.ai/customers/angellist",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Paul Larkin",
+      "title": "AngelList General Manager, Funds | CEO, Belltower",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-12-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/paul-larkin-a76a4949"
+    },
+    {
+      "name": "Patricia de Marcos Sanabria",
+      "title": "CPO",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2016-01-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/patricia-de-marcos-sanabria"
+    },
+    {
+      "name": "Derek Ou-Ponticelli",
+      "title": "Chief Financial Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2025-06-01",
+      "role": "economic_buyer",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/derek-ou-ponticelli"
+    },
+    {
+      "name": "Norn Incek",
+      "title": "Vice President",
+      "seniority": "Vice President",
+      "sub_department": null,
+      "start_date": null,
+      "role": "champion",
+      "fit": 0.31,
+      "url": "https://www.linkedin.com/in/norn-incek-51326230b"
+    },
+    {
+      "name": "Avlok K.",
+      "title": "CEO",
+      "seniority": "CXO",
+      "sub_department": "Executive & C-Suite Leadership",
+      "start_date": "2019-07-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/avlok"
+    },
+    {
+      "name": "Erik Syvertsen",
+      "title": "GM, Asset Management",
+      "seniority": "Director",
+      "sub_department": "Investment & Asset Management",
+      "start_date": "2025-07-01",
+      "role": "champion",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/erik-syvertsen-334b1138"
+    },
+    {
+      "name": "Rachel Sapers",
+      "title": "Chief Compliance Officer",
+      "seniority": "CXO",
+      "sub_department": "Regulatory & Environmental Compliance",
+      "start_date": "2025-11-01",
+      "role": "economic_buyer",
+      "fit": 0.28,
+      "url": "https://www.linkedin.com/in/rachel-sapers"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [
+      "Data Engineer",
+      "Engineering Lead"
+    ],
+    "economic_buyer_titles": [],
+    "use_cases": [
+      "Redshift-to-Snowflake data warehouse migration",
+      "Migration of 14,000 Metabase cards (BI layer) across 40+ collections to Snowflake",
+      "Retargeting, rewriting, and validating Redshift-specific SQL and Metabase queries for Snowflake"
+    ],
+    "pains_before": [
+      "Redshift-backed analytics stack hitting concurrency limits, with queries queuing and timing out under load",
+      "Metabase migration trending six months late, toward August or September",
+      "Would have required three or four additional engineers without Devin"
+    ],
+    "outcomes": [
+      "Cut over to Snowflake on March 23, 2026, 5.2x faster than the team estimated without Devin",
+      "Migrated 14,000 Metabase cards in three weeks using 20 parallel Devin agents",
+      "Decommissioned Redshift after cutover",
+      "Data layer for over 25,000 funds now runs on modernized Snowflake infrastructure"
+    ],
+    "why_quotes": [
+      "It really was much more like having a remote coworker rather than a sidebar in my IDE. Because Devin could see through multiple repositories the same way I could, it had better context on how to respond to my questions.",
+      "Devin actually is the one who suggested an improved approach to this migration process. And I realized I had a really good partner here."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Complete Redshift-to-Snowflake migration by the end of Q1 2026",
+    "url": "https://devin.ai/customers/angellist"
+  },
+  "narrative": {
+    "why_they_bought": "The trigger was a forced data-platform migration, not a general productivity push. Redshift was hitting concurrency limits, the Metabase migration was trending months late, and the team estimated it would need 3-4 more engineers to hit a Q1 2026 Snowflake deadline [21b1da6e39e76d0c][af09c7e86255a24f][692d909f348dd441]. Devin won on cross-repo context and suggesting a better migration approach [5b005cf99728fc4f]. The pre-purchase evidence is thin. The infra toil job post [1c737a65ff25f29f] is generic. Headcount signals are flat or dated at the proxy [1a0e99351f0c24e8][573adf5818881548][ca95e064ca079c84]. The conversion date is also suspect: the outcomes run to March 2026 and the engineer mention is from 2026 [874d4685d639f19a].",
+    "top_signal_event_ids": [
+      "21b1da6e39e76d0c",
+      "af09c7e86255a24f",
+      "692d909f348dd441",
+      "5b005cf99728fc4f",
+      "874d4685d639f19a"
+    ],
+    "buying_center_pattern": "Champions per the case study: a Data Engineer and an Engineering Lead, the hands-on migration owners. A Senior Data Engineer later thanked the vendor publicly [874d4685d639f19a]. No economic buyer or signer is identified. The current exec list (CEO, CFO, CPO, GM Funds, Chief Compliance Officer) has low fit scores (0.28-0.31) and should not be read as the actual signers. No blockers appear in the data. Evidence on who signed is absent.",
+    "approach_order": [
+      "Data Engineer / Senior Data Engineer owning the warehouse migration",
+      "Engineering Lead (data/platform)",
+      "VP Engineering or equivalent budget holder (unconfirmed)",
+      "CFO (headcount-avoidance framing, unconfirmed)"
+    ],
+    "lookalike_hint": "A fintech with a small engineering org (~60 engineers) and a legacy warehouse (Redshift) hitting concurrency or timeout limits. Look for a dated migration deadline to Snowflake or similar, a large BI artifact backlog (thousands of dashboards or cards), and a slipping timeline that would otherwise need several extra hires. Public signals are weak, so look for data-engineering job posts or posts about the migration rather than headcount changes."
+  },
+  "credits": 1.0,
+  "errors": []
+}

@@ -1,0 +1,20 @@
+{
+  "total": 1,
+  "results": [
+    {
+      "id": "3003",
+      "properties": {
+        "dealname": "Acme Sample rollout",
+        "dealstage": "closedwon",
+        "amount": "120000",
+        "closedate": "2026-10-05T00:00:00Z",
+        "hubspot_owner_id": "102",
+        "hs_is_closed": "true",
+        "hs_is_closed_won": "true",
+        "hs_is_closed_lost": "false",
+        "hs_closed_won_date": "2026-10-05T15:00:00Z"
+      },
+      "archived": false
+    }
+  ]
+}

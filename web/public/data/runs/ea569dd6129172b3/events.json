@@ -1,0 +1,250 @@
+[
+ {
+  "id": 97,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:05+00:00",
+  "stage": "resolve",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 98,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:10+00:00",
+  "stage": "resolve",
+  "kind": "info",
+  "detail": "JPMorganChase (jpmorganchase.com) crustdata_id=680999 conf=0.95"
+ },
+ {
+  "id": 99,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:10+00:00",
+  "stage": "resolve",
+  "kind": "done",
+  "detail": "{\"seconds\": 5.4, \"cost\": {\"crustdata_credits\": 4.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 2, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 100,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:10+00:00",
+  "stage": "company",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 101,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:10+00:00",
+  "stage": "org",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 102,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:10+00:00",
+  "stage": "sumble",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 103,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:11+00:00",
+  "stage": "sumble",
+  "kind": "info",
+  "detail": "{\"facts\": 5, \"sumble_credits\": 17.0, \"credits_remaining\": 29, \"gated\": {}}"
+ },
+ {
+  "id": 104,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:41:11+00:00",
+  "stage": "sumble",
+  "kind": "done",
+  "detail": "{\"seconds\": 1.4, \"cost\": {\"crustdata_credits\": 3.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 1, \"cache_hits\": 1}, \"counts\": {\"facts\": 5}}"
+ },
+ {
+  "id": 105,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:42:06+00:00",
+  "stage": "company",
+  "kind": "done",
+  "detail": "{\"seconds\": 55.9, \"cost\": {\"crustdata_credits\": 13.35, \"anthropic_usd\": 0.06763, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 28, \"cache_hits\": 1}, \"counts\": {\"facts\": 28}}"
+ },
+ {
+  "id": 113,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "org",
+  "kind": "done",
+  "detail": "{\"seconds\": 178.9, \"cost\": {\"crustdata_credits\": 317.07, \"anthropic_usd\": 0.06979, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 65, \"cache_hits\": 1}, \"counts\": {\"contacts\": 259}}"
+ },
+ {
+  "id": 114,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "signals",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 115,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "signals",
+  "kind": "error",
+  "detail": "ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\nTraceback (most recent call last):\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 160, in wrapper\n    out = fn(state)\n          ^^^^^^^^^\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 240, in n_signals\n    from ara.researchers.signals import find_signals\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/researchers/signals.py\", line 43, in <module>\n    from ara.signals.ranking import SIGNAL_FLOOR, attach_deal_evidence, clears_floor\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/signals/ranking.py\", line 36, in <module>\n    from ara.schemas import Contact, DealEvidence, DealExample, Signal\nImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\n"
+ },
+ {
+  "id": 116,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 117,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "warm_paths",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 118,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:44:09+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 1}, \"counts\": {\"touches\": 259}}"
+ },
+ {
+  "id": 127,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "warm_paths",
+  "kind": "done",
+  "detail": "{\"seconds\": 53.1, \"cost\": {\"crustdata_credits\": 149.42, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 14, \"cache_hits\": 28}, \"counts\": {\"warm_paths\": 162, \"relationships\": 1892}}"
+ },
+ {
+  "id": 128,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 129,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.0, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 130,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 131,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "touches",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 132,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "draft",
+  "kind": "error",
+  "detail": "ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\nTraceback (most recent call last):\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 160, in wrapper\n    out = fn(state)\n          ^^^^^^^^^\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 499, in n_draft\n    from ara.drafting.drafter import draft_for_contact\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/drafting/drafter.py\", line 43, in <module>\n    from ara.signals.ranking import attach_deal_evidence, clears_floor, pick_pair\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/signals/ranking.py\", line 36, in <module>\n    from ara.schemas import Contact, DealEvidence, DealExample, Signal\nImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\n"
+ },
+ {
+  "id": 133,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "touches",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"touches\": 259}}"
+ },
+ {
+  "id": 134,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "conversations",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 135,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 136,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "conversations",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.0, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {\"interactions\": 0}}"
+ },
+ {
+  "id": 137,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 138,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "draft",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 139,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "draft",
+  "kind": "error",
+  "detail": "ImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\nTraceback (most recent call last):\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 160, in wrapper\n    out = fn(state)\n          ^^^^^^^^^\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/graph.py\", line 499, in n_draft\n    from ara.drafting.drafter import draft_for_contact\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/drafting/drafter.py\", line 43, in <module>\n    from ara.signals.ranking import attach_deal_evidence, clears_floor, pick_pair\n  File \"/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/signals/ranking.py\", line 36, in <module>\n    from ara.schemas import Contact, DealEvidence, DealExample, Signal\nImportError: cannot import name 'DealEvidence' from 'ara.schemas' (/Users/albhide/Cognition TakeHome Assignment/devin-account-research-agent/ara/schemas.py)\n"
+ },
+ {
+  "id": 140,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "finalize",
+  "kind": "start",
+  "detail": ""
+ },
+ {
+  "id": 141,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "finalize",
+  "kind": "done",
+  "detail": "{\"seconds\": 0.1, \"cost\": {\"crustdata_credits\": 0.0, \"anthropic_usd\": 0.0, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 0, \"cache_hits\": 0}, \"counts\": {}}"
+ },
+ {
+  "id": 142,
+  "run_id": "ea569dd6129172b3",
+  "at": "2026-10-10T20:45:02+00:00",
+  "stage": "run",
+  "kind": "done",
+  "detail": "{\"crustdata_credits\": 470.49, \"anthropic_usd\": 0.06979, \"together_usd\": 0.0, \"other_usd\": 0.0, \"calls\": 81, \"cache_hits\": 29}"
+ }
+]

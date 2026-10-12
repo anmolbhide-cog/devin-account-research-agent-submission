@@ -1,0 +1,30 @@
+{
+ "run_id": "bcd1573a3c8c2963",
+ "account_domain": "walmart.com",
+ "mode": "full",
+ "rep_id": "admin",
+ "started_at": "2026-10-10T20:24:25+00:00",
+ "finished_at": "2026-10-10T20:41:03+00:00",
+ "stage": "done",
+ "cost": {
+  "crustdata_credits": 416.86,
+  "anthropic_usd": 5.97332,
+  "together_usd": 0.0,
+  "other_usd": 0.0,
+  "calls": 277,
+  "cache_hits": 43
+ },
+ "counts": {
+  "facts": 43,
+  "contacts": 191,
+  "signals": 12,
+  "warm_paths": 160,
+  "relationships": 4667,
+  "touches": 191,
+  "drafts": 35,
+  "interactions": 0
+ },
+ "errors": [],
+ "notes": [],
+ "effective_run_id": "bcd1573a3c8c2963"
+}

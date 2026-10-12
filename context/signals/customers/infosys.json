@@ -1,0 +1,800 @@
+{
+  "slug": "infosys",
+  "name": "Infosys",
+  "domain": "infosys.com",
+  "industry": "IT services",
+  "industry_crustdata": "IT Services and IT Consulting",
+  "employee_range": "10001+",
+  "company_id": 2199,
+  "conversion_date": "2025-07-07",
+  "window_start": "2024-07-07",
+  "devin_first_mention": "2024-08-01",
+  "events": [
+    {
+      "id": "ea8abde7d1b651a5",
+      "slug": "infosys",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2025-07-07",
+      "title": "Headcount 326598 -> 353726 (+8.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 0,
+      "meta": {
+        "pct": 8.3
+      }
+    },
+    {
+      "id": "b7e2b4cbfb9004b3",
+      "slug": "infosys",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Information Technology headcount 134060 -> 132663 (-1.0%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "function": "Information Technology",
+        "pct": -1.0
+      }
+    },
+    {
+      "id": "6055a345c4281da6",
+      "slug": "infosys",
+      "cls": "eng_headcount_flat",
+      "source": "headcount",
+      "date": "2025-07-01",
+      "title": "Engineering headcount 66116 -> 69663 (+5.4%)",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "function": "Engineering",
+        "pct": 5.4
+      }
+    },
+    {
+      "id": "20c1f0698b5e1d20",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Rajat Kant Tiwari: Segment Head ServiceNow Practice/ Industry Principal (SURE Vertical)",
+      "quote": "Segment Head ServiceNow Practice/ Industry Principal (SURE Vertical)",
+      "url": "https://www.linkedin.com/in/rajat-kant-tiwari-1557a74",
+      "tier": 2,
+      "days_before_conversion": 187,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "e6898b37e0105ec0",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2026-07-01",
+      "title": "Alok Kumar: Center Head, Infosys Pune",
+      "quote": "Center Head, Infosys Pune",
+      "url": "https://www.linkedin.com/in/alokk0912",
+      "tier": 2,
+      "days_before_conversion": -359,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Software Engineering"
+      }
+    },
+    {
+      "id": "8bcc14114a7d9ce7",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-01-01",
+      "title": "Mohammed A.: Head of Cyber Threat Intelligence Unit",
+      "quote": "Head of Cyber Threat Intelligence Unit",
+      "url": "https://www.linkedin.com/in/mohammedavaiz",
+      "tier": 2,
+      "days_before_conversion": 187,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "7570bad8a5e4fcac",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Avrajyoti Chakraborty: Associate Vice President, Enterprise Application Services",
+      "quote": "Associate Vice President, Enterprise Application Services",
+      "url": "https://www.linkedin.com/in/avrajyoti-avra-chakraborty-2ba52967",
+      "tier": 2,
+      "days_before_conversion": 97,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "675660f9a55a869d",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Gaurav Sharma: Senior Director - AIOps & Cybersecurity",
+      "quote": "Senior Director - AIOps & Cybersecurity",
+      "url": "https://www.linkedin.com/in/gauravsharma1204",
+      "tier": 2,
+      "days_before_conversion": 128,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "adb5d673a3b824d4",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Chinmay Jain: Vice President - Enterprise Application Services",
+      "quote": "Vice President - Enterprise Application Services",
+      "url": "https://www.linkedin.com/in/chinmay-jain-cj",
+      "tier": 2,
+      "days_before_conversion": 97,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "caea47bebfcadcf4",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Madhavi Simha Praveen: Director, Cyber Security Services",
+      "quote": "Director, Cyber Security Services",
+      "url": "https://www.linkedin.com/in/madhavi-simha-praveen-476a931a0",
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "0ff095a0d7432f7d",
+      "slug": "infosys",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-12-01",
+      "title": "Atulya Krishna Mishra: Principal-Business Consulting (CIO Advisory)",
+      "quote": "Principal-Business Consulting (CIO Advisory)",
+      "url": "https://www.linkedin.com/in/atulyakrishna",
+      "tier": 2,
+      "days_before_conversion": 218,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "IT & Technical Consulting"
+      }
+    },
+    {
+      "id": "b21a9beae081ef78",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Sundar Ponnusamy: Head of Cyber Defense Center",
+      "quote": "Head of Cyber Defense Center",
+      "url": "https://www.linkedin.com/in/sundar-ponnusamy-bbb58655",
+      "tier": 2,
+      "days_before_conversion": 128,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "5e9ea4dd79379dfa",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Nitin Tagalpallewar: Associate Vice President - Cyber Security",
+      "quote": "Associate Vice President - Cyber Security",
+      "url": "https://www.linkedin.com/in/nitin-tagalpallewar-a8533a11",
+      "tier": 2,
+      "days_before_conversion": 97,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Cybersecurity & Security Engineering"
+      }
+    },
+    {
+      "id": "80b9c2c5c88d817e",
+      "slug": "infosys",
+      "cls": "new_cto_cio",
+      "source": "hires",
+      "date": "2024-10-01",
+      "title": "Niranjan Mallya: Corporate Strategy | CDO office",
+      "quote": "Corporate Strategy | CDO office",
+      "url": "https://www.linkedin.com/in/niranjanmallya",
+      "tier": 2,
+      "days_before_conversion": 279,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": null
+      }
+    },
+    {
+      "id": "330f1fed92d54bee",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-04-01",
+      "title": "Pancham Makhija: Senior Director - Enterprise Applications",
+      "quote": "Senior Director - Enterprise Applications",
+      "url": "https://www.linkedin.com/in/pancham-makhija-59681155",
+      "tier": 2,
+      "days_before_conversion": 97,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "591eca5bd72c13ce",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-07-01",
+      "title": "Tiju Francis: Associate Vice President, Senior Principal Technology Architect",
+      "quote": "Associate Vice President, Senior Principal Technology Architect",
+      "url": "https://www.linkedin.com/in/tijufrancis",
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "1634da0d6f215d65",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-06-01",
+      "title": "Aftab Hussain: Director Enterprise Applications, Cloud & AI",
+      "quote": "Director Enterprise Applications, Cloud & AI",
+      "url": "https://www.linkedin.com/in/aftabhussain123",
+      "tier": 2,
+      "days_before_conversion": 36,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "IT Infrastructure & Support"
+      }
+    },
+    {
+      "id": "53d173f62c33afa5",
+      "slug": "infosys",
+      "cls": "new_blocker_role",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Vijayeendra Purohit: Senior Vice President  - Chief Information Security Officer",
+      "quote": "Senior Vice President  - Chief Information Security Officer",
+      "url": "https://www.linkedin.com/in/vijayeendra-purohit-5a57141",
+      "tier": 2,
+      "days_before_conversion": 156,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Operational Security Services"
+      }
+    },
+    {
+      "id": "7fb71b29eee1889d",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2024-08-01",
+      "title": "Stacey Feldman: Director, Technical Project Management",
+      "quote": "Director, Technical Project Management",
+      "url": "https://www.linkedin.com/in/staceyfeldman1",
+      "tier": 2,
+      "days_before_conversion": 340,
+      "meta": {
+        "seniority": "Director",
+        "sub_department": "Technical Project Management"
+      }
+    },
+    {
+      "id": "056987003430603f",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-03-01",
+      "title": "Chetan Gupta: Vice President Engineering Services",
+      "quote": "Vice President Engineering Services",
+      "url": "https://www.linkedin.com/in/chetan-gupta-7215a349",
+      "tier": 2,
+      "days_before_conversion": 128,
+      "meta": {
+        "seniority": "Vice President",
+        "sub_department": "IT Leadership & Management"
+      }
+    },
+    {
+      "id": "0d00056aefc8619d",
+      "slug": "infosys",
+      "cls": "new_leader_champion_role",
+      "source": "hires",
+      "date": "2025-02-01",
+      "title": "Mukesh Alex: Chief Solutions Architect",
+      "quote": "Chief Solutions Architect",
+      "url": "https://www.linkedin.com/in/mukeshalex",
+      "tier": 2,
+      "days_before_conversion": 156,
+      "meta": {
+        "seniority": "CXO",
+        "sub_department": "Systems & Solutions Architecture"
+      }
+    },
+    {
+      "id": "dc982debbdee9cbc",
+      "slug": "infosys",
+      "cls": "regulatory_code_change",
+      "source": "jobs",
+      "date": "2024-07-26",
+      "title": "Job post: Payment Consultant",
+      "quote": "\u2022 Experience of working on ISO 20022/ SWIFT MT formats.",
+      "url": "https://in.linkedin.com/jobs/view/payment-consultant-at-infosys-3982722860",
+      "tier": 1,
+      "days_before_conversion": 346,
+      "meta": {
+        "keyword": "ISO 20022"
+      }
+    },
+    {
+      "id": "84aa4b20b0461671",
+      "slug": "infosys",
+      "cls": "ai_native_mandate",
+      "source": "jobs",
+      "date": "2024-08-21",
+      "title": "Job post: Data Strategist",
+      "quote": "Why Infosys Data and AI Strategy Practice:The Data and AI Strategy practice enables business transformation for the survival and excellence in an AI-first world, by framing the opportunities of the future and structuring the pathway for engineering and execution.",
+      "url": "https://uk.linkedin.com/jobs/view/data-strategist-at-infosys-3988601911",
+      "tier": 1,
+      "days_before_conversion": 320,
+      "meta": {
+        "keyword": "AI-first"
+      }
+    },
+    {
+      "id": "4969cbbe097d2253",
+      "slug": "infosys",
+      "cls": "repo_estate_multi_scm",
+      "source": "jobs",
+      "date": "2024-08-22",
+      "title": "Job post: Software Architect- Node/React.js",
+      "quote": "scalable APIs.Experience with version control systems (e.g., Git) and CI/CD pipelines.Strong problem-solving and analytical skills, with a focus on delivering high-quality code and solutions.Excellent communication skills, with the ability to effectively collaborate and communicate technical concepts to both technical and non-technical stakeholders.Experience with Azure DevOps or similar CI/CD tools.Understanding of Agile/Scrum methodologies and experience working in an Agile development environment.",
+      "url": "https://in.linkedin.com/jobs/view/software-architect-node-react-js-at-infosys-4005023858",
+      "tier": 1,
+      "days_before_conversion": 319,
+      "meta": {
+        "keyword": "Azure DevOps"
+      }
+    },
+    {
+      "id": "9346f3870956ca96",
+      "slug": "infosys",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-08-05",
+      "title": "company page post by Infosys ()",
+      "quote": "China\u2019s businesses have transformed, and #InfosysChina is proud to be contributing to the modernization and growth of over 150 enterprises.",
+      "url": "https://www.linkedin.com/posts/infosys_infosyschina-navigateyournext-forwardwithinfosys-ugcPost-7170659431368577024-NYa1",
+      "tier": 1,
+      "days_before_conversion": 336,
+      "meta": {
+        "reactions": 4199
+      }
+    },
+    {
+      "id": "2e4498b8fae21355",
+      "slug": "infosys",
+      "cls": "modernization_program",
+      "source": "posts",
+      "date": "2024-07-29",
+      "title": "company page post by Infosys ()",
+      "quote": "Hiring for: Java, .Net, Mainframe, ServiceNow Developers",
+      "url": "https://www.linkedin.com/posts/infosys_walk-in-recruitment-drive-at-infosys-campus-activity-7168847861604978689-pH1I",
+      "tier": 1,
+      "days_before_conversion": 343,
+      "meta": {
+        "reactions": 1549
+      }
+    },
+    {
+      "id": "1e4da3350cbdba4f",
+      "slug": "infosys",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-07-30",
+      "title": "employee post by Bali (Balakrishna) D. (Executive Vice President)",
+      "quote": "At Infosys, we are committed to staying at the forefront of this change, through our AI First Initiatives, ensuring our teams and clients are well-equipped to harness the full potential of AI innovations.",
+      "url": "https://www.linkedin.com/posts/ugcPost-7206343296686706688-hObI",
+      "tier": 1,
+      "days_before_conversion": 342,
+      "meta": {
+        "reactions": 1463
+      }
+    },
+    {
+      "id": "38eecf2f05e73038",
+      "slug": "infosys",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-05",
+      "title": "employee post by Sumit Virmani (Executive Committee Member & Global CMO)",
+      "quote": "Today, that means we need to help our stakeholders to navigate and thrive in an AI-first world.",
+      "url": "https://www.linkedin.com/posts/virmanisumit_every-time-brand-infosys-is-recognized-activity-7153360639841718273-JSBs",
+      "tier": 1,
+      "days_before_conversion": 336,
+      "meta": {
+        "reactions": 782
+      }
+    },
+    {
+      "id": "bb3add46040370a4",
+      "slug": "infosys",
+      "cls": "ai_native_mandate",
+      "source": "posts",
+      "date": "2024-08-13",
+      "title": "employee post by Rafee Tarafdar (EVP & CTO)",
+      "quote": "Based on the all work we have done internally to be AI First and with our clients on AI and Generative AI programs, we have published Top 10 AI imperatives for 2024.",
+      "url": "https://www.linkedin.com/posts/rafeetarafdar_top-10-ai-imperatives-for-2024-activity-7153243151355318274-I9HA",
+      "tier": 1,
+      "days_before_conversion": 328,
+      "meta": {
+        "reactions": 616
+      }
+    },
+    {
+      "id": "a4af64dee92739f4",
+      "slug": "infosys",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-01",
+      "title": "Aman Kumar Gupta (System Engineer) mentions Devin",
+      "quote": "Devin is an AI Software Engineer who is trained to write a piece of code based on your given prompts.",
+      "url": "https://www.linkedin.com/posts/aman-kumar-gupta-86591518b_we-are-an-applied-ai-lab-focused-on-reasoning-activity-7173960369902669824-PE1S",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {}
+    },
+    {
+      "id": "76f3891275a89744",
+      "slug": "infosys",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-01",
+      "title": "Suraj Chaudhari (Technology Analyst) mentions Devin",
+      "quote": "Devin AI \ud83d\udc40",
+      "url": "https://www.linkedin.com/posts/suraj-chaudhari-987ab61ba_devin-ai-activity-7174514129137766401-4fhT",
+      "tier": 1,
+      "days_before_conversion": 340,
+      "meta": {}
+    },
+    {
+      "id": "d2481311b8c87bc3",
+      "slug": "infosys",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-11",
+      "title": "Narendra Danane (IT System Administrator | IAM & Cybersecurity) mentions Devin",
+      "quote": "Devin: A Revolutionary AI Tool in Software Development",
+      "url": "https://www.linkedin.com/posts/narendra-danane-a9145b255_devin-a-revolutionary-ai-tool-in-software-activity-7174030486632161281-GwzX",
+      "tier": 1,
+      "days_before_conversion": 330,
+      "meta": {}
+    },
+    {
+      "id": "ec5aefd4cf076a3b",
+      "slug": "infosys",
+      "cls": "devin_mention",
+      "source": "devin_mention",
+      "date": "2024-08-14",
+      "title": "Gaurav Anand (Specialist Programmer L2) mentions Devin",
+      "quote": "\ud83e\udd16 Say Hello to our newest team member: Devin\ud83d\ude80, the AI software engineer!",
+      "url": "https://www.linkedin.com/posts/gauravanand867_genai-ai-engineeringinnovation-activity-7174499400545673216-_ni_",
+      "tier": 1,
+      "days_before_conversion": 327,
+      "meta": {}
+    },
+    {
+      "id": "5debe41f08c24705",
+      "slug": "infosys",
+      "cls": "customer_why_quote",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Customer on why they chose Devin",
+      "quote": "By integrating Cognition\u2019s advanced agentic and autonomous engineering expertise with our industry leading domain and delivery capabilities, we are creating a differentiated value proposition for the market.",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "c375229f50c38416",
+      "slug": "infosys",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Use case: Automate brown field engineering",
+      "quote": null,
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "e007a2012f949b92",
+      "slug": "infosys",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Use case: Tech debt reduction and modernization",
+      "quote": null,
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "690365933788f005",
+      "slug": "infosys",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Use case: Creating virtual engineers to resolve complex production and maintenance challenges",
+      "quote": null,
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "fbb2554c959546b5",
+      "slug": "infosys",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Use case: Transforming engineering delivery across banking, payments, capital markets, insurance, and wealth management (Infosys Financial Services practice)",
+      "quote": null,
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    },
+    {
+      "id": "cf0ed830c918c49b",
+      "slug": "infosys",
+      "cls": "stated_use_case",
+      "source": "case_study",
+      "date": "2025-07-07",
+      "title": "Use case: Embedding Devin within client delivery models and customers' engineering environments",
+      "quote": null,
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html",
+      "tier": 1,
+      "days_before_conversion": 0,
+      "meta": {}
+    }
+  ],
+  "buying_center": [
+    {
+      "name": "Konstantin Grabko",
+      "title": "Technology Leadership / CMS Manhattan CTO",
+      "seniority": "CXO",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2023-02-01",
+      "role": "economic_buyer",
+      "fit": 1.0,
+      "url": "https://www.linkedin.com/in/konstantin-grabko-83492045"
+    },
+    {
+      "name": "Mayank Agarwal",
+      "title": "Head of Cyber Security, America",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2020-01-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/mayank-agarwal-2096171"
+    },
+    {
+      "name": "Pachaiyappan Varadhan",
+      "title": "Senior Director - Cyber Security Engineering & Services",
+      "seniority": "Director",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2018-09-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/pacsprofile"
+    },
+    {
+      "name": "Praveen Kuppili",
+      "title": "Director | Cloud Infrastructure & Security Services Delivery",
+      "seniority": "Director",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2020-03-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/kuppili-praveen"
+    },
+    {
+      "name": "Anupama Rathi",
+      "title": "AVP, Head of DevOps practice",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2021-04-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/anupama-rathi-292a683"
+    },
+    {
+      "name": "David Matthews",
+      "title": "VP - Head of EMEA Cyber Security Practice",
+      "seniority": "Vice President",
+      "sub_department": "Cybersecurity & Security Engineering",
+      "start_date": "2021-06-01",
+      "role": "blocker",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/david-matthews-8502851"
+    },
+    {
+      "name": "Masilamani Anand",
+      "title": "AVP Head Americas - Cloud Infrastructure and Security Services MFG, Life Sciences & Healthcare",
+      "seniority": "Vice President",
+      "sub_department": "Cloud & DevOps Engineering",
+      "start_date": "2025-09-01",
+      "role": "champion",
+      "fit": 0.94,
+      "url": "https://www.linkedin.com/in/hemanandmasilamani"
+    },
+    {
+      "name": "Ashim Bhuyan",
+      "title": "Account CTO (Senior Principal), Enterprise AI Transformation",
+      "seniority": "CXO",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2017-01-01",
+      "role": "economic_buyer",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/ashimbhuyan"
+    },
+    {
+      "name": "Syed Quiser Ahmed",
+      "title": "AVP, Head of Infosys Responsible AI Office",
+      "seniority": "Vice President",
+      "sub_department": "Machine Learning & AI Engineering",
+      "start_date": "2022-10-01",
+      "role": "blocker",
+      "fit": 0.93,
+      "url": "https://www.linkedin.com/in/syedquiserahmed"
+    },
+    {
+      "name": "Vinoth Srinivasan",
+      "title": "Director of Software Engineering",
+      "seniority": "Director",
+      "sub_department": "IT Leadership & Management",
+      "start_date": "2022-10-01",
+      "role": "champion",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/vinothsrinivasan"
+    },
+    {
+      "name": "David Teelt",
+      "title": "Chief Technology Officer",
+      "seniority": "CXO",
+      "sub_department": null,
+      "start_date": "2002-01-01",
+      "role": "economic_buyer",
+      "fit": 0.91,
+      "url": "https://www.linkedin.com/in/david-teelt-3472641a6"
+    },
+    {
+      "name": "Ram Sundaram",
+      "title": "Director Enterprise Applications - ANZ Region",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2022-11-01",
+      "role": "adjacent",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/ramsundaram"
+    },
+    {
+      "name": "Arun MP",
+      "title": "Director - Enterprise Applications",
+      "seniority": "Director",
+      "sub_department": "IT Infrastructure & Support",
+      "start_date": "2021-01-01",
+      "role": "adjacent",
+      "fit": 0.81,
+      "url": "https://www.linkedin.com/in/arun-mp-5524b312"
+    },
+    {
+      "name": "Nivedita D.",
+      "title": "Associate Vice President -  Senior Principal Technology  Architect",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2024-01-01",
+      "role": "technical_evaluator",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/niveditapdixit"
+    },
+    {
+      "name": "Vijith V",
+      "title": "Associate Vice President, Senior Principal Technology Architect",
+      "seniority": "Vice President",
+      "sub_department": "Systems & Solutions Architecture",
+      "start_date": "2022-10-01",
+      "role": "technical_evaluator",
+      "fit": 0.66,
+      "url": "https://www.linkedin.com/in/vijith-v"
+    }
+  ],
+  "case_study": {
+    "champion_titles": [],
+    "economic_buyer_titles": [
+      "Chief Executive Officer & Managing Director, Infosys"
+    ],
+    "use_cases": [
+      "Automate brown field engineering",
+      "Tech debt reduction and modernization",
+      "Creating virtual engineers to resolve complex production and maintenance challenges",
+      "Transforming engineering delivery across banking, payments, capital markets, insurance, and wealth management (Infosys Financial Services practice)",
+      "Embedding Devin within client delivery models and customers' engineering environments"
+    ],
+    "pains_before": [],
+    "outcomes": [
+      "Significant improvement across both engineering quality and efficiency after six months of using Devin"
+    ],
+    "why_quotes": [
+      "By integrating Cognition\u2019s advanced agentic and autonomous engineering expertise with our industry leading domain and delivery capabilities, we are creating a differentiated value proposition for the market."
+    ],
+    "prior_tools_tried": [],
+    "stated_timeline": "Used Devin for the past six months before announcing scaled collaboration (January 2026)",
+    "url": "https://www.infosys.com/newsroom/press-releases/2026/collaboration-accelerate-ai-value-journey.html"
+  },
+  "narrative": {
+    "why_they_bought": "Evidence suggests a resale/delivery play more than an internal tooling buy. Infosys is tagged channel_partner, and its stated rationale is building a 'differentiated value proposition for the market' [5debe41f08c24705] by embedding Devin in client delivery [cf0ed830c918c49b]. Leadership AI-first messaging [bb3add46040370a4][1e4da3350cbdba4f] gave cover. Use cases target its legacy services book: brownfield work [c375229f50c38416], tech debt and modernization [e007a2012f949b92], and financial services [fbb2554c959546b5], echoed by mainframe and ISO 20022 hiring [2e4498b8fae21355][dc982debbdee9cbc]. Engineering headcount grew 5.4% [6055a345c4281da6], so this was not headcount replacement. Caveats: the conversion date is a proxy, no champion is named, and early Devin mentions [ec5aefd4cf076a3b] are only engineer chatter.",
+    "top_signal_event_ids": [
+      "5debe41f08c24705",
+      "cf0ed830c918c49b",
+      "c375229f50c38416",
+      "e007a2012f949b92",
+      "fbb2554c959546b5",
+      "bb3add46040370a4",
+      "1e4da3350cbdba4f",
+      "2e4498b8fae21355",
+      "ec5aefd4cf076a3b"
+    ],
+    "buying_center_pattern": "Signed: the Chief Executive Officer & Managing Director is named in the press release as the economic buyer. The case study names no champion. A plausible sponsor is the EVP & CTO, who drove the AI-first program [bb3add46040370a4], but that is inferred, not confirmed. Grassroots interest came from a Specialist Programmer and System Engineers [ec5aefd4cf076a3b][a4af64dee92739f4]. No blocker is documented. The SVP CISO hire [53d173f62c33afa5], several cyber-defense heads, and the AVP Head of the Responsible AI Office are probable review gates by role, not observed objectors. The buying_center_now champions (AVP Head of DevOps practice, Director of Software Engineering) are modeled fits, not evidenced participants.",
+    "approach_order": [
+      "EVP/CTO or AI-first program owner (strategic sponsor)",
+      "Account CTO / Enterprise AI Transformation lead (client-facing use cases)",
+      "AVP Head of DevOps practice / Director of Software Engineering (pilot owners)",
+      "Financial Services practice / Enterprise Application Services VP (vertical delivery)",
+      "CISO and Responsible AI Office (governance clearance)",
+      "CEO & MD (partnership signature)"
+    ],
+    "lookalike_hint": "A large IT services or SI firm would show the following before buying: a public, exec-led AI-first mandate; heavy legacy-skill hiring (mainframe, Java, .NET, payments standards like ISO 20022) tied to client modernization work; and engineers publicly discussing Devin a year or more ahead. The decision is likely framed as a market-facing partnership embedded in client delivery rather than internal productivity. Expect CEO-level sign-off and a roughly six-month internal pilot before any announcement. Note that hiring and headcount signals here are noisy at this company size."
+  },
+  "credits": 16.71,
+  "errors": []
+}

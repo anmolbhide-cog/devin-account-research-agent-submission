@@ -1,0 +1,789 @@
+{
+ "domain": "bankofamerica.com",
+ "name": "Bank of America",
+ "one_liner": {
+  "value": "Bank of America is a large U.S. bank based in Charlotte that sells banking, investing, asset management and risk management products to consumers, businesses, institutions and governments, with about 224,726 employees.",
+  "display": "Bank of America is a large U.S. bank based in Charlotte that sells banking, investing, asset management and risk management products to consumers, businesses, institutions and governments, with about 224,726 employees.",
+  "fact_id": "8a08205a8652d559",
+  "confidence": 0.8,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "single",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "SEC filer record: SIC 6021 National Commercial Banks",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:44+00:00",
+    "extractor": "llm:company.one_liner:v1"
+   },
+   {
+    "source": "sec.10-K",
+    "tier": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+    "quote": "serving individual consumers, small- and middle-market businesses, institutional investors, large corporations and governments with a full range of banking, investing, asset management and other financial and risk management products and services.",
+    "observed_at": "2026-02-25",
+    "retrieved_at": "2026-10-10T22:10:44+00:00",
+    "extractor": "llm:company.one_liner:v1"
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "headcount.total = 224726",
+    "observed_at": "2026-09-04",
+    "retrieved_at": "2026-10-10T22:10:44+00:00",
+    "extractor": "llm:company.one_liner:v1"
+   }
+  ],
+  "reason": null
+ },
+ "hq": {
+  "value": "Charlotte, North Carolina, United States",
+  "display": "Charlotte, North Carolina, United States",
+  "fact_id": "3d066b82e7c64722",
+  "confidence": 1.0,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "agree",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "business address: Charlotte, NC",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "locations.headquarters = Charlotte, North Carolina, United States",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "industry": {
+  "value": {
+   "primary": "Banking",
+   "sic": "6021",
+   "sic_description": "National Commercial Banks",
+   "naics": "522110",
+   "naics_description": "Commercial Banking",
+   "linkedin": [
+    "Banking",
+    "Credit Intermediation",
+    "Financial Services"
+   ]
+  },
+  "display": "Banking (SIC 6021, National Commercial Banks)",
+  "fact_id": "c9cc20fc492e167a",
+  "confidence": 1.0,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "agree",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "SEC filer record: SIC 6021 National Commercial Banks",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": null
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "LinkedIn industry: Banking; SIC 6029 Commercial Banks, Nec; NAICS 522110 Commercial Banking",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "business_model": {
+  "value": "both",
+  "display": "B2B and B2C",
+  "fact_id": "a5433194618dc367",
+  "confidence": 1.0,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "agree",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "SIC 6021 National Commercial Banks: prior both",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": "rule:company.business_model:v1"
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "Bank of America is one of the world's largest financial institutions, serving individuals, small- and middle-market businesses and large corporations with a full range of banking, investing, asset management and other financial and risk management products and services. The company serves approximately 56 million U.S. consumer and small business relationships. It is among the world's leading wealth management companies and",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": "rule:company.business_model:v1"
+   }
+  ],
+  "reason": null
+ },
+ "sells_to": {
+  "value": {
+   "segments": [
+    {
+     "name": "Consumer Banking",
+     "who": "individual consumers and small businesses"
+    },
+    {
+     "name": "Global Wealth & Investment Management",
+     "who": "wealth management and investment clients"
+    },
+    {
+     "name": "Global Banking",
+     "who": "large corporations, middle-market businesses and governments"
+    },
+    {
+     "name": "Global Markets",
+     "who": "institutional investors and large corporations in trading and markets"
+    }
+   ],
+   "summary": "Bank of America sells banking, investing, asset management and risk management products to individual consumers, small and middle-market businesses, institutional investors, large corporations and governments.",
+   "how": "",
+   "where": "Throughout the U.S. and in international markets",
+   "basis": "10-K Item 1 Business"
+  },
+  "display": "Bank of America sells banking, investing, asset management and risk management products to individual consumers, small and middle-market businesses, institutional investors, large corporations and governments. Where: Throughout the U.S. and in international markets.",
+  "fact_id": "04fd92ba159f874c",
+  "confidence": 1.0,
+  "as_of": "2026-02-25",
+  "agreement": "agree",
+  "source": "sec.10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.10-K",
+    "tier": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+    "quote": "serving individual consumers, small- and middle-market businesses, institutional investors, large corporations and governments with a full range of banking, investing, asset management and other financial and risk management products and services.",
+    "observed_at": "2026-02-25",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": "llm:company.sells_to:v1"
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "Bank of America is one of the world's largest financial institutions, serving individuals, small- and middle-market businesses and large corporations with a full range of banking, investing, asset management and other financial and risk management products and services. The company",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": "llm:company.sells_to:v1"
+   }
+  ],
+  "reason": null
+ },
+ "revenue": {
+  "value": 113097000000.0,
+  "display": "$113.1B (FY2025, 10-K), up 6.8% from FY2024",
+  "fact_id": "ce109c06bad06bf2",
+  "confidence": 0.715,
+  "as_of": "2025-12-31",
+  "agreement": "single",
+  "source": "sec.xbrl",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.xbrl",
+    "tier": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+    "quote": "Revenues FY2025 (2025-01-01 to 2025-12-31) = 113,097,000,000 USD, 10-K filed 2026-02-25",
+    "observed_at": "2026-02-25",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null,
+  "prior": {
+   "value": 105856000000.0,
+   "display": "$105.9B",
+   "as_of": "2024-12-31",
+   "fiscal_year": "FY2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+   "change_pct": 6.8,
+   "direction": "up"
+  }
+ },
+ "net_income": {
+  "value": 30509000000.0,
+  "display": "$30.5B (FY2025, 10-K), up 13.1% from FY2024",
+  "fact_id": "55a6949ecd9443cf",
+  "confidence": 0.715,
+  "as_of": "2025-12-31",
+  "agreement": "single",
+  "source": "sec.xbrl",
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.xbrl",
+    "tier": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+    "quote": "NetIncomeLoss FY2025 (2025-01-01 to 2025-12-31) = 30,509,000,000 USD, 10-K filed 2026-02-25",
+    "observed_at": "2026-02-25",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null,
+  "prior": {
+   "value": 26973000000.0,
+   "display": "$27.0B",
+   "as_of": "2024-12-31",
+   "fiscal_year": "FY2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+   "change_pct": 13.1,
+   "direction": "up"
+  }
+ },
+ "fiscal_year_end": {
+  "value": {
+   "month": 12,
+   "day": 31,
+   "label": "December 31",
+   "month_name": "December"
+  },
+  "display": "December",
+  "fact_id": "165d300924d5f08d",
+  "confidence": 0.95,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "single",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "fiscalYearEnd = 1231",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "founded": {
+  "value": 1998,
+  "display": "1998",
+  "fact_id": "139f1e4fd4babbd8",
+  "confidence": 0.8,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "single",
+  "source": "crustdata.company_enrich",
+  "url": "https://www.linkedin.com/company/bank-of-america",
+  "tier": 2,
+  "evidence": [
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "year_founded = 1998",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:25+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "ownership": {
+  "value": {
+   "kind": "public",
+   "ticker": "BAC",
+   "exchange": "NYSE",
+   "parent": null
+  },
+  "display": "Public (NYSE: BAC)",
+  "fact_id": "08f344a46d2f3d21",
+  "confidence": 1.0,
+  "as_of": "2026-10-10T22:10:25+00:00",
+  "agreement": "agree",
+  "source": "sec.submissions",
+  "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+  "tier": 1,
+  "evidence": [
+   {
+    "source": "sec.submissions",
+    "tier": 1,
+    "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+    "quote": "SEC filer record: tickers ['BAC', 'BML-PG', 'BML-PL', 'BAC-PB', 'BAC-PK', 'BAC-PE', 'BAC-PL', 'BAC-PM', 'BAC-PN', 'BAC-PO', 'BAC-PP', 'BAC-PQ', 'BAC-PS', 'BACRP', 'BML-PH', 'BML-PJ', 'MER-PK'], exchanges ['NYSE', 'OTC']",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": null
+   },
+   {
+    "source": "crustdata.company_enrich",
+    "tier": 2,
+    "url": "https://www.linkedin.com/company/bank-of-america",
+    "quote": "company_type = Public Company; markets = ['NYSE']",
+    "observed_at": "2026-10-10T22:10:25+00:00",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "engineering_locations": {
+  "value": [
+   {
+    "location": "Chennai, Tamil Nadu",
+    "postings": 7
+   },
+   {
+    "location": "Charlotte",
+    "postings": 6
+   },
+   {
+    "location": "Chennai Tamil Nadu",
+    "postings": 5
+   }
+  ],
+  "display": "Chennai, Tamil Nadu (7), Charlotte (6), Chennai Tamil Nadu (5)",
+  "fact_id": "ae00a523f1332ca8",
+  "confidence": 0.8,
+  "as_of": "2026-10-09",
+  "agreement": "single",
+  "source": "crustdata.job_search",
+  "url": "https://www.linkedin.com/jobs/view/4477826330",
+  "tier": 2,
+  "evidence": [
+   {
+    "source": "crustdata.job_search",
+    "tier": 2,
+    "url": "https://www.linkedin.com/jobs/view/4477826330",
+    "quote": "Chennai, Tamil Nadu (7); Charlotte (6); Chennai Tamil Nadu (5)",
+    "observed_at": "2026-10-09",
+    "retrieved_at": "2026-10-10T22:10:27+00:00",
+    "extractor": null
+   }
+  ],
+  "reason": null
+ },
+ "headcount": {
+  "total": {
+   "value": 224726,
+   "display": "224,726",
+   "fact_id": "77ca10f6dc811ed6",
+   "confidence": 1.0,
+   "as_of": "2026-09-04",
+   "agreement": "agree_within_tolerance",
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "evidence": [
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "headcount.total = 224726",
+     "observed_at": "2026-09-04",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    },
+    {
+     "source": "sec.10-K",
+     "tier": 1,
+     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+     "quote": "Bank of America 2 At both December 31, 2025 and 2024, the Corporation employed approximately 213,000 employees, of which 77 percent and 78 percent, respectively, were located in the U.S.",
+     "observed_at": "2026-02-25",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    }
+   ],
+   "reason": null
+  },
+  "engineering": {
+   "value": 18987,
+   "display": "18,987",
+   "fact_id": "55cc0288b4ec5f2b",
+   "confidence": 0.769,
+   "as_of": "2026-09-04",
+   "agreement": "single",
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "evidence": [
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "by_role_absolute engineering functions = 18,987 (current snapshot)",
+     "observed_at": "2026-09-04",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    },
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "by_function_timeseries: Engineering=17,301",
+     "observed_at": "2025-11-01",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    }
+   ],
+   "reason": null
+  },
+  "sec_reported": {
+   "value": 213000,
+   "display": "213,000",
+   "fact_id": "129a72ca0c8c759b",
+   "confidence": 0.715,
+   "as_of": "2026-02-25",
+   "agreement": "single",
+   "source": "sec.10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+   "tier": 1,
+   "evidence": [
+    {
+     "source": "sec.10-K",
+     "tier": 1,
+     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+     "quote": "Bank of America 2 At both December 31, 2025 and 2024, the Corporation employed approximately 213,000 employees, of which 77 percent and 78 percent, respectively, were located in the U.S.",
+     "observed_at": "2026-02-25",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    }
+   ],
+   "reason": null
+  },
+  "growth_6m": {
+   "value": 5.2,
+   "display": "+5.2% over 6 months",
+   "fact_id": "615de09a675b251b",
+   "confidence": 0.769,
+   "as_of": "2026-09-04",
+   "agreement": "single",
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "evidence": [
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "headcount.growth_percent.six_months = 5.156124974848741",
+     "observed_at": "2026-09-04",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    }
+   ],
+   "reason": null
+  },
+  "growth_12m": {
+   "value": 6.4,
+   "display": "+6.4% over 12 months",
+   "fact_id": "dea1208b44883bd4",
+   "confidence": 0.769,
+   "as_of": "2026-09-04",
+   "agreement": "single",
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "evidence": [
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "headcount.growth_percent.yoy = 6.391258651870508",
+     "observed_at": "2026-09-04",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": null
+    }
+   ],
+   "reason": null
+  },
+  "series": {
+   "value": {
+    "cadence": "monthly",
+    "months": 24,
+    "points": [
+     {
+      "date": "2024-10-28",
+      "total": 205619,
+      "engineering": 16370
+     },
+     {
+      "date": "2024-11-25",
+      "total": 205984,
+      "engineering": 16418
+     },
+     {
+      "date": "2024-12-30",
+      "total": 205571,
+      "engineering": 16049
+     },
+     {
+      "date": "2025-01-27",
+      "total": 206168,
+      "engineering": 16071
+     },
+     {
+      "date": "2025-02-24",
+      "total": 206537,
+      "engineering": 16169
+     },
+     {
+      "date": "2025-03-31",
+      "total": 206577,
+      "engineering": 16174
+     },
+     {
+      "date": "2025-04-28",
+      "total": 206882,
+      "engineering": 16218
+     },
+     {
+      "date": "2025-05-26",
+      "total": 207115,
+      "engineering": 16239
+     },
+     {
+      "date": "2025-06-30",
+      "total": 209312,
+      "engineering": 16595
+     },
+     {
+      "date": "2025-07-28",
+      "total": 211182,
+      "engineering": 16836
+     },
+     {
+      "date": "2025-08-25",
+      "total": 210472,
+      "engineering": 17146
+     },
+     {
+      "date": "2025-09-29",
+      "total": 211226,
+      "engineering": 17148
+     },
+     {
+      "date": "2025-10-27",
+      "total": 211730,
+      "engineering": 17230
+     },
+     {
+      "date": "2025-11-24",
+      "total": 212198,
+      "engineering": 17301
+     },
+     {
+      "date": "2025-12-29",
+      "total": 212349,
+      "engineering": null
+     },
+     {
+      "date": "2026-01-26",
+      "total": 213014,
+      "engineering": null
+     },
+     {
+      "date": "2026-02-23",
+      "total": 213486,
+      "engineering": null
+     },
+     {
+      "date": "2026-03-30",
+      "total": 213707,
+      "engineering": null
+     },
+     {
+      "date": "2026-04-27",
+      "total": 214115,
+      "engineering": null
+     },
+     {
+      "date": "2026-05-25",
+      "total": 214595,
+      "engineering": null
+     },
+     {
+      "date": "2026-06-29",
+      "total": 217074,
+      "engineering": null
+     },
+     {
+      "date": "2026-07-27",
+      "total": 219585,
+      "engineering": null
+     },
+     {
+      "date": "2026-08-31",
+      "total": 222303,
+      "engineering": null
+     },
+     {
+      "date": "2026-09-04",
+      "total": 224726,
+      "engineering": null
+     }
+    ],
+    "as_of": "2026-09-04",
+    "engineering_as_of": "2025-11-24",
+    "growth_6m_pct": 5.2,
+    "growth_12m_pct": 6.4,
+    "engineering_growth_12m_pct": 5.4,
+    "functions": [
+     "Engineering"
+    ],
+    "raw_points": 185,
+    "raw_window": [
+     "2023-02-27",
+     "2026-09-04"
+    ]
+   },
+   "display": "Grew 6.4% in the last 12 months (224,726 people, Sep 2026); engineering grew 5.4% (17,301, Nov 2025).",
+   "fact_id": "b49a48281adf05c2",
+   "confidence": 0.769,
+   "as_of": "2026-09-04",
+   "agreement": "single",
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "evidence": [
+    {
+     "source": "crustdata.company_enrich",
+     "tier": 2,
+     "url": "https://www.linkedin.com/company/bank-of-america",
+     "quote": "headcount.timeseries: 185 weekly points 2023-02-27 to 2026-09-04; by_function_timeseries Engineering: engineering to 2025-11-24",
+     "observed_at": "2026-09-04",
+     "retrieved_at": "2026-10-10T22:10:25+00:00",
+     "extractor": "rule:headcount.series:v1"
+    }
+   ],
+   "reason": null
+  },
+  "summary": "Grew 6.4% in the last 12 months (224,726 people, Sep 2026); engineering grew 5.4% (17,301, Nov 2025)."
+ },
+ "funding": {
+  "value": null,
+  "display": null,
+  "fact_id": null,
+  "confidence": null,
+  "as_of": null,
+  "agreement": null,
+  "source": null,
+  "url": null,
+  "tier": null,
+  "evidence": [],
+  "reason": "public company; venture funding rounds do not apply"
+ },
+ "legal_name": "BofA Finance LLC",
+ "sources": [
+  {
+   "source": "sec.10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+   "tier": 1,
+   "fields": [
+    "one_liner",
+    "sells_to",
+    "total",
+    "sec_reported"
+   ]
+  },
+  {
+   "source": "sec.submissions",
+   "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+   "tier": 1,
+   "fields": [
+    "one_liner",
+    "hq",
+    "industry",
+    "business_model",
+    "fiscal_year_end",
+    "ownership"
+   ]
+  },
+  {
+   "source": "sec.xbrl",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
+   "tier": 1,
+   "fields": [
+    "revenue",
+    "net_income"
+   ]
+  },
+  {
+   "source": "crustdata.company_enrich",
+   "url": "https://www.linkedin.com/company/bank-of-america",
+   "tier": 2,
+   "fields": [
+    "one_liner",
+    "hq",
+    "industry",
+    "business_model",
+    "sells_to",
+    "founded",
+    "ownership",
+    "total",
+    "engineering",
+    "growth_6m",
+    "growth_12m",
+    "series"
+   ]
+  },
+  {
+   "source": "crustdata.job_search",
+   "url": "https://www.linkedin.com/jobs/view/4477826330",
+   "tier": 2,
+   "fields": [
+    "engineering_locations"
+   ]
+  }
+ ],
+ "answered": [
+  "one_liner",
+  "hq",
+  "industry",
+  "business_model",
+  "sells_to",
+  "revenue",
+  "net_income",
+  "fiscal_year_end",
+  "founded",
+  "ownership",
+  "engineering_locations",
+  "headcount.total",
+  "headcount.engineering",
+  "headcount.sec_reported",
+  "headcount.growth_6m",
+  "headcount.growth_12m",
+  "headcount.series"
+ ],
+ "basis": "Public company: industry, who they sell to, revenue, net income and the reported employee count come from SEC filings (the latest 10-K and its XBRL data); headcount over time comes from LinkedIn profiles via Crustdata.",
+ "run_id": "64070c9d15b238c4"
+}

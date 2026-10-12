@@ -1,0 +1,34 @@
+{
+  "slug": "ctrl-arihantcapital-com",
+  "name": "Arihant Capital Markets Ltd",
+  "domain": "arihantcapital.com",
+  "is_customer": false,
+  "paired_with": "bilt",
+  "industry": "Financial Services",
+  "industry_crustdata": "Capital Markets",
+  "employee_range": "201-500",
+  "company_id": 339,
+  "conversion_date": "2024-12-01",
+  "window_start": "2023-12-02",
+  "devin_mentions": [],
+  "events": [
+    {
+      "id": "d1f00ab2675d5e27",
+      "slug": "ctrl-arihantcapital-com",
+      "cls": "headcount_acceleration",
+      "source": "headcount",
+      "date": "2024-11-25",
+      "title": "Headcount 774 -> 885 (+14.3%) over the window",
+      "quote": null,
+      "url": null,
+      "tier": 2,
+      "days_before_conversion": 6,
+      "meta": {
+        "pct": 14.3
+      }
+    }
+  ],
+  "credits": 3.34,
+  "errors": [],
+  "built_at": "2026-10-10"
+}
